@@ -1,6 +1,6 @@
-# Hara Pehlwan: shuru yahan se karein 💪
+# Kasrat Lab: shuru yahan se karein 💪🧪
 
-Aap ka kaam sirf **upload** karna hai. Character, script, awaaz aur video main bana kar deta hoon.
+Aap ka kaam sirf **channel banana aur upload** karna hai. Character, script, awaaz aur video main bana kar deta hoon.
 Neeche har cheez step-by-step likhi hai. Bas order mein karte jayein.
 
 ---
@@ -9,15 +9,17 @@ Neeche har cheez step-by-step likhi hai. Bas order mein karte jayein.
 
 1. Phone mein **YouTube app** kholein aur apne Gmail se login karein.
 2. Neeche daayein taraf apni **tasveer (You)** par tap karein.
-3. **"Create a channel"** par tap karein.
-4. Naam mein likhein: **Hara Pehlwan**
-5. Handle (@ wala naam) mein likhein: **@HaraPehlwan**
-   - Agar ye pehle se kisi ne le liya ho to ye try karein: `@HaraPehlwanFit`, phir `@HaraPehlwanTips`
+3. **"Create a channel"** par tap karein. (Agar pehle se koi channel bana hua hai, to **"Switch account" → "Add channel"** se naya channel banayein.)
+4. **Name** mein likhein: **Kasrat Lab**
+5. **Handle** (@ wala naam) mein likhein: **KasratLab**
+   - Hara tick ✅ aaye to handle mil gaya.
+   - Agar kahe "not available", to bari bari ye try karein: `KasratLabHindi`, `TheKasratLab`, `KasratLabTV`
+     (9 December ko ye sab khaali thay.)
 6. **"Create channel"** dabayein. Channel ban gaya! 🎉
 
 ## Step 2: Logo aur banner lagayein
 
-Ye dono files tayyar hain:
+Ye dono files tayyar hain (dono par **Kasrat Lab** likha hai):
 - Logo: `channel/logo-800x800.png`
 - Banner: `channel/banner-2560x1440.png`
 
@@ -26,40 +28,58 @@ Pehle dono files apne phone mein save kar lein. Phir:
 1. YouTube app mein **You** → apne channel ke naam par tap → **"Edit channel"** (pencil ✏️).
 2. Gol tasveer (logo) par tap → **logo-800x800.png** chunein → Save.
 3. Upar wali lambi tasveer (banner) par tap → **banner-2560x1440.png** chunein → Save.
+   (Banner ka zaroori hissa beech mein hai, is liye phone, computer aur TV teeno par poora nazar aayega.)
 
 ## Step 3: Channel ki description (copy-paste karein)
 
 **"Edit channel" → Description** mein ye paste karein:
 
 ```
-Hara Pehlwan mein khush aamdeed! 💪
+Kasrat Lab mein khush aamdeed! 💪🧪
 
-Yahan aap ko milengi asaan aur desi andaaz mein fitness aur sehat ki tips:
-ghar par exercise, wazan kam karna, pet ki charbi, aur sehat ke myths ka sach.
+Yahan har exercise ka science, aasaan desi zabaan mein:
+✅ Ghar par workout, bina gym ke
+✅ Pet ki charbi aur wazan kam karne ka sahi tareeqa
+✅ Kaunsi exercise kaunsa muscle chalati hai
+✅ Fitness aur sehat ke myths ka sach
 
-Har roz naya Short! Follow karein aur sehatmand rahein.
+Har roz naya Short. Subscribe karein aur roz thoda behtar banein!
 
-⚠️ Ye channel sirf maloomat ke liye hai. Koi bimari ya takleef ho to pehle doctor se mashwara karein.
+⚠️ Ye channel sirf maloomat ke liye hai. Koi bimari, chot ya takleef ho to exercise se pehle doctor se mashwara karein.
 ```
+
+**Keywords (sirf computer se, zaroori nahi magar faidemand):**
+[studio.youtube.com](https://studio.youtube.com) kholein → **Settings** → **Channel** → **Basic info** → **Keywords** mein ye paste karein → **Save**:
+
+```
+kasrat lab, kasrat, home workout hindi, home workout urdu, ghar par exercise, pet ki charbi, belly fat, wazan kam karne ka tarika, fitness tips, exercise tips hindi, sehat
+```
+
+Usi **Settings → Channel** mein:
+- **Country of residence:** apna mulk chunein.
+- **Advanced settings → "Do you want to set your channel as made for kids?"** → **"No, set this channel as not made for kids"**. ⚠️ Ye zaroori hai.
 
 ## Step 4: Pehli video upload karein
 
-Video file: `videos/01-short/renders/hara-pehlwan-01-crunches-myth.mp4`
-Is ka title, description aur hashtags yahan tayyar hain: `videos/01-short/UPLOAD.md`
+Pehli video wohi hogi jis character ko aap final karenge. Dono tayyar hain, dono ke aakhir mein "Kasrat Lab ko follow karo" hai:
+- Naya 3D character: `videos/01-short-3d/renders/kasrat-lab-01-crunches-myth-3d.mp4`
+- Purana cartoon character: `videos/01-short/renders/kasrat-lab-01-crunches-myth.mp4`
+
+Title, description aur hashtags yahan tayyar hain (dono videos ke liye same): `videos/01-short/UPLOAD.md`
 
 1. Video file phone mein save karein.
 2. YouTube app mein neeche beech wala **➕ (plus)** button → **"Upload a video"** → video chunein.
    (Video 60 second se chhoti aur khari/vertical hai, is liye khud ba khud **Short** ban jayegi.)
 3. **Music (zaroori nahi, magar faidemand):** upar **"Add sound"** 🎵 par tap karein, koi trending gana chunein.
    Phir **"Volume"** mein:
-   - **Original sound: 100%** (ye Pehlwan ki awaaz hai, isay kam na karein)
+   - **Original sound: 100%** (ye video ki asli awaaz hai, isay kam na karein)
    - **Added sound: 10% se 15%** (gana bas halka sa peeche chale)
 4. **Next** → `UPLOAD.md` se **title** copy karke paste karein.
 5. **"Show more"** / description mein `UPLOAD.md` wali **description** paste karein.
 6. **Audience** mein: **"No, it's not made for kids"** chunein. ⚠️ Ye bohat zaroori hai.
    "Made for kids" chunne se comments band ho jate hain aur kamai kam hoti hai.
 7. **"Altered or synthetic content"** ka sawal aaye to: **No**.
-   Wajah: ye saaf saaf cartoon hai, kisi asli insaan ki shakal ya awaaz nahi.
+   Wajah: ye saaf saaf cartoon/3D character hai, kisi asli insaan ki shakal ya awaaz nahi.
 8. **Visibility: Public** → **Upload**. Bas! ✅
 
 ## Step 5: Rozana ka routine
@@ -99,9 +119,10 @@ Is se YouTube ko pata chalta hai ke channel ke peeche asli insaan hai, aur monet
 
 | Cheez | File |
 |---|---|
-| Pehli video | `videos/01-short/renders/hara-pehlwan-01-crunches-myth.mp4` |
+| Pehli video (naya 3D character) | `videos/01-short-3d/renders/kasrat-lab-01-crunches-myth-3d.mp4` |
+| Pehli video (purana cartoon character) | `videos/01-short/renders/kasrat-lab-01-crunches-myth.mp4` |
 | Pehli video ka title/description | `videos/01-short/UPLOAD.md` |
 | Logo | `channel/logo-800x800.png` |
 | Banner | `channel/banner-2560x1440.png` |
 | 30 videos ka plan | `channel/CONTENT-PLAN.md` |
-| Character ki tasveerein | `character/poses/` |
+| Character ki tasveerein | Purana: `character/poses/`, naya: `character2/poses/` |

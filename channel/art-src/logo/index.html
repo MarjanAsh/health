@@ -1,15 +1,34 @@
 <!doctype html><html><head><meta charset="UTF-8"><script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script><style>
 * { margin:0; padding:0; box-sizing:border-box; }
-.rays { position:absolute; left:50%; top:50%; width:5200px; height:5200px; margin:-2600px 0 0 -2600px; background:repeating-conic-gradient(from 0deg, rgba(255,255,255,.2) 0deg 6deg, rgba(255,255,255,0) 6deg 15deg); }
-.dots { position:absolute; inset:0; background-image:radial-gradient(rgba(0,0,0,.10) 2.6px, transparent 3.1px); background-size:28px 28px; }
-.big { font-family:"Archivo Black", sans-serif; color:#fff; -webkit-text-stroke:20px #141414; paint-order:stroke fill; text-shadow:0 12px 0 #141414; white-space:nowrap; line-height:1; }
-#root { position:relative; width:800px; height:800px; overflow:hidden; background:#FFC531; }
-.char { position:absolute; display:block; }
+#root { position:relative; width:800px; height:800px; overflow:hidden; background:radial-gradient(circle at 50% 40%, #26395f 0%, #142039 52%, #0a1120 100%); }
+.rays { position:absolute; left:50%; top:50%; width:6000px; height:6000px; margin:-3000px 0 0 -3000px; background:repeating-conic-gradient(from 0deg, rgba(255,255,255,.035) 0deg 6deg, rgba(255,255,255,0) 6deg 15deg); }
+.grid { position:absolute; inset:0; background-image:linear-gradient(rgba(255,255,255,.035) 2px, transparent 2px), linear-gradient(90deg, rgba(255,255,255,.035) 2px, transparent 2px); background-size:72px 72px; }
+.glow { position:absolute; border-radius:50%; background:radial-gradient(circle, rgba(184,242,58,.22) 0%, rgba(184,242,58,0) 70%); }
+.word { position:absolute; font-family:"Archivo Black", sans-serif; color:#fff; line-height:.9; white-space:nowrap; text-shadow:0 10px 30px rgba(0,0,0,.45); }
+.word span { color:#B8F23A; }
+.pill { position:absolute; font-family:"Archivo Black", sans-serif; color:#fff; background:rgba(10,17,32,.72); border:5px solid #B8F23A; border-radius:999px; white-space:nowrap; }
+.icon { position:absolute; display:block; filter:drop-shadow(0 14px 30px rgba(0,0,0,.5)); }
+
 </style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="1" data-width="800" data-height="800">
   <div id="bg" class="clip" data-start="0" data-duration="1" style="position:absolute;inset:0">
-    <div class="rays" style="top:42%"></div><div class="dots"></div>
-    <img class="char" src="assets/stand.png" style="left:50%;top:90px;height:2300px;margin-left:-657px" alt="">
+    <div class="rays" style="top:36%"></div><div class="grid"></div>
+    <div class="glow" style="left:150px;top:40px;width:500px;height:500px"></div><svg class="icon" style="left:215px;top:58px;width:370px;height:370px" viewBox="180 84 440 440" xmlns="http://www.w3.org/2000/svg">
+  <defs><clipPath id="fl"><path d="M346,130 L346,262 L208,452 Q190,478 206,496 Q216,506 236,506 L564,506 Q584,506 594,496 Q610,478 592,452 L454,262 L454,130 Z"/></clipPath></defs>
+  <path d="M346,130 L346,262 L208,452 Q190,478 206,496 Q216,506 236,506 L564,506 Q584,506 594,496 Q610,478 592,452 L454,262 L454,130 Z" fill="rgba(184,242,58,.10)"/>
+  <g clip-path="url(#fl)">
+    <path d="M150,360 Q225,336 300,360 T450,360 T600,360 T750,360 L750,530 L150,530 Z" fill="#E8262A"/>
+    <rect x="300" y="434" width="200" height="18" rx="6" fill="#fff"/>
+    <rect x="318" y="398" width="24" height="90" rx="9" fill="#fff"/>
+    <rect x="458" y="398" width="24" height="90" rx="9" fill="#fff"/>
+    <rect x="294" y="412" width="20" height="62" rx="8" fill="#fff"/>
+    <rect x="486" y="412" width="20" height="62" rx="8" fill="#fff"/>
+  </g>
+  <path d="M346,130 L346,262 L208,452 Q190,478 206,496 Q216,506 236,506 L564,506 Q584,506 594,496 Q610,478 592,452 L454,262 L454,130 Z" fill="none" stroke="#B8F23A" stroke-width="28" stroke-linejoin="round"/>
+  <rect x="316" y="100" width="168" height="36" rx="18" fill="#B8F23A"/>
+  <circle cx="384" cy="232" r="13" fill="#B8F23A"/><circle cx="416" cy="196" r="9" fill="#B8F23A"/><circle cx="394" cy="166" r="6" fill="#B8F23A"/>
+</svg>
+<div class="word" style="left:0;width:800px;text-align:center;top:446px;font-size:128px">KASRAT<br><span>LAB</span></div>
   </div>
 </div>
 <script>window.__timelines=window.__timelines||{};const tl=gsap.timeline({paused:true});tl.set("#bg",{opacity:1},0);window.__timelines["main"]=tl;</script>
