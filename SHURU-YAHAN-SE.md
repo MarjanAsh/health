@@ -111,15 +111,40 @@ Title, description aur hashtags yahan tayyar hain (dono videos ke liye same): `v
 **Agli video kaise milegi?** Mujhe bas likhein: **"Video 2 banao"**.
 Ideas ki list yahan hai: `channel/CONTENT-PLAN.md`. Aap koi bhi number chun sakte hain, jaise "Video 7 banao".
 
-## Step 6: Paisay kab milenge? (YouTube Partner Program)
+## Step 6: Paisay kab aur kaise milenge? 💰
 
-YouTube paisay tab dena shuru karta hai jab channel **monetize** ho jaye. Shorts ke liye shart:
-- **1,000 subscribers** ho jayein, **aur**
-- Pichhle **90 din mein Shorts par 1 crore (10 million) views** aa jayein
-  (ya long videos par 4,000 ghante watch time).
+**Abhi koi payment account nahi banana.** Payment ka account (Google AdSense) tab banta hai jab YouTube khud
+**YouTube Studio → Earn** mein **Apply** ka button kholta hai. Us se pehle kuch karne ki zaroorat nahi.
 
-Sabar rakhein. Rozana upload karne se ye 3 se 6 mahine mein bhi ho sakta hai, magar koi guarantee nahi.
-Jab ye ho jaye to YouTube Studio mein **"Earn"** tab par **Apply** karein. Main us waqt bhi madad karunga.
+### Shartein (December 2026 tak; YouTube inhein badalta rehta hai)
+
+| Darja | Shart | Kya milta hai |
+|---|---|---|
+| Pehla darja (sirf kuch mulkon mein) | 500 subscribers + pichhle 90 din mein 3 public videos + **90 din mein 30 lakh (3M) Shorts views** | Super Thanks, memberships wagera. **Ads ke paisay nahi** |
+| **Asal kamai wala darja** | **1,000 subscribers + 90 din mein 1 crore (10M) Shorts views** (ya long videos par 4,000 ghante) | **Ads ke paisay** |
+
+Kuch websites keh rahi hain ke **1 February 2027** se ye shartein double ho jayengi. YouTube ne khud abhi tak confirm nahi kiya.
+Jo channel pehle se monetize ho chuka ho, us par nayi shart lagu nahi hoti. Is liye **abhi se roz upload karna faidemand hai**.
+
+### Jab "Apply" ka button khule (main us waqt har step screenshot dekh kar bataunga)
+
+1. **YouTube Studio → Earn → Apply** → shartein accept karein.
+2. **AdSense account** banayein: naam bilkul wahi likhein jo **CNIC aur bank account** par hai, aur poora ghar ka pata.
+3. YouTube review karta hai (aam taur par 1 mahina tak).
+4. Kamai **10 dollar** ho jaye to Google ghar ke pate par **PIN wala khat** bhejta hai. Wo PIN AdSense mein daalna hota hai.
+   ⚠️ PIN 3 dafa ghalat daala to monetization band ho sakti hai, is liye dhyan se.
+5. **AdSense → Payments** mein bank account daalein (IBAN aur bank ka SWIFT code bank se mil jata hai), aur tax wali form bharein.
+6. Kamai **100 dollar** ho jaye to har mahine bank mein paisay aate hain.
+
+### Ye kaam main kyun nahi kar sakta
+Is mein aap ka CNIC, bank account aur aap ke Google account ka login lagta hai, jo sirf aap ke paas hona chahiye.
+⚠️ **Apna password, OTP code ya bank ki detail kisi ko na dein, mujhe bhi nahi.** Mujhe in ki zaroorat nahi.
+Jo log "monetization jaldi karwa denge" keh kar ye cheezein maangte hain, wo aksar channel chura lete hain.
+
+## Step 7: SEO (taake log search kar ke video tak pahunchein)
+
+Title, description, tags aur hashtags main har video ke liye YouTube ki asal search ke hisaab se `UPLOAD.md` mein likh deta hoon.
+Aap ko sirf **ek dafa 10 minute ki settings** karni hain. Poora tareeqa: **`channel/SEO.md`**
 
 ## In cheezon se bachein ❌ (warna channel band ho sakta hai)
 
@@ -143,4 +168,5 @@ Is se YouTube ko pata chalta hai ke channel ke peeche asli insaan hai, aur monet
 | Logo | `channel/logo-800x800.png` |
 | Banner | `channel/banner-2560x1440.png` |
 | 30 videos ka plan | `channel/CONTENT-PLAN.md` |
+| SEO ki ek dafa ki settings | `channel/SEO.md` |
 | Character ki tasveerein | Purana: `character/poses/`, naya: `character2/poses/` |
