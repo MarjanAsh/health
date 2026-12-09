@@ -106,7 +106,7 @@ Har topic ki ab **2 videos** banengi: ek **Short** (khari, 40 second) aur ek **l
 Lambi video mein wahi baat tafseel se hai, chapters ke saath, aur aakhir mein hafte ka plan.
 
 - Video: `videos/01-full/renders/kasrat-lab-01-full.mp4` (naya 3D character)
-- Thumbnail: `videos/01-full/thumbnail-1280x720.jpg`
+- Thumbnails (3 naye catchy + 1 purana): `videos/01-full/thumbnails/` (pehle `A-crunches-bekaar.jpg` lagayein)
 - Title, description (chapters ke saath), tags aur upload ka poora tareeqa: `videos/01-full/UPLOAD.md`
 
 **Pehle lambi video upload karein, phir Short.** Short upload karte waqt **"Related video"** mein lambi video chun lein:
@@ -181,7 +181,7 @@ Is se YouTube ko pata chalta hai ke channel ke peeche asli insaan hai, aur monet
 | Pehli video (purana cartoon character) | `videos/01-short/renders/kasrat-lab-01-crunches-myth.mp4` |
 | Pehli video ka title/description | `videos/01-short/UPLOAD.md` |
 | Pehli **lambi** video (3D character) | `videos/01-full/renders/kasrat-lab-01-full.mp4` |
-| Lambi video ka thumbnail | `videos/01-full/thumbnail-1280x720.jpg` |
+| Lambi video ke thumbnails | `videos/01-full/thumbnails/` (A, B, C, D) |
 | Lambi video ka title/description/chapters | `videos/01-full/UPLOAD.md` |
 | Logo | `channel/logo-800x800.png` |
 | Banner | `channel/banner-2560x1440.png` |

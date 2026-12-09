@@ -3,17 +3,37 @@
 Ye **Videos** section wali lambi video hai (16:9, leti hui, 3 minute 42 second). Isi topic ka Short alag hai: `videos/01-short/UPLOAD.md`.
 
 **Video file:** `videos/01-full/renders/kasrat-lab-01-full.mp4`
-**Thumbnail:** `videos/01-full/thumbnail-1280x720.jpg`
+**Thumbnails (4 tayyar hain, folder `videos/01-full/thumbnails/`):**
+
+| | File | Kya dikhata hai |
+|---|---|---|
+| ⭐ A | `A-crunches-bekaar.jpg` | Peela background, 😱, pet par laal ghera + teer: **"100 CRUNCHES BEKAAR?!"** |
+| B | `B-ghalat-vs-sahi.jpg` | Aadha laal ❌ aadha hara ✅: **"100 CRUNCHES vs YE 4 KAAM"** |
+| C | `C-sirf-4-kaam.jpg` | Laal background, bada **"4"**: **"SIRF 4 KAAM, PET ANDAR!"** |
+| D | `D-dark-original.jpg` | Pehla wala (andhera background) |
+
+**Sab se pehle A lagayein.** Peela rang YouTube ki kaali screen par sab se zyada chamakta hai, aur "BEKAAR?!" wala sawal dekh kar log ruk kar click karte hain.
+Ye sab sach par hain: video mein yahi sawal poocha gaya hai aur yahi 4 kaam bataye gaye hain. Jhoota thumbnail YouTube ki nazar mein saza ka sabab ban sakta hai, is liye koi jhoota daawa nahi rakha.
 
 ---
 
 ## Title (ye copy karein)
 
 ```
-Pet Ki Charbi Kaise Kam Kare? Crunches Nahi, Ye 4 Kaam Karo | Ghar Par Exercise
+Pet Ki Charbi Kaise Kam Kare? 😱 Crunches Nahi, Ye 4 Kaam Karo (Ghar Par)
 ```
 
-(YouTube par log sab se zyada yahi likh kar dhoondte hain: "pet ki charbi kaise kam kare", "pet kam karne ki exercise", "ghar par".)
+(Shuru ke lafz wahi hain jo log sab se zyada search karte hain: "pet ki charbi kaise kam kare". 😱 aur "Crunches Nahi" se tajassus paida hota hai.)
+
+**Doosre titles** (agar pehla na chale to 1-2 hafte baad badal kar aazmayein):
+
+```
+Roz 100 Crunches, Phir Bhi Pet Wahin? 😱 Pet Ki Charbi Ka Asal Sach
+```
+
+```
+Crunches Se Pet Kam Nahi Hota! 😳 Pet Ki Charbi Kam Karne Ka Asal Tareeqa
+```
 
 ## Description (ye copy karein)
 
@@ -68,7 +88,10 @@ Lambi video ke liye **YouTube Studio** behtar hai (phone par "YouTube Studio" ap
 
 1. **Create (➕)** → **Upload videos** → `kasrat-lab-01-full.mp4` chunein.
 2. **Title** aur **Description** upar se copy kar ke paste karein.
-3. **Thumbnail** → **Upload file** → `thumbnail-1280x720.jpg`.
+3. **Thumbnail** → **Upload file** → `thumbnails/A-crunches-bekaar.jpg`.
+   - **Computer par ho to behtar:** **Thumbnail** ke paas **"Test & compare"** → A, B aur C teeno daal dein.
+     YouTube khud kuch din teeno ko alag alag logon ko dikhata hai aur jis par sab se zyada dekha gaya, wahi laga deta hai.
+     (Ye option abhi sirf computer wale YouTube Studio mein hai, phone app mein nahi. Na nazar aaye to sirf A laga dein.)
    - Agar thumbnail ka option band ho: pehle **youtube.com/verify** par phone number se channel verify karein (sirf ek dafa; SMS ka code sirf YouTube ki site par daalein, kisi ko na batayein).
 4. **Playlists** → upar wali playlist chunein.
 5. **Audience** → **No, it's not made for kids**.
