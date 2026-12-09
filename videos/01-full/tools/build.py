@@ -77,7 +77,7 @@ CH_TITLE = {1: ("CRUNCHES KA SACH", "HISSA 1"), 2: ("ASAL FORMULA", "HISSA 2"), 
             5: ("PLANK", "HISSA 5 · KAAM 3"), 6: ("WALK", "HISSA 6 · KAAM 4"), 7: ("KHANA", "HISSA 7"), 8: ("HAFTE KA PLAN", "HISSA 8")}
 CH_KICK = {0: "KASRAT LAB", 1: "1 · CRUNCHES KA SACH", 2: "2 · ASAL FORMULA", 3: "KAAM 1 · SQUATS", 4: "KAAM 2 · PUSH-UPS",
            5: "KAAM 3 · PLANK", 6: "KAAM 4 · WALK", 7: "KHANA", 8: "HAFTE KA PLAN", 9: "YAAD RAKHO"}
-GROUND = ["#2c3a52", "#1d4140", "#43283a"]
+GROUND = ["#FFC531", "#2B9BF0", "#FF6B2C"]  # same flat grounds as the Short
 # a line "starts" when its voice starts and "ends" when its voice ends (files carry silent edges)
 slot = {l["id"]: round(T[l["id"]]["start"] + T[l["id"]]["speech"][0], 3) for l in script}
 ends = {l["id"]: round(T[l["id"]]["start"] + T[l["id"]]["speech"][1], 3) for l in script}
@@ -114,6 +114,14 @@ def pt(pose, key):
 
 esc = html.escape
 FLASK = open(f"{ROOT}/../../channel/art-src/kasrat-lab-icon.svg").read()
+# light-ground variant: white glass and an ink outline so the lime flask reads on yellow/blue/orange
+_OUT = 'd="M346,130 L346,262 L208,452 Q190,478 206,496 Q216,506 236,506 L564,506 Q584,506 594,496 Q610,478 592,452 L454,262 L454,130 Z"'
+FLASK = (FLASK.replace('<svg ', '<svg style="overflow:visible" ', 1)
+         .replace('fill="rgba(184,242,58,.10)"', 'fill="#fff"')
+         .replace(f'<path {_OUT} fill="none" stroke="#B8F23A"', f'<path {_OUT} fill="none" stroke="#141414" stroke-width="52" stroke-linejoin="round"/>\n  <path {_OUT} fill="none" stroke="#B8F23A"')
+         .replace('<rect x="316" y="100" width="168" height="36" rx="18" fill="#B8F23A"/>', '<rect x="316" y="100" width="168" height="36" rx="18" fill="#B8F23A" stroke="#141414" stroke-width="12"/>')
+         .replace('fill="#B8F23A"/><circle', 'fill="#B8F23A" stroke="#141414" stroke-width="5"/><circle').replace('r="6" fill="#B8F23A"/>', 'r="6" fill="#B8F23A" stroke="#141414" stroke-width="5"/>'))
+assert FLASK.count('stroke="#141414"') == 5, FLASK.count('stroke="#141414"')
 _fk = [0]
 def flask():
     _fk[0] += 1; return FLASK.replace('id="fl"', f'id="fl{_fk[0]}"').replace("url(#fl)", f"url(#fl{_fk[0]})")
@@ -498,7 +506,7 @@ for c in cards:
     title, kick = CH_TITLE[c["ch"]]
     cards_html.append(f'''
       <div id="{c['id']}" class="clip card" data-start="{c['start']}" data-duration="{round(c['end'] - c['start'], 3)}" data-track-index="4" data-track-kind="graphics" style="z-index:300">
-        <div id="{c['id']}-in" class="cin"><div id="{c['id']}-n" class="cnum">{c['ch']}</div>
+        <div id="{c['id']}-in" class="cin" style="--g:{GROUND[c['ch'] % 3]}"><div class="crays" data-layout-ignore></div><div class="dots" data-layout-ignore></div><div id="{c['id']}-n" class="cnum">{c['ch']}</div>
           <div class="ctit"><div id="{c['id']}-k" class="k">{kick}</div><div id="{c['id']}-t" class="t">{esc(title)}</div></div>
           <div id="{c['id']}-bar" class="cbar"></div></div>
       </div>''')
@@ -533,7 +541,7 @@ page = f'''<!doctype html>
       <audio id="vo" src="assets/voice.wav" data-start="0" data-duration="{min(TOTAL, VO_LEN)}" data-volume="1" data-track-index="0"></audio>
       <audio id="sfx" src="assets/sfx.wav" data-start="0" data-duration="{TOTAL}" data-volume="0.8" data-track-index="6"></audio>
       <div id="bgc" class="clip" data-start="0" data-duration="{TOTAL}" data-track-index="1" data-track-kind="graphics" style="position:absolute;inset:0;z-index:0">
-        <div id="bg"><div id="rays" class="rays" data-layout-ignore></div><div class="grid" data-layout-ignore></div>
+        <div id="bg"><div id="rays" class="rays" data-layout-ignore></div><div class="dots" data-layout-ignore></div>
           <div class="floor" data-layout-ignore style="left:125px;width:640px;top:{FLOOR - 50}px"></div></div>
       </div>
       <div id="wmc" class="clip" data-start="0" data-duration="{TOTAL}" data-track-index="8" data-track-kind="graphics" style="position:absolute;inset:0;z-index:95">
