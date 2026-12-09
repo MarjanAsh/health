@@ -1,0 +1,6 @@
+# HyperFrames working files (snapshots, check reports, caches)
+**/.hyperframes/
+**/node_modules/
+.DS_Store
+**/renders/work-*/
+**/renders/.*

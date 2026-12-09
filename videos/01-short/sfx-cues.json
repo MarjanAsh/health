@@ -1,0 +1,137 @@
+[
+ {
+  "t": 2.077,
+  "kind": "pop",
+  "label": "s1 chip"
+ },
+ {
+  "t": 3.741,
+  "kind": "whoosh",
+  "label": "s2 transition"
+ },
+ {
+  "t": 5.296,
+  "kind": "thud",
+  "label": "s2 MYTH stamp lands"
+ },
+ {
+  "t": 7.973,
+  "kind": "pop",
+  "label": "s2 chip"
+ },
+ {
+  "t": 10.792,
+  "kind": "whoosh",
+  "label": "s3 transition"
+ },
+ {
+  "t": 11.603,
+  "kind": "pop",
+  "label": "s3 number"
+ },
+ {
+  "t": 12.992,
+  "kind": "pop",
+  "label": "s3 chip"
+ },
+ {
+  "t": 17.523,
+  "kind": "whoosh",
+  "label": "s4 transition"
+ },
+ {
+  "t": 18.393,
+  "kind": "pop",
+  "label": "s4 number"
+ },
+ {
+  "t": 19.965,
+  "kind": "pop",
+  "label": "s4 chip"
+ },
+ {
+  "t": 20.092,
+  "kind": "pop",
+  "label": "s4 pill seena"
+ },
+ {
+  "t": 20.743,
+  "kind": "pop",
+  "label": "s4 pill kandhe"
+ },
+ {
+  "t": 21.903,
+  "kind": "pop",
+  "label": "s4 pill baazu"
+ },
+ {
+  "t": 23.374,
+  "kind": "whoosh",
+  "label": "s5 transition"
+ },
+ {
+  "t": 24.279,
+  "kind": "pop",
+  "label": "s5 number"
+ },
+ {
+  "t": 25.934,
+  "kind": "pop",
+  "label": "s5 chip"
+ },
+ {
+  "t": 26.303,
+  "kind": "pop",
+  "label": "s5 pill pet"
+ },
+ {
+  "t": 27.993,
+  "kind": "pop",
+  "label": "s5 pill kamar"
+ },
+ {
+  "t": 28.625,
+  "kind": "whoosh",
+  "label": "s6 transition"
+ },
+ {
+  "t": 29.759,
+  "kind": "pop",
+  "label": "s6 number"
+ },
+ {
+  "t": 30.421,
+  "kind": "pop",
+  "label": "s6 chip"
+ },
+ {
+  "t": 33.109,
+  "kind": "pop",
+  "label": "s6 pill meetha"
+ },
+ {
+  "t": 33.72,
+  "kind": "pop",
+  "label": "s6 pill tali"
+ },
+ {
+  "t": 35.076,
+  "kind": "whoosh",
+  "label": "s7 transition"
+ },
+ {
+  "t": 35.963,
+  "kind": "pop",
+  "label": "s7 line 1"
+ },
+ {
+  "t": 36.775,
+  "kind": "pop",
+  "label": "s7 line 2"
+ },
+ {
+  "t": 37.846,
+  "kind": "pop",
+  "label": "s7 follow card"
+ }
+]

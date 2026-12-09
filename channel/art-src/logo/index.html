@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="UTF-8"><script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script><style>
+* { margin:0; padding:0; box-sizing:border-box; }
+.rays { position:absolute; left:50%; top:50%; width:5200px; height:5200px; margin:-2600px 0 0 -2600px; background:repeating-conic-gradient(from 0deg, rgba(255,255,255,.2) 0deg 6deg, rgba(255,255,255,0) 6deg 15deg); }
+.dots { position:absolute; inset:0; background-image:radial-gradient(rgba(0,0,0,.10) 2.6px, transparent 3.1px); background-size:28px 28px; }
+.big { font-family:"Archivo Black", sans-serif; color:#fff; -webkit-text-stroke:20px #141414; paint-order:stroke fill; text-shadow:0 12px 0 #141414; white-space:nowrap; line-height:1; }
+#root { position:relative; width:800px; height:800px; overflow:hidden; background:#FFC531; }
+.char { position:absolute; display:block; }
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="1" data-width="800" data-height="800">
+  <div id="bg" class="clip" data-start="0" data-duration="1" style="position:absolute;inset:0">
+    <div class="rays" style="top:42%"></div><div class="dots"></div>
+    <img class="char" src="assets/stand.png" style="left:50%;top:90px;height:2300px;margin-left:-657px" alt="">
+  </div>
+</div>
+<script>window.__timelines=window.__timelines||{};const tl=gsap.timeline({paused:true});tl.set("#bg",{opacity:1},0);window.__timelines["main"]=tl;</script>
+</body></html>
