@@ -1,4 +1,4 @@
-# Hara Pehlwan: 30 videos ka plan 📅
+# Kasrat Lab: 30 videos ka plan 📅
 
 **Roz 1 Short, shaam 7 se 9 baje (Pakistan time).**
 Koi bhi video banwani ho to mujhe bas likhein, misaal: **"Video 2 banao"**.
@@ -51,12 +51,12 @@ Myth wali videos sab se zyada chalti hain, kyun ke pehle hi second mein hairat h
 | 27 | Warm-up kyun zaroori hai | "Seedha exercise? Chot lag sakti hai!" |
 | 28 | Hafte mein kitni exercise chahiye? | "Roz gym zaroori? Asal jawab suno!" |
 | 29 | 7 din ka challenge: roz 20 squats | "7 din, roz 20 squats. Kaun saath hai?" |
-| 30 | Aap ke sawalon ke jawab | "Aap ne poocha, Hara Pehlwan ne jawab diya!" |
+| 30 | Aap ke sawalon ke jawab | "Aap ne poocha, Kasrat Lab ne jawab diya!" |
 
 ## Har video ke liye ye niyam
 
 - **Pehle 2 second mein hook:** sawal ya hairat wali baat.
 - **30 se 45 second:** chhoti video poori dekhi jati hai, aur YouTube aisi videos aage badhata hai.
-- **Aakhir mein:** "Hara Pehlwan ko follow karo!"
+- **Aakhir mein:** "Kasrat Lab ko follow karo!"
 - **Sirf sahi maloomat:** koi jhoota daawa nahi, aur har description mein doctor wali line.
 - **Naye poses:** jahan zaroorat ho (jumping jacks, stretch, paani peena) main Pehlwan ke naye poses bana loonga.

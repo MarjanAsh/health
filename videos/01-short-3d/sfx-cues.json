@@ -150,17 +150,17 @@
   "label": "s7 transition"
  },
  {
-  "t": 35.963,
+  "t": 36.021,
   "kind": "pop",
   "label": "s7 line 1"
  },
  {
-  "t": 36.775,
+  "t": 36.736,
   "kind": "pop",
   "label": "s7 line 2"
  },
  {
-  "t": 37.846,
+  "t": 37.911,
   "kind": "pop",
   "label": "s7 follow card"
  }

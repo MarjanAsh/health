@@ -50,8 +50,11 @@ groups = []
 for t in timing:
     words = word_times(t); cur = []
     for i, w in enumerate(words):
+        # keep the channel name "Kasrat Lab" in one caption group
+        name_next = i + 1 < len(words) and w[0] == "Kasrat" and words[i + 1][0].startswith("Lab")
+        if name_next and len(cur) >= 2: groups.append(cur); cur = []
         cur.append(w)
-        brk = re.search(r"[,.:?!]$", w[0]) or len(cur) == 3 or i == len(words) - 1
+        brk = (re.search(r"[,.:?!]$", w[0]) or len(cur) == 3 or i == len(words) - 1) and not name_next
         if brk: groups.append(cur); cur = []
 for i, g in enumerate(groups):
     g_start = g[0][1] - 0.05
@@ -143,7 +146,7 @@ def scene_html(sc):
       "s6": '''<div class="tag top row"><div id="s6-n" class="bignum">4</div><div><div id="s6-t" class="big">WALK</div><div id="s6-c" class="chip dark">ROZ <span id="s6-steps" class="num steps">0</span> QADAM</div></div></div>
                <div class="pills col"><div id="s6-p1" class="pill no">MEETHA KAM</div><div id="s6-p2" class="pill no">TALA HUA KAM</div></div>''',
       "s7": '''<div class="tag top"><div id="s7-l1" class="big">PET ANDAR,</div><div id="s7-l2" class="big">JOSH BAHAR!</div></div>
-               <div id="s7-cta" class="cta"><span class="cta-btn">FOLLOW</span><span class="cta-name">HARA PEHLWAN</span></div>''',
+               <div id="s7-cta" class="cta"><span class="cta-btn">FOLLOW</span><span class="cta-name">KASRAT LAB</span></div>''',
     }[sid]
     return f'''
       <div id="{sid}" class="clip scene" data-start="{sc['start']}" data-duration="{round(sc['end']-sc['start'],3)}" data-track-index="{1 + (int(sid[1]) % 2)}" data-track-kind="graphics" style="z-index:{int(sid[1])}">

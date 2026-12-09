@@ -1,6 +1,8 @@
 # Video 1 upload: "Roz 100 crunches" (copy-paste ke liye)
 
-**Video file:** `renders/hara-pehlwan-01-crunches-myth.mp4` (42 second, khari/vertical, Short)
+**Video file** (jo character final ho, wahi file; dono 42 second, khari/vertical, Short):
+- Naya 3D character: `videos/01-short-3d/renders/kasrat-lab-01-crunches-myth-3d.mp4`
+- Purana cartoon character: `videos/01-short/renders/kasrat-lab-01-crunches-myth.mp4`
 
 ---
 
@@ -22,11 +24,11 @@ Sach ye hai: charbi sirf ek jagah se kam nahi hoti, poore jism se jalti hai.
 ✅ Roz 8 se 10 hazaar qadam chalo
 ❌ Meetha aur tali hui cheezein kam karo
 
-Aisi aur tips ke liye Hara Pehlwan ko FOLLOW karo! 💪
+Aisi aur tips ke liye Kasrat Lab ko FOLLOW karo! 💪
 
 ⚠️ Ye video sirf maloomat ke liye hai. Koi bimari ya takleef ho to pehle doctor se mashwara karein.
 
-#shorts #fitness #bellyfat #weightloss #exercise #urdu #hindi #pakistan #gharparexercise #health
+#shorts #kasratlab #fitness #bellyfat #weightloss #exercise #urdu #hindi #pakistan #gharparexercise #health
 ```
 
 ## Upload ke waqt ye chunein
@@ -34,7 +36,7 @@ Aisi aur tips ke liye Hara Pehlwan ko FOLLOW karo! 💪
 | Sawal | Jawab |
 |---|---|
 | Audience / Made for kids? | **No, it's not made for kids** |
-| Altered or synthetic content? | **No** (ye saaf cartoon hai) |
+| Altered or synthetic content? | **No** (ye saaf cartoon/3D character hai) |
 | Visibility | **Public** |
 | Add sound 🎵 | Koi trending gana. **Original sound 100%**, **Added sound 10-15%** |
 
