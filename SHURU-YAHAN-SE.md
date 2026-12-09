@@ -9,13 +9,30 @@ Neeche har cheez step-by-step likhi hai. Bas order mein karte jayein.
 
 1. Phone mein **YouTube app** kholein aur apne Gmail se login karein.
 2. Neeche daayein taraf apni **tasveer (You)** par tap karein.
-3. **"Create a channel"** par tap karein. (Agar pehle se koi channel bana hua hai, to **"Switch account" → "Add channel"** se naya channel banayein.)
+3. **"Create a channel"** par tap karein.
+   (Agar is Gmail par pehle se koi channel hai, to neeche **"Purane Gmail par doosra channel"** wala tareeqa dekhein.)
 4. **Name** mein likhein: **Kasrat Lab**
 5. **Handle** (@ wala naam) mein likhein: **KasratLab**
    - Hara tick ✅ aaye to handle mil gaya.
    - Agar kahe "not available", to bari bari ye try karein: `KasratLabHindi`, `TheKasratLab`, `KasratLabTV`
      (9 December ko ye sab khaali thay.)
 6. **"Create channel"** dabayein. Channel ban gaya! 🎉
+
+### Purane Gmail par doosra channel (agar us Gmail par pehle se channel hai)
+
+Naya Gmail banana zaroori nahi. Ek Gmail par kai channel ban sakte hain aur har channel alag rehta hai.
+Gmail ka address YouTube par kisi ko nazar nahi aata. Log sirf **Kasrat Lab** ka naam, handle aur logo dekhte hain.
+
+1. Phone mein **Chrome** kholein → upar **⋮** → **"Desktop site"** par tick lagayein. (Ya computer istemal karein.)
+2. **youtube.com** kholein aur usi Gmail se login karein.
+3. Upar daayein apni gol tasveer → **Settings** → **"Add or manage your channel(s)"** → **"Create a channel"**.
+4. Name: **Kasrat Lab** → **Create**.
+5. Handle set karein: **studio.youtube.com** → **Customization** → **Basic info** → **Handle** → `KasratLab` → **Publish**.
+6. ⚠️ **Upload se pehle har baar:** YouTube app mein apni tasveer → **Switch account** → **Kasrat Lab** chunein.
+   Warna video ghalti se purane channel par chali jayegi.
+
+**Hifazat ke liye:** [myaccount.google.com](https://myaccount.google.com) → **Security** → **2-Step Verification** on karein.
+Channel hack hona aam hai, aur ek Gmail hack ho to us ke saare channel khatre mein aa jate hain.
 
 ## Step 2: Logo aur banner lagayein
 
