@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"color-accent","type":"color","label":"Accent","default":"#E8262A"},{"id":"color-word","type":"color","label":"Active caption word","default":"#B8F23A"}]'>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>:root { --ink:#141414; --accent:var(--color-accent, #E8262A); --word:var(--color-word, #B8F23A); --ok:#22A447; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1920px; height:1080px; overflow:hidden; background:#FFC531; }
+#root { position:relative; width:1920px; height:1080px; overflow:hidden; font-family:"Archivo Black", sans-serif; color:#fff; }
+.stage, .panel, .card { position:absolute; inset:0; }
+#bg { position:absolute; inset:0; overflow:hidden; --g:#FFC531; background:var(--g); }
+.rays { position:absolute; left:23%; top:58%; width:4400px; height:4400px; margin:-2200px 0 0 -2200px;
+  background:repeating-conic-gradient(from 0deg, rgba(255,255,255,.17) 0deg 6deg, rgba(255,255,255,0) 6deg 15deg); }
+.dots { position:absolute; inset:0; background-image:radial-gradient(rgba(0,0,0,.10) 2.4px, transparent 2.9px); background-size:26px 26px; }
+.floor { position:absolute; height:90px; border-radius:50%; background:rgba(0,0,0,.20); }
+.cw { position:absolute; inset:0; }
+.char { position:absolute; display:block; }
+.kicks { position:absolute; inset:0; }
+.kick { position:absolute; left:780px; top:112px; font-size:28px; line-height:1; color:var(--word); letter-spacing:.05em; padding:10px 22px 12px; border:4px solid var(--word); border-radius:999px; background:var(--ink); box-shadow:0 6px 0 rgba(0,0,0,.3); white-space:nowrap; }
+.wm { position:absolute; right:192px; top:108px; display:flex; align-items:center; gap:10px; font-size:24px; color:#fff; -webkit-text-stroke:6px var(--ink); paint-order:stroke fill; opacity:.9; white-space:nowrap; }
+.wm svg { width:42px; height:42px; }
+.pin { position:absolute; inset:0; }
+/* the text column, right of the character */
+.col { position:absolute; left:780px; top:176px; width:940px; height:690px; display:flex; align-items:center; justify-content:center; }
+.colz { display:flex; flex-direction:column; align-items:center; gap:26px; text-align:center; transform-origin:50% 50%; }
+:root { --h1:88px; --h1xl:120px; --h2:60px; --h3:38px; --chip:42px; --pill:40px; --item:50px; --ic:70px; --bn:150px; --gap:26px; --stk:1; }
+/* chapter card */
+.cin { position:absolute; inset:0; overflow:hidden; background:var(--g); display:flex; align-items:center; justify-content:center; gap:44px; }
+.crays { position:absolute; left:50%; top:50%; width:4400px; height:4400px; margin:-2200px 0 0 -2200px;
+  background:repeating-conic-gradient(from 0deg, rgba(255,255,255,.17) 0deg 6deg, rgba(255,255,255,0) 6deg 15deg); }
+.cnum, .ctit { position:relative; }
+.cnum { width:210px; height:210px; border-radius:50%; background:var(--accent); border:10px solid var(--ink); box-shadow:0 12px 0 var(--ink); -webkit-text-stroke:14px var(--ink); paint-order:stroke fill; font-size:140px; line-height:190px; text-align:center; flex:none; }
+.ctit { display:flex; flex-direction:column; gap:10px; }
+.ctit .k { font-size:40px; color:var(--word); letter-spacing:.06em; -webkit-text-stroke:10px var(--ink); paint-order:stroke fill; white-space:nowrap; }
+.ctit .t { font-size:120px; line-height:1; color:#fff; -webkit-text-stroke:18px var(--ink); paint-order:stroke fill; text-shadow:0 10px 0 var(--ink); white-space:nowrap; }
+.cbar { position:absolute; left:0; right:0; bottom:0; height:20px; border-top:5px solid var(--ink); background:linear-gradient(90deg, var(--accent), var(--word)); transform-origin:0 50%; }
+/* captions */
+#captions { position:absolute; inset:0; pointer-events:none; }
+.cg { position:absolute; left:210px; width:1500px; bottom:108px; text-align:center; font-size:58px; line-height:1.05; color:#fff;
+  -webkit-text-stroke:11px var(--ink); paint-order:stroke fill; text-shadow:0 6px 0 var(--ink); text-transform:uppercase; opacity:0; visibility:hidden;
+  display:flex; flex-wrap:wrap; justify-content:center; column-gap:.3em; }
+.w { display:inline-block; }
+/* the element library (lib.py); sizes come from the format's :root variables */
+.h1 { font-size:var(--h1); line-height:1; color:#fff; -webkit-text-stroke:calc(var(--h1) * .16) var(--ink); paint-order:stroke fill; text-shadow:0 calc(var(--h1) * .09) 0 var(--ink); white-space:nowrap; }
+.h1.xl { font-size:var(--h1xl); -webkit-text-stroke:calc(var(--h1xl) * .14) var(--ink); text-shadow:0 calc(var(--h1xl) * .08) 0 var(--ink); }
+.h2 { font-size:var(--h2); line-height:1.04; color:#fff; -webkit-text-stroke:calc(var(--h2) * .18) var(--ink); paint-order:stroke fill; text-shadow:0 calc(var(--h2) * .1) 0 var(--ink); white-space:nowrap; }
+.h3 { font-size:var(--h3); line-height:1; color:var(--word); letter-spacing:.04em; -webkit-text-stroke:calc(var(--h3) * .24) var(--ink); paint-order:stroke fill; white-space:nowrap; }
+.lime { color:var(--word); } .red { color:var(--accent); }
+.num { color:var(--word); display:inline-block; }
+.cnt { text-align:center; font-variant-numeric:tabular-nums; }
+.chip .num { color:inherit; }
+.chip { display:inline-block; padding:.28em .72em .38em; border-radius:.43em; font-size:var(--chip); line-height:1.05; border:calc(var(--chip) * .15) solid var(--ink); box-shadow:0 calc(var(--chip) * .19) 0 var(--ink); color:#fff; white-space:nowrap; }
+.chip.red { background:var(--accent); } .chip.green { background:#1F9A44; } .chip.dark { background:var(--ink); border-color:#fff; box-shadow:0 calc(var(--chip) * .19) 0 rgba(0,0,0,.35); }
+.chip.lime { background:var(--word); color:var(--ink); } .chip.lime .lime { color:var(--ink); }
+.items { display:flex; flex-direction:column; align-items:flex-start; gap:calc(var(--item) * .45); }
+.item { display:flex; align-items:center; gap:calc(var(--item) * .45); font-size:var(--item); line-height:1.05; color:#fff; white-space:nowrap; -webkit-text-stroke:calc(var(--item) * .22) var(--ink); paint-order:stroke fill; text-shadow:0 calc(var(--item) * .12) 0 var(--ink); }
+.ic { width:var(--ic); height:var(--ic); border-radius:50%; flex:none; display:flex; align-items:center; justify-content:center; border:calc(var(--ic) * .07) solid var(--ink); box-shadow:0 calc(var(--ic) * .07) 0 var(--ink); font-size:calc(var(--ic) * .57); color:var(--ink); -webkit-text-stroke:0; text-shadow:none; }
+.ic svg { width:54%; height:54%; }
+.ic.ok { background:var(--ok); } .ic.no { background:var(--accent); } .ic.n { background:var(--word); }
+.bignum { width:var(--bn); height:var(--bn); border-radius:50%; background:var(--accent); border:calc(var(--bn) * .055) solid var(--ink); box-shadow:0 calc(var(--bn) * .06) 0 var(--ink); color:#fff; -webkit-text-stroke:calc(var(--bn) * .066) var(--ink); paint-order:stroke fill; font-size:calc(var(--bn) * .67); line-height:calc(var(--bn) * .89); text-align:center; flex:none; }
+.row { display:flex; align-items:center; gap:calc(var(--gap) * 1.15); }
+.pills { display:flex; flex-wrap:wrap; gap:calc(var(--pill) * .5); justify-content:center; }
+.pill { padding:.3em .7em .4em; background:#fff; color:var(--ink); border:calc(var(--pill) * .15) solid var(--ink); border-radius:999px; font-size:var(--pill); line-height:1.05; box-shadow:0 calc(var(--pill) * .2) 0 var(--ink); white-space:nowrap; }
+.pill.no { background:var(--accent); color:#fff; }
+.foods { display:flex; flex-wrap:wrap; gap:calc(var(--pill) * .4); justify-content:center; }
+.food { padding:.3em .65em .4em; border-radius:.4em; font-size:var(--pill); border:calc(var(--pill) * .15) solid var(--ink); box-shadow:0 calc(var(--pill) * .18) 0 var(--ink); white-space:nowrap; }
+.food.no { background:var(--accent); } .food.ok { background:var(--ok); }
+.strikebox { position:relative; display:flex; flex-direction:column; align-items:center; gap:4px; }
+.strike-wrap { position:relative; display:inline-block; }
+.strike { position:absolute; left:-.18em; right:-.18em; top:44%; height:.25em; background:var(--accent); border:calc(var(--h1) * .06) solid var(--ink); border-radius:.14em; transform-origin:0 50%; }
+.stamp { position:relative; align-self:flex-end; margin:-.12em -.3em 0 0; font-size:calc(var(--h1) * 1.02); line-height:1; padding:.07em .29em .16em; color:var(--accent); background:#fff; border:.13em solid var(--accent); border-radius:.2em; box-shadow:0 .11em 0 var(--ink); white-space:nowrap; }
+.vs { display:flex; align-items:center; gap:calc(var(--gap) * 1.2); }
+.vsc { width:calc(var(--h1) * 4.3); padding:calc(var(--gap) * .8) 10px calc(var(--gap) * 1); border-radius:calc(var(--h1) * .3); background:#fff; border:calc(var(--h1) * .07) solid var(--ink); box-shadow:0 calc(var(--h1) * .1) 0 var(--ink); display:flex; flex-direction:column; align-items:center; gap:calc(var(--gap) * .5); }
+.vse { width:calc(var(--h1) * 1.9); height:calc(var(--h1) * 1.9); object-fit:contain; display:block; }
+.vsl { font-size:calc(var(--h2) * .82); color:var(--ink); white-space:nowrap; }
+.vsv { font-size:calc(var(--chip) * .9); }
+.vsm { width:calc(var(--bn) * .8); height:calc(var(--bn) * .8); border-radius:50%; background:var(--word); border:calc(var(--bn) * .05) solid var(--ink); box-shadow:0 calc(var(--bn) * .05) 0 var(--ink); color:var(--ink); font-size:calc(var(--bn) * .33); line-height:calc(var(--bn) * .7); text-align:center; flex:none; }
+.bars { position:relative; display:flex; gap:120px; align-items:flex-end; height:calc(var(--h1) * 5.2); }
+.barc { display:flex; flex-direction:column; align-items:center; gap:14px; }
+.bart { position:relative; width:170px; height:calc(var(--h1) * 4.4); border-radius:22px; background:var(--ink); border:6px solid var(--ink); box-shadow:0 8px 0 rgba(0,0,0,.3); overflow:hidden; }
+.barf { position:absolute; left:0; right:0; bottom:0; transform-origin:50% 100%; }
+.barf.in { height:62%; background:linear-gradient(0deg,#7fbf2a,var(--word)); }
+.barf.out { height:84%; background:linear-gradient(0deg,#c41f2a,#ff7a3a); }
+.barl { font-size:calc(var(--h3) * .9); white-space:nowrap; -webkit-text-stroke:calc(var(--h3) * .24) var(--ink); paint-order:stroke fill; }
+.meter { display:flex; align-items:center; gap:calc(var(--gap) * .8); }
+.mlab { font-size:var(--h2); -webkit-text-stroke:calc(var(--h2) * .18) var(--ink); paint-order:stroke fill; white-space:nowrap; }
+.mtrack { width:calc(var(--h1) * 6); height:calc(var(--h1) * .7); border-radius:999px; background:#fff; border:calc(var(--h1) * .08) solid var(--ink); box-shadow:0 calc(var(--h1) * .09) 0 var(--ink); overflow:hidden; }
+.mfill { height:100%; background:linear-gradient(90deg,#FFD23F,var(--accent)); transform-origin:0 50%; border-right:4px solid var(--ink); }
+.plus { width:var(--bn); height:var(--bn); border-radius:22%; background:var(--ok); border:calc(var(--bn) * .055) solid var(--ink); box-shadow:0 calc(var(--bn) * .06) 0 var(--ink); position:relative; flex:none; }
+.plus:before, .plus:after { content:""; position:absolute; left:50%; top:50%; background:#fff; border-radius:8px; }
+.plus:before { width:56%; height:17%; transform:translate(-50%,-50%); } .plus:after { width:17%; height:56%; transform:translate(-50%,-50%); }
+.cta { display:flex; flex-direction:column; align-items:center; gap:calc(var(--gap) * .8); }
+.cta-btn { background:var(--accent); color:#fff; font-size:calc(var(--h1) * .76); padding:.2em .8em .3em; border-radius:999px; border:calc(var(--h1) * .1) solid var(--ink); box-shadow:0 calc(var(--h1) * .13) 0 var(--ink); -webkit-text-stroke:calc(var(--h1) * .1) var(--ink); paint-order:stroke fill; white-space:nowrap; }
+.cta-name { font-size:calc(var(--h1) * .7); color:#fff; -webkit-text-stroke:calc(var(--h1) * .14) var(--ink); paint-order:stroke fill; text-shadow:0 calc(var(--h1) * .09) 0 var(--ink); white-space:nowrap; }
+.brand { display:flex; align-items:center; gap:18px; font-size:calc(var(--h1) * .8); white-space:nowrap; -webkit-text-stroke:calc(var(--h1) * .15) var(--ink); paint-order:stroke fill; text-shadow:0 calc(var(--h1) * .09) 0 var(--ink); }
+.brand svg { width:1.4em; height:1.4em; }
+.sticker { position:absolute; }
+.stw { width:100%; height:100%; transform-origin:50% 90%; }
+</style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="205.99" data-width="1920" data-height="1080">
+      <audio id="vo" src="assets/voice.wav" data-start="0" data-duration="202.991" data-volume="1" data-track-index="0"></audio>
+      <audio id="sfx" src="assets/sfx.wav" data-start="0" data-duration="205.99" data-volume="0.8" data-track-index="6"></audio>
+      <div id="bgc" class="clip" data-start="0" data-duration="205.99" data-track-index="1" data-track-kind="graphics" style="position:absolute;inset:0;z-index:0">
+        <div id="bg"><div id="rays" class="rays" data-layout-ignore></div><div class="dots" data-layout-ignore></div>
+          <div class="floor" data-layout-ignore style="left:125px;width:640px;top:818px"></div></div>
+      </div>
+      <div id="wmc" class="clip" data-start="0" data-duration="205.99" data-track-index="8" data-track-kind="graphics" style="position:absolute;inset:0;z-index:95">
+        <div class="wm" data-layout-ignore><svg style="overflow:visible" viewBox="180 84 440 440" xmlns="http://www.w3.org/2000/svg">
+  <defs><clipPath id="fl2"><path d="M346,130 L346,262 L208,452 Q190,478 206,496 Q216,506 236,506 L564,506 Q584,506 594,496 Q610,478 592,452 L454,262 L454,130 Z"/></clipPath></defs>
+  <path d="M346,130 L346,262 L208,452 Q190,478 206,496 Q216,506 236,506 L564,506 Q584,506 594,496 Q610,478 592,452 L454,262 L454,130 Z" fill="#fff"/>
+  <g clip-path="url(#fl2)">
+    <path d="M150,360 Q225,336 300,360 T450,360 T600,360 T750,360 L750,530 L150,530 Z" fill="#E8262A"/>
+    <rect x="300" y="434" width="200" height="18" rx="6" fill="#fff"/>
+    <rect x="318" y="398" width="24" height="90" rx="9" fill="#fff"/>
+    <rect x="458" y="398" width="24" height="90" rx="9" fill="#fff"/>
+    <rect x="294" y="412" width="20" height="62" rx="8" fill="#fff"/>
+    <rect x="486" y="412" width="20" height="62" rx="8" fill="#fff"/>
+  </g>
+  <path d="M346,130 L346,262 L208,452 Q190,478 206,496 Q216,506 236,506 L564,506 Q584,506 594,496 Q610,478 592,452 L454,262 L454,130 Z" fill="none" stroke="#141414" stroke-width="52" stroke-linejoin="round"/>
+  <path d="M346,130 L346,262 L208,452 Q190,478 206,496 Q216,506 236,506 L564,506 Q584,506 594,496 Q610,478 592,452 L454,262 L454,130 Z" fill="none" stroke="#B8F23A" stroke-width="28" stroke-linejoin="round"/>
+  <rect x="316" y="100" width="168" height="36" rx="18" fill="#B8F23A" stroke="#141414" stroke-width="12"/>
+  <circle cx="384" cy="232" r="13" fill="#B8F23A" stroke="#141414" stroke-width="5"/><circle cx="416" cy="196" r="9" fill="#B8F23A" stroke="#141414" stroke-width="5"/><circle cx="394" cy="166" r="6" fill="#B8F23A" stroke="#141414" stroke-width="5"/>
+</svg>
+<span>KASRAT LAB</span></div>
+      </div>
+      
+      <div id="st1" class="clip stage" data-start="0.0" data-duration="7.358" data-track-index="1" data-track-kind="graphics" style="z-index:10">
+        <div id="st1-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st1-char" class="char" src="assets/thinking.png" style="left:257px;top:126px;width:367px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st2" class="clip stage" data-start="6.958" data-duration="13.93" data-track-index="1" data-track-kind="graphics" style="z-index:11">
+        <div id="st2-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st2-char" class="char" src="assets/stand.png" style="left:215px;top:127px;width:450px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st3" class="clip stage" data-start="20.488" data-duration="8.801" data-track-index="1" data-track-kind="graphics" style="z-index:12">
+        <div id="st3-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st3-char" class="char" src="assets/thinking.png" style="left:257px;top:126px;width:367px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st4" class="clip stage" data-start="28.889" data-duration="14.502" data-track-index="1" data-track-kind="graphics" style="z-index:13">
+        <div id="st4-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st4-char" class="char" src="assets/stand.png" style="left:215px;top:127px;width:450px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st5" class="clip stage" data-start="42.991" data-duration="8.58" data-track-index="1" data-track-kind="graphics" style="z-index:14">
+        <div id="st5-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st5-char" class="char" src="assets/thinking.png" style="left:257px;top:126px;width:367px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st6" class="clip stage" data-start="51.171" data-duration="6.237" data-track-index="1" data-track-kind="graphics" style="z-index:15">
+        <div id="st6-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st6-char" class="char" src="assets/stand.png" style="left:215px;top:127px;width:450px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st7" class="clip stage" data-start="57.008" data-duration="4.809" data-track-index="1" data-track-kind="graphics" style="z-index:16">
+        <div id="st7-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st7-char" class="char" src="assets/thinking.png" style="left:257px;top:126px;width:367px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st8" class="clip stage" data-start="61.417" data-duration="7.801" data-track-index="1" data-track-kind="graphics" style="z-index:17">
+        <div id="st8-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st8-char" class="char" src="assets/stand.png" style="left:215px;top:127px;width:450px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st9" class="clip stage" data-start="68.818" data-duration="9.958" data-track-index="1" data-track-kind="graphics" style="z-index:18">
+        <div id="st9-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st9-char" class="char" src="assets/stand.png" style="left:215px;top:127px;width:450px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st10" class="clip stage" data-start="78.376" data-duration="6.991" data-track-index="1" data-track-kind="graphics" style="z-index:19">
+        <div id="st10-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st10-char" class="char" src="assets/thinking.png" style="left:257px;top:126px;width:367px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st11" class="clip stage" data-start="84.967" data-duration="4.107" data-track-index="1" data-track-kind="graphics" style="z-index:20">
+        <div id="st11-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st11-char" class="char" src="assets/stand.png" style="left:215px;top:127px;width:450px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st12" class="clip stage" data-start="88.674" data-duration="6.273" data-track-index="1" data-track-kind="graphics" style="z-index:21">
+        <div id="st12-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st12-char" class="char" src="assets/flex.png" style="left:235px;top:185px;width:411px;height:700px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st13" class="clip stage" data-start="94.547" data-duration="6.206" data-track-index="1" data-track-kind="graphics" style="z-index:22">
+        <div id="st13-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st13-char" class="char" src="assets/stand.png" style="left:215px;top:127px;width:450px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st14" class="clip stage" data-start="100.353" data-duration="4.669" data-track-index="1" data-track-kind="graphics" style="z-index:23">
+        <div id="st14-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st14-char" class="char" src="assets/thinking.png" style="left:257px;top:126px;width:367px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st15" class="clip stage" data-start="104.622" data-duration="6.34" data-track-index="1" data-track-kind="graphics" style="z-index:24">
+        <div id="st15-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st15-char" class="char" src="assets/stand.png" style="left:215px;top:127px;width:450px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st16" class="clip stage" data-start="110.562" data-duration="5.33" data-track-index="1" data-track-kind="graphics" style="z-index:25">
+        <div id="st16-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st16-char" class="char" src="assets/thinking.png" style="left:257px;top:126px;width:367px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st17" class="clip stage" data-start="115.492" data-duration="6.88" data-track-index="1" data-track-kind="graphics" style="z-index:26">
+        <div id="st17-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st17-char" class="char" src="assets/stand.png" style="left:215px;top:127px;width:450px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st18" class="clip stage" data-start="121.972" data-duration="6.373" data-track-index="1" data-track-kind="graphics" style="z-index:27">
+        <div id="st18-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st18-char" class="char" src="assets/thinking.png" style="left:257px;top:126px;width:367px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st19" class="clip stage" data-start="127.945" data-duration="9.732" data-track-index="1" data-track-kind="graphics" style="z-index:28">
+        <div id="st19-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st19-char" class="char" src="assets/stand.png" style="left:215px;top:127px;width:450px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st20" class="clip stage" data-start="137.277" data-duration="8.7" data-track-index="1" data-track-kind="graphics" style="z-index:29">
+        <div id="st20-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st20-char" class="char" src="assets/thinking.png" style="left:257px;top:126px;width:367px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st21" class="clip stage" data-start="145.577" data-duration="3.678" data-track-index="1" data-track-kind="graphics" style="z-index:30">
+        <div id="st21-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st21-char" class="char" src="assets/stand.png" style="left:215px;top:127px;width:450px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st22" class="clip stage" data-start="148.855" data-duration="8.949" data-track-index="1" data-track-kind="graphics" style="z-index:31">
+        <div id="st22-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st22-char" class="char" src="assets/thinking.png" style="left:257px;top:126px;width:367px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st23" class="clip stage" data-start="157.404" data-duration="7.72" data-track-index="1" data-track-kind="graphics" style="z-index:32">
+        <div id="st23-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st23-char" class="char" src="assets/stand.png" style="left:215px;top:127px;width:450px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st24" class="clip stage" data-start="164.724" data-duration="11.11" data-track-index="1" data-track-kind="graphics" style="z-index:33">
+        <div id="st24-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st24-char" class="char" src="assets/stand.png" style="left:215px;top:127px;width:450px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st25" class="clip stage" data-start="175.434" data-duration="7.07" data-track-index="1" data-track-kind="graphics" style="z-index:34">
+        <div id="st25-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st25-char" class="char" src="assets/walking.png" style="left:224px;top:169px;width:432px;height:720px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st26" class="clip stage" data-start="182.104" data-duration="8.35" data-track-index="1" data-track-kind="graphics" style="z-index:35">
+        <div id="st26-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st26-char" class="char" src="assets/stand.png" style="left:215px;top:127px;width:450px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st27" class="clip stage" data-start="190.054" data-duration="6.56" data-track-index="1" data-track-kind="graphics" style="z-index:36">
+        <div id="st27-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st27-char" class="char" src="assets/thinking.png" style="left:257px;top:126px;width:367px;height:760px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      <div id="st28" class="clip stage" data-start="196.214" data-duration="9.776" data-track-index="1" data-track-kind="graphics" style="z-index:37">
+        <div id="st28-cw" class="cw" style="transform-origin:440px 868px">
+          <img id="st28-char" class="char" src="assets/flex.png" style="left:235px;top:185px;width:411px;height:700px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>
+      
+      <div id="kick0" class="clip kicks" data-start="0.0" data-duration="20.388" data-track-index="7" data-track-kind="graphics" style="z-index:90">
+        <div id="kick0-in" class="kick">KASRAT LAB</div>
+      </div>
+      <div id="kick1" class="clip kicks" data-start="20.688" data-duration="30.383" data-track-index="7" data-track-kind="graphics" style="z-index:90">
+        <div id="kick1-in" class="kick">1 · SACH KYA HAI?</div>
+      </div>
+      <div id="kick2" class="clip kicks" data-start="51.371" data-duration="17.347" data-track-index="7" data-track-kind="graphics" style="z-index:90">
+        <div id="kick2-in" class="kick">2 · METABOLISM</div>
+      </div>
+      <div id="kick3" class="clip kicks" data-start="69.018" data-duration="25.429" data-track-index="7" data-track-kind="graphics" style="z-index:90">
+        <div id="kick3-in" class="kick">FAIDA 1 · CHEENI KI JAGAH</div>
+      </div>
+      <div id="kick4" class="clip kicks" data-start="94.747" data-duration="15.715" data-track-index="7" data-track-kind="graphics" style="z-index:90">
+        <div id="kick4-in" class="kick">FAIDA 2 · KHANE SE PEHLE</div>
+      </div>
+      <div id="kick5" class="clip kicks" data-start="110.762" data-duration="17.083" data-track-index="7" data-track-kind="graphics" style="z-index:90">
+        <div id="kick5-in" class="kick">5 · SARDIYON MEIN</div>
+      </div>
+      <div id="kick6" class="clip kicks" data-start="128.145" data-duration="36.479" data-track-index="7" data-track-kind="graphics" style="z-index:90">
+        <div id="kick6-in" class="kick">6 · DHYAN RAKHO</div>
+      </div>
+      <div id="kick7" class="clip kicks" data-start="164.924" data-duration="17.48" data-track-index="7" data-track-kind="graphics" style="z-index:90">
+        <div id="kick7-in" class="kick">7 · SUBAH KA ROUTINE</div>
+      </div>
+      <div id="kick8" class="clip kicks" data-start="182.304" data-duration="23.686" data-track-index="7" data-track-kind="graphics" style="z-index:90">
+        <div id="kick8-in" class="kick">YAAD RAKHO</div>
+      </div>
+      
+      <div id="p-l01" class="clip panel" data-start="0.200" data-duration="7.008" data-track-index="2" data-track-kind="graphics" style="z-index:100">
+        <div id="p-l01-in" class="pin"><div id="l01-pg0" class="col"><div class="colz"><div id="l01-e1" class="h1 fit xl">GARAM PAANI</div><div id="l01-e2" class="h1 fit">+ <span class="lime">NIMBU</span></div><div id="l01-e3" class="chip red fit">CHARBI PIGHLEGI?</div><div id="l01-e4" class="chip dark fit">SACH YA MYTH?</div></div></div><div id="l01-e5" class="sticker" data-layout-allow-overlap style="left:605px;top:215px;width:170px;height:170px"><div id="l01-e5-w" class="stw"><svg viewBox="0 0 230 290" style="overflow:visible;width:100%;height:100%">
+  <g fill="none" stroke-linecap="round"><g stroke="#141414" stroke-width="17"><path d="M78,56 C62,40 94,28 78,8"/><path d="M114,50 C98,34 130,22 114,2"/><path d="M150,56 C134,40 166,28 150,8"/></g>
+  <g stroke="#fff" stroke-width="8"><path d="M78,56 C62,40 94,28 78,8"/><path d="M114,50 C98,34 130,22 114,2"/><path d="M150,56 C134,40 166,28 150,8"/></g></g>
+  <path d="M42,76 L186,76 L171,270 Q170,282 158,282 L70,282 Q58,282 57,270 Z" fill="#fff" stroke="#141414" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M52,120 L176,120 L164,262 Q163,270 155,270 L73,270 Q65,270 64,262 Z" fill="#7CCBFF"/>
+  <path d="M62,134 L74,252" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".75"/>
+  <g transform="translate(178,82)"><circle r="42" fill="#FFE14D" stroke="#141414" stroke-width="9"/><circle r="29" fill="#FFF4B0"/>
+    <path d="M0,-29 L0,29 M-29,0 L29,0 M-20,-20 L20,20 M20,-20 L-20,20" stroke="#F2C200" stroke-width="5"/></g>
+</svg></div></div></div>
+      </div>
+      <div id="p-l02" class="clip panel" data-start="7.158" data-duration="7.557" data-track-index="3" data-track-kind="graphics" style="z-index:101">
+        <div id="p-l02-in" class="pin"><div id="l02-pg0" class="col"><div class="colz"><div id="l02-e1" class="h3 fit">IS VIDEO MEIN</div><div class="items"><div id="l02-e3" class="item"><span class="ic n">1</span><span>ASAL MEIN KYA KARTI HAI?</span></div><div id="l02-e4" class="item"><span class="ic n">2</span><span>KYA NAHI KARTI?</span></div><div id="l02-e5" class="item"><span class="ic n">3</span><span>SAHI FAIDA KAISE?</span></div></div></div></div></div>
+      </div>
+      <div id="p-l03" class="clip panel" data-start="14.665" data-duration="5.823" data-track-index="2" data-track-kind="graphics" style="z-index:102">
+        <div id="p-l03-in" class="pin"><div id="l03-pg0" class="col"><div class="colz"><div id="l03-e1" class="h3 fit">AAKHIR MEIN</div><div id="l03-e2" class="h1 fit">SUBAH KA ROUTINE</div><div id="l03-e3" class="chip red fit">AAKHIR TAK DEKHNA!</div></div></div><div id="l03-e4" class="sticker" data-layout-allow-overlap style="left:605px;top:215px;width:170px;height:170px"><div id="l03-e4-w" class="stw"><img src="assets/e-2744.png" alt="" style="width:100%;height:100%;object-fit:contain"></div></div></div>
+      </div>
+      <div id="p-l04" class="clip panel" data-start="21.758" data-duration="7.381" data-track-index="3" data-track-kind="graphics" style="z-index:103">
+        <div id="p-l04-in" class="pin"><div id="l04-pg0" class="col"><div class="colz"><div id="l04-e1" class="chip dark fit">SEEDHI BAAT</div><div class="pills"><div id="l04-e3" class="pill ">GARAM PAANI</div><div id="l04-e4" class="pill ">NIMBU</div><div id="l04-e5" class="pill ">GREEN TEA</div></div><div id="l04-e6" class="strikebox stamped" data-layout-allow-overlap><div class="h1 strike-wrap fit" data-layout-allow-overlap>= CHARBI GAYAB<span id="l04-e6-x0" class="strike"></span></div><div id="l04-e6-st" class="stamp" data-layout-allow-overflow data-layout-allow-overlap>MYTH</div></div></div></div></div>
+      </div>
+      <div id="p-l05" class="clip panel" data-start="29.089" data-duration="7.845" data-track-index="2" data-track-kind="graphics" style="z-index:104">
+        <div id="p-l05-in" class="pin"><div id="l05-pg0" class="col"><div class="colz"><div id="l05-e1" class="h2 fit">CHARBI KAB GHATTI HAI?</div><div class="bars"><div class="barc"><div class="bart"><div id="l05-e2-bi" class="barf in"></div></div><div class="barl lime">KHANA (ANDAR)</div></div><div class="barc"><div class="bart"><div id="l05-e2-bo" class="barf out"></div></div><div class="barl" style="color:#ff8a5a">KHARCH (BAHAR)</div></div></div><div id="l05-e3" class="chip lime fit">KHARCH &gt; KHANA</div></div></div></div>
+      </div>
+      <div id="p-l06" class="clip panel" data-start="36.884" data-duration="6.357" data-track-index="3" data-track-kind="graphics" style="z-index:105">
+        <div id="p-l06-in" class="pin"><div id="l06-pg0" class="col"><div class="colz"><div id="l06-e1" class="h1 fit"><span class="lime">CALORIE DEFICIT</span></div><div id="l06-e2" class="chip dark fit">PICHLI VIDEO: POORA FORMULA</div><div id="l06-e3" class="chip red fit">LINK DESCRIPTION MEIN</div></div></div></div>
+      </div>
+      <div id="p-l07" class="clip panel" data-start="43.191" data-duration="7.980" data-track-index="2" data-track-kind="graphics" style="z-index:106">
+        <div id="p-l07-in" class="pin"><div id="l07-pg0" class="col"><div class="colz"><div id="l07-e1" class="h1 fit xl">DETOX?</div><div class="pills"><div id="l07-e3" class="pill ">LIVER</div><div id="l07-e4" class="pill ">KIDNEYS</div></div><div id="l07-e5" class="chip green fit">ROZ KHUD SAFAI KARTE HAIN</div><div id="l07-e6" class="chip dark fit">KHAAS DRINK? ZAROORAT NAHI</div></div></div></div>
+      </div>
+      <div id="p-l08" class="clip panel" data-start="52.441" data-duration="4.817" data-track-index="3" data-track-kind="graphics" style="z-index:107">
+        <div id="p-l08-in" class="pin"><div id="l08-pg0" class="col"><div class="colz"><div id="l08-e1" class="h3 fit">PAANI PEENE KE BAAD</div><div id="l08-e2" class="h1 fit xl">METABOLISM</div><div id="l08-e3" class="chip dark fit">THODI DER KE LIYE</div><div id="l08-e4" class="chip green fit">HALKA SA TEZ</div></div></div></div>
+      </div>
+      <div id="p-l09" class="clip panel" data-start="57.208" data-duration="4.459" data-track-index="2" data-track-kind="graphics" style="z-index:108">
+        <div id="p-l09-in" class="pin"><div id="l09-pg0" class="col"><div class="colz"><div id="l09-e1" class="meter"><div class="mlab">FARQ</div><div class="mtrack"><div id="l09-e1-f" class="mfill" style="width:7%"></div></div></div><div id="l09-e2" class="h1 fit">BOHAT CHHOTA</div><div id="l09-e3" class="chip red fit">SIRF IS SE WAZAN KAM NAHI</div></div></div></div>
+      </div>
+      <div id="p-l10" class="clip panel" data-start="61.617" data-duration="7.201" data-track-index="3" data-track-kind="graphics" style="z-index:109">
+        <div id="p-l10-in" class="pin"><div id="l10-pg0" class="col"><div class="colz"><div class="vs"><div id="l10-e1-c0" class="vsc"><img class="vse" src="assets/e-1f525.png" alt=""><div class="vsl">GARAM</div></div><div id="l10-e1-m" class="vsm">=</div><div id="l10-e1-c1" class="vsc"><img class="vse" src="assets/e-1f9ca.png" alt=""><div class="vsl">THANDA</div></div></div><div id="l10-e2" class="chip green fit">JO ZYADA PEE SAKO, WOHI</div></div></div></div>
+      </div>
+      <div id="p-l11" class="clip panel" data-start="70.088" data-duration="8.538" data-track-index="2" data-track-kind="graphics" style="z-index:110">
+        <div id="p-l11-in" class="pin"><div id="l11-pg0" class="col"><div class="colz"><div class="row"><div id="l11-e1-n" class="bignum">1</div><div id="l11-e1-t" class="h1 xl fit">CHEENI KI JAGAH</div></div><div class="foods"><div id="l11-e3" class="food no fit">MEETHI CHAI</div><div id="l11-e4" class="food no fit">JUICE</div><div id="l11-e5" class="food no fit">COLD DRINK</div></div><div id="l11-e6" class="chip green fit">BOHAT SI CHEENI BACHI!</div></div></div></div>
+      </div>
+      <div id="p-l12" class="clip panel" data-start="78.576" data-duration="6.641" data-track-index="3" data-track-kind="graphics" style="z-index:111">
+        <div id="p-l12-in" class="pin"><div id="l12-pg0" class="col"><div class="colz"><div id="l12-e1" class="h3 fit">AIK CAN COLD DRINK</div><div id="l12-e2" class="h1 fit"><span class="lime">8-9</span> CHAMACH CHEENI</div><div id="l12-e3" class="chip red fit">TAQREEBAN <span id="l12-e3-v" class="num cnt" style="min-width:1.98em">0</span> CALORIES</div></div></div><div id="l12-e4" class="sticker" data-layout-allow-overlap style="left:605px;top:215px;width:170px;height:170px"><div id="l12-e4-w" class="stw"><img src="assets/e-1f964.png" alt="" style="width:100%;height:100%;object-fit:contain"></div></div></div>
+      </div>
+      <div id="p-l13" class="clip panel" data-start="85.167" data-duration="3.757" data-track-index="2" data-track-kind="graphics" style="z-index:112">
+        <div id="p-l13-in" class="pin"><div id="l13-pg0" class="col"><div class="colz"><div class="vs"><div id="l13-e1-c0" class="vsc"><img class="vse" src="assets/e-1f964.png" alt=""><div class="vsl">COLD DRINK</div><div class="vsv chip red">140 CAL</div></div><div id="l13-e1-m" class="vsm">VS</div><div id="l13-e1-c1" class="vsc"><img class="vse" src="assets/e-1f34b.png" alt=""><div class="vsl">NIMBU PAANI</div><div class="vsv chip green">BOHAT KAM</div></div></div></div></div></div>
+      </div>
+      <div id="p-l14" class="clip panel" data-start="88.874" data-duration="5.673" data-track-index="3" data-track-kind="graphics" style="z-index:113">
+        <div id="p-l14-in" class="pin"><div id="l14-pg0" class="col"><div class="colz"><div id="l14-e1" class="h3 fit">ROZ AIK COLD DRINK KAM</div><div id="l14-e2" class="h2 fit">30 DIN × 140 CALORIES</div><div id="l14-e3" class="h1 xl lime fit">= <span id="l14-e3-v" class="num cnt" style="min-width:3.30em">0</span></div><div id="l14-e4" class="chip green fit">CALORIES BACHIN!</div></div></div></div>
+      </div>
+      <div id="p-l15" class="clip panel" data-start="95.817" data-duration="4.786" data-track-index="2" data-track-kind="graphics" style="z-index:114">
+        <div id="p-l15-in" class="pin"><div id="l15-pg0" class="col"><div class="colz"><div class="row"><div id="l15-e1-n" class="bignum">2</div><div id="l15-e1-t" class="h1 xl fit">KHANE SE PEHLE</div></div><div id="l15-e2" class="chip dark fit">30 MINUTE PEHLE</div><div id="l15-e3" class="chip lime fit">1-2 GLASS PAANI</div></div></div><div id="l15-e4" class="sticker" data-layout-allow-overlap style="left:605px;top:215px;width:170px;height:170px"><div id="l15-e4-w" class="stw"><svg viewBox="0 0 230 290" style="overflow:visible;width:100%;height:100%">
+  <g fill="none" stroke-linecap="round"><g stroke="#141414" stroke-width="17"><path d="M78,56 C62,40 94,28 78,8"/><path d="M114,50 C98,34 130,22 114,2"/><path d="M150,56 C134,40 166,28 150,8"/></g>
+  <g stroke="#fff" stroke-width="8"><path d="M78,56 C62,40 94,28 78,8"/><path d="M114,50 C98,34 130,22 114,2"/><path d="M150,56 C134,40 166,28 150,8"/></g></g>
+  <path d="M42,76 L186,76 L171,270 Q170,282 158,282 L70,282 Q58,282 57,270 Z" fill="#fff" stroke="#141414" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M52,120 L176,120 L164,262 Q163,270 155,270 L73,270 Q65,270 64,262 Z" fill="#7CCBFF"/>
+  <path d="M62,134 L74,252" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".75"/>
+  <g transform="translate(178,82)"><circle r="42" fill="#FFE14D" stroke="#141414" stroke-width="9"/><circle r="29" fill="#FFF4B0"/>
+    <path d="M0,-29 L0,29 M-29,0 L29,0 M-20,-20 L20,20 M20,-20 L-20,20" stroke="#F2C200" stroke-width="5"/></g>
+</svg></div></div></div>
+      </div>
+      <div id="p-l16" class="clip panel" data-start="100.553" data-duration="4.319" data-track-index="3" data-track-kind="graphics" style="z-index:115">
+        <div id="p-l16-in" class="pin"><div id="l16-pg0" class="col"><div class="colz"><div class="items"><div id="l16-e2" class="item"><span class="ic ok"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>PET THODA BHAR JAATA HAI</span></div><div id="l16-e3" class="item"><span class="ic ok"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>KAM KHANE MEIN MADAD</span></div></div><div id="l16-e4" class="chip green fit">AASAAN TRICK!</div></div></div></div>
+      </div>
+      <div id="p-l17" class="clip panel" data-start="104.822" data-duration="5.740" data-track-index="2" data-track-kind="graphics" style="z-index:116">
+        <div id="p-l17-in" class="pin"><div id="l17-pg0" class="col"><div class="colz"><div id="l17-e1" class="h1 fit"><span class="lime">BHOOK</span> YA <span class="lime">PYAAS</span>?</div><div class="items"><div id="l17-e3" class="item"><span class="ic n">1</span><span>PEHLE PAANI</span></div><div id="l17-e4" class="item"><span class="ic n">2</span><span>PHIR DEKHO</span></div></div></div></div></div>
+      </div>
+      <div id="p-l18" class="clip panel" data-start="111.832" data-duration="3.910" data-track-index="3" data-track-kind="graphics" style="z-index:117">
+        <div id="p-l18-in" class="pin"><div id="l18-pg0" class="col"><div class="colz"><div id="l18-e1" class="h1 fit">SARDIYON MEIN</div><div id="l18-e2" class="chip red fit">PYAAS KAM</div><div id="l18-e3" class="chip red fit">PAANI BHI KAM</div></div></div><div id="l18-e4" class="sticker" data-layout-allow-overlap style="left:605px;top:215px;width:170px;height:170px"><div id="l18-e4-w" class="stw"><img src="assets/e-2744.png" alt="" style="width:100%;height:100%;object-fit:contain"></div></div></div>
+      </div>
+      <div id="p-l19" class="clip panel" data-start="115.692" data-duration="6.530" data-track-index="2" data-track-kind="graphics" style="z-index:118">
+        <div id="p-l19-in" class="pin"><div id="l19-pg0" class="col"><div class="colz"><div id="l19-e1" class="h3 fit">JISM KO PAANI PHIR BHI CHAHIYE</div><div id="l19-e2" class="h1 fit xl"><span class="lime">GARAM PAANI</span></div><div id="l19-e3" class="chip green fit">SARDI MEIN PEENA AASAAN</div></div></div><div id="l19-e4" class="sticker" data-layout-allow-overlap style="left:605px;top:215px;width:170px;height:170px"><div id="l19-e4-w" class="stw"><svg viewBox="0 0 230 290" style="overflow:visible;width:100%;height:100%">
+  <g fill="none" stroke-linecap="round"><g stroke="#141414" stroke-width="17"><path d="M78,56 C62,40 94,28 78,8"/><path d="M114,50 C98,34 130,22 114,2"/><path d="M150,56 C134,40 166,28 150,8"/></g>
+  <g stroke="#fff" stroke-width="8"><path d="M78,56 C62,40 94,28 78,8"/><path d="M114,50 C98,34 130,22 114,2"/><path d="M150,56 C134,40 166,28 150,8"/></g></g>
+  <path d="M42,76 L186,76 L171,270 Q170,282 158,282 L70,282 Q58,282 57,270 Z" fill="#fff" stroke="#141414" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M52,120 L176,120 L164,262 Q163,270 155,270 L73,270 Q65,270 64,262 Z" fill="#7CCBFF"/>
+  <path d="M62,134 L74,252" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".75"/>
+  <g transform="translate(178,82)"><circle r="42" fill="#FFE14D" stroke="#141414" stroke-width="9"/><circle r="29" fill="#FFF4B0"/>
+    <path d="M0,-29 L0,29 M-29,0 L29,0 M-20,-20 L20,20 M20,-20 L-20,20" stroke="#F2C200" stroke-width="5"/></g>
+</svg></div></div></div>
+      </div>
+      <div id="p-l20" class="clip panel" data-start="122.172" data-duration="5.773" data-track-index="3" data-track-kind="graphics" style="z-index:119">
+        <div id="p-l20-in" class="pin"><div id="l20-pg0" class="col"><div class="colz"><div id="l20-e1" class="h2 fit">AASAAN CHECK</div><div class="items"><div id="l20-e3" class="item"><span class="ic n" style="background:#FFF2A0"></span><span>HALKA PEELA = THEEK</span></div><div id="l20-e4" class="item"><span class="ic n" style="background:#E09A00"></span><span>GEHRA PEELA = PAANI BADHAO</span></div></div></div></div></div>
+      </div>
+      <div id="p-l21" class="clip panel" data-start="129.215" data-duration="8.312" data-track-index="2" data-track-kind="graphics" style="z-index:120">
+        <div id="p-l21-in" class="pin"><div id="l21-pg0" class="col"><div class="colz"><div id="l21-e1" class="h3 fit">ZAROORI BAATEIN</div><div id="l21-e2" class="h1 fit">SHEHAD = CALORIES</div><div id="l21-e3" class="chip red fit">1 BADA CHAMACH: <span id="l21-e3-v" class="num cnt" style="min-width:1.32em">0</span> CAL</div></div></div><div id="l21-e4" class="sticker" data-layout-allow-overlap style="left:605px;top:215px;width:170px;height:170px"><div id="l21-e4-w" class="stw"><img src="assets/e-1f36f.png" alt="" style="width:100%;height:100%;object-fit:contain"></div></div></div>
+      </div>
+      <div id="p-l22" class="clip panel" data-start="137.477" data-duration="8.350" data-track-index="3" data-track-kind="graphics" style="z-index:121">
+        <div id="p-l22-in" class="pin"><div id="l22-pg0" class="col"><div class="colz"><div id="l22-e1" class="h2 fit">NIMBU + DAANT</div><div id="l22-e2" class="chip red fit">UPAR KI TAH KAMZOR</div><div class="items"><div id="l22-e4" class="item"><span class="ic ok"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>STRAW SE PIYO</span></div><div id="l22-e5" class="item"><span class="ic ok"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>BAAD MEIN KULLI</span></div></div></div></div><div id="l22-e6" class="sticker" data-layout-allow-overlap style="left:605px;top:215px;width:170px;height:170px"><div id="l22-e6-w" class="stw"><img src="assets/e-1f9b7.png" alt="" style="width:100%;height:100%;object-fit:contain"></div></div></div>
+      </div>
+      <div id="p-l23" class="clip panel" data-start="145.777" data-duration="3.328" data-track-index="2" data-track-kind="graphics" style="z-index:122">
+        <div id="p-l23-in" class="pin"><div id="l23-pg0" class="col"><div class="colz"><div id="l23-e1" class="strikebox" data-layout-allow-overlap><div class="h1 strike-wrap fit" data-layout-allow-overlap>FORAN BRUSH<span id="l23-e1-x0" class="strike"></span></div></div><div id="l23-e2" class="h1 fit"><span class="lime">30</span> MINUTE RUKO</div></div></div></div>
+      </div>
+      <div id="p-l24" class="clip panel" data-start="149.055" data-duration="8.599" data-track-index="3" data-track-kind="graphics" style="z-index:123">
+        <div id="p-l24-in" class="pin"><div id="l24-pg0" class="col"><div class="colz"><div id="l24-e1" class="h2 fit">ACIDITY YA JALAN?</div><div class="items"><div id="l24-e3" class="item"><span class="ic no"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></span><span>NIMBU CHHOD DO</span></div><div id="l24-e4" class="item"><span class="ic ok"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>SAADA NEEM GARAM PAANI</span></div></div></div></div></div>
+      </div>
+      <div id="p-l25" class="clip panel" data-start="157.604" data-duration="7.120" data-track-index="2" data-track-kind="graphics" style="z-index:124">
+        <div id="p-l25-in" class="pin"><div id="l25-pg0" class="col"><div class="colz"><div id="l25-e1" class="strikebox" data-layout-allow-overlap><div class="h1 strike-wrap fit" data-layout-allow-overlap>BOHAT GARAM<span id="l25-e1-x0" class="strike"></span></div></div><div id="l25-e2" class="chip green fit">BAS NEEM GARAM</div><div id="l25-e3" class="chip red fit">WARNA MUNH, GALA JAL SAKTA HAI</div></div></div><div id="l25-e4" class="sticker" data-layout-allow-overlap style="left:605px;top:215px;width:170px;height:170px"><div id="l25-e4-w" class="stw"><img src="assets/e-1f525.png" alt="" style="width:100%;height:100%;object-fit:contain"></div></div></div>
+      </div>
+      <div id="p-l26" class="clip panel" data-start="165.994" data-duration="3.510" data-track-index="3" data-track-kind="graphics" style="z-index:125">
+        <div id="p-l26-in" class="pin"><div id="l26-pg0" class="col"><div class="colz"><div id="l26-e1" class="h3 fit">SARDIYON KA AASAAN</div><div id="l26-e2" class="h1 fit xl">SUBAH KA ROUTINE</div></div></div><div id="l26-e3" class="sticker" data-layout-allow-overlap style="left:605px;top:215px;width:170px;height:170px"><div id="l26-e3-w" class="stw"><img src="assets/e-2744.png" alt="" style="width:100%;height:100%;object-fit:contain"></div></div></div>
+      </div>
+      <div id="p-l27" class="clip panel" data-start="169.454" data-duration="6.230" data-track-index="2" data-track-kind="graphics" style="z-index:126">
+        <div id="p-l27-in" class="pin"><div id="l27-pg0" class="col"><div class="colz"><div class="items"><div id="l27-e2" class="item"><span class="ic n">1</span><span>1 GLASS NEEM GARAM PAANI</span></div><div id="l27-e3" class="item"><span class="ic n">2</span><span>NIMBU? AAP KI MARZI</span></div><div id="l27-e4" class="item"><span class="ic n">3</span><span>10 MINUTE WALK / KASRAT</span></div></div></div></div><div id="l27-e5" class="sticker" data-layout-allow-overlap style="left:605px;top:215px;width:170px;height:170px"><div id="l27-e5-w" class="stw"><svg viewBox="0 0 230 290" style="overflow:visible;width:100%;height:100%">
+  <g fill="none" stroke-linecap="round"><g stroke="#141414" stroke-width="17"><path d="M78,56 C62,40 94,28 78,8"/><path d="M114,50 C98,34 130,22 114,2"/><path d="M150,56 C134,40 166,28 150,8"/></g>
+  <g stroke="#fff" stroke-width="8"><path d="M78,56 C62,40 94,28 78,8"/><path d="M114,50 C98,34 130,22 114,2"/><path d="M150,56 C134,40 166,28 150,8"/></g></g>
+  <path d="M42,76 L186,76 L171,270 Q170,282 158,282 L70,282 Q58,282 57,270 Z" fill="#fff" stroke="#141414" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M52,120 L176,120 L164,262 Q163,270 155,270 L73,270 Q65,270 64,262 Z" fill="#7CCBFF"/>
+  <path d="M62,134 L74,252" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".75"/>
+  <g transform="translate(178,82)"><circle r="42" fill="#FFE14D" stroke="#141414" stroke-width="9"/><circle r="29" fill="#FFF4B0"/>
+    <path d="M0,-29 L0,29 M-29,0 L29,0 M-20,-20 L20,20 M20,-20 L-20,20" stroke="#F2C200" stroke-width="5"/></g>
+</svg></div></div></div>
+      </div>
+      <div id="p-l28" class="clip panel" data-start="175.634" data-duration="6.720" data-track-index="3" data-track-kind="graphics" style="z-index:127">
+        <div id="p-l28-in" class="pin"><div id="l28-pg0" class="col"><div class="colz"><div id="l28-e1" class="h3 fit">NASHTE MEIN</div><div id="l28-e2" class="h1 fit xl"><span class="lime">PROTEIN</span></div><div class="foods"><div id="l28-e4" class="food ok fit">ANDA</div><div id="l28-e5" class="food ok fit">DAAL</div><div id="l28-e6" class="food ok fit">DAHI</div></div><div id="l28-e7" class="chip dark fit">DIN BHAR PAANI</div></div></div></div>
+      </div>
+      <div id="p-l29" class="clip panel" data-start="182.304" data-duration="8.000" data-track-index="2" data-track-kind="graphics" style="z-index:128">
+        <div id="p-l29-in" class="pin"><div id="l29-pg0" class="col"><div class="colz"><div id="l29-e1" class="strikebox" data-layout-allow-overlap><div class="h1 strike-wrap fit" data-layout-allow-overlap>JAADU<span id="l29-e1-x0" class="strike"></span></div></div><div id="l29-e2" class="chip green fit">ACHI AADAT ZAROOR</div><div class="items"><div id="l29-e4" class="item"><span class="ic ok"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>THODA KAM KHAO</span></div><div id="l29-e5" class="item"><span class="ic ok"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>ROZ HILO</span></div></div></div></div></div>
+      </div>
+      <div id="p-l30" class="clip panel" data-start="190.254" data-duration="6.210" data-track-index="3" data-track-kind="graphics" style="z-index:129">
+        <div id="p-l30-in" class="pin"><div id="l30-pg0" class="col"><div class="colz"><div id="l30-e1" class="plus"></div><div id="l30-e2" class="h2 fit">KIDNEY YA DIL KI BIMARI?</div><div id="l30-e3" class="chip green fit">PAANI KITNA? DOCTOR SE POOCHO</div></div></div></div>
+      </div>
+      <div id="p-l31" class="clip panel" data-start="196.414" data-duration="9.576" data-track-index="2" data-track-kind="graphics" style="z-index:130">
+        <div id="p-l31-in" class="pin"><div id="l31-pg0" class="col"><div class="colz"><div id="l31-e1" class="chip dark fit">COMMENT: AAP SUBAH KYA PEETE HO?</div><div id="l31-e2" class="cta"><div class="brand"><svg style="overflow:visible" viewBox="180 84 440 440" xmlns="http://www.w3.org/2000/svg">
+  <defs><clipPath id="fl1"><path d="M346,130 L346,262 L208,452 Q190,478 206,496 Q216,506 236,506 L564,506 Q584,506 594,496 Q610,478 592,452 L454,262 L454,130 Z"/></clipPath></defs>
+  <path d="M346,130 L346,262 L208,452 Q190,478 206,496 Q216,506 236,506 L564,506 Q584,506 594,496 Q610,478 592,452 L454,262 L454,130 Z" fill="#fff"/>
+  <g clip-path="url(#fl1)">
+    <path d="M150,360 Q225,336 300,360 T450,360 T600,360 T750,360 L750,530 L150,530 Z" fill="#E8262A"/>
+    <rect x="300" y="434" width="200" height="18" rx="6" fill="#fff"/>
+    <rect x="318" y="398" width="24" height="90" rx="9" fill="#fff"/>
+    <rect x="458" y="398" width="24" height="90" rx="9" fill="#fff"/>
+    <rect x="294" y="412" width="20" height="62" rx="8" fill="#fff"/>
+    <rect x="486" y="412" width="20" height="62" rx="8" fill="#fff"/>
+  </g>
+  <path d="M346,130 L346,262 L208,452 Q190,478 206,496 Q216,506 236,506 L564,506 Q584,506 594,496 Q610,478 592,452 L454,262 L454,130 Z" fill="none" stroke="#141414" stroke-width="52" stroke-linejoin="round"/>
+  <path d="M346,130 L346,262 L208,452 Q190,478 206,496 Q216,506 236,506 L564,506 Q584,506 594,496 Q610,478 592,452 L454,262 L454,130 Z" fill="none" stroke="#B8F23A" stroke-width="28" stroke-linejoin="round"/>
+  <rect x="316" y="100" width="168" height="36" rx="18" fill="#B8F23A" stroke="#141414" stroke-width="12"/>
+  <circle cx="384" cy="232" r="13" fill="#B8F23A" stroke="#141414" stroke-width="5"/><circle cx="416" cy="196" r="9" fill="#B8F23A" stroke="#141414" stroke-width="5"/><circle cx="394" cy="166" r="6" fill="#B8F23A" stroke="#141414" stroke-width="5"/>
+</svg>
+<span>KASRAT <span class="lime">LAB</span></span></div><div id="l31-e2-b" class="cta-btn">SUBSCRIBE</div></div><div id="l31-e3" class="h1 fit">PAANI PIYO, <span class="lime">FIT RAHO!</span></div></div></div></div>
+      </div>
+      
+      <div id="card1" class="clip card" data-start="20.088" data-duration="1.94" data-track-index="4" data-track-kind="graphics" style="z-index:300">
+        <div id="card1-in" class="cin" style="--g:#2B9BF0"><div class="crays" data-layout-ignore></div><div class="dots" data-layout-ignore></div><div id="card1-n" class="cnum">1</div>
+          <div class="ctit"><div id="card1-k" class="k">HISSA 1</div><div id="card1-t" class="t">SACH KYA HAI?</div></div>
+          <div id="card1-bar" class="cbar"></div></div>
+      </div>
+      <div id="card2" class="clip card" data-start="50.771" data-duration="1.94" data-track-index="4" data-track-kind="graphics" style="z-index:300">
+        <div id="card2-in" class="cin" style="--g:#FF6B2C"><div class="crays" data-layout-ignore></div><div class="dots" data-layout-ignore></div><div id="card2-n" class="cnum">2</div>
+          <div class="ctit"><div id="card2-k" class="k">HISSA 2</div><div id="card2-t" class="t">METABOLISM</div></div>
+          <div id="card2-bar" class="cbar"></div></div>
+      </div>
+      <div id="card3" class="clip card" data-start="68.418" data-duration="1.94" data-track-index="4" data-track-kind="graphics" style="z-index:300">
+        <div id="card3-in" class="cin" style="--g:#FFC531"><div class="crays" data-layout-ignore></div><div class="dots" data-layout-ignore></div><div id="card3-n" class="cnum">3</div>
+          <div class="ctit"><div id="card3-k" class="k">HISSA 3 · FAIDA 1</div><div id="card3-t" class="t">CHEENI KI JAGAH</div></div>
+          <div id="card3-bar" class="cbar"></div></div>
+      </div>
+      <div id="card4" class="clip card" data-start="94.147" data-duration="1.94" data-track-index="4" data-track-kind="graphics" style="z-index:300">
+        <div id="card4-in" class="cin" style="--g:#2B9BF0"><div class="crays" data-layout-ignore></div><div class="dots" data-layout-ignore></div><div id="card4-n" class="cnum">4</div>
+          <div class="ctit"><div id="card4-k" class="k">HISSA 4 · FAIDA 2</div><div id="card4-t" class="t">KHANE SE PEHLE</div></div>
+          <div id="card4-bar" class="cbar"></div></div>
+      </div>
+      <div id="card5" class="clip card" data-start="110.162" data-duration="1.94" data-track-index="4" data-track-kind="graphics" style="z-index:300">
+        <div id="card5-in" class="cin" style="--g:#FF6B2C"><div class="crays" data-layout-ignore></div><div class="dots" data-layout-ignore></div><div id="card5-n" class="cnum">5</div>
+          <div class="ctit"><div id="card5-k" class="k">HISSA 5</div><div id="card5-t" class="t">SARDIYON MEIN</div></div>
+          <div id="card5-bar" class="cbar"></div></div>
+      </div>
+      <div id="card6" class="clip card" data-start="127.545" data-duration="1.94" data-track-index="4" data-track-kind="graphics" style="z-index:300">
+        <div id="card6-in" class="cin" style="--g:#FFC531"><div class="crays" data-layout-ignore></div><div class="dots" data-layout-ignore></div><div id="card6-n" class="cnum">6</div>
+          <div class="ctit"><div id="card6-k" class="k">HISSA 6</div><div id="card6-t" class="t">DHYAN RAKHO</div></div>
+          <div id="card6-bar" class="cbar"></div></div>
+      </div>
+      <div id="card7" class="clip card" data-start="164.324" data-duration="1.94" data-track-index="4" data-track-kind="graphics" style="z-index:300">
+        <div id="card7-in" class="cin" style="--g:#2B9BF0"><div class="crays" data-layout-ignore></div><div class="dots" data-layout-ignore></div><div id="card7-n" class="cnum">7</div>
+          <div class="ctit"><div id="card7-k" class="k">HISSA 7</div><div id="card7-t" class="t">SUBAH KA ROUTINE</div></div>
+          <div id="card7-bar" class="cbar"></div></div>
+      </div>
+      <div id="captions" class="clip" data-start="0" data-duration="205.99" data-track-index="5" data-track-kind="captions" style="z-index:400">
+        <div id="cg0" class="cg"><span id="w0_0" class="w">Subah</span> <span id="w0_1" class="w">uthte</span> <span id="w0_2" class="w">hi</span> <span id="w0_3" class="w">garam</span></div><div id="cg1" class="cg"><span id="w1_0" class="w">paani</span> <span id="w1_1" class="w">mein</span> <span id="w1_2" class="w">nimbu...</span></div><div id="cg2" class="cg"><span id="w2_0" class="w">log</span> <span id="w2_1" class="w">kehte</span> <span id="w2_2" class="w">hain</span> <span id="w2_3" class="w">is</span></div><div id="cg3" class="cg"><span id="w3_0" class="w">se</span> <span id="w3_1" class="w">pet</span> <span id="w3_2" class="w">ki</span> <span id="w3_3" class="w">charbi</span></div><div id="cg4" class="cg"><span id="w4_0" class="w">pighal</span> <span id="w4_1" class="w">jaati</span> <span id="w4_2" class="w">hai.</span></div><div id="cg5" class="cg"><span id="w5_0" class="w">Kya</span> <span id="w5_1" class="w">ye</span> <span id="w5_2" class="w">sach</span> <span id="w5_3" class="w">hai?</span></div><div id="cg6" class="cg"><span id="w6_0" class="w">Is</span> <span id="w6_1" class="w">video</span> <span id="w6_2" class="w">mein</span> <span id="w6_3" class="w">main</span></div><div id="cg7" class="cg"><span id="w7_0" class="w">bataunga</span> <span id="w7_1" class="w">ke</span> <span id="w7_2" class="w">ye</span> <span id="w7_3" class="w">drink</span></div><div id="cg8" class="cg"><span id="w8_0" class="w">asal</span> <span id="w8_1" class="w">mein</span> <span id="w8_2" class="w">kya</span> <span id="w8_3" class="w">karti</span></div><div id="cg9" class="cg"><span id="w9_0" class="w">hai,</span></div><div id="cg10" class="cg"><span id="w10_0" class="w">kya</span> <span id="w10_1" class="w">nahi</span> <span id="w10_2" class="w">karti,</span></div><div id="cg11" class="cg"><span id="w11_0" class="w">aur</span> <span id="w11_1" class="w">is</span> <span id="w11_2" class="w">ka</span> <span id="w11_3" class="w">sahi</span></div><div id="cg12" class="cg"><span id="w12_0" class="w">faida</span> <span id="w12_1" class="w">kaise</span> <span id="w12_2" class="w">uthana</span> <span id="w12_3" class="w">hai.</span></div><div id="cg13" class="cg"><span id="w13_0" class="w">Aur</span> <span id="w13_1" class="w">aakhir</span> <span id="w13_2" class="w">mein</span> <span id="w13_3" class="w">sardiyon</span></div><div id="cg14" class="cg"><span id="w14_0" class="w">ke</span> <span id="w14_1" class="w">liye</span> <span id="w14_2" class="w">aik</span> <span id="w14_3" class="w">aasaan</span></div><div id="cg15" class="cg"><span id="w15_0" class="w">subah</span> <span id="w15_1" class="w">ka</span> <span id="w15_2" class="w">routine</span> <span id="w15_3" class="w">bhi.</span></div><div id="cg16" class="cg"><span id="w16_0" class="w">To</span> <span id="w16_1" class="w">aakhir</span> <span id="w16_2" class="w">tak</span> <span id="w16_3" class="w">zaroor</span></div><div id="cg17" class="cg"><span id="w17_0" class="w">dekhna!</span></div><div id="cg18" class="cg"><span id="w18_0" class="w">Pehle</span> <span id="w18_1" class="w">seedhi</span> <span id="w18_2" class="w">baat.</span></div><div id="cg19" class="cg"><span id="w19_0" class="w">Koi</span> <span id="w19_1" class="w">bhi</span> <span id="w19_2" class="w">drink,</span></div><div id="cg20" class="cg"><span id="w20_0" class="w">chahe</span> <span id="w20_1" class="w">garam</span> <span id="w20_2" class="w">paani</span> <span id="w20_3" class="w">ho,</span></div><div id="cg21" class="cg"><span id="w21_0" class="w">nimbu</span> <span id="w21_1" class="w">ho</span> <span id="w21_2" class="w">ya</span> <span id="w21_3" class="w">green</span></div><div id="cg22" class="cg"><span id="w22_0" class="w">tea,</span></div><div id="cg23" class="cg"><span id="w23_0" class="w">charbi</span> <span id="w23_1" class="w">ko</span> <span id="w23_2" class="w">pighla</span> <span id="w23_3" class="w">nahi</span></div><div id="cg24" class="cg"><span id="w24_0" class="w">sakti.</span></div><div id="cg25" class="cg"><span id="w25_0" class="w">Charbi</span> <span id="w25_1" class="w">garmi</span> <span id="w25_2" class="w">se</span> <span id="w25_3" class="w">nahi</span></div><div id="cg26" class="cg"><span id="w26_0" class="w">pighalti.</span></div><div id="cg27" class="cg"><span id="w27_0" class="w">Wo</span> <span id="w27_1" class="w">tab</span> <span id="w27_2" class="w">kam</span> <span id="w27_3" class="w">hoti</span></div><div id="cg28" class="cg"><span id="w28_0" class="w">hai</span> <span id="w28_1" class="w">jab</span> <span id="w28_2" class="w">khane</span> <span id="w28_3" class="w">se</span></div><div id="cg29" class="cg"><span id="w29_0" class="w">kam</span> <span id="w29_1" class="w">energy</span> <span id="w29_2" class="w">milti</span> <span id="w29_3" class="w">hai,</span></div><div id="cg30" class="cg"><span id="w30_0" class="w">aur</span> <span id="w30_1" class="w">jism</span> <span id="w30_2" class="w">jama</span> <span id="w30_3" class="w">charbi</span></div><div id="cg31" class="cg"><span id="w31_0" class="w">kharch</span> <span id="w31_1" class="w">karta</span> <span id="w31_2" class="w">hai.</span></div><div id="cg32" class="cg"><span id="w32_0" class="w">Isi</span> <span id="w32_1" class="w">ko</span> <span id="w32_2" class="w">calorie</span> <span id="w32_3" class="w">deficit</span></div><div id="cg33" class="cg"><span id="w33_0" class="w">kehte</span> <span id="w33_1" class="w">hain.</span></div><div id="cg34" class="cg"><span id="w34_0" class="w">Pichli</span> <span id="w34_1" class="w">video</span> <span id="w34_2" class="w">mein</span> <span id="w34_3" class="w">ye</span></div><div id="cg35" class="cg"><span id="w35_0" class="w">poora</span> <span id="w35_1" class="w">formula</span> <span id="w35_2" class="w">samjhaya</span> <span id="w35_3" class="w">tha,</span></div><div id="cg36" class="cg"><span id="w36_0" class="w">link</span> <span id="w36_1" class="w">description</span> <span id="w36_2" class="w">mein</span> <span id="w36_3" class="w">hai.</span></div><div id="cg37" class="cg"><span id="w37_0" class="w">Aur</span> <span id="w37_1" class="w">detox?</span></div><div id="cg38" class="cg"><span id="w38_0" class="w">Jism</span> <span id="w38_1" class="w">ki</span> <span id="w38_2" class="w">safai</span> <span id="w38_3" class="w">ka</span></div><div id="cg39" class="cg"><span id="w39_0" class="w">kaam</span> <span id="w39_1" class="w">aap</span> <span id="w39_2" class="w">ka</span> <span id="w39_3" class="w">liver</span></div><div id="cg40" class="cg"><span id="w40_0" class="w">aur</span> <span id="w40_1" class="w">kidneys</span> <span id="w40_2" class="w">roz</span> <span id="w40_3" class="w">khud</span></div><div id="cg41" class="cg"><span id="w41_0" class="w">karte</span> <span id="w41_1" class="w">hain.</span></div><div id="cg42" class="cg"><span id="w42_0" class="w">Is</span> <span id="w42_1" class="w">ke</span> <span id="w42_2" class="w">liye</span> <span id="w42_3" class="w">kisi</span></div><div id="cg43" class="cg"><span id="w43_0" class="w">khaas</span> <span id="w43_1" class="w">drink</span> <span id="w43_2" class="w">ki</span> <span id="w43_3" class="w">zaroorat</span></div><div id="cg44" class="cg"><span id="w44_0" class="w">nahi.</span></div><div id="cg45" class="cg"><span id="w45_0" class="w">Haan,</span></div><div id="cg46" class="cg"><span id="w46_0" class="w">paani</span> <span id="w46_1" class="w">peene</span> <span id="w46_2" class="w">ke</span> <span id="w46_3" class="w">baad</span></div><div id="cg47" class="cg"><span id="w47_0" class="w">metabolism</span> <span id="w47_1" class="w">thodi</span> <span id="w47_2" class="w">der</span> <span id="w47_3" class="w">ke</span></div><div id="cg48" class="cg"><span id="w48_0" class="w">liye</span> <span id="w48_1" class="w">halka</span> <span id="w48_2" class="w">sa</span> <span id="w48_3" class="w">tez</span></div><div id="cg49" class="cg"><span id="w49_0" class="w">hota</span> <span id="w49_1" class="w">hai.</span></div><div id="cg50" class="cg"><span id="w50_0" class="w">Lekin</span> <span id="w50_1" class="w">ye</span> <span id="w50_2" class="w">farq</span> <span id="w50_3" class="w">bohat</span></div><div id="cg51" class="cg"><span id="w51_0" class="w">chhota</span> <span id="w51_1" class="w">hai.</span></div><div id="cg52" class="cg"><span id="w52_0" class="w">Sirf</span> <span id="w52_1" class="w">is</span> <span id="w52_2" class="w">ke</span> <span id="w52_3" class="w">bharose</span></div><div id="cg53" class="cg"><span id="w53_0" class="w">wazan</span> <span id="w53_1" class="w">kam</span> <span id="w53_2" class="w">nahi</span> <span id="w53_3" class="w">hota.</span></div><div id="cg54" class="cg"><span id="w54_0" class="w">Aur</span> <span id="w54_1" class="w">garam</span> <span id="w54_2" class="w">ho</span> <span id="w54_3" class="w">ya</span></div><div id="cg55" class="cg"><span id="w55_0" class="w">thanda,</span></div><div id="cg56" class="cg"><span id="w56_0" class="w">dono</span> <span id="w56_1" class="w">mein</span> <span id="w56_2" class="w">koi</span> <span id="w56_3" class="w">bada</span></div><div id="cg57" class="cg"><span id="w57_0" class="w">farq</span> <span id="w57_1" class="w">nahi.</span></div><div id="cg58" class="cg"><span id="w58_0" class="w">Jo</span> <span id="w58_1" class="w">paani</span> <span id="w58_2" class="w">aap</span> <span id="w58_3" class="w">aasaani</span></div><div id="cg59" class="cg"><span id="w59_0" class="w">se</span> <span id="w59_1" class="w">zyada</span> <span id="w59_2" class="w">pee</span> <span id="w59_3" class="w">sako,</span></div><div id="cg60" class="cg"><span id="w60_0" class="w">wohi</span> <span id="w60_1" class="w">behtar.</span></div><div id="cg61" class="cg"><span id="w61_0" class="w">Ab</span> <span id="w61_1" class="w">asli</span> <span id="w61_2" class="w">faida.</span></div><div id="cg62" class="cg"><span id="w62_0" class="w">Number</span> <span id="w62_1" class="w">1:</span></div><div id="cg63" class="cg"><span id="w63_0" class="w">subah</span> <span id="w63_1" class="w">meethi</span> <span id="w63_2" class="w">chai,</span></div><div id="cg64" class="cg"><span id="w64_0" class="w">juice</span> <span id="w64_1" class="w">ya</span> <span id="w64_2" class="w">cold</span> <span id="w64_3" class="w">drink</span></div><div id="cg65" class="cg"><span id="w65_0" class="w">ki</span> <span id="w65_1" class="w">jagah</span> <span id="w65_2" class="w">ye</span> <span id="w65_3" class="w">piyo,</span></div><div id="cg66" class="cg"><span id="w66_0" class="w">to</span> <span id="w66_1" class="w">bohat</span> <span id="w66_2" class="w">si</span> <span id="w66_3" class="w">cheeni</span></div><div id="cg67" class="cg"><span id="w67_0" class="w">bach</span> <span id="w67_1" class="w">jaati</span> <span id="w67_2" class="w">hai.</span></div><div id="cg68" class="cg"><span id="w68_0" class="w">Aik</span> <span id="w68_1" class="w">can</span> <span id="w68_2" class="w">cold</span> <span id="w68_3" class="w">drink</span></div><div id="cg69" class="cg"><span id="w69_0" class="w">mein</span> <span id="w69_1" class="w">lagbhag</span> <span id="w69_2" class="w">8-9</span> <span id="w69_3" class="w">chamach</span></div><div id="cg70" class="cg"><span id="w70_0" class="w">cheeni</span> <span id="w70_1" class="w">hoti</span> <span id="w70_2" class="w">hai.</span></div><div id="cg71" class="cg"><span id="w71_0" class="w">Yani</span> <span id="w71_1" class="w">takreeban</span> <span id="w71_2" class="w">140</span> <span id="w71_3" class="w">calories!</span></div><div id="cg72" class="cg"><span id="w72_0" class="w">Jab</span> <span id="w72_1" class="w">ke</span> <span id="w72_2" class="w">saade</span> <span id="w72_3" class="w">nimbu</span></div><div id="cg73" class="cg"><span id="w73_0" class="w">paani</span> <span id="w73_1" class="w">mein</span> <span id="w73_2" class="w">calories</span> <span id="w73_3" class="w">na</span></div><div id="cg74" class="cg"><span id="w74_0" class="w">hone</span> <span id="w74_1" class="w">ke</span> <span id="w74_2" class="w">barabar</span> <span id="w74_3" class="w">hain.</span></div><div id="cg75" class="cg"><span id="w75_0" class="w">Roz</span> <span id="w75_1" class="w">sirf</span> <span id="w75_2" class="w">aik</span> <span id="w75_3" class="w">cold</span></div><div id="cg76" class="cg"><span id="w76_0" class="w">drink</span> <span id="w76_1" class="w">chhodo,</span></div><div id="cg77" class="cg"><span id="w77_0" class="w">to</span> <span id="w77_1" class="w">aik</span> <span id="w77_2" class="w">mahine</span> <span id="w77_3" class="w">mein</span></div><div id="cg78" class="cg"><span id="w78_0" class="w">4,000</span> <span id="w78_1" class="w">se</span> <span id="w78_2" class="w">zyada</span> <span id="w78_3" class="w">calories</span></div><div id="cg79" class="cg"><span id="w79_0" class="w">bachti</span> <span id="w79_1" class="w">hain.</span></div><div id="cg80" class="cg"><span id="w80_0" class="w">Number</span> <span id="w80_1" class="w">2:</span></div><div id="cg81" class="cg"><span id="w81_0" class="w">khane</span> <span id="w81_1" class="w">se</span> <span id="w81_2" class="w">aadha</span> <span id="w81_3" class="w">ghanta</span></div><div id="cg82" class="cg"><span id="w82_0" class="w">pehle</span> <span id="w82_1" class="w">aik</span> <span id="w82_2" class="w">ya</span> <span id="w82_3" class="w">do</span></div><div id="cg83" class="cg"><span id="w83_0" class="w">glass</span> <span id="w83_1" class="w">paani</span> <span id="w83_2" class="w">piyo.</span></div><div id="cg84" class="cg"><span id="w84_0" class="w">Pet</span> <span id="w84_1" class="w">thoda</span> <span id="w84_2" class="w">bhar</span> <span id="w84_3" class="w">jaata</span></div><div id="cg85" class="cg"><span id="w85_0" class="w">hai,</span></div><div id="cg86" class="cg"><span id="w86_0" class="w">aur</span> <span id="w86_1" class="w">kayi</span> <span id="w86_2" class="w">logon</span> <span id="w86_3" class="w">ko</span></div><div id="cg87" class="cg"><span id="w87_0" class="w">is</span> <span id="w87_1" class="w">se</span> <span id="w87_2" class="w">kam</span> <span id="w87_3" class="w">khaane</span></div><div id="cg88" class="cg"><span id="w88_0" class="w">mein</span> <span id="w88_1" class="w">madad</span> <span id="w88_2" class="w">milti</span> <span id="w88_3" class="w">hai.</span></div><div id="cg89" class="cg"><span id="w89_0" class="w">Aur</span> <span id="w89_1" class="w">kabhi</span> <span id="w89_2" class="w">kabhi</span> <span id="w89_3" class="w">jise</span></div><div id="cg90" class="cg"><span id="w90_0" class="w">hum</span> <span id="w90_1" class="w">bhook</span> <span id="w90_2" class="w">samajhte</span> <span id="w90_3" class="w">hain,</span></div><div id="cg91" class="cg"><span id="w91_0" class="w">wo</span> <span id="w91_1" class="w">asal</span> <span id="w91_2" class="w">mein</span> <span id="w91_3" class="w">pyaas</span></div><div id="cg92" class="cg"><span id="w92_0" class="w">hoti</span> <span id="w92_1" class="w">hai.</span></div><div id="cg93" class="cg"><span id="w93_0" class="w">Pehle</span> <span id="w93_1" class="w">paani,</span></div><div id="cg94" class="cg"><span id="w94_0" class="w">phir</span> <span id="w94_1" class="w">dekho.</span></div><div id="cg95" class="cg"><span id="w95_0" class="w">Sardiyon</span> <span id="w95_1" class="w">mein</span> <span id="w95_2" class="w">pyaas</span> <span id="w95_3" class="w">kam</span></div><div id="cg96" class="cg"><span id="w96_0" class="w">lagti</span> <span id="w96_1" class="w">hai,</span></div><div id="cg97" class="cg"><span id="w97_0" class="w">is</span> <span id="w97_1" class="w">liye</span> <span id="w97_2" class="w">hum</span> <span id="w97_3" class="w">paani</span></div><div id="cg98" class="cg"><span id="w98_0" class="w">bhi</span> <span id="w98_1" class="w">kam</span> <span id="w98_2" class="w">peete</span> <span id="w98_3" class="w">hain.</span></div><div id="cg99" class="cg"><span id="w99_0" class="w">Lekin</span> <span id="w99_1" class="w">jism</span> <span id="w99_2" class="w">ko</span> <span id="w99_3" class="w">paani</span></div><div id="cg100" class="cg"><span id="w100_0" class="w">phir</span> <span id="w100_1" class="w">bhi</span> <span id="w100_2" class="w">chahiye.</span></div><div id="cg101" class="cg"><span id="w101_0" class="w">Yahan</span> <span id="w101_1" class="w">garam</span> <span id="w101_2" class="w">paani</span> <span id="w101_3" class="w">kaam</span></div><div id="cg102" class="cg"><span id="w102_0" class="w">aata</span> <span id="w102_1" class="w">hai,</span></div><div id="cg103" class="cg"><span id="w103_0" class="w">kyunke</span> <span id="w103_1" class="w">sardi</span> <span id="w103_2" class="w">mein</span> <span id="w103_3" class="w">ye</span></div><div id="cg104" class="cg"><span id="w104_0" class="w">peena</span> <span id="w104_1" class="w">aasaan</span> <span id="w104_2" class="w">lagta</span> <span id="w104_3" class="w">hai.</span></div><div id="cg105" class="cg"><span id="w105_0" class="w">Aasaan</span> <span id="w105_1" class="w">check:</span></div><div id="cg106" class="cg"><span id="w106_0" class="w">peshaab</span> <span id="w106_1" class="w">ka</span> <span id="w106_2" class="w">rang</span> <span id="w106_3" class="w">halka</span></div><div id="cg107" class="cg"><span id="w107_0" class="w">peela</span> <span id="w107_1" class="w">ho</span> <span id="w107_2" class="w">to</span> <span id="w107_3" class="w">theek,</span></div><div id="cg108" class="cg"><span id="w108_0" class="w">gehra</span> <span id="w108_1" class="w">peela</span> <span id="w108_2" class="w">ho</span> <span id="w108_3" class="w">to</span></div><div id="cg109" class="cg"><span id="w109_0" class="w">paani</span> <span id="w109_1" class="w">badhao.</span></div><div id="cg110" class="cg"><span id="w110_0" class="w">Ab</span> <span id="w110_1" class="w">kuch</span> <span id="w110_2" class="w">zaroori</span> <span id="w110_3" class="w">baatein.</span></div><div id="cg111" class="cg"><span id="w111_0" class="w">Pehli:</span></div><div id="cg112" class="cg"><span id="w112_0" class="w">shehad</span> <span id="w112_1" class="w">daala</span> <span id="w112_2" class="w">to</span> <span id="w112_3" class="w">calories</span></div><div id="cg113" class="cg"><span id="w113_0" class="w">bhi</span> <span id="w113_1" class="w">aayengi.</span></div><div id="cg114" class="cg"><span id="w114_0" class="w">Aik</span> <span id="w114_1" class="w">bada</span> <span id="w114_2" class="w">chamach</span> <span id="w114_3" class="w">shehad,</span></div><div id="cg115" class="cg"><span id="w115_0" class="w">lagbhag</span> <span id="w115_1" class="w">60</span> <span id="w115_2" class="w">calories.</span></div><div id="cg116" class="cg"><span id="w116_0" class="w">Doosri:</span></div><div id="cg117" class="cg"><span id="w117_0" class="w">nimbu</span> <span id="w117_1" class="w">ka</span> <span id="w117_2" class="w">khatta</span> <span id="w117_3" class="w">pan</span></div><div id="cg118" class="cg"><span id="w118_0" class="w">daanton</span> <span id="w118_1" class="w">ki</span> <span id="w118_2" class="w">upar</span> <span id="w118_3" class="w">wali</span></div><div id="cg119" class="cg"><span id="w119_0" class="w">tah</span> <span id="w119_1" class="w">ko</span> <span id="w119_2" class="w">kamzor</span> <span id="w119_3" class="w">kar</span></div><div id="cg120" class="cg"><span id="w120_0" class="w">sakta</span> <span id="w120_1" class="w">hai.</span></div><div id="cg121" class="cg"><span id="w121_0" class="w">Straw</span> <span id="w121_1" class="w">se</span> <span id="w121_2" class="w">piyo,</span></div><div id="cg122" class="cg"><span id="w122_0" class="w">baad</span> <span id="w122_1" class="w">mein</span> <span id="w122_2" class="w">saade</span> <span id="w122_3" class="w">paani</span></div><div id="cg123" class="cg"><span id="w123_0" class="w">se</span> <span id="w123_1" class="w">kulli</span> <span id="w123_2" class="w">karo.</span></div><div id="cg124" class="cg"><span id="w124_0" class="w">Aur</span> <span id="w124_1" class="w">foran</span> <span id="w124_2" class="w">brush</span> <span id="w124_3" class="w">mat</span></div><div id="cg125" class="cg"><span id="w125_0" class="w">karo,</span></div><div id="cg126" class="cg"><span id="w126_0" class="w">aadha</span> <span id="w126_1" class="w">ghanta</span> <span id="w126_2" class="w">ruk</span> <span id="w126_3" class="w">jao.</span></div><div id="cg127" class="cg"><span id="w127_0" class="w">Teesri:</span></div><div id="cg128" class="cg"><span id="w128_0" class="w">agar</span> <span id="w128_1" class="w">acidity</span> <span id="w128_2" class="w">ya</span> <span id="w128_3" class="w">seene</span></div><div id="cg129" class="cg"><span id="w129_0" class="w">mein</span> <span id="w129_1" class="w">jalan</span> <span id="w129_2" class="w">hoti</span> <span id="w129_3" class="w">hai</span></div><div id="cg130" class="cg"><span id="w130_0" class="w">aur</span> <span id="w130_1" class="w">nimbu</span> <span id="w130_2" class="w">se</span> <span id="w130_3" class="w">badhti</span></div><div id="cg131" class="cg"><span id="w131_0" class="w">hai,</span></div><div id="cg132" class="cg"><span id="w132_0" class="w">to</span> <span id="w132_1" class="w">nimbu</span> <span id="w132_2" class="w">chhod</span> <span id="w132_3" class="w">do.</span></div><div id="cg133" class="cg"><span id="w133_0" class="w">Saada</span> <span id="w133_1" class="w">neem</span> <span id="w133_2" class="w">garam</span> <span id="w133_3" class="w">paani</span></div><div id="cg134" class="cg"><span id="w134_0" class="w">bhi</span> <span id="w134_1" class="w">kaafi</span> <span id="w134_2" class="w">hai.</span></div><div id="cg135" class="cg"><span id="w135_0" class="w">Aur</span> <span id="w135_1" class="w">paani</span> <span id="w135_2" class="w">bohat</span> <span id="w135_3" class="w">garam</span></div><div id="cg136" class="cg"><span id="w136_0" class="w">na</span> <span id="w136_1" class="w">ho.</span></div><div id="cg137" class="cg"><span id="w137_0" class="w">Utna</span> <span id="w137_1" class="w">hi</span> <span id="w137_2" class="w">garam</span> <span id="w137_3" class="w">jitna</span></div><div id="cg138" class="cg"><span id="w138_0" class="w">aaram</span> <span id="w138_1" class="w">se</span> <span id="w138_2" class="w">pee</span> <span id="w138_3" class="w">sako,</span></div><div id="cg139" class="cg"><span id="w139_0" class="w">warna</span> <span id="w139_1" class="w">munh</span> <span id="w139_2" class="w">aur</span> <span id="w139_3" class="w">gala</span></div><div id="cg140" class="cg"><span id="w140_0" class="w">jal</span> <span id="w140_1" class="w">sakta</span> <span id="w140_2" class="w">hai.</span></div><div id="cg141" class="cg"><span id="w141_0" class="w">To</span> <span id="w141_1" class="w">ye</span> <span id="w141_2" class="w">raha</span> <span id="w141_3" class="w">sardiyon</span></div><div id="cg142" class="cg"><span id="w142_0" class="w">ka</span> <span id="w142_1" class="w">aasaan</span> <span id="w142_2" class="w">subah</span> <span id="w142_3" class="w">ka</span></div><div id="cg143" class="cg"><span id="w143_0" class="w">routine.</span></div><div id="cg144" class="cg"><span id="w144_0" class="w">Uthte</span> <span id="w144_1" class="w">hi</span> <span id="w144_2" class="w">aik</span> <span id="w144_3" class="w">glass</span></div><div id="cg145" class="cg"><span id="w145_0" class="w">neem</span> <span id="w145_1" class="w">garam</span> <span id="w145_2" class="w">paani,</span></div><div id="cg146" class="cg"><span id="w146_0" class="w">chahe</span> <span id="w146_1" class="w">nimbu</span> <span id="w146_2" class="w">daal</span> <span id="w146_3" class="w">kar.</span></div><div id="cg147" class="cg"><span id="w147_0" class="w">Phir</span> <span id="w147_1" class="w">das</span> <span id="w147_2" class="w">minute</span> <span id="w147_3" class="w">walk</span></div><div id="cg148" class="cg"><span id="w148_0" class="w">ya</span> <span id="w148_1" class="w">halki</span> <span id="w148_2" class="w">kasrat.</span></div><div id="cg149" class="cg"><span id="w149_0" class="w">Nashte</span> <span id="w149_1" class="w">mein</span> <span id="w149_2" class="w">protein</span> <span id="w149_3" class="w">rakho,</span></div><div id="cg150" class="cg"><span id="w150_0" class="w">jaise</span> <span id="w150_1" class="w">anda,</span></div><div id="cg151" class="cg"><span id="w151_0" class="w">daal</span> <span id="w151_1" class="w">ya</span> <span id="w151_2" class="w">dahi.</span></div><div id="cg152" class="cg"><span id="w152_0" class="w">Aur</span> <span id="w152_1" class="w">din</span> <span id="w152_2" class="w">bhar</span> <span id="w152_3" class="w">paani</span></div><div id="cg153" class="cg"><span id="w153_0" class="w">peete</span> <span id="w153_1" class="w">raho.</span></div><div id="cg154" class="cg"><span id="w154_0" class="w">Yaad</span> <span id="w154_1" class="w">rakho:</span></div><div id="cg155" class="cg"><span id="w155_0" class="w">garam</span> <span id="w155_1" class="w">paani</span> <span id="w155_2" class="w">aur</span> <span id="w155_3" class="w">nimbu</span></div><div id="cg156" class="cg"><span id="w156_0" class="w">jaadu</span> <span id="w156_1" class="w">nahi,</span></div><div id="cg157" class="cg"><span id="w157_0" class="w">magar</span> <span id="w157_1" class="w">achi</span> <span id="w157_2" class="w">aadat</span> <span id="w157_3" class="w">zaroor</span></div><div id="cg158" class="cg"><span id="w158_0" class="w">hai.</span></div><div id="cg159" class="cg"><span id="w159_0" class="w">Asal</span> <span id="w159_1" class="w">kaam:</span></div><div id="cg160" class="cg"><span id="w160_0" class="w">thoda</span> <span id="w160_1" class="w">kam</span> <span id="w160_2" class="w">khao</span> <span id="w160_3" class="w">aur</span></div><div id="cg161" class="cg"><span id="w161_0" class="w">roz</span> <span id="w161_1" class="w">hilo.</span></div><div id="cg162" class="cg"><span id="w162_0" class="w">Kidney,</span></div><div id="cg163" class="cg"><span id="w163_0" class="w">dil</span> <span id="w163_1" class="w">ki</span> <span id="w163_2" class="w">bimari</span> <span id="w163_3" class="w">ya</span></div><div id="cg164" class="cg"><span id="w164_0" class="w">koi</span> <span id="w164_1" class="w">aur</span> <span id="w164_2" class="w">masla</span> <span id="w164_3" class="w">ho,</span></div><div id="cg165" class="cg"><span id="w165_0" class="w">to</span> <span id="w165_1" class="w">paani</span> <span id="w165_2" class="w">kitna</span> <span id="w165_3" class="w">peena</span></div><div id="cg166" class="cg"><span id="w166_0" class="w">hai,</span></div><div id="cg167" class="cg"><span id="w167_0" class="w">ye</span> <span id="w167_1" class="w">apne</span> <span id="w167_2" class="w">doctor</span> <span id="w167_3" class="w">se</span></div><div id="cg168" class="cg"><span id="w168_0" class="w">pooch</span> <span id="w168_1" class="w">lo.</span></div><div id="cg169" class="cg"><span id="w169_0" class="w">Comment</span> <span id="w169_1" class="w">mein</span> <span id="w169_2" class="w">batao,</span></div><div id="cg170" class="cg"><span id="w170_0" class="w">aap</span> <span id="w170_1" class="w">subah</span> <span id="w170_2" class="w">sab</span> <span id="w170_3" class="w">se</span></div><div id="cg171" class="cg"><span id="w171_0" class="w">pehle</span> <span id="w171_1" class="w">kya</span> <span id="w171_2" class="w">peete</span> <span id="w171_3" class="w">ho?</span></div><div id="cg172" class="cg"><span id="w172_0" class="w">Aur</span> <span id="w172_1" class="w">aisi</span> <span id="w172_2" class="w">aur</span> <span id="w172_3" class="w">videos</span></div><div id="cg173" class="cg"><span id="w173_0" class="w">ke</span> <span id="w173_1" class="w">liye</span></div><div id="cg174" class="cg"><span id="w174_0" class="w">Kasrat</span> <span id="w174_1" class="w">Lab</span> <span id="w174_2" class="w">ko</span> <span id="w174_3" class="w">subscribe</span></div><div id="cg175" class="cg"><span id="w175_0" class="w">karo!</span></div>
+      </div>
+    </div>
+    <script>
+      window.__DATA = {"groups": [{"words": [["Subah", 0.35, 0.726], ["uthte", 0.726, 1.102], ["hi", 1.102, 1.304], ["garam", 1.304, 1.68]], "start": 0.3, "end": 1.63}, {"words": [["paani", 1.68, 2.056], ["mein", 2.056, 2.374], ["nimbu...", 2.374, 2.75]], "start": 1.63, "end": 3.25}, {"words": [["log", 3.312, 3.497], ["kehte", 3.497, 3.765], ["hain", 3.765, 3.992], ["is", 3.992, 4.136]], "start": 3.262, "end": 4.086}, {"words": [["se", 4.136, 4.28], ["pet", 4.28, 4.466], ["ki", 4.466, 4.61], ["charbi", 4.61, 4.919]], "start": 4.086, "end": 4.869}, {"words": [["pighal", 4.919, 5.228], ["jaati", 5.228, 5.496], ["hai.", 5.496, 5.681]], "start": 4.869, "end": 6.129}, {"words": [["Kya", 6.179, 6.356], ["ye", 6.356, 6.494], ["sach", 6.494, 6.711], ["hai?", 6.711, 6.888]], "start": 6.129, "end": 7.258}, {"words": [["Is", 7.308, 7.473], ["video", 7.473, 7.926], ["mein", 7.926, 8.184], ["main", 8.184, 8.443]], "start": 7.258, "end": 8.393}, {"words": [["bataunga", 8.443, 8.89], ["ke", 8.89, 9.055], ["ye", 9.055, 9.22], ["drink", 9.22, 9.526]], "start": 8.393, "end": 9.476}, {"words": [["asal", 9.526, 9.785], ["mein", 9.785, 10.201], ["kya", 10.201, 10.413], ["karti", 10.413, 10.719]], "start": 9.476, "end": 10.669}, {"words": [["hai,", 10.719, 11.352]], "start": 10.669, "end": 11.302}, {"words": [["kya", 11.352, 11.564], ["nahi", 11.564, 11.822], ["karti,", 11.822, 12.418]], "start": 11.302, "end": 12.368}, {"words": [["aur", 12.418, 12.63], ["is", 12.63, 12.795], ["ka", 12.795, 12.96], ["sahi", 12.96, 13.218]], "start": 12.368, "end": 13.168}, {"words": [["faida", 13.218, 13.524], ["kaise", 13.524, 13.83], ["uthana", 13.83, 14.183], ["hai.", 14.183, 14.395]], "start": 13.168, "end": 14.765}, {"words": [["Aur", 14.815, 15.025], ["aakhir", 15.025, 15.376], ["mein", 15.376, 15.634], ["sardiyon", 15.634, 16.078]], "start": 14.765, "end": 16.028}, {"words": [["ke", 16.078, 16.242], ["liye", 16.242, 16.499], ["aik", 16.499, 16.709], ["aasaan", 16.709, 17.06]], "start": 16.028, "end": 17.01}, {"words": [["subah", 17.06, 17.364], ["ka", 17.364, 17.528], ["routine", 17.528, 17.926], ["bhi.", 17.926, 18.136]], "start": 17.01, "end": 18.525}, {"words": [["To", 18.575, 18.743], ["aakhir", 18.743, 19.103], ["tak", 19.103, 19.318], ["zaroor", 19.318, 19.678]], "start": 18.525, "end": 19.628}, {"words": [["dekhna!", 19.678, 20.038]], "start": 19.628, "end": 20.538}, {"words": [["Pehle", 21.908, 22.248], ["seedhi", 22.248, 22.64], ["baat.", 22.64, 23.552]], "start": 21.858, "end": 23.502}, {"words": [["Koi", 23.552, 23.787], ["bhi", 23.787, 24.023], ["drink,", 24.023, 24.558]], "start": 23.502, "end": 24.508}, {"words": [["chahe", 24.558, 24.897], ["garam", 24.897, 25.237], ["paani", 25.237, 25.577], ["ho,", 25.577, 25.76]], "start": 24.508, "end": 25.71}, {"words": [["nimbu", 25.76, 26.1], ["ho", 26.1, 26.283], ["ya", 26.283, 26.467], ["green", 26.467, 26.806]], "start": 25.71, "end": 26.756}, {"words": [["tea,", 26.806, 27.042]], "start": 26.756, "end": 26.992}, {"words": [["charbi", 27.042, 27.616], ["ko", 27.616, 27.799], ["pighla", 27.799, 28.191], ["nahi", 28.191, 28.479]], "start": 26.992, "end": 28.429}, {"words": [["sakti.", 28.479, 28.819]], "start": 28.429, "end": 29.189}, {"words": [["Charbi", 29.239, 29.593], ["garmi", 29.593, 29.9], ["se", 29.9, 30.065], ["nahi", 30.065, 30.324]], "start": 29.189, "end": 30.274}, {"words": [["pighalti.", 30.324, 30.773]], "start": 30.274, "end": 30.723}, {"words": [["Wo", 30.773, 31.423], ["tab", 31.423, 31.789], ["kam", 31.789, 32.002], ["hoti", 32.002, 32.261]], "start": 30.723, "end": 32.211}, {"words": [["hai", 32.261, 32.474], ["jab", 32.474, 32.686], ["khane", 32.686, 32.993], ["se", 32.993, 33.351]], "start": 32.211, "end": 33.301}, {"words": [["kam", 33.351, 33.563], ["energy", 33.563, 33.917], ["milti", 33.917, 34.224], ["hai,", 34.224, 34.655]], "start": 33.301, "end": 34.605}, {"words": [["aur", 34.655, 34.868], ["jism", 34.868, 35.127], ["jama", 35.127, 35.387], ["charbi", 35.387, 35.741]], "start": 34.605, "end": 35.691}, {"words": [["kharch", 35.741, 36.095], ["karta", 36.095, 36.402], ["hai.", 36.402, 36.614]], "start": 35.691, "end": 36.984}, {"words": [["Isi", 37.034, 37.419], ["ko", 37.419, 37.568], ["calorie", 37.568, 37.927], ["deficit", 37.927, 38.287]], "start": 36.984, "end": 38.237}, {"words": [["kehte", 38.287, 38.562], ["hain.", 38.562, 38.795]], "start": 38.237, "end": 38.745}, {"words": [["Pichli", 38.795, 39.608], ["video", 39.608, 39.884], ["mein", 39.884, 40.116], ["ye", 40.116, 40.264]], "start": 38.745, "end": 40.214}, {"words": [["poora", 40.264, 40.54], ["formula", 40.54, 40.899], ["samjhaya", 40.899, 41.301], ["tha,", 41.301, 41.492]], "start": 40.214, "end": 41.442}, {"words": [["link", 41.492, 41.969], ["description", 41.969, 42.498], ["mein", 42.498, 42.731], ["hai.", 42.731, 42.921]], "start": 41.442, "end": 43.291}, {"words": [["Aur", 43.341, 43.757], ["detox?", 43.757, 44.059]], "start": 43.291, "end": 44.009}, {"words": [["Jism", 44.059, 44.316], ["ki", 44.316, 44.945], ["safai", 44.945, 45.247], ["ka", 45.247, 45.41]], "start": 44.009, "end": 45.36}, {"words": [["kaam", 45.41, 45.667], ["aap", 45.667, 45.876], ["ka", 45.876, 46.039], ["liver", 46.039, 46.342]], "start": 45.36, "end": 46.292}, {"words": [["aur", 46.342, 46.552], ["kidneys", 46.552, 46.948], ["roz", 46.948, 47.157], ["khud", 47.157, 47.413]], "start": 46.292, "end": 47.363}, {"words": [["karte", 47.413, 47.716], ["hain.", 47.716, 47.972]], "start": 47.363, "end": 47.922}, {"words": [["Is", 47.972, 48.135], ["ke", 48.135, 48.741], ["liye", 48.741, 48.998], ["kisi", 48.998, 49.254]], "start": 47.922, "end": 49.204}, {"words": [["khaas", 49.254, 49.557], ["drink", 49.557, 49.859], ["ki", 49.859, 50.022], ["zaroorat", 50.022, 50.465]], "start": 49.204, "end": 50.415}, {"words": [["nahi.", 50.465, 50.721]], "start": 50.415, "end": 51.221}, {"words": [["Haan,", 52.591, 53.0]], "start": 52.541, "end": 53.14}, {"words": [["paani", 53.19, 53.502], ["peene", 53.502, 53.815], ["ke", 53.815, 53.983], ["baad", 53.983, 54.247]], "start": 53.14, "end": 54.197}, {"words": [["metabolism", 54.247, 54.8], ["thodi", 54.8, 55.112], ["der", 55.112, 55.328], ["ke", 55.328, 55.496]], "start": 54.197, "end": 55.446}, {"words": [["liye", 55.496, 55.761], ["halka", 55.761, 56.073], ["sa", 56.073, 56.241], ["tez", 56.241, 56.457]], "start": 55.446, "end": 56.407}, {"words": [["hota", 56.457, 56.722], ["hai.", 56.722, 56.938]], "start": 56.407, "end": 57.308}, {"words": [["Lekin", 57.358, 57.678], ["ye", 57.678, 57.851], ["farq", 57.851, 58.122], ["bohat", 58.122, 58.442]], "start": 57.308, "end": 58.392}, {"words": [["chhota", 58.442, 58.811], ["hai.", 58.811, 59.033]], "start": 58.392, "end": 59.237}, {"words": [["Sirf", 59.287, 59.55], ["is", 59.55, 59.718], ["ke", 59.718, 59.886], ["bharose", 59.886, 60.293]], "start": 59.237, "end": 60.243}, {"words": [["wazan", 60.293, 60.604], ["kam", 60.604, 60.82], ["nahi", 60.82, 61.084], ["hota.", 61.084, 61.347]], "start": 60.243, "end": 61.717}, {"words": [["Aur", 61.767, 62.14], ["garam", 62.14, 62.468], ["ho", 62.468, 62.644], ["ya", 62.644, 62.821]], "start": 61.717, "end": 62.771}, {"words": [["thanda,", 62.821, 63.412]], "start": 62.771, "end": 63.362}, {"words": [["dono", 63.412, 63.689], ["mein", 63.689, 63.967], ["koi", 63.967, 64.194], ["bada", 64.194, 64.471]], "start": 63.362, "end": 64.421}, {"words": [["farq", 64.471, 64.748], ["nahi.", 64.748, 65.353]], "start": 64.421, "end": 65.303}, {"words": [["Jo", 65.353, 65.529], ["paani", 65.529, 65.857], ["aap", 65.857, 66.084], ["aasaani", 66.084, 66.513]], "start": 65.303, "end": 66.463}, {"words": [["se", 66.513, 66.689], ["zyada", 66.689, 67.017], ["pee", 67.017, 67.244], ["sako,", 67.244, 67.712]], "start": 66.463, "end": 67.662}, {"words": [["wohi", 67.712, 67.99], ["behtar.", 67.99, 68.368]], "start": 67.662, "end": 68.868}, {"words": [["Ab", 70.238, 70.423], ["asli", 70.423, 70.865], ["faida.", 70.865, 71.208]], "start": 70.188, "end": 71.158}, {"words": [["Number", 71.208, 72.097], ["1:", 72.097, 72.387]], "start": 71.158, "end": 72.337}, {"words": [["subah", 72.387, 73.176], ["meethi", 73.176, 73.572], ["chai,", 73.572, 73.862]], "start": 72.337, "end": 73.812}, {"words": [["juice", 73.862, 74.205], ["ya", 74.205, 74.553], ["cold", 74.553, 74.843], ["drink", 74.843, 75.186]], "start": 73.812, "end": 75.136}, {"words": [["ki", 75.186, 75.37], ["jagah", 75.37, 75.713], ["ye", 75.713, 75.898], ["piyo,", 75.898, 76.188]], "start": 75.136, "end": 76.138}, {"words": [["to", 76.188, 76.372], ["bohat", 76.372, 76.855], ["si", 76.855, 77.04], ["cheeni", 77.04, 77.436]], "start": 76.138, "end": 77.386}, {"words": [["bach", 77.436, 77.726], ["jaati", 77.726, 78.069], ["hai.", 78.069, 78.306]], "start": 77.386, "end": 78.676}, {"words": [["Aik", 78.726, 79.127], ["can", 79.127, 79.383], ["cold", 79.383, 79.695], ["drink", 79.695, 80.065]], "start": 78.676, "end": 80.015}, {"words": [["mein", 80.065, 80.52], ["lagbhag", 80.52, 81.003], ["8-9", 81.003, 81.259], ["chamach", 81.259, 81.742]], "start": 80.015, "end": 81.692}, {"words": [["cheeni", 81.742, 82.567], ["hoti", 82.567, 82.879], ["hai.", 82.879, 83.135]], "start": 81.692, "end": 83.085}, {"words": [["Yani", 83.135, 83.448], ["takreeban", 83.448, 84.044], ["140", 84.044, 84.357], ["calories!", 84.357, 84.897]], "start": 83.085, "end": 85.267}, {"words": [["Jab", 85.317, 85.531], ["ke", 85.531, 85.698], ["saade", 85.698, 86.008], ["nimbu", 86.008, 86.317]], "start": 85.267, "end": 86.267}, {"words": [["paani", 86.317, 86.627], ["mein", 86.627, 86.889], ["calories", 86.889, 87.342], ["na", 87.342, 87.508]], "start": 86.267, "end": 87.458}, {"words": [["hone", 87.508, 87.77], ["ke", 87.77, 87.937], ["barabar", 87.937, 88.342], ["hain.", 88.342, 88.604]], "start": 87.458, "end": 88.974}, {"words": [["Roz", 89.024, 89.104], ["sirf", 89.104, 89.201], ["aik", 89.201, 89.281], ["cold", 89.281, 89.379]], "start": 88.974, "end": 89.329}, {"words": [["drink", 89.379, 89.494], ["chhodo,", 89.494, 89.627]], "start": 89.329, "end": 89.746}, {"words": [["to", 89.796, 90.051], ["aik", 90.051, 90.379], ["mahine", 90.379, 90.926], ["mein", 90.926, 91.327]], "start": 89.746, "end": 91.277}, {"words": [["4,000", 91.327, 91.728], ["se", 91.728, 91.983], ["zyada", 91.983, 92.457], ["calories", 92.457, 93.149]], "start": 91.277, "end": 93.099}, {"words": [["bachti", 93.149, 93.696], ["hain.", 93.696, 94.097]], "start": 93.099, "end": 94.597}, {"words": [["Number", 95.967, 96.333], ["2:", 96.333, 97.152]], "start": 95.917, "end": 97.102}, {"words": [["khane", 97.152, 97.469], ["se", 97.469, 97.64], ["aadha", 97.64, 97.957], ["ghanta", 97.957, 98.323]], "start": 97.102, "end": 98.273}, {"words": [["pehle", 98.323, 98.64], ["aik", 98.64, 99.039], ["ya", 99.039, 99.21], ["do", 99.21, 99.381]], "start": 98.273, "end": 99.331}, {"words": [["glass", 99.381, 99.698], ["paani", 99.698, 100.015], ["piyo.", 100.015, 100.283]], "start": 99.331, "end": 100.653}, {"words": [["Pet", 100.703, 101.073], ["thoda", 101.073, 101.327], ["bhar", 101.327, 101.541], ["jaata", 101.541, 101.794]], "start": 100.653, "end": 101.744}, {"words": [["hai,", 101.794, 101.97]], "start": 101.744, "end": 101.92}, {"words": [["aur", 101.97, 102.145], ["kayi", 102.145, 102.525], ["logon", 102.525, 102.779], ["ko", 102.779, 102.915]], "start": 101.92, "end": 102.865}, {"words": [["is", 102.915, 103.052], ["se", 103.052, 103.188], ["kam", 103.188, 103.363], ["khaane", 103.363, 103.656]], "start": 102.865, "end": 103.606}, {"words": [["mein", 103.656, 103.87], ["madad", 103.87, 104.123], ["milti", 104.123, 104.377], ["hai.", 104.377, 104.552]], "start": 103.606, "end": 104.922}, {"words": [["Aur", 104.972, 105.152], ["kabhi", 105.152, 105.411], ["kabhi", 105.411, 105.671], ["jise", 105.671, 105.89]], "start": 104.922, "end": 105.84}, {"words": [["hum", 105.89, 106.07], ["bhook", 106.07, 106.329], ["samajhte", 106.329, 106.708], ["hain,", 106.708, 106.928]], "start": 105.84, "end": 107.124}, {"words": [["wo", 107.174, 107.311], ["asal", 107.311, 107.526], ["mein", 107.526, 107.741], ["pyaas", 107.741, 107.996]], "start": 107.124, "end": 107.946}, {"words": [["hoti", 107.996, 108.211], ["hai.", 108.211, 108.387]], "start": 107.946, "end": 108.763}, {"words": [["Pehle", 108.813, 109.086], ["paani,", 109.087, 109.36]], "start": 108.763, "end": 109.57}, {"words": [["phir", 109.62, 109.845], ["dekho.", 109.845, 110.112]], "start": 109.57, "end": 110.612}, {"words": [["Sardiyon", 111.982, 112.408], ["mein", 112.408, 112.655], ["pyaas", 112.655, 112.946], ["kam", 112.946, 113.148]], "start": 111.932, "end": 113.098}, {"words": [["lagti", 113.148, 113.439], ["hai,", 113.439, 113.641]], "start": 113.098, "end": 113.933}, {"words": [["is", 113.983, 114.106], ["liye", 114.106, 114.299], ["hum", 114.299, 114.457], ["paani", 114.457, 114.685]], "start": 113.933, "end": 114.635}, {"words": [["bhi", 114.685, 114.843], ["kam", 114.843, 115.001], ["peete", 115.001, 115.229], ["hain.", 115.229, 115.422]], "start": 114.635, "end": 115.792}, {"words": [["Lekin", 115.842, 116.121], ["jism", 116.121, 116.356], ["ko", 116.356, 116.507], ["paani", 116.507, 116.785]], "start": 115.792, "end": 116.735}, {"words": [["phir", 116.785, 117.021], ["bhi", 117.021, 117.214], ["chahiye.", 117.214, 117.578]], "start": 116.735, "end": 117.528}, {"words": [["Yahan", 117.578, 118.305], ["garam", 118.305, 118.584], ["paani", 118.584, 118.862], ["kaam", 118.862, 119.098]], "start": 117.528, "end": 119.048}, {"words": [["aata", 119.098, 119.334], ["hai,", 119.334, 119.527]], "start": 119.048, "end": 119.477}, {"words": [["kyunke", 119.527, 120.166], ["sardi", 120.166, 120.444], ["mein", 120.444, 120.68], ["ye", 120.68, 120.83]], "start": 119.477, "end": 120.78}, {"words": [["peena", 120.83, 121.109], ["aasaan", 121.109, 121.43], ["lagta", 121.43, 121.709], ["hai.", 121.709, 121.902]], "start": 120.78, "end": 122.272}, {"words": [["Aasaan", 122.322, 122.867], ["check:", 122.867, 123.137]], "start": 122.272, "end": 123.087}, {"words": [["peshaab", 123.137, 123.849], ["ka", 123.849, 123.995], ["rang", 123.995, 124.224], ["halka", 124.224, 124.494]], "start": 123.087, "end": 124.444}, {"words": [["peela", 124.494, 124.764], ["ho", 124.764, 124.91], ["to", 124.91, 125.257], ["theek,", 125.257, 125.527]], "start": 124.444, "end": 125.477}, {"words": [["gehra", 125.527, 126.114], ["peela", 126.114, 126.384], ["ho", 126.384, 126.529], ["to", 126.529, 126.913]], "start": 125.477, "end": 126.863}, {"words": [["paani", 126.913, 127.183], ["badhao.", 127.183, 127.495]], "start": 126.863, "end": 127.995}, {"words": [["Ab", 129.365, 129.537], ["kuch", 129.537, 129.807], ["zaroori", 129.807, 130.224], ["baatein.", 130.224, 130.641]], "start": 129.315, "end": 131.085}, {"words": [["Pehli:", 131.135, 131.489]], "start": 131.085, "end": 131.755}, {"words": [["shehad", 131.805, 132.166], ["daala", 132.166, 132.478], ["to", 132.478, 132.646], ["calories", 132.646, 133.103]], "start": 131.755, "end": 133.053}, {"words": [["bhi", 133.103, 133.319], ["aayengi.", 133.319, 133.728]], "start": 133.053, "end": 134.186}, {"words": [["Aik", 134.236, 134.451], ["bada", 134.451, 134.714], ["chamach", 134.714, 135.12], ["shehad,", 135.12, 135.478]], "start": 134.186, "end": 135.614}, {"words": [["lagbhag", 135.664, 136.222], ["60", 136.222, 136.583], ["calories.", 136.583, 137.207]], "start": 135.614, "end": 137.577}, {"words": [["Doosri:", 137.627, 138.153]], "start": 137.577, "end": 138.496}, {"words": [["nimbu", 138.546, 138.864], ["ka", 138.864, 139.035], ["khatta", 139.035, 139.401], ["pan", 139.401, 139.621]], "start": 138.496, "end": 139.571}, {"words": [["daanton", 139.621, 140.036], ["ki", 140.036, 140.207], ["upar", 140.207, 140.476], ["wali", 140.476, 140.744]], "start": 139.571, "end": 140.694}, {"words": [["tah", 140.744, 140.964], ["ko", 140.964, 141.135], ["kamzor", 141.135, 141.502], ["kar", 141.502, 141.722]], "start": 140.694, "end": 141.672}, {"words": [["sakta", 141.722, 142.039], ["hai.", 142.039, 142.259]], "start": 141.672, "end": 142.441}, {"words": [["Straw", 142.491, 142.948], ["se", 142.948, 143.194], ["piyo,", 143.194, 143.581]], "start": 142.441, "end": 143.677}, {"words": [["baad", 143.727, 143.975], ["mein", 143.975, 144.223], ["saade", 144.223, 144.516], ["paani", 144.516, 144.809]], "start": 143.677, "end": 144.759}, {"words": [["se", 144.809, 144.966], ["kulli", 144.966, 145.259], ["karo.", 145.259, 145.507]], "start": 144.759, "end": 145.877}, {"words": [["Aur", 145.927, 146.188], ["foran", 146.188, 146.566], ["brush", 146.566, 146.944], ["mat", 146.944, 147.205]], "start": 145.877, "end": 147.155}, {"words": [["karo,", 147.205, 147.525]], "start": 147.155, "end": 147.767}, {"words": [["aadha", 147.817, 148.091], ["ghanta", 148.091, 148.406], ["ruk", 148.406, 148.596], ["jao.", 148.596, 148.785]], "start": 147.767, "end": 149.155}, {"words": [["Teesri:", 149.205, 149.763]], "start": 149.155, "end": 149.713}, {"words": [["agar", 149.763, 150.268], ["acidity", 150.268, 150.692], ["ya", 150.692, 150.866], ["seene", 150.866, 151.19]], "start": 149.713, "end": 151.14}, {"words": [["mein", 151.19, 151.465], ["jalan", 151.465, 151.789], ["hoti", 151.789, 152.063], ["hai", 152.063, 152.288]], "start": 151.14, "end": 152.238}, {"words": [["aur", 152.288, 152.512], ["nimbu", 152.512, 153.035], ["se", 153.035, 153.209], ["badhti", 153.209, 153.583]], "start": 152.238, "end": 153.533}, {"words": [["hai,", 153.583, 153.808]], "start": 153.533, "end": 153.758}, {"words": [["to", 153.808, 153.982], ["nimbu", 153.982, 154.581], ["chhod", 154.581, 154.905], ["do.", 154.905, 155.314]], "start": 153.758, "end": 155.264}, {"words": [["Saada", 155.314, 155.638], ["neem", 155.638, 155.912], ["garam", 155.912, 156.237], ["paani", 156.237, 156.561]], "start": 155.264, "end": 156.511}, {"words": [["bhi", 156.561, 156.785], ["kaafi", 156.785, 157.11], ["hai.", 157.11, 157.334]], "start": 156.511, "end": 157.704}, {"words": [["Aur", 157.754, 158.137], ["paani", 158.137, 158.486], ["bohat", 158.486, 158.835], ["garam", 158.835, 159.184]], "start": 157.704, "end": 159.134}, {"words": [["na", 159.184, 159.371], ["ho.", 159.371, 159.559]], "start": 159.134, "end": 159.509}, {"words": [["Utna", 159.559, 160.096], ["hi", 160.096, 160.284], ["garam", 160.284, 160.633], ["jitna", 160.633, 160.981]], "start": 159.509, "end": 160.931}, {"words": [["aaram", 160.981, 161.33], ["se", 161.33, 161.518], ["pee", 161.518, 161.759], ["sako,", 161.759, 162.054]], "start": 160.931, "end": 162.004}, {"words": [["warna", 162.054, 162.611], ["munh", 162.611, 162.906], ["aur", 162.906, 163.147], ["gala", 163.147, 163.442]], "start": 162.004, "end": 163.392}, {"words": [["jal", 163.442, 163.684], ["sakta", 163.684, 164.033], ["hai.", 164.033, 164.274]], "start": 163.392, "end": 164.774}, {"words": [["To", 166.144, 166.351], ["ye", 166.351, 166.557], ["raha", 166.557, 166.882], ["sardiyon", 166.882, 167.443]], "start": 166.094, "end": 167.393}, {"words": [["ka", 167.443, 167.649], ["aasaan", 167.649, 168.092], ["subah", 168.092, 168.476], ["ka", 168.476, 168.682]], "start": 167.393, "end": 168.632}, {"words": [["routine.", 168.682, 169.184]], "start": 168.632, "end": 169.554}, {"words": [["Uthte", 169.604, 169.965], ["hi", 169.965, 170.159], ["aik", 170.159, 170.409], ["glass", 170.409, 170.77]], "start": 169.554, "end": 170.72}, {"words": [["neem", 170.77, 171.076], ["garam", 171.076, 171.437], ["paani,", 171.437, 171.798]], "start": 170.72, "end": 171.918}, {"words": [["chahe", 171.968, 172.233], ["nimbu", 172.233, 172.497], ["daal", 172.497, 172.721], ["kar.", 172.721, 172.904]], "start": 171.918, "end": 173.073}, {"words": [["Phir", 173.123, 173.427], ["das", 173.427, 173.676], ["minute", 173.676, 174.091], ["walk", 174.091, 174.396]], "start": 173.073, "end": 174.346}, {"words": [["ya", 174.396, 174.589], ["halki", 174.589, 174.949], ["kasrat.", 174.949, 175.364]], "start": 174.346, "end": 175.734}, {"words": [["Nashte", 175.784, 176.223], ["mein", 176.223, 176.546], ["protein", 176.546, 177.044], ["rakho,", 177.044, 177.581]], "start": 175.734, "end": 177.531}, {"words": [["jaise", 177.581, 177.962], ["anda,", 177.962, 178.284]], "start": 177.531, "end": 178.234}, {"words": [["daal", 178.284, 178.607], ["ya", 178.607, 178.812], ["dahi.", 178.812, 179.134]], "start": 178.234, "end": 179.084}, {"words": [["Aur", 179.134, 179.664], ["din", 179.664, 179.928], ["bhar", 179.928, 180.25], ["paani", 180.25, 180.631]], "start": 179.084, "end": 180.581}, {"words": [["peete", 180.631, 181.012], ["raho.", 181.012, 181.334]], "start": 180.581, "end": 181.834}, {"words": [["Yaad", 182.454, 182.736], ["rakho:", 182.736, 183.07]], "start": 182.404, "end": 183.02}, {"words": [["garam", 183.07, 183.605], ["paani", 183.605, 183.938], ["aur", 183.938, 184.169], ["nimbu", 184.169, 184.503]], "start": 183.02, "end": 184.453}, {"words": [["jaadu", 184.503, 184.836], ["nahi,", 184.836, 185.118]], "start": 184.453, "end": 185.068}, {"words": [["magar", 185.118, 185.623], ["achi", 185.623, 185.905], ["aadat", 185.905, 186.238], ["zaroor", 186.238, 186.623]], "start": 185.068, "end": 186.573}, {"words": [["hai.", 186.623, 187.164]], "start": 186.573, "end": 187.114}, {"words": [["Asal", 187.164, 187.621], ["kaam:", 187.621, 187.903]], "start": 187.114, "end": 187.853}, {"words": [["thoda", 187.903, 188.53], ["kam", 188.53, 188.761], ["khao", 188.761, 189.24], ["aur", 189.24, 189.471]], "start": 187.853, "end": 189.421}, {"words": [["roz", 189.471, 189.702], ["hilo.", 189.702, 189.984]], "start": 189.421, "end": 190.354}, {"words": [["Kidney,", 190.404, 190.981]], "start": 190.354, "end": 190.931}, {"words": [["dil", 190.981, 191.225], ["ki", 191.225, 191.414], ["bimari", 191.414, 191.819], ["ya", 191.819, 192.009]], "start": 190.931, "end": 191.959}, {"words": [["koi", 192.009, 192.252], ["aur", 192.252, 192.495], ["masla", 192.495, 192.846], ["ho,", 192.846, 193.036]], "start": 191.959, "end": 192.986}, {"words": [["to", 193.036, 193.225], ["paani", 193.225, 193.576], ["kitna", 193.576, 193.928], ["peena", 193.928, 194.279]], "start": 192.986, "end": 194.229}, {"words": [["hai,", 194.279, 194.522]], "start": 194.229, "end": 194.472}, {"words": [["ye", 194.522, 194.711], ["apne", 194.711, 195.009], ["doctor", 195.009, 195.414], ["se", 195.414, 195.603]], "start": 194.472, "end": 195.553}, {"words": [["pooch", 195.603, 195.955], ["lo.", 195.955, 196.144]], "start": 195.553, "end": 196.514}, {"words": [["Comment", 196.564, 197.125], ["mein", 197.125, 197.386], ["batao,", 197.386, 197.907]], "start": 196.514, "end": 197.857}, {"words": [["aap", 197.907, 198.121], ["subah", 198.121, 198.429], ["sab", 198.429, 198.643], ["se", 198.643, 198.809]], "start": 197.857, "end": 198.759}, {"words": [["pehle", 198.809, 199.118], ["kya", 199.118, 199.331], ["peete", 199.331, 199.858], ["ho?", 199.858, 200.024]], "start": 198.759, "end": 199.974}, {"words": [["Aur", 200.024, 200.238], ["aisi", 200.238, 200.499], ["aur", 200.499, 200.712], ["videos", 200.712, 201.068]], "start": 199.974, "end": 201.018}, {"words": [["ke", 201.068, 201.235], ["liye", 201.235, 201.496]], "start": 201.018, "end": 201.446}, {"words": [["Kasrat", 201.496, 201.852], ["Lab", 201.852, 202.065], ["ko", 202.065, 202.231], ["subscribe", 202.231, 202.73]], "start": 201.446, "end": 202.68}, {"words": [["karo!", 202.73, 202.991]], "start": 202.68, "end": 203.491}], "total": 205.99};
+(function () {
+  const D = window.__DATA;
+  const tl = gsap.timeline({ paused: true });
+
+  const q = (s) => document.querySelector(s);
+  const pop = (sel, t, from) => tl.fromTo(sel, Object.assign({ scale: 0.3, opacity: 0 }, from || {}), { scale: 1, opacity: 1, y: 0, x: 0, rotation: 0, duration: 0.42, ease: "back.out(2.2)" }, t);
+  const blurIn = (sel, t) => tl.fromTo(sel, { opacity: 0, y: -26, scale: 1.06 }, { opacity: 1, y: 0, scale: 1, duration: 0.28, ease: "power3.out" }, t);
+  const count = (sel, t, a, b, dur, big) => { const o = { v: a }; const el = q(sel);
+    tl.fromTo(o, { v: a }, { v: b, duration: dur, ease: "power2.out", onUpdate: () => { const v = Math.round(o.v); el.textContent = big ? v.toLocaleString("en-US") : String(v); } }, t); };
+  // fit: a line of text wider than its column shrinks; a column taller than its box scales down
+  document.querySelectorAll(".colz").forEach((z) => {
+    const box = z.parentElement, W = box.clientWidth;
+    z.querySelectorAll(".fit").forEach((el) => {
+      const row = el.parentElement.classList.contains("row") ? el.parentElement : null;
+      const avail = row ? W - (row.offsetWidth - el.offsetWidth) : W, w = el.offsetWidth;
+      if (w > avail) el.style.fontSize = (parseFloat(getComputedStyle(el).fontSize) * avail / w * 0.98) + "px"; });
+    const k = Math.min(1, box.clientHeight / z.offsetHeight, W / z.offsetWidth); if (k < 1) z.style.transform = "scale(" + k.toFixed(3) + ")";
+  });
+
+  const fit = window.__hyperframes && window.__hyperframes.fitTextFontSize;
+  D.groups.forEach((g, i) => {
+    const el = q("#cg" + i); if (!el || !fit) return;
+    const r = fit(g.words.map((w) => w[0]).join(" ").toUpperCase(), { fontFamily: "Archivo Black", fontWeight: 400, maxWidth: 1500 / 1.12, baseFontSize: 58, minFontSize: 44, step: 2 });
+    if (r && r.fontSize) el.style.fontSize = Math.min(r.fontSize, 60) + "px";
+  });
+  tl.fromTo("#rays",{rotation:0},{rotation:618.0,duration:205.99,ease:"none"},0);
+    tl.fromTo("#st1-cw",{rotation:-1.5},{rotation:1.5,duration:1.1,ease:"sine.inOut",yoyo:true,repeat:5},0.200);
+  tl.to("#st1-char",{opacity:0,duration:.3,ease:"power2.in"},6.908);
+  tl.fromTo("#st2-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},7.158);
+  tl.fromTo("#st2-cw",{scaleY:1},{scaleY:1.012,duration:1.5,ease:"sine.inOut",yoyo:true,repeat:7},7.458);
+  tl.to("#st2-char",{scale:1.03,duration:.14,yoyo:true,repeat:1},14.815);
+  tl.to("#bg",{"--g":"#2B9BF0",duration:.6,ease:"power1.inOut"},20.488);
+  tl.fromTo("#st3-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},20.688);
+  tl.fromTo("#st3-cw",{rotation:-1.5},{rotation:1.5,duration:1.1,ease:"sine.inOut",yoyo:true,repeat:5},20.988);
+  tl.to("#st3-char",{opacity:0,duration:.3,ease:"power2.in"},28.839);
+  tl.fromTo("#st4-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},29.089);
+  tl.fromTo("#st4-cw",{scaleY:1},{scaleY:1.012,duration:1.5,ease:"sine.inOut",yoyo:true,repeat:7},29.389);
+  tl.to("#st4-char",{scale:1.03,duration:.14,yoyo:true,repeat:1},37.034);
+  tl.to("#st4-char",{opacity:0,duration:.3,ease:"power2.in"},42.941);
+  tl.fromTo("#st5-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},43.191);
+  tl.fromTo("#st5-cw",{rotation:-1.5},{rotation:1.5,duration:1.1,ease:"sine.inOut",yoyo:true,repeat:5},43.491);
+  tl.to("#bg",{"--g":"#FF6B2C",duration:.6,ease:"power1.inOut"},51.171);
+  tl.fromTo("#st6-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},51.371);
+  tl.fromTo("#st6-cw",{scaleY:1},{scaleY:1.012,duration:1.5,ease:"sine.inOut",yoyo:true,repeat:1},51.671);
+  tl.to("#st6-char",{opacity:0,duration:.3,ease:"power2.in"},56.958);
+  tl.fromTo("#st7-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},57.208);
+  tl.fromTo("#st7-cw",{rotation:-1.5},{rotation:1.5,duration:1.1,ease:"sine.inOut",yoyo:true,repeat:1},57.508);
+  tl.to("#st7-char",{opacity:0,duration:.3,ease:"power2.in"},61.367);
+  tl.fromTo("#st8-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},61.617);
+  tl.fromTo("#st8-cw",{scaleY:1},{scaleY:1.012,duration:1.5,ease:"sine.inOut",yoyo:true,repeat:3},61.917);
+  tl.to("#bg",{"--g":"#FFC531",duration:.6,ease:"power1.inOut"},68.818);
+  tl.fromTo("#st9-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},69.018);
+  tl.fromTo("#st9-cw",{scaleY:1},{scaleY:1.012,duration:1.5,ease:"sine.inOut",yoyo:true,repeat:5},69.318);
+  tl.to("#st9-char",{opacity:0,duration:.3,ease:"power2.in"},78.326);
+  tl.fromTo("#st10-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},78.576);
+  tl.fromTo("#st10-cw",{rotation:-1.5},{rotation:1.5,duration:1.1,ease:"sine.inOut",yoyo:true,repeat:3},78.876);
+  tl.to("#st10-char",{opacity:0,duration:.3,ease:"power2.in"},84.917);
+  tl.fromTo("#st11-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},85.167);
+  tl.fromTo("#st11-cw",{scaleY:1},{scaleY:1.012,duration:1.5,ease:"sine.inOut",yoyo:true,repeat:1},85.467);
+  tl.to("#st11-char",{opacity:0,duration:.3,ease:"power2.in"},88.624);
+  tl.fromTo("#st12-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},88.874);
+  tl.fromTo("#st12-cw",{scaleY:1},{scaleY:1.012,duration:1.5,ease:"sine.inOut",yoyo:true,repeat:1},89.174);
+  tl.to("#bg",{"--g":"#2B9BF0",duration:.6,ease:"power1.inOut"},94.547);
+  tl.fromTo("#st13-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},94.747);
+  tl.fromTo("#st13-cw",{scaleY:1},{scaleY:1.012,duration:1.5,ease:"sine.inOut",yoyo:true,repeat:1},95.047);
+  tl.to("#st13-char",{opacity:0,duration:.3,ease:"power2.in"},100.303);
+  tl.fromTo("#st14-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},100.553);
+  tl.fromTo("#st14-cw",{rotation:-1.5},{rotation:1.5,duration:1.1,ease:"sine.inOut",yoyo:true,repeat:1},100.853);
+  tl.to("#st14-char",{opacity:0,duration:.3,ease:"power2.in"},104.572);
+  tl.fromTo("#st15-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},104.822);
+  tl.fromTo("#st15-cw",{scaleY:1},{scaleY:1.012,duration:1.5,ease:"sine.inOut",yoyo:true,repeat:1},105.122);
+  tl.to("#bg",{"--g":"#FF6B2C",duration:.6,ease:"power1.inOut"},110.562);
+  tl.fromTo("#st16-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},110.762);
+  tl.fromTo("#st16-cw",{rotation:-1.5},{rotation:1.5,duration:1.1,ease:"sine.inOut",yoyo:true,repeat:3},111.062);
+  tl.to("#st16-char",{opacity:0,duration:.3,ease:"power2.in"},115.442);
+  tl.fromTo("#st17-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},115.692);
+  tl.fromTo("#st17-cw",{scaleY:1},{scaleY:1.012,duration:1.5,ease:"sine.inOut",yoyo:true,repeat:1},115.992);
+  tl.to("#st17-char",{opacity:0,duration:.3,ease:"power2.in"},121.922);
+  tl.fromTo("#st18-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},122.172);
+  tl.fromTo("#st18-cw",{rotation:-1.5},{rotation:1.5,duration:1.1,ease:"sine.inOut",yoyo:true,repeat:3},122.472);
+  tl.to("#bg",{"--g":"#FFC531",duration:.6,ease:"power1.inOut"},127.945);
+  tl.fromTo("#st19-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},128.145);
+  tl.fromTo("#st19-cw",{scaleY:1},{scaleY:1.012,duration:1.5,ease:"sine.inOut",yoyo:true,repeat:3},128.445);
+  tl.to("#st19-char",{opacity:0,duration:.3,ease:"power2.in"},137.227);
+  tl.fromTo("#st20-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},137.477);
+  tl.fromTo("#st20-cw",{rotation:-1.5},{rotation:1.5,duration:1.1,ease:"sine.inOut",yoyo:true,repeat:5},137.777);
+  tl.to("#st20-char",{opacity:0,duration:.3,ease:"power2.in"},145.527);
+  tl.fromTo("#st21-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},145.777);
+  tl.fromTo("#st21-cw",{scaleY:1},{scaleY:1.012,duration:1.5,ease:"sine.inOut",yoyo:true,repeat:1},146.077);
+  tl.to("#st21-char",{opacity:0,duration:.3,ease:"power2.in"},148.805);
+  tl.fromTo("#st22-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},149.055);
+  tl.fromTo("#st22-cw",{rotation:-1.5},{rotation:1.5,duration:1.1,ease:"sine.inOut",yoyo:true,repeat:5},149.355);
+  tl.to("#st22-char",{opacity:0,duration:.3,ease:"power2.in"},157.354);
+  tl.fromTo("#st23-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},157.604);
+  tl.fromTo("#st23-cw",{scaleY:1},{scaleY:1.012,duration:1.5,ease:"sine.inOut",yoyo:true,repeat:3},157.904);
+  tl.to("#bg",{"--g":"#2B9BF0",duration:.6,ease:"power1.inOut"},164.724);
+  tl.fromTo("#st24-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},164.924);
+  tl.fromTo("#st24-cw",{scaleY:1},{scaleY:1.012,duration:1.5,ease:"sine.inOut",yoyo:true,repeat:5},165.224);
+  tl.to("#st24-char",{scale:1.03,duration:.14,yoyo:true,repeat:1},169.604);
+  tl.to("#st24-char",{opacity:0,duration:.3,ease:"power2.in"},175.384);
+  tl.fromTo("#st25-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},175.634);
+  tl.fromTo("#st25-cw",{x:-40},{x:40,duration:6.170,ease:"none"},175.934);
+  tl.to("#st25-char",{y:-12,duration:.16,ease:"sine.out",yoyo:true,repeat:37},176.234);
+  tl.to("#st25-char",{opacity:0,duration:.3,ease:"power2.in"},182.054);
+  tl.to("#bg",{"--g":"#FF6B2C",duration:.6,ease:"power1.inOut"},182.104);
+  tl.fromTo("#st26-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},182.304);
+  tl.fromTo("#st26-cw",{scaleY:1},{scaleY:1.012,duration:1.5,ease:"sine.inOut",yoyo:true,repeat:3},182.604);
+  tl.to("#st26-char",{opacity:0,duration:.3,ease:"power2.in"},190.004);
+  tl.fromTo("#st27-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},190.254);
+  tl.fromTo("#st27-cw",{rotation:-1.5},{rotation:1.5,duration:1.1,ease:"sine.inOut",yoyo:true,repeat:3},190.554);
+  tl.to("#st27-char",{opacity:0,duration:.3,ease:"power2.in"},196.164);
+  tl.fromTo("#st28-char",{scale:.7,y:90,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"},196.414);
+  tl.fromTo("#st28-cw",{scaleY:1},{scaleY:1.012,duration:1.5,ease:"sine.inOut",yoyo:true,repeat:3},196.714);
+  pop("#kick1-in",20.938,{x:-30});
+  pop("#kick2-in",51.621,{x:-30});
+  pop("#kick3-in",69.268,{x:-30});
+  pop("#kick4-in",94.997,{x:-30});
+  pop("#kick5-in",111.012,{x:-30});
+  pop("#kick6-in",128.395,{x:-30});
+  pop("#kick7-in",165.174,{x:-30});
+  pop("#kick8-in",182.554,{x:-30});
+    blurIn("#l01-e1",0.250);
+  pop("#l01-e2",2.294,{y:30});
+  pop("#l01-e3",4.530,{y:30});
+  pop("#l01-e4",6.099,{y:30});
+  pop("#l01-e5",1.184,{scale:.2,rotation:-25});
+  tl.fromTo("#l01-e5-w",{rotation:-5},{rotation:5,duration:.9,ease:"sine.inOut",yoyo:true,repeat:4},1.634);
+  tl.fromTo("#p-l01-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},0.250);
+  tl.to("#p-l01-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},6.968);
+  blurIn("#l02-e1",7.208);
+  pop("#l02-e3",9.426,{x:-40});
+  pop("#l02-e4",11.464,{x:-40});
+  pop("#l02-e5",12.860,{x:-40});
+  tl.fromTo("#p-l02-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},7.208);
+  tl.to("#p-l02-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},14.475);
+  blurIn("#l03-e1",14.715);
+  pop("#l03-e2",16.980,{y:30});
+  pop("#l03-e3",18.495,{y:30});
+  pop("#l03-e4",15.514,{scale:.2,rotation:-25});
+  tl.fromTo("#l03-e4-w",{rotation:-5},{rotation:5,duration:.9,ease:"sine.inOut",yoyo:true,repeat:3},15.964);
+  tl.fromTo("#p-l03-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},14.715);
+  tl.to("#p-l03-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},20.248);
+  blurIn("#l04-e1",21.808);
+  pop("#l04-e3",24.817,{y:30});
+  pop("#l04-e4",25.680,{y:30});
+  pop("#l04-e5",26.387,{y:30});
+  tl.fromTo("#l04-e6-st",{scale:2.4,rotation:-4,opacity:0},{scale:1,rotation:-10,opacity:1,duration:.2,ease:"power4.in"},28.429);
+  pop("#l04-e6",26.962,{y:30});
+  tl.fromTo(["#l04-e6-x0"],{scaleX:0},{scaleX:1,duration:.24,ease:"power3.inOut",stagger:.14},28.141);
+  tl.fromTo("#p-l04-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},21.808);
+  tl.to("#p-l04-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},28.899);
+  blurIn("#l05-e1",29.139);
+  tl.fromTo("#l05-e2-bi",{scaleY:0},{scaleY:1,duration:.7,ease:"power2.out"},32.586);
+  tl.fromTo("#l05-e2-bo",{scaleY:0},{scaleY:1,duration:.8,ease:"power2.out"},35.591);
+  pop("#l05-e3",36.261,{y:30});
+  tl.fromTo("#p-l05-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},29.139);
+  tl.to("#p-l05-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},36.694);
+  pop("#l06-e1",37.488,{y:30});
+  pop("#l06-e2",38.715,{y:30});
+  pop("#l06-e3",41.412,{y:30});
+  tl.fromTo("#p-l06-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},36.934);
+  tl.to("#p-l06-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},43.001);
+  pop("#l07-e1",43.677,{y:30});
+  pop("#l07-e3",45.959,{y:30});
+  pop("#l07-e4",46.472,{y:30});
+  pop("#l07-e5",46.868,{y:30});
+  pop("#l07-e6",49.174,{y:30});
+  tl.fromTo("#p-l07-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},43.241);
+  tl.to("#p-l07-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},50.931);
+  blurIn("#l08-e1",52.491);
+  pop("#l08-e2",54.167,{y:30});
+  pop("#l08-e3",54.720,{y:30});
+  pop("#l08-e4",55.681,{y:30});
+  tl.fromTo("#p-l08-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},52.491);
+  tl.to("#p-l08-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},57.018);
+  pop("#l09-e1",57.751,{y:30});
+  tl.fromTo("#l09-e1-f",{scaleX:0},{scaleX:1,duration:.6,ease:"power2.out"},58.051);
+  pop("#l09-e2",58.362,{y:30});
+  pop("#l09-e3",59.207,{y:30});
+  tl.fromTo("#p-l09-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},57.258);
+  tl.to("#p-l09-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},61.427);
+  pop("#l10-e1-c0",62.060,{y:40});
+  pop("#l10-e1-c1",62.741,{y:40});
+  pop("#l10-e1-m",63.332,{scale:.2,rotation:-40});
+  pop("#l10-e2",65.273,{y:30});
+  tl.fromTo("#p-l10-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},61.667);
+  tl.to("#p-l10-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},68.578);
+  pop("#l11-e1-n",71.158,{rotation:-30});
+  blurIn("#l11-e1-t",71.508);
+  pop("#l11-e3",73.096,{y:30});
+  pop("#l11-e4",73.782,{y:30});
+  pop("#l11-e5",74.473,{y:30});
+  pop("#l11-e6",76.292,{y:30});
+  tl.fromTo("#p-l11-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},70.138);
+  tl.to("#p-l11-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},78.386);
+  blurIn("#l12-e1",78.626);
+  pop("#l12-e2",80.923,{y:30});
+  pop("#l12-e3",83.944,{scale:.5});
+  count("#l12-e3-v",83.994,0,140,1.2,false);
+  pop("#l12-e4",79.007,{scale:.2,rotation:-25});
+  tl.fromTo("#l12-e4-w",{rotation:-5},{rotation:5,duration:.9,ease:"sine.inOut",yoyo:true,repeat:4},79.457);
+  tl.fromTo("#p-l12-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},78.626);
+  tl.to("#p-l12-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},84.977);
+  pop("#l13-e1-c0",85.237,{y:40});
+  pop("#l13-e1-c1",85.928,{y:40});
+  pop("#l13-e1-m",85.537,{scale:.2,rotation:-40});
+  tl.fromTo("#p-l13-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},85.217);
+  tl.to("#p-l13-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},88.684);
+  blurIn("#l14-e1",88.924);
+  pop("#l14-e2",90.299,{y:30});
+  pop("#l14-e3",91.227,{scale:.5});
+  count("#l14-e3-v",91.277,0,4200,1.2,true);
+  pop("#l14-e4",93.069,{y:30});
+  tl.fromTo("#p-l14-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},88.924);
+  tl.to("#p-l14-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},94.307);
+  pop("#l15-e1-n",95.917,{rotation:-30});
+  blurIn("#l15-e1-t",96.267);
+  pop("#l15-e2",97.560,{y:30});
+  pop("#l15-e3",99.301,{y:30});
+  pop("#l15-e4",99.261,{scale:.2,rotation:-25});
+  tl.fromTo("#p-l15-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},95.867);
+  tl.to("#p-l15-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},100.363);
+  pop("#l16-e2",100.603,{x:-40});
+  pop("#l16-e3",103.088,{x:-40});
+  pop("#l16-e4",103.790,{y:30});
+  tl.fromTo("#p-l16-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},100.603);
+  tl.to("#p-l16-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},104.632);
+  pop("#l17-e1",105.990,{y:30});
+  pop("#l17-e3",108.713,{x:-40});
+  pop("#l17-e4",109.520,{x:-40});
+  tl.fromTo("#p-l17-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},104.872);
+  tl.to("#p-l17-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},110.322);
+  blurIn("#l18-e1",111.882);
+  pop("#l18-e2",112.575,{y:30});
+  pop("#l18-e3",114.377,{y:30});
+  pop("#l18-e4",111.862,{scale:.2,rotation:-25});
+  tl.fromTo("#l18-e4-w",{rotation:-5},{rotation:5,duration:.9,ease:"sine.inOut",yoyo:true,repeat:2},112.312);
+  tl.fromTo("#p-l18-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},111.882);
+  tl.to("#p-l18-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},115.502);
+  blurIn("#l19-e1",115.742);
+  pop("#l19-e2",118.225,{y:30});
+  pop("#l19-e3",120.086,{y:30});
+  pop("#l19-e4",118.185,{scale:.2,rotation:-25});
+  tl.fromTo("#l19-e4-w",{rotation:-5},{rotation:5,duration:.9,ease:"sine.inOut",yoyo:true,repeat:2},118.635);
+  tl.fromTo("#p-l19-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},115.742);
+  tl.to("#p-l19-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},121.982);
+  blurIn("#l20-e1",122.222);
+  pop("#l20-e3",124.124,{x:-40});
+  pop("#l20-e4",125.427,{x:-40});
+  tl.fromTo("#p-l20-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},122.222);
+  tl.to("#p-l20-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},127.705);
+  blurIn("#l21-e1",129.265);
+  pop("#l21-e2",131.725,{y:30});
+  pop("#l21-e3",136.122,{scale:.5});
+  count("#l21-e3-v",136.172,0,60,1.2,false);
+  pop("#l21-e4",131.685,{scale:.2,rotation:-25});
+  tl.fromTo("#l21-e4-w",{rotation:-5},{rotation:5,duration:.9,ease:"sine.inOut",yoyo:true,repeat:4},132.135);
+  tl.fromTo("#p-l21-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},129.265);
+  tl.to("#p-l21-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},137.287);
+  blurIn("#l22-e1",137.527);
+  pop("#l22-e2",141.055,{y:30});
+  pop("#l22-e4",142.391,{x:-40});
+  pop("#l22-e5",144.866,{x:-40});
+  pop("#l22-e6",139.501,{scale:.2,rotation:-25});
+  tl.fromTo("#l22-e6-w",{rotation:-5},{rotation:5,duration:.9,ease:"sine.inOut",yoyo:true,repeat:5},139.951);
+  tl.fromTo("#p-l22-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},137.527);
+  tl.to("#p-l22-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},145.587);
+  blurIn("#l23-e1",145.827);
+  tl.fromTo(["#l23-e1-x0"],{scaleX:0},{scaleX:1,duration:.24,ease:"power3.inOut",stagger:.14},146.894);
+  pop("#l23-e2",147.737,{y:30});
+  tl.fromTo("#p-l23-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},145.827);
+  tl.to("#p-l23-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},148.865);
+  blurIn("#l24-e1",149.105);
+  pop("#l24-e3",154.481,{x:-40});
+  pop("#l24-e4",155.214,{x:-40});
+  tl.fromTo("#p-l24-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},149.105);
+  tl.to("#p-l24-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},157.414);
+  blurIn("#l25-e1",157.654);
+  tl.fromTo(["#l25-e1-x0"],{scaleX:0},{scaleX:1,duration:.24,ease:"power3.inOut",stagger:.14},159.134);
+  pop("#l25-e2",159.479,{y:30});
+  pop("#l25-e3",161.974,{y:30});
+  pop("#l25-e4",158.366,{scale:.2,rotation:-25});
+  tl.fromTo("#l25-e4-w",{rotation:-5},{rotation:5,duration:.9,ease:"sine.inOut",yoyo:true,repeat:5},158.816);
+  tl.fromTo("#p-l25-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},157.654);
+  tl.to("#p-l25-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},164.484);
+  blurIn("#l26-e1",166.044);
+  pop("#l26-e2",168.012,{y:30});
+  pop("#l26-e3",166.762,{scale:.2,rotation:-25});
+  tl.fromTo("#l26-e3-w",{rotation:-5},{rotation:5,duration:.9,ease:"sine.inOut",yoyo:true,repeat:1},167.212);
+  tl.fromTo("#p-l26-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},166.044);
+  tl.to("#p-l26-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},169.264);
+  pop("#l27-e2",169.504,{x:-40});
+  pop("#l27-e3",172.133,{x:-40});
+  pop("#l27-e4",173.327,{x:-40});
+  pop("#l27-e5",170.289,{scale:.2,rotation:-25});
+  tl.fromTo("#l27-e5-w",{rotation:-5},{rotation:5,duration:.9,ease:"sine.inOut",yoyo:true,repeat:4},170.739);
+  tl.fromTo("#p-l27-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},169.504);
+  tl.to("#p-l27-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},175.444);
+  blurIn("#l28-e1",175.684);
+  pop("#l28-e2",176.466,{y:30});
+  pop("#l28-e4",177.882,{y:30});
+  pop("#l28-e5",178.204,{y:30});
+  pop("#l28-e6",178.732,{y:30});
+  pop("#l28-e7",179.584,{y:30});
+  tl.fromTo("#p-l28-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},175.684);
+  tl.to("#p-l28-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},182.114);
+  pop("#l29-e1",184.423,{y:30});
+  tl.fromTo(["#l29-e1-x0"],{scaleX:0},{scaleX:1,duration:.24,ease:"power3.inOut",stagger:.14},184.786);
+  pop("#l29-e2",185.543,{y:30});
+  pop("#l29-e4",188.661,{x:-40});
+  pop("#l29-e5",189.602,{x:-40});
+  tl.fromTo("#p-l29-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},182.354);
+  tl.to("#p-l29-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},190.064);
+  pop("#l30-e1",190.304,{scale:.3});
+  pop("#l30-e2",190.324,{y:30});
+  pop("#l30-e3",194.929,{y:30});
+  tl.fromTo("#p-l30-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},190.304);
+  tl.to("#p-l30-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},196.224);
+  pop("#l31-e1",196.484,{y:30});
+  pop("#l31-e2",201.396,{scale:.5});
+  tl.to("#l31-e2-b",{scale:1.12,duration:.15,yoyo:true,repeat:3},202.231);
+  pop("#l31-e3",202.851,{y:30});
+  tl.fromTo("#p-l31-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},196.464);
+  tl.fromTo("#card1-in",{xPercent:-100},{xPercent:0,duration:.35,ease:"power3.out"},20.088);
+  pop("#card1-n",20.288,{rotation:-40});
+  tl.fromTo("#card1-t",{x:80,opacity:0},{x:0,opacity:1,duration:.35,ease:"power3.out"},20.388);
+  tl.fromTo("#card1-k",{opacity:0},{opacity:1,duration:.3},20.338);
+  tl.fromTo("#card1-bar",{scaleX:0},{scaleX:1,duration:1.44,ease:"none"},20.288);
+  tl.to("#card1-in",{xPercent:100,duration:.3,ease:"power3.in"},21.708);
+  tl.fromTo("#card2-in",{xPercent:-100},{xPercent:0,duration:.35,ease:"power3.out"},50.771);
+  pop("#card2-n",50.971,{rotation:-40});
+  tl.fromTo("#card2-t",{x:80,opacity:0},{x:0,opacity:1,duration:.35,ease:"power3.out"},51.071);
+  tl.fromTo("#card2-k",{opacity:0},{opacity:1,duration:.3},51.021);
+  tl.fromTo("#card2-bar",{scaleX:0},{scaleX:1,duration:1.44,ease:"none"},50.971);
+  tl.to("#card2-in",{xPercent:100,duration:.3,ease:"power3.in"},52.391);
+  tl.fromTo("#card3-in",{xPercent:-100},{xPercent:0,duration:.35,ease:"power3.out"},68.418);
+  pop("#card3-n",68.618,{rotation:-40});
+  tl.fromTo("#card3-t",{x:80,opacity:0},{x:0,opacity:1,duration:.35,ease:"power3.out"},68.718);
+  tl.fromTo("#card3-k",{opacity:0},{opacity:1,duration:.3},68.668);
+  tl.fromTo("#card3-bar",{scaleX:0},{scaleX:1,duration:1.44,ease:"none"},68.618);
+  tl.to("#card3-in",{xPercent:100,duration:.3,ease:"power3.in"},70.038);
+  tl.fromTo("#card4-in",{xPercent:-100},{xPercent:0,duration:.35,ease:"power3.out"},94.147);
+  pop("#card4-n",94.347,{rotation:-40});
+  tl.fromTo("#card4-t",{x:80,opacity:0},{x:0,opacity:1,duration:.35,ease:"power3.out"},94.447);
+  tl.fromTo("#card4-k",{opacity:0},{opacity:1,duration:.3},94.397);
+  tl.fromTo("#card4-bar",{scaleX:0},{scaleX:1,duration:1.44,ease:"none"},94.347);
+  tl.to("#card4-in",{xPercent:100,duration:.3,ease:"power3.in"},95.767);
+  tl.fromTo("#card5-in",{xPercent:-100},{xPercent:0,duration:.35,ease:"power3.out"},110.162);
+  pop("#card5-n",110.362,{rotation:-40});
+  tl.fromTo("#card5-t",{x:80,opacity:0},{x:0,opacity:1,duration:.35,ease:"power3.out"},110.462);
+  tl.fromTo("#card5-k",{opacity:0},{opacity:1,duration:.3},110.412);
+  tl.fromTo("#card5-bar",{scaleX:0},{scaleX:1,duration:1.44,ease:"none"},110.362);
+  tl.to("#card5-in",{xPercent:100,duration:.3,ease:"power3.in"},111.782);
+  tl.fromTo("#card6-in",{xPercent:-100},{xPercent:0,duration:.35,ease:"power3.out"},127.545);
+  pop("#card6-n",127.745,{rotation:-40});
+  tl.fromTo("#card6-t",{x:80,opacity:0},{x:0,opacity:1,duration:.35,ease:"power3.out"},127.845);
+  tl.fromTo("#card6-k",{opacity:0},{opacity:1,duration:.3},127.795);
+  tl.fromTo("#card6-bar",{scaleX:0},{scaleX:1,duration:1.44,ease:"none"},127.745);
+  tl.to("#card6-in",{xPercent:100,duration:.3,ease:"power3.in"},129.165);
+  tl.fromTo("#card7-in",{xPercent:-100},{xPercent:0,duration:.35,ease:"power3.out"},164.324);
+  pop("#card7-n",164.524,{rotation:-40});
+  tl.fromTo("#card7-t",{x:80,opacity:0},{x:0,opacity:1,duration:.35,ease:"power3.out"},164.624);
+  tl.fromTo("#card7-k",{opacity:0},{opacity:1,duration:.3},164.574);
+  tl.fromTo("#card7-bar",{scaleX:0},{scaleX:1,duration:1.44,ease:"none"},164.524);
+  tl.to("#card7-in",{xPercent:100,duration:.3,ease:"power3.in"},165.944);
+  D.groups.forEach((g, i) => {
+    const el = "#cg" + i;
+    tl.set(el, { visibility: "visible" }, g.start);
+    tl.fromTo(el, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.1, ease: "power2.out" }, g.start);
+    g.words.forEach((w, j) => {
+      const ws = "#w" + i + "_" + j;
+      tl.set(ws, { color: "var(--word)" }, w[1]);
+      const nextStart = j + 1 < g.words.length ? g.words[j + 1][1] : g.end;
+      tl.set(ws, { color: "#ffffff" }, Math.min(nextStart, g.end - 0.001));
+    });
+    tl.to(el, { opacity: 0, duration: 0.08, ease: "power2.in" }, g.end - 0.08);
+    tl.set(el, { opacity: 0, visibility: "hidden" }, g.end);
+  });
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+})();
+    </script>
+  </body>
+</html>

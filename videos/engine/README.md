@@ -41,9 +41,15 @@ Then mark the topic ✅ in `channel/CONTENT-PLAN.md`, commit and push.
   break whisper heard. `split-report.json` lists each cut and its speaking rate; lines far
   off the median rate are transcribed again on their own and listed for a check. Fix a bad
   cut by hand in episode.json: `"full": {"cuts": {"l15": [24.51, 28.83]}}` (seconds in that
-  line's block file; `null` keeps the computed edge).
+  line's block file; `null` keeps the computed edge; set the next line's start too), then
+  `python3 engine/tts.py <ep> full --recut` re-cuts only those lines in a second or two.
+- Checking a doubtful break: cut a 5-7 s clip *centred* on it from the block file and run
+  `hyperframes transcribe` on it (word times at a clip's very start or end are unreliable),
+  then match the words to `silencedetect` pauses. A break between two lines is usually the
+  longest pause near it (0.3-0.5 s).
 - Whisper is slow on this machine (~4-5x the audio length). The full video's cut takes
-  about 15-20 minutes: run it in the background and build the rest meanwhile.
+  about 25 minutes: run it in the background (not while rendering: they fight for the CPU)
+  and build the Short meanwhile. Its words are cached in `audio/<fmt>/words-blkNN.json`.
 
 ## episode.json
 

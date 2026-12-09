@@ -15,7 +15,9 @@ usage: python3 engine/tts.py <episode dir> short|full
   audio/<fmt>/split-report.json. Lines whose speaking rate is far off the median are
   transcribed (--verify-all: every line; about 40 s a line on this CPU). Check any line
   it lists. A cut can be set by hand in episode.json: "<fmt>": {"cuts": {"l07":
-  [start, end]}} (seconds in that line's block file, null keeps the computed edge).
+  [start, end]}} (seconds in that line's block file, null keeps the computed edge; set the
+  neighbour's edge too), then `tts.py <ep> <fmt> --recut` applies them to the last split in seconds.
+  Whisper's words are also cached per block (words-blkNN.json), so a full re-run is quicker.
 - Blocks already recorded are kept; delete audio/<fmt>/blkNN.wav to record one again.
 """
 import base64, json, os, re, subprocess, sys, tempfile, time, unicodedata, wave
@@ -147,11 +149,18 @@ def cut_block(k, L):
             if m - edges[-1] > 22 and m > edges[-1] + 3: edges.append(prev_m)
             prev_m = m
         edges.append(tail)
-        tmp = tempfile.mkdtemp()
-        for a, b in zip(edges, edges[1:]):
-            seg = f"{tmp}/{a:.2f}.wav"
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-ss", f"{max(0, a - 0.05):.3f}", "-to", f"{b + 0.05:.3f}", seg], check=True)
-            W += [dict(w, start=w["start"] + max(0, a - 0.05), end=w["end"] + max(0, a - 0.05)) for w in transcribe(seg)]
+        # whisper's words are kept next to the block (words-blkNN.json), so changing a cut by hand
+        # and running again takes seconds; a block recorded again is transcribed again
+        cache = f"{OUT}/words-blk{k:02d}.json"; key = f"{os.path.getsize(wav)}:{edges}"
+        c = json.load(open(cache)) if os.path.exists(cache) else {}
+        if c.get("key") == key: W = c["words"]
+        else:
+            tmp = tempfile.mkdtemp()
+            for a, b in zip(edges, edges[1:]):
+                seg = f"{tmp}/{a:.2f}.wav"
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-ss", f"{max(0, a - 0.05):.3f}", "-to", f"{b + 0.05:.3f}", seg], check=True)
+                W += [dict(w, start=w["start"] + max(0, a - 0.05), end=w["end"] + max(0, a - 0.05)) for w in transcribe(seg)]
+            json.dump({"key": key, "words": W}, open(cache, "w"), ensure_ascii=False)
     S, owner, match = align(L, W) if W else ([], [], [None] * 0)
     firsts, lasts = {}, {}
     for idx, mt in enumerate(match):
@@ -227,16 +236,33 @@ for model in ([used] if used else []) + [m for m in MODELS if m != used]:
         used = None
 else:
     raise SystemExit("every voice model is out of free requests today")
+def recut(rep):
+    """--recut: keep the last split (split-report.json) and apply only the hand-set cuts"""
+    for r in rep:
+        o = CUTS.get(r["id"])
+        if not o: continue
+        a0 = r["cut"][0] if o[0] is None else o[0]; a1 = r["cut"][1] if o[1] is None else o[1]
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{OUT}/blk{r['blk']:02d}.wav", "-ss", f"{a0:.3f}", "-to", f"{a1:.3f}",
+                        "-af", "afade=t=in:d=0.01,areverse,afade=t=in:d=0.03,areverse", "-ar", "24000", "-ac", "1",
+                        f"{OUT}/{r['id']}.wav"], check=True)
+        r["rate"] = round(r["rate"] * (a1 - a0) / (r["cut"][1] - r["cut"][0]), 4); r["cut"] = [round(a0, 2), round(a1, 2)]
+        r.pop("score", None); r.pop("heard", None); r["by_hand"] = True
+    return rep
+
+
 report = []
-for k, L in enumerate(blocks):
-    report += cut_block(k, L)
+if "--recut" in sys.argv:
+    report = recut(json.load(open(f"{OUT}/split-report.json")))
+else:
+    for k, L in enumerate(blocks):
+        report += cut_block(k, L)
 # a line far off the usual speaking rate was probably cut at the wrong pause
 med = sorted(r["rate"] for r in report)[len(report) // 2]
 for r in report: r["rate_x"] = round(r["rate"] / med, 2)
 # whisper only where the rate looks off (or on every line with --verify-all)
-verify([r for r in report if "--verify-all" in sys.argv or not 0.75 <= r["rate_x"] <= 1.3])
+verify([r for r in report if "--verify-all" in sys.argv or (not 0.75 <= r["rate_x"] <= 1.3 and r["id"] not in CUTS and "--recut" not in sys.argv)])
 for r in report:
     print(f"{r['id']} blk{r['blk']} {r['cut'][0]:6.2f}-{r['cut'][1]:6.2f} rate x{r['rate_x']:.2f} heard {r.get('score', '-')} | {r.get('heard', '')[:70]}")
 json.dump(report, open(f"{OUT}/split-report.json", "w"), ensure_ascii=False, indent=1)
-bad = [r["id"] for r in report if not 0.7 <= r["rate_x"] <= 1.4 or r.get("score", 1) < 0.6]
+bad = [r["id"] for r in report if not r.get("by_hand") and (not 0.7 <= r["rate_x"] <= 1.4 or r.get("score", 1) < 0.6)]
 print("lines", len(report), "check by ear/eye:", bad or "none")
