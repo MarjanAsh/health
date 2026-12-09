@@ -30,15 +30,15 @@
   "real": true
  },
  "walking": {
-  "w": 1090,
-  "h": 2243,
+  "w": 719,
+  "h": 1306,
   "pad": 50,
-  "real": false
+  "real": true
  },
  "flex": {
-  "w": 1090,
-  "h": 2243,
+  "w": 843,
+  "h": 1342,
   "pad": 50,
-  "real": false
+  "real": true
  }
 }

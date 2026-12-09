@@ -18,10 +18,15 @@ Ye kisi ka copy nahi. Is ki apni pehchaan hai: hara rang, laal headband, kaali s
 ## Files
 
 - `canva-export/m3d_stand_2.png`: asal tasveer (safed background)
-- `poses/stand.png`: cutout, transparent background (video mein lagane ke liye)
+- `poses/*.png`: stand, squat, pushup, plank, flex, walking. Transparent background wale cutouts, video mein lagane ke liye tayyar.
+- `canva-export/*_2.png`: wahi poses safed background par (asal Canva export)
 - Canva media ids (naye poses isi se banate hain):
   - Stand (reference): `MAHdOx81pAw`
-  - Squat (thigh muscles laal): `MAHdOyV-_us`
+  - Squat (thighs laal): `MAHdOyV-_us`
+  - Push-up (seena laal): `MAHdOxLngwg`
+  - Plank (pet/core laal): `MAHdO0ONJWA`
+  - Flex (biceps laal): `MAHdPCxIwts`
+  - Walk (taangein laal): `MAHdPNUHbwA`
 
 ## Naya pose banane ka prompt (template)
 

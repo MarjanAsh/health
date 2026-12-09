@@ -71,7 +71,7 @@
   pop("#s4-p2", wordAt("kandhe", v4) - 0.05, { y: 30 });
   pop("#s4-p3", wordAt("baazu", v4) - 0.05, { y: 30 });
   const r4 = Math.max(1, Math.floor((S.s4.end - v4 - 0.6) / 0.9));
-  tl.fromTo("#s4-char", { y: 0 }, { y: 26, duration: 0.45, ease: "sine.inOut", yoyo: true, repeat: r4 * 2 - 1 }, v4 + 0.4);
+  tl.fromTo(q("#s4-ml") ? ["#s4-char", "#s4-ml"] : "#s4-char", { y: 0 }, { y: 26, duration: 0.45, ease: "sine.inOut", yoyo: true, repeat: r4 * 2 - 1 }, v4 + 0.4);
 
   // ---- s5: plank ----
   const v5 = S.s5.start + 0.3;
@@ -93,9 +93,9 @@
     onUpdate: () => { q("#s6-steps").textContent = Math.round(steps.v / 50) * 50 >= 10000 ? "10,000" : (Math.round(steps.v / 50) * 50).toLocaleString("en-US"); } }, wordAt("8", v6));
   pop("#s6-p1", wordAt("meetha", v6) - 0.05, { y: 30, rotation: -8 });
   pop("#s6-p2", wordAt("tali", v6) - 0.05, { y: 30, rotation: 8 });
-  tl.fromTo("#s6-char", { x: -70 }, { x: 70, duration: S.s6.end - S.s6.start - 0.4, ease: "none" }, S.s6.start + 0.4);
+  tl.fromTo(q("#s6-ml") ? ["#s6-char", "#s6-ml"] : "#s6-char", { x: -70 }, { x: 70, duration: S.s6.end - S.s6.start - 0.4, ease: "none" }, S.s6.start + 0.4);
   const n6 = Math.floor((S.s6.end - S.s6.start - 0.6) / 0.32);
-  tl.fromTo("#s6-char", { y: 0 }, { y: -16, duration: 0.16, ease: "sine.out", yoyo: true, repeat: n6 }, S.s6.start + 0.5);
+  tl.fromTo(q("#s6-ml") ? ["#s6-char", "#s6-ml"] : "#s6-char", { y: 0 }, { y: -16, duration: 0.16, ease: "sine.out", yoyo: true, repeat: n6 }, S.s6.start + 0.5);
 
   // ---- s7: close ----
   const v7 = S.s7.start + 0.3;

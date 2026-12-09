@@ -131,8 +131,8 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b0d11; }
         <div id="s6-in" class="inner" style="--g:#43283a">
           <div id="s6-rays" class="rays" data-layout-ignore></div>
           <div class="dots" data-layout-ignore></div>
-          <div id="s6-shadow" class="floor" data-layout-ignore style="left:313px;width:358px;top:1548px"></div>
-          <img id="s6-char" class="char" src="assets/walking.png" style="left:273px;top:730px;width:437px;height:900px" alt="">
+          <div id="s6-shadow" class="floor" data-layout-ignore style="left:300px;width:384px;top:1524px"></div>
+          <img id="s6-char" class="char" src="assets/walking.png" style="left:244px;top:720px;width:495px;height:900px" alt="">
           <div class="tag top row"><div id="s6-n" class="bignum">4</div><div><div id="s6-t" class="big">WALK</div><div id="s6-c" class="chip dark">ROZ <span id="s6-steps" class="num steps">0</span> QADAM</div></div></div>
                <div class="pills col"><div id="s6-p1" class="pill no">MEETHA KAM</div><div id="s6-p2" class="pill no">TALA HUA KAM</div></div>
           
@@ -142,8 +142,8 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b0d11; }
         <div id="s7-in" class="inner" style="--g:#2c3a52">
           <div id="s7-rays" class="rays" data-layout-ignore></div>
           <div class="dots" data-layout-ignore></div>
-          <div id="s7-shadow" class="floor" data-layout-ignore style="left:313px;width:358px;top:1548px"></div>
-          <img id="s7-char" class="char" src="assets/flex.png" style="left:273px;top:730px;width:437px;height:900px" alt="">
+          <div id="s7-shadow" class="floor" data-layout-ignore style="left:268px;width:448px;top:1544px"></div>
+          <img id="s7-char" class="char" src="assets/flex.png" style="left:209px;top:740px;width:565px;height:900px" alt="">
           <div class="tag top"><div id="s7-l1" class="big">PET ANDAR,</div><div id="s7-l2" class="big">JOSH BAHAR!</div></div>
                <div id="s7-cta" class="cta"><span class="cta-btn">FOLLOW</span><span class="cta-name">HARA PEHLWAN</span></div>
           
@@ -228,7 +228,7 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b0d11; }
   pop("#s4-p2", wordAt("kandhe", v4) - 0.05, { y: 30 });
   pop("#s4-p3", wordAt("baazu", v4) - 0.05, { y: 30 });
   const r4 = Math.max(1, Math.floor((S.s4.end - v4 - 0.6) / 0.9));
-  tl.fromTo("#s4-char", { y: 0 }, { y: 26, duration: 0.45, ease: "sine.inOut", yoyo: true, repeat: r4 * 2 - 1 }, v4 + 0.4);
+  tl.fromTo(q("#s4-ml") ? ["#s4-char", "#s4-ml"] : "#s4-char", { y: 0 }, { y: 26, duration: 0.45, ease: "sine.inOut", yoyo: true, repeat: r4 * 2 - 1 }, v4 + 0.4);
 
   // ---- s5: plank ----
   const v5 = S.s5.start + 0.3;
@@ -250,9 +250,9 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b0d11; }
     onUpdate: () => { q("#s6-steps").textContent = Math.round(steps.v / 50) * 50 >= 10000 ? "10,000" : (Math.round(steps.v / 50) * 50).toLocaleString("en-US"); } }, wordAt("8", v6));
   pop("#s6-p1", wordAt("meetha", v6) - 0.05, { y: 30, rotation: -8 });
   pop("#s6-p2", wordAt("tali", v6) - 0.05, { y: 30, rotation: 8 });
-  tl.fromTo("#s6-char", { x: -70 }, { x: 70, duration: S.s6.end - S.s6.start - 0.4, ease: "none" }, S.s6.start + 0.4);
+  tl.fromTo(q("#s6-ml") ? ["#s6-char", "#s6-ml"] : "#s6-char", { x: -70 }, { x: 70, duration: S.s6.end - S.s6.start - 0.4, ease: "none" }, S.s6.start + 0.4);
   const n6 = Math.floor((S.s6.end - S.s6.start - 0.6) / 0.32);
-  tl.fromTo("#s6-char", { y: 0 }, { y: -16, duration: 0.16, ease: "sine.out", yoyo: true, repeat: n6 }, S.s6.start + 0.5);
+  tl.fromTo(q("#s6-ml") ? ["#s6-char", "#s6-ml"] : "#s6-char", { y: 0 }, { y: -16, duration: 0.16, ease: "sine.out", yoyo: true, repeat: n6 }, S.s6.start + 0.5);
 
   // ---- s7: close ----
   const v7 = S.s7.start + 0.3;
