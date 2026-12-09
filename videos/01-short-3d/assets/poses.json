@@ -1,0 +1,44 @@
+{
+ "thinking": {
+  "w": 1090,
+  "h": 2243,
+  "pad": 50,
+  "real": false
+ },
+ "stand": {
+  "w": 1090,
+  "h": 2243,
+  "pad": 50,
+  "real": true
+ },
+ "squat": {
+  "w": 847,
+  "h": 1184,
+  "pad": 50,
+  "real": true
+ },
+ "pushup": {
+  "w": 1594,
+  "h": 519,
+  "pad": 50,
+  "real": true
+ },
+ "plank": {
+  "w": 1587,
+  "h": 506,
+  "pad": 50,
+  "real": true
+ },
+ "walking": {
+  "w": 1090,
+  "h": 2243,
+  "pad": 50,
+  "real": false
+ },
+ "flex": {
+  "w": 1090,
+  "h": 2243,
+  "pad": 50,
+  "real": false
+ }
+}

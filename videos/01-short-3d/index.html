@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"color-accent","type":"color","label":"Accent","default":"#E8262A"},{"id":"color-word","type":"color","label":"Active caption word","default":"#B8F23A"}]'>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>:root { --ink:#0b0d11; --accent:var(--color-accent, #E8262A); --word:var(--color-word, #B8F23A); --glow:#78AAFF; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:#0b0d11; }
+#root { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:"Archivo Black", sans-serif; }
+.scene { position:absolute; inset:0; }
+.inner { position:absolute; inset:0; overflow:hidden;
+  background:radial-gradient(ellipse 115% 70% at 46% 50%, var(--g) 0%, #12151b 58%, #08090c 100%); }
+.rays { position:absolute; left:46%; top:52%; width:3200px; height:3200px; margin:-1600px 0 0 -1600px;
+  background:repeating-conic-gradient(from 0deg, rgba(255,255,255,.035) 0deg 5deg, rgba(255,255,255,0) 5deg 20deg); }
+.dots { position:absolute; inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.045) 2px, transparent 2px), linear-gradient(90deg, rgba(255,255,255,.045) 2px, transparent 2px);
+  background-size:72px 72px; }
+.floor { position:absolute; height:110px; border-radius:50%; background:radial-gradient(ellipse at 50% 50%, rgba(120,170,255,.34), rgba(120,170,255,0) 70%); }
+.char { position:absolute; display:block; transform-origin:50% 100%; }
+.tag.top { position:absolute; left:104px; width:776px; top:300px; display:flex; flex-direction:column; align-items:center; gap:20px; text-align:center; }
+.tag.row { flex-direction:row; justify-content:center; gap:28px; align-items:center; text-align:left; }
+.tag.row > div:last-child { display:flex; flex-direction:column; align-items:flex-start; gap:14px; }
+.big { font-size:96px; line-height:.98; color:#fff; letter-spacing:-.005em; text-shadow:0 6px 28px rgba(0,0,0,.65); white-space:nowrap; }
+.num { color:var(--word); display:inline-block; }
+.steps { width:4.05em; text-align:right; }
+.big.xl { font-size:116px; }
+.stack { display:flex; flex-direction:column; align-items:center; gap:2px; }
+.bignum { width:170px; height:170px; border-radius:50%; background:var(--accent); border:6px solid #fff; box-shadow:0 0 44px rgba(232,38,42,.65);
+  color:#fff; font-size:118px; line-height:154px; text-align:center; flex:none; }
+.chip { display:inline-block; padding:12px 30px 16px; border-radius:18px; font-size:46px; line-height:1.05; border:4px solid rgba(255,255,255,.9); box-shadow:0 10px 30px rgba(0,0,0,.45); color:#fff; white-space:nowrap; }
+.chip.red { background:var(--accent); }
+.chip.green { background:#22A447; font-size:42px; white-space:normal; text-align:center; line-height:1.08; }
+.chip.dark { font-size:42px; background:rgba(255,255,255,.08); border-color:rgba(255,255,255,.45); }
+.strike-wrap { position:relative; display:inline-block; }
+.strike { position:absolute; left:-18px; right:-18px; top:44%; height:20px; background:var(--accent); border-radius:10px; box-shadow:0 0 24px rgba(232,38,42,.8); transform-origin:0 50%; }
+.stamp { position:absolute; left:400px; top:118px; font-size:96px; line-height:1; padding:6px 28px 14px; color:var(--accent); background:#fff;
+  border:12px solid var(--accent); border-radius:18px; box-shadow:0 12px 40px rgba(0,0,0,.5); }
+.pills { position:absolute; left:104px; width:776px; top:530px; display:flex; justify-content:center; align-items:center; gap:20px; }
+.pills.col { flex-direction:column; gap:16px; top:520px; }
+.pill { position:relative; padding:12px 28px 16px; background:rgba(16,19,26,.88); color:#fff; border:4px solid var(--word); border-radius:999px; font-size:42px; line-height:1.05; box-shadow:0 0 26px rgba(184,242,58,.28); white-space:nowrap; }
+.pill.no { background:var(--accent); border-color:#fff; box-shadow:0 0 26px rgba(232,38,42,.5); }
+.bar { position:absolute; left:134px; width:716px; top:520px; display:flex; flex-direction:column; gap:10px; }
+.bar-label { font-size:40px; color:#fff; }
+.bar-track { height:54px; border-radius:30px; background:rgba(255,255,255,.08); border:4px solid rgba(255,255,255,.6); overflow:hidden; }
+.bar-fill { height:100%; width:100%; background:linear-gradient(90deg,#FFB13B,#E8262A); transform-origin:0 50%; box-shadow:0 0 24px rgba(232,38,42,.7); }
+.cta { position:absolute; left:104px; width:776px; top:530px; display:flex; flex-direction:column; align-items:center; gap:18px; }
+.cta-btn { background:var(--accent); color:#fff; font-size:72px; padding:14px 56px 22px; border-radius:999px; border:6px solid #fff; box-shadow:0 0 44px rgba(232,38,42,.6); }
+.cta-name { font-size:64px; color:#fff; text-shadow:0 6px 24px rgba(0,0,0,.6); }
+.qmarks { position:absolute; display:flex; gap:22px; font-size:110px; line-height:1; color:var(--accent); text-shadow:0 0 30px rgba(232,38,42,.7); }
+.qmarks span { display:inline-block; }
+.mlabel { position:absolute; display:flex; align-items:center; gap:0; }
+.mlabel .dot { width:26px; height:26px; border-radius:50%; background:var(--accent); border:4px solid #fff; box-shadow:0 0 22px rgba(232,38,42,.9); flex:none; }
+.mlabel .line { height:5px; background:#fff; flex:none; transform-origin:0 50%; }
+.mlabel .txt { font-size:40px; color:#fff; padding:8px 22px 12px; border-radius:14px; background:var(--accent); border:4px solid #fff; white-space:nowrap; box-shadow:0 0 26px rgba(232,38,42,.5); }
+.mlabel.rev { flex-direction:row-reverse; }
+.mlabel.rev .line { transform-origin:100% 50%; }
+#captions { position:absolute; inset:0; pointer-events:none; }
+.cg { position:absolute; left:104px; width:776px; bottom:684px; text-align:center; font-size:80px; line-height:1.04; color:#fff;
+  -webkit-text-stroke:14px var(--ink); paint-order:stroke fill; text-shadow:0 8px 0 var(--ink); text-transform:uppercase; opacity:0; visibility:hidden; display:flex; flex-wrap:wrap; justify-content:center; column-gap:.3em; row-gap:0; }
+.w { display:inline-block; }
+#s2-l2 { margin-top:56px; }
+</style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="42.57" data-width="1080" data-height="1920">
+      <audio id="vo" src="assets/voice.wav" data-start="0" data-duration="40.727" data-volume="1" data-track-index="0"></audio>
+      <audio id="sfx" src="assets/sfx.wav" data-start="0" data-duration="42.57" data-volume="0.8" data-track-index="5"></audio>
+      
+      <div id="s1" class="clip scene" data-start="0.0" data-duration="4.281" data-track-index="2" data-track-kind="graphics" style="z-index:1">
+        <div id="s1-in" class="inner" style="--g:#2c3a52">
+          <div id="s1-rays" class="rays" data-layout-ignore></div>
+          <div class="dots" data-layout-ignore></div>
+          <div id="s1-shadow" class="floor" data-layout-ignore style="left:313px;width:358px;top:1548px"></div>
+          <img id="s1-char" class="char" src="assets/thinking.png" style="left:273px;top:730px;width:437px;height:900px" alt="">
+          <div class="tag top"><div id="s1-l1" class="big xl">ROZ <span id="s1-num" class="num">100</span></div>
+                <div id="s1-l1b" class="big xl">CRUNCHES</div>
+                <div id="s1-l2" class="chip red">PHIR BHI PET WAHIN?</div></div>
+               <div id="s1-q" class="qmarks" data-layout-allow-occlusion data-layout-allow-overlap style="left:575px;top:690px;z-index:5"><span data-layout-allow-occlusion>?</span><span data-layout-allow-occlusion>?</span><span data-layout-allow-occlusion>?</span></div>
+          
+        </div>
+      </div>
+      <div id="s2" class="clip scene" data-start="3.901" data-duration="7.431" data-track-index="1" data-track-kind="graphics" style="z-index:2">
+        <div id="s2-in" class="inner" style="--g:#1d4140">
+          <div id="s2-rays" class="rays" data-layout-ignore></div>
+          <div class="dots" data-layout-ignore></div>
+          <div id="s2-shadow" class="floor" data-layout-ignore style="left:313px;width:358px;top:1548px"></div>
+          <img id="s2-char" class="char" src="assets/stand.png" style="left:273px;top:730px;width:437px;height:900px" alt="">
+          <div class="tag top"><div id="s2-l1" class="stack" data-layout-allow-overlap data-layout-allow-occlusion>
+                  <div class="big strike-wrap" data-layout-allow-overlap data-layout-allow-occlusion>CRUNCHES =<span id="s2-strike" class="strike"></span></div>
+                  <div class="big strike-wrap" data-layout-allow-overlap data-layout-allow-occlusion>FLAT PET<span id="s2-strike2" class="strike"></span></div></div>
+                <div id="s2-stamp" class="stamp" data-layout-allow-overlap>MYTH</div>
+                <div id="s2-l2" class="chip green">CHARBI POORE JISM<br>SE JAATI HAI</div></div>
+          
+        </div>
+      </div>
+      <div id="s3" class="clip scene" data-start="10.952" data-duration="7.111" data-track-index="2" data-track-kind="graphics" style="z-index:3">
+        <div id="s3-in" class="inner" style="--g:#43283a">
+          <div id="s3-rays" class="rays" data-layout-ignore></div>
+          <div class="dots" data-layout-ignore></div>
+          <div id="s3-shadow" class="floor" data-layout-ignore style="left:265px;width:454px;top:1244px"></div>
+          <img id="s3-char" class="char" src="assets/squat.png" style="left:206px;top:540px;width:572px;height:800px" alt="">
+          <div class="tag top row"><div id="s3-n" class="bignum">1</div><div><div id="s3-t" class="big">SQUATS</div><div id="s3-c" class="chip dark">15 × 3 SETS</div></div></div>
+
+          <div id="s3-ml" class="mlabel" style="left:536px;top:990px;height:60px"><span class="dot"></span><span id="s3-mline" class="line" style="width:56px"></span><span id="s3-mtxt" class="txt">THIGHS</span></div>
+        </div>
+      </div>
+      <div id="s4" class="clip scene" data-start="17.683" data-duration="6.231" data-track-index="1" data-track-kind="graphics" style="z-index:4">
+        <div id="s4-in" class="inner" style="--g:#2c3a52">
+          <div id="s4-rays" class="rays" data-layout-ignore></div>
+          <div class="dots" data-layout-ignore></div>
+          <div id="s4-shadow" class="floor" data-layout-ignore style="left:47px;width:890px;top:962px"></div>
+          <img id="s4-char" class="char" src="assets/pushup.png" style="left:-8px;top:730px;width:1000px;height:326px" alt="">
+          <div class="tag top row"><div id="s4-n" class="bignum">2</div><div><div id="s4-t" class="big">PUSH-UPS</div><div id="s4-c" class="chip dark">10 × 3 SETS</div></div></div>
+               <div class="pills row"><div id="s4-p1" class="pill">SEENA</div><div id="s4-p2" class="pill">KANDHE</div><div id="s4-p3" class="pill">BAAZU</div></div>
+          <div id="s4-ml" class="mlabel" style="left:235px;top:863px;height:60px"><span class="dot"></span><span id="s4-mline" class="line" style="width:44px"></span><span id="s4-mtxt" class="txt">CHEST</span></div>
+        </div>
+      </div>
+      <div id="s5" class="clip scene" data-start="23.534" data-duration="5.631" data-track-index="2" data-track-kind="graphics" style="z-index:5">
+        <div id="s5-in" class="inner" style="--g:#1d4140">
+          <div id="s5-rays" class="rays" data-layout-ignore></div>
+          <div class="dots" data-layout-ignore></div>
+          <div id="s5-shadow" class="floor" data-layout-ignore style="left:47px;width:890px;top:1025px"></div>
+          <img id="s5-char" class="char" src="assets/plank.png" style="left:-8px;top:800px;width:1000px;height:319px" alt="">
+          <div class="tag top row"><div id="s5-n" class="bignum">3</div><div><div id="s5-t" class="big">PLANK</div><div id="s5-c" class="chip dark">30 SEC HOLD</div></div></div>
+               <div class="pills col"><div id="s5-p1" class="pill">PET MAZBOOT</div><div id="s5-p2" class="pill">KAMAR SEEDHI</div></div>
+          <div id="s5-ml" class="mlabel" style="left:313px;top:920px;height:60px"><span class="dot"></span><span id="s5-mline" class="line" style="width:44px"></span><span id="s5-mtxt" class="txt">CORE</span></div>
+        </div>
+      </div>
+      <div id="s6" class="clip scene" data-start="28.785" data-duration="6.831" data-track-index="1" data-track-kind="graphics" style="z-index:6">
+        <div id="s6-in" class="inner" style="--g:#43283a">
+          <div id="s6-rays" class="rays" data-layout-ignore></div>
+          <div class="dots" data-layout-ignore></div>
+          <div id="s6-shadow" class="floor" data-layout-ignore style="left:313px;width:358px;top:1548px"></div>
+          <img id="s6-char" class="char" src="assets/walking.png" style="left:273px;top:730px;width:437px;height:900px" alt="">
+          <div class="tag top row"><div id="s6-n" class="bignum">4</div><div><div id="s6-t" class="big">WALK</div><div id="s6-c" class="chip dark">ROZ <span id="s6-steps" class="num steps">0</span> QADAM</div></div></div>
+               <div class="pills col"><div id="s6-p1" class="pill no">MEETHA KAM</div><div id="s6-p2" class="pill no">TALA HUA KAM</div></div>
+          
+        </div>
+      </div>
+      <div id="s7" class="clip scene" data-start="35.236" data-duration="7.334" data-track-index="2" data-track-kind="graphics" style="z-index:7">
+        <div id="s7-in" class="inner" style="--g:#2c3a52">
+          <div id="s7-rays" class="rays" data-layout-ignore></div>
+          <div class="dots" data-layout-ignore></div>
+          <div id="s7-shadow" class="floor" data-layout-ignore style="left:313px;width:358px;top:1548px"></div>
+          <img id="s7-char" class="char" src="assets/flex.png" style="left:273px;top:730px;width:437px;height:900px" alt="">
+          <div class="tag top"><div id="s7-l1" class="big">PET ANDAR,</div><div id="s7-l2" class="big">JOSH BAHAR!</div></div>
+               <div id="s7-cta" class="cta"><span class="cta-btn">FOLLOW</span><span class="cta-name">HARA PEHLWAN</span></div>
+          
+        </div>
+      </div>
+      <div id="captions" class="clip" data-start="0" data-duration="42.57" data-track-index="4" data-track-kind="captions" style="z-index:50">
+        <div id="cg0" class="cg"><span id="w0_0" class="w">Roz</span> <span id="w0_1" class="w">100</span> <span id="w0_2" class="w">crunches...</span></div><div id="cg1" class="cg"><span id="w1_0" class="w">phir</span> <span id="w1_1" class="w">bhi</span> <span id="w1_2" class="w">pet</span></div><div id="cg2" class="cg"><span id="w2_0" class="w">ki</span> <span id="w2_1" class="w">charbi</span> <span id="w2_2" class="w">wahin</span></div><div id="cg3" class="cg"><span id="w3_0" class="w">ki</span> <span id="w3_1" class="w">wahin?</span></div><div id="cg4" class="cg"><span id="w4_0" class="w">Sach</span> <span id="w4_1" class="w">ye</span> <span id="w4_2" class="w">hai:</span></div><div id="cg5" class="cg"><span id="w5_0" class="w">charbi</span> <span id="w5_1" class="w">sirf</span> <span id="w5_2" class="w">ek</span></div><div id="cg6" class="cg"><span id="w6_0" class="w">jagah</span> <span id="w6_1" class="w">se</span> <span id="w6_2" class="w">kam</span></div><div id="cg7" class="cg"><span id="w7_0" class="w">nahi</span> <span id="w7_1" class="w">hoti.</span></div><div id="cg8" class="cg"><span id="w8_0" class="w">Jism</span> <span id="w8_1" class="w">jab</span> <span id="w8_2" class="w">charbi</span></div><div id="cg9" class="cg"><span id="w9_0" class="w">jalata</span> <span id="w9_1" class="w">hai,</span></div><div id="cg10" class="cg"><span id="w10_0" class="w">to</span> <span id="w10_1" class="w">poore</span> <span id="w10_2" class="w">jism</span></div><div id="cg11" class="cg"><span id="w11_0" class="w">se</span> <span id="w11_1" class="w">jalata</span> <span id="w11_2" class="w">hai.</span></div><div id="cg12" class="cg"><span id="w12_0" class="w">Number</span> <span id="w12_1" class="w">1:</span></div><div id="cg13" class="cg"><span id="w13_0" class="w">Squats.</span></div><div id="cg14" class="cg"><span id="w14_0" class="w">Ye</span> <span id="w14_1" class="w">jism</span> <span id="w14_2" class="w">ke</span></div><div id="cg15" class="cg"><span id="w15_0" class="w">sab</span> <span id="w15_1" class="w">se</span> <span id="w15_2" class="w">bade</span></div><div id="cg16" class="cg"><span id="w16_0" class="w">muscles</span> <span id="w16_1" class="w">chalate</span> <span id="w16_2" class="w">hain,</span></div><div id="cg17" class="cg"><span id="w17_0" class="w">is</span> <span id="w17_1" class="w">liye</span> <span id="w17_2" class="w">calories</span></div><div id="cg18" class="cg"><span id="w18_0" class="w">zyada</span> <span id="w18_1" class="w">jalti</span> <span id="w18_2" class="w">hain.</span></div><div id="cg19" class="cg"><span id="w19_0" class="w">Number</span> <span id="w19_1" class="w">2:</span></div><div id="cg20" class="cg"><span id="w20_0" class="w">Push-ups.</span></div><div id="cg21" class="cg"><span id="w21_0" class="w">Seena,</span></div><div id="cg22" class="cg"><span id="w22_0" class="w">kandhe</span> <span id="w22_1" class="w">aur</span> <span id="w22_2" class="w">baazu,</span></div><div id="cg23" class="cg"><span id="w23_0" class="w">teeno</span> <span id="w23_1" class="w">ek</span> <span id="w23_2" class="w">saath.</span></div><div id="cg24" class="cg"><span id="w24_0" class="w">Number</span> <span id="w24_1" class="w">3:</span></div><div id="cg25" class="cg"><span id="w25_0" class="w">Plank.</span></div><div id="cg26" class="cg"><span id="w26_0" class="w">Pet</span> <span id="w26_1" class="w">ke</span> <span id="w26_2" class="w">muscles</span></div><div id="cg27" class="cg"><span id="w27_0" class="w">mazboot,</span></div><div id="cg28" class="cg"><span id="w28_0" class="w">kamar</span> <span id="w28_1" class="w">seedhi.</span></div><div id="cg29" class="cg"><span id="w29_0" class="w">Aur</span> <span id="w29_1" class="w">number</span> <span id="w29_2" class="w">4:</span></div><div id="cg30" class="cg"><span id="w30_0" class="w">roz</span> <span id="w30_1" class="w">8</span> <span id="w30_2" class="w">se</span></div><div id="cg31" class="cg"><span id="w31_0" class="w">10</span> <span id="w31_1" class="w">hazaar</span> <span id="w31_2" class="w">qadam</span></div><div id="cg32" class="cg"><span id="w32_0" class="w">chalo,</span></div><div id="cg33" class="cg"><span id="w33_0" class="w">aur</span> <span id="w33_1" class="w">meetha</span> <span id="w33_2" class="w">aur</span></div><div id="cg34" class="cg"><span id="w34_0" class="w">tali</span> <span id="w34_1" class="w">hui</span> <span id="w34_2" class="w">cheezein</span></div><div id="cg35" class="cg"><span id="w35_0" class="w">kam</span> <span id="w35_1" class="w">karo.</span></div><div id="cg36" class="cg"><span id="w36_0" class="w">Pet</span> <span id="w36_1" class="w">andar,</span></div><div id="cg37" class="cg"><span id="w37_0" class="w">josh</span> <span id="w37_1" class="w">bahar!</span></div><div id="cg38" class="cg"><span id="w38_0" class="w">Aisi</span> <span id="w38_1" class="w">aur</span> <span id="w38_2" class="w">tips</span></div><div id="cg39" class="cg"><span id="w39_0" class="w">ke</span> <span id="w39_1" class="w">liye</span> <span id="w39_2" class="w">Hara</span></div><div id="cg40" class="cg"><span id="w40_0" class="w">Pehlwan</span> <span id="w40_1" class="w">ko</span> <span id="w40_2" class="w">follow</span></div><div id="cg41" class="cg"><span id="w41_0" class="w">karo!</span></div>
+      </div>
+    </div>
+    <script>
+      window.__DATA = {"scenes": [{"id": "s1", "pose": "thinking", "g": "#2c3a52", "start": 0.0, "end": 4.281, "vo": 0.25}, {"id": "s2", "pose": "stand", "g": "#1d4140", "start": 3.901, "end": 11.332, "vo": 4.381}, {"id": "s3", "pose": "squat", "g": "#43283a", "start": 10.952, "end": 18.063, "vo": 11.432}, {"id": "s4", "pose": "pushup", "g": "#2c3a52", "start": 17.683, "end": 23.914, "vo": 18.163}, {"id": "s5", "pose": "plank", "g": "#1d4140", "start": 23.534, "end": 29.165, "vo": 24.014}, {"id": "s6", "pose": "walking", "g": "#43283a", "start": 28.785, "end": 35.616, "vo": 29.265}, {"id": "s7", "pose": "flex", "g": "#2c3a52", "start": 35.236, "end": 42.57, "vo": 35.716}], "groups": [{"words": [["Roz", 0.516, 0.823], ["100", 0.823, 1.198], ["crunches...", 1.198, 1.845]], "start": 0.466, "end": 2.057}, {"words": [["phir", 2.107, 2.352], ["bhi", 2.352, 2.552], ["pet", 2.552, 2.752]], "start": 2.057, "end": 2.702}, {"words": [["ki", 2.752, 2.908], ["charbi", 2.908, 3.241], ["wahin", 3.241, 3.53]], "start": 2.702, "end": 3.48}, {"words": [["ki", 3.53, 3.686], ["wahin?", 3.686, 3.975]], "start": 3.48, "end": 4.425}, {"words": [["Sach", 4.605, 4.938], ["ye", 4.938, 5.15], ["hai:", 5.15, 5.423]], "start": 4.555, "end": 5.611}, {"words": [["charbi", 5.661, 6.021], ["sirf", 6.021, 6.285], ["ek", 6.285, 6.453]], "start": 5.611, "end": 6.403}, {"words": [["jagah", 6.453, 6.765], ["se", 6.765, 6.933], ["kam", 6.933, 7.149]], "start": 6.403, "end": 7.099}, {"words": [["nahi", 7.149, 7.413], ["hoti.", 7.413, 7.677]], "start": 7.099, "end": 7.953}, {"words": [["Jism", 8.003, 8.279], ["jab", 8.279, 8.504], ["charbi", 8.504, 8.88]], "start": 7.953, "end": 8.83}, {"words": [["jalata", 8.88, 9.256], ["hai,", 9.256, 9.481]], "start": 8.83, "end": 9.601}, {"words": [["to", 9.651, 9.817], ["poore", 9.817, 10.125], ["jism", 10.125, 10.385]], "start": 9.601, "end": 10.335}, {"words": [["se", 10.385, 10.551], ["jalata", 10.551, 10.906], ["hai.", 10.906, 11.119]], "start": 10.335, "end": 11.569}, {"words": [["Number", 11.633, 12.092], ["1:", 12.092, 12.429]], "start": 11.583, "end": 12.522}, {"words": [["Squats.", 12.572, 13.147]], "start": 12.522, "end": 13.275}, {"words": [["Ye", 13.325, 13.506], ["jism", 13.506, 13.791], ["ke", 13.791, 13.973]], "start": 13.275, "end": 13.923}, {"words": [["sab", 13.973, 14.206], ["se", 14.206, 14.387], ["bade", 14.387, 14.672]], "start": 13.923, "end": 14.622}, {"words": [["muscles", 14.672, 15.113], ["chalate", 15.113, 15.553], ["hain,", 15.553, 15.838]], "start": 14.622, "end": 16.014}, {"words": [["is", 16.064, 16.251], ["liye", 16.251, 16.545], ["calories", 16.545, 17.053]], "start": 16.014, "end": 17.003}, {"words": [["zyada", 17.053, 17.401], ["jalti", 17.401, 17.749], ["hain.", 17.749, 18.043]], "start": 17.003, "end": 18.373}, {"words": [["Number", 18.423, 18.878], ["2:", 18.878, 19.545]], "start": 18.373, "end": 19.495}, {"words": [["Push-ups.", 19.545, 20.122]], "start": 19.495, "end": 20.072}, {"words": [["Seena,", 20.122, 20.773]], "start": 20.072, "end": 20.723}, {"words": [["kandhe", 20.773, 21.434], ["aur", 21.434, 21.933], ["baazu,", 21.933, 22.327]], "start": 20.723, "end": 22.277}, {"words": [["teeno", 22.327, 23.085], ["ek", 23.085, 23.297], ["saath.", 23.297, 23.692]], "start": 22.277, "end": 24.142}, {"words": [["Number", 24.309, 24.811], ["3:", 24.811, 25.179]], "start": 24.259, "end": 25.464}, {"words": [["Plank.", 25.514, 25.98]], "start": 25.464, "end": 26.283}, {"words": [["Pet", 26.333, 26.598], ["ke", 26.598, 26.804], ["muscles", 26.804, 27.305]], "start": 26.283, "end": 27.255}, {"words": [["mazboot,", 27.305, 27.806]], "start": 27.255, "end": 27.973}, {"words": [["kamar", 28.023, 28.436], ["seedhi.", 28.436, 28.913]], "start": 27.973, "end": 29.363}, {"words": [["Aur", 29.56, 29.789], ["number", 29.789, 30.171], ["4:", 30.171, 30.451]], "start": 29.51, "end": 30.401}, {"words": [["roz", 30.451, 30.903], ["8", 30.903, 31.183], ["se", 31.183, 31.361]], "start": 30.401, "end": 31.311}, {"words": [["10", 31.361, 31.641], ["hazaar", 31.641, 32.023], ["qadam", 32.023, 32.355]], "start": 31.311, "end": 32.305}, {"words": [["chalo,", 32.355, 32.686]], "start": 32.305, "end": 32.636}, {"words": [["aur", 32.686, 33.139], ["meetha", 33.139, 33.521], ["aur", 33.521, 33.75]], "start": 32.636, "end": 33.7}, {"words": [["tali", 33.75, 34.03], ["hui", 34.03, 34.26], ["cheezein", 34.26, 34.869]], "start": 33.7, "end": 34.819}, {"words": [["kam", 34.869, 35.098], ["karo.", 35.098, 35.378]], "start": 34.819, "end": 35.828}, {"words": [["Pet", 35.993, 36.264], ["andar,", 36.264, 36.656]], "start": 35.943, "end": 36.755}, {"words": [["josh", 36.805, 37.161], ["bahar!", 37.161, 37.581]], "start": 36.755, "end": 37.826}, {"words": [["Aisi", 37.876, 38.145], ["aur", 38.145, 38.365], ["tips", 38.365, 38.635]], "start": 37.826, "end": 38.585}, {"words": [["ke", 38.635, 38.806], ["liye", 38.806, 39.075], ["Hara", 39.075, 39.344]], "start": 38.585, "end": 39.294}, {"words": [["Pehlwan", 39.344, 39.76], ["ko", 39.76, 39.932], ["follow", 39.932, 40.299]], "start": 39.294, "end": 40.249}, {"words": [["karo!", 40.299, 40.568]], "start": 40.249, "end": 41.018}], "total": 42.57, "tr": 0.38};
+(function () {
+  const D = window.__DATA;
+  const tl = gsap.timeline({ paused: true });
+  const q = (s) => document.querySelector(s);
+  const norm = (s) => s.toLowerCase().replace(/[^a-z0-9-]/g, "");
+  const allWords = [];
+  D.groups.forEach((g, gi) => g.words.forEach((w, wi) => allWords.push({ t: norm(w[0]), s: w[1], e: w[2], gi, wi })));
+  const wordAt = (tok, after) => { const w = allWords.find((x) => x.t === tok && x.s >= (after || 0) - 0.01); return w ? w.s : after; };
+  const pop = (sel, t, from) => tl.fromTo(sel, Object.assign({ scale: 0.3, opacity: 0 }, from || {}), { scale: 1, opacity: 1, y: 0, x: 0, rotation: 0, duration: 0.42, ease: "back.out(2.2)" }, t);
+  const blurIn = (sel, t) => tl.fromTo(sel, { opacity: 0, filter: "blur(10px)", y: -30 }, { opacity: 1, filter: "blur(0px)", y: 0, duration: 0.22, ease: "power4.out" }, t);
+
+  // ---- caption sizing (fit each group on one or two lines) ----
+  const fit = window.__hyperframes && window.__hyperframes.fitTextFontSize;
+  D.groups.forEach((g, i) => {
+    const el = q("#cg" + i); if (!el || !fit) return;
+    const text = g.words.map((w) => w[0]).join(" ").toUpperCase();
+    const r = fit(text, { fontFamily: "Archivo Black", fontWeight: 400, maxWidth: 776 / 1.12, baseFontSize: 80, minFontSize: 56, step: 2 });
+    if (r && r.fontSize) el.style.fontSize = Math.min(r.fontSize, 86) + "px";
+  });
+
+  // ---- scenes: transitions, rays, character entrances ----
+  D.scenes.forEach((sc, k) => {
+    const t0 = sc.start, dur = sc.end - sc.start;
+    tl.fromTo("#" + sc.id + "-rays", { rotation: 0 }, { rotation: dur * 4, duration: dur, ease: "none" }, t0);
+    const ch = "#" + sc.id + "-char";
+    if (k === 0) {
+      tl.fromTo(ch, { scale: 0.94, y: 16 }, { scale: 1, y: 0, duration: 0.6, ease: "back.out(2)" }, 0);
+      return;
+    }
+    const prev = D.scenes[k - 1];
+    const iris = k % 2 === 1;
+    if (iris) {
+      tl.fromTo("#" + sc.id + "-in", { clipPath: "circle(0% at 50% 45%)" }, { clipPath: "circle(78% at 50% 45%)", duration: D.tr, ease: "power2.inOut" }, t0);
+      tl.to("#" + prev.id + "-char", { scale: 0.82, opacity: 0.4, duration: D.tr * 0.9, ease: "power3.in" }, t0);
+    } else {
+      tl.fromTo("#" + sc.id + "-in", { xPercent: 100 }, { xPercent: 0, duration: D.tr, ease: "power3.out" }, t0);
+      tl.to("#" + prev.id + "-in", { xPercent: -45, duration: D.tr, ease: "power3.in" }, t0);
+    }
+    tl.fromTo(ch, { scale: 0.55, y: 140, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.7)" }, t0 + D.tr * 0.5);
+  });
+  const S = Object.fromEntries(D.scenes.map((s) => [s.id, s]));
+
+  // ---- s1: hook ----
+  tl.fromTo("#s1-num", { scale: 1 }, { scale: 1.35, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1 }, wordAt("100", 0));
+  pop("#s1-l2", wordAt("phir", 0) - 0.05, { y: 40 });
+  tl.fromTo("#s1-l1b", { scale: 1 }, { scale: 1.08, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1 }, wordAt("crunches", 0));
+  tl.fromTo("#s1-char", { rotation: -2 }, { rotation: 2, duration: 0.9, ease: "sine.inOut", yoyo: true, repeat: 3 }, 0.6);
+
+  // ---- s2: myth ----
+  const v2 = S.s2.start + 0.3;
+  blurIn("#s2-l1", v2 - 0.1);
+  tl.fromTo(["#s2-strike", "#s2-strike2"], { scaleX: 0 }, { scaleX: 1, duration: 0.24, ease: "power3.inOut", stagger: 0.14 }, wordAt("sach", v2));
+  tl.fromTo("#s2-stamp", { scale: 2.4, rotation: -4, opacity: 0 }, { scale: 1, rotation: -10, opacity: 1, duration: 0.2, ease: "power4.in" }, wordAt("hai", v2) - 0.05);
+  tl.fromTo("#s2-char", { y: 0 }, { y: -26, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1 }, wordAt("hai", v2) + 0.16);
+  pop("#s2-l2", wordAt("jism", v2) - 0.05, { y: 30 });
+
+  // ---- s3: squats ----
+  const v3 = S.s3.start + 0.3;
+  pop("#s3-n", wordAt("number", v3) - 0.05, { rotation: -30 });
+  blurIn("#s3-t", wordAt("squats", v3) - 0.05);
+  pop("#s3-c", wordAt("squats", v3) + 0.4, { y: 20 });
+  const r3 = Math.max(1, Math.floor((S.s3.end - v3 - 0.6) / 1.1));
+  tl.fromTo("#s3-char", { y: 0, scaleY: 1 }, { y: 30, scaleY: 0.965, duration: 0.55, ease: "sine.inOut", yoyo: true, repeat: r3 * 2 - 1 }, v3 + 0.4);
+
+  // ---- s4: push-ups ----
+  const v4 = S.s4.start + 0.3;
+  pop("#s4-n", wordAt("number", v4) - 0.05, { rotation: -30 });
+  blurIn("#s4-t", wordAt("push-ups", v4) - 0.05);
+  pop("#s4-c", wordAt("push-ups", v4) + 0.4, { y: 20 });
+  pop("#s4-p1", wordAt("seena", v4) - 0.05, { y: 30 });
+  pop("#s4-p2", wordAt("kandhe", v4) - 0.05, { y: 30 });
+  pop("#s4-p3", wordAt("baazu", v4) - 0.05, { y: 30 });
+  const r4 = Math.max(1, Math.floor((S.s4.end - v4 - 0.6) / 0.9));
+  tl.fromTo("#s4-char", { y: 0 }, { y: 26, duration: 0.45, ease: "sine.inOut", yoyo: true, repeat: r4 * 2 - 1 }, v4 + 0.4);
+
+  // ---- s5: plank ----
+  const v5 = S.s5.start + 0.3;
+  pop("#s5-n", wordAt("number", v5) - 0.05, { rotation: -30 });
+  blurIn("#s5-t", wordAt("plank", v5) - 0.05);
+  pop("#s5-c", wordAt("plank", v5) + 0.4, { y: 20 });
+  pop("#s5-p1", wordAt("pet", v5) - 0.05, { y: 30 });
+  pop("#s5-p2", wordAt("kamar", v5) - 0.05, { y: 30 });
+  const n5 = Math.floor((S.s5.end - v5 - 0.6) / 0.07);
+  tl.fromTo("#s5-char", { x: -3 }, { x: 3, duration: 0.07, ease: "sine.inOut", yoyo: true, repeat: n5 }, v5 + 0.5);
+
+  // ---- s6: walk ----
+  const v6 = S.s6.start + 0.3;
+  pop("#s6-n", wordAt("number", v6) - 0.05, { rotation: -30 });
+  blurIn("#s6-t", wordAt("number", v6) + 0.25);
+  pop("#s6-c", wordAt("roz", v6) - 0.05, { y: 20 });
+  const steps = { v: 0 };
+  tl.fromTo(steps, { v: 0 }, { v: 10000, duration: 1.4, ease: "power2.out",
+    onUpdate: () => { q("#s6-steps").textContent = Math.round(steps.v / 50) * 50 >= 10000 ? "10,000" : (Math.round(steps.v / 50) * 50).toLocaleString("en-US"); } }, wordAt("8", v6));
+  pop("#s6-p1", wordAt("meetha", v6) - 0.05, { y: 30, rotation: -8 });
+  pop("#s6-p2", wordAt("tali", v6) - 0.05, { y: 30, rotation: 8 });
+  tl.fromTo("#s6-char", { x: -70 }, { x: 70, duration: S.s6.end - S.s6.start - 0.4, ease: "none" }, S.s6.start + 0.4);
+  const n6 = Math.floor((S.s6.end - S.s6.start - 0.6) / 0.32);
+  tl.fromTo("#s6-char", { y: 0 }, { y: -16, duration: 0.16, ease: "sine.out", yoyo: true, repeat: n6 }, S.s6.start + 0.5);
+
+  // ---- s7: close ----
+  const v7 = S.s7.start + 0.3;
+  pop("#s7-l1", wordAt("pet", v7) - 0.05, { y: -40 });
+  pop("#s7-l2", wordAt("josh", v7) - 0.05, { y: -40 });
+  tl.fromTo("#s7-char", { scale: 1 }, { scale: 1.06, duration: 0.15, ease: "power2.out", yoyo: true, repeat: 1 }, wordAt("bahar", v7));
+  pop("#s7-cta", wordAt("aisi", v7) - 0.05, { y: 60 });
+  tl.fromTo("#s7-cta .cta-btn", { scale: 1 }, { scale: 1.12, duration: 0.14, ease: "power2.out", yoyo: true, repeat: 1 }, wordAt("follow", v7));
+
+  // ---- 3D look: question marks over the head, muscle callouts ----
+  if (q("#s1-q")) {
+    tl.fromTo("#s1-q span", { scale: 0, opacity: 0, y: 30 }, { scale: 1, opacity: 1, y: 0, duration: 0.35, ease: "back.out(2.5)", stagger: 0.12 }, 0.45);
+    tl.fromTo("#s1-q span", { rotation: -10 }, { rotation: 10, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 5, stagger: 0.1 }, 0.9);
+  }
+  D.scenes.forEach((sc) => {
+    const ml = "#" + sc.id + "-ml";
+    if (!q(ml)) return;
+    const t = sc.start + D.tr + 0.85;
+    tl.fromTo(ml + " .dot", { scale: 0 }, { scale: 1, duration: 0.25, ease: "back.out(3)" }, t);
+    tl.fromTo(ml + " .line", { scaleX: 0 }, { scaleX: 1, duration: 0.22, ease: "power2.out" }, t + 0.12);
+    tl.fromTo(ml + " .txt", { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.2)" }, t + 0.28);
+    tl.fromTo(ml + " .dot", { boxShadow: "0 0 10px rgba(232,38,42,.5)" }, { boxShadow: "0 0 34px rgba(232,38,42,1)", duration: 0.45, ease: "sine.inOut", yoyo: true, repeat: 5 }, t + 0.4);
+  });
+
+  // ---- captions ----
+  D.groups.forEach((g, i) => {
+    const el = "#cg" + i;
+    tl.set(el, { visibility: "visible" }, g.start);
+    tl.fromTo(el, { opacity: 0, y: 18, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.1, ease: "power2.out" }, g.start);
+    g.words.forEach((w, j) => {
+      const ws = "#w" + i + "_" + j;
+      tl.set(ws, { color: "var(--word)" }, w[1]);
+      tl.set(ws, { scale: 1.16 }, w[1]);
+      tl.to(ws, { scale: 1, duration: 0.16, ease: "power2.out" }, w[1]);
+      const nextStart = j + 1 < g.words.length ? g.words[j + 1][1] : g.end;
+      tl.set(ws, { color: "#ffffff" }, Math.min(nextStart, g.end - 0.001));
+    });
+    tl.to(el, { opacity: 0, duration: 0.08, ease: "power2.in" }, g.end - 0.08);
+    tl.set(el, { opacity: 0, visibility: "hidden" }, g.end);
+  });
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+})();
+
+    </script>
+  </body>
+</html>
