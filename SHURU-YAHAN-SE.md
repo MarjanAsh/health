@@ -54,13 +54,14 @@ Pehle dono files apne phone mein save kar lein. Phir:
 ```
 Kasrat Lab mein khush aamdeed! 💪🧪
 
-Yahan har exercise ka science, aasaan desi zabaan mein:
-✅ Ghar par workout, bina gym ke
-✅ Pet ki charbi aur wazan kam karne ka sahi tareeqa
+Yahan har exercise ka science, aasaan desi zabaan mein (Urdu/Hindi):
+✅ Ghar par workout, bina gym aur bina machine ke
+✅ Pet ki charbi (belly fat) aur wazan kam karne ka sahi tareeqa
 ✅ Kaunsi exercise kaunsa muscle chalati hai
 ✅ Fitness aur sehat ke myths ka sach
 
-Har roz naya Short. Subscribe karein aur roz thoda behtar banein!
+🔥 Har roz naya Short!
+Subscribe karein aur roz thoda behtar banein.
 
 ⚠️ Ye channel sirf maloomat ke liye hai. Koi bimari, chot ya takleef ho to exercise se pehle doctor se mashwara karein.
 ```
