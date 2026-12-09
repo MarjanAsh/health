@@ -4,3 +4,7 @@
 .DS_Store
 **/renders/work-*/
 **/renders/.*
+
+# full video: big generated mixes, rebuilt by tools/voice.py and tools/sfx.py
+videos/01-full/assets/voice.wav
+videos/01-full/assets/sfx.wav

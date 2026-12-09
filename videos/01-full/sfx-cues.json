@@ -1,0 +1,707 @@
+[
+ {
+  "t": 0.758,
+  "kind": "pop",
+  "label": "l01 a"
+ },
+ {
+  "t": 1.158,
+  "kind": "pop",
+  "label": "l01 ?0"
+ },
+ {
+  "t": 1.278,
+  "kind": "pop",
+  "label": "l01 ?1"
+ },
+ {
+  "t": 1.838,
+  "kind": "pop",
+  "label": "l01 c"
+ },
+ {
+  "t": 4.573,
+  "kind": "pop",
+  "label": "l01 d"
+ },
+ {
+  "t": 8.77,
+  "kind": "pop",
+  "label": "l02 i1"
+ },
+ {
+  "t": 10.726,
+  "kind": "pop",
+  "label": "l02 i2"
+ },
+ {
+  "t": 12.289,
+  "kind": "pop",
+  "label": "l02 i3"
+ },
+ {
+  "t": 15.803,
+  "kind": "pop",
+  "label": "l03 t"
+ },
+ {
+  "t": 18.067,
+  "kind": "pop",
+  "label": "l03 c"
+ },
+ {
+  "t": 19.091,
+  "kind": "whoosh",
+  "label": "card1 in"
+ },
+ {
+  "t": 19.551,
+  "kind": "pop",
+  "label": "card1 number"
+ },
+ {
+  "t": 20.921,
+  "kind": "whoosh",
+  "label": "card1 out"
+ },
+ {
+  "t": 27.393,
+  "kind": "pop",
+  "label": "l04 s"
+ },
+ {
+  "t": 29.866,
+  "kind": "thud",
+  "label": "l04 MYTH stamp"
+ },
+ {
+  "t": 32.058,
+  "kind": "pop",
+  "label": "l05 fat spots"
+ },
+ {
+  "t": 34.856,
+  "kind": "pop",
+  "label": "l05 c"
+ },
+ {
+  "t": 36.972,
+  "kind": "pop",
+  "label": "l05 p1"
+ },
+ {
+  "t": 37.326,
+  "kind": "pop",
+  "label": "l05 p2"
+ },
+ {
+  "t": 37.633,
+  "kind": "pop",
+  "label": "l05 p3"
+ },
+ {
+  "t": 38.294,
+  "kind": "pop",
+  "label": "l05 p4"
+ },
+ {
+  "t": 41.556,
+  "kind": "pop",
+  "label": "l06 g"
+ },
+ {
+  "t": 41.832,
+  "kind": "pop",
+  "label": "l06 t"
+ },
+ {
+  "t": 42.512,
+  "kind": "pop",
+  "label": "l06 c"
+ },
+ {
+  "t": 46.576,
+  "kind": "pop",
+  "label": "l07 h"
+ },
+ {
+  "t": 50.027,
+  "kind": "pop",
+  "label": "l07 l3"
+ },
+ {
+  "t": 52.72,
+  "kind": "pop",
+  "label": "l07 l2"
+ },
+ {
+  "t": 55.933,
+  "kind": "pop",
+  "label": "l07 abs show"
+ },
+ {
+  "t": 56.347,
+  "kind": "whoosh",
+  "label": "card2 in"
+ },
+ {
+  "t": 56.807,
+  "kind": "pop",
+  "label": "card2 number"
+ },
+ {
+  "t": 58.177,
+  "kind": "whoosh",
+  "label": "card2 out"
+ },
+ {
+  "t": 61.264,
+  "kind": "pop",
+  "label": "l08 bar in"
+ },
+ {
+  "t": 64.021,
+  "kind": "pop",
+  "label": "l08 bar out"
+ },
+ {
+  "t": 65.658,
+  "kind": "pop",
+  "label": "l09 gap"
+ },
+ {
+  "t": 69.692,
+  "kind": "pop",
+  "label": "l09 c"
+ },
+ {
+  "t": 72.854,
+  "kind": "pop",
+  "label": "l10 i1"
+ },
+ {
+  "t": 74.87,
+  "kind": "pop",
+  "label": "l10 i2"
+ },
+ {
+  "t": 78.398,
+  "kind": "pop",
+  "label": "l11 h"
+ },
+ {
+  "t": 78.818,
+  "kind": "pop",
+  "label": "l11 t1"
+ },
+ {
+  "t": 79.038,
+  "kind": "pop",
+  "label": "l11 t2"
+ },
+ {
+  "t": 79.258,
+  "kind": "pop",
+  "label": "l11 t3"
+ },
+ {
+  "t": 79.478,
+  "kind": "pop",
+  "label": "l11 t4"
+ },
+ {
+  "t": 80.497,
+  "kind": "whoosh",
+  "label": "card3 in"
+ },
+ {
+  "t": 80.957,
+  "kind": "pop",
+  "label": "card3 number"
+ },
+ {
+  "t": 82.327,
+  "kind": "whoosh",
+  "label": "card3 out"
+ },
+ {
+  "t": 82.527,
+  "kind": "pop",
+  "label": "l12 n"
+ },
+ {
+  "t": 83.457,
+  "kind": "pop",
+  "label": "l12 muscle label"
+ },
+ {
+  "t": 86.567,
+  "kind": "pop",
+  "label": "l12 p0"
+ },
+ {
+  "t": 87.25,
+  "kind": "pop",
+  "label": "l12 p1"
+ },
+ {
+  "t": 88.913,
+  "kind": "pop",
+  "label": "l12 c"
+ },
+ {
+  "t": 90.752,
+  "kind": "pop",
+  "label": "l13 i0"
+ },
+ {
+  "t": 92.672,
+  "kind": "pop",
+  "label": "l13 i1"
+ },
+ {
+  "t": 94.58,
+  "kind": "pop",
+  "label": "l13 i2"
+ },
+ {
+  "t": 96.975,
+  "kind": "pop",
+  "label": "l14 i0"
+ },
+ {
+  "t": 99.66,
+  "kind": "pop",
+  "label": "l14 i1"
+ },
+ {
+  "t": 102.1,
+  "kind": "pop",
+  "label": "l15 set 0"
+ },
+ {
+  "t": 102.28,
+  "kind": "pop",
+  "label": "l15 set 1"
+ },
+ {
+  "t": 102.46,
+  "kind": "pop",
+  "label": "l15 set 2"
+ },
+ {
+  "t": 102.802,
+  "kind": "pop",
+  "label": "l15 c"
+ },
+ {
+  "t": 104.778,
+  "kind": "whoosh",
+  "label": "card4 in"
+ },
+ {
+  "t": 105.238,
+  "kind": "pop",
+  "label": "card4 number"
+ },
+ {
+  "t": 106.608,
+  "kind": "whoosh",
+  "label": "card4 out"
+ },
+ {
+  "t": 106.808,
+  "kind": "pop",
+  "label": "l16 n"
+ },
+ {
+  "t": 107.738,
+  "kind": "pop",
+  "label": "l16 muscle label"
+ },
+ {
+  "t": 108.455,
+  "kind": "pop",
+  "label": "l16 p0"
+ },
+ {
+  "t": 109.366,
+  "kind": "pop",
+  "label": "l16 p1"
+ },
+ {
+  "t": 110.016,
+  "kind": "pop",
+  "label": "l16 p2"
+ },
+ {
+  "t": 110.657,
+  "kind": "pop",
+  "label": "l16 c"
+ },
+ {
+  "t": 112.644,
+  "kind": "pop",
+  "label": "l17 i0"
+ },
+ {
+  "t": 115.109,
+  "kind": "pop",
+  "label": "l17 i1"
+ },
+ {
+  "t": 117.925,
+  "kind": "pop",
+  "label": "l17 i2"
+ },
+ {
+  "t": 120.644,
+  "kind": "pop",
+  "label": "l18 i2"
+ },
+ {
+  "t": 122.25,
+  "kind": "pop",
+  "label": "l18 i1"
+ },
+ {
+  "t": 123.05,
+  "kind": "pop",
+  "label": "l18 i3"
+ },
+ {
+  "t": 123.215,
+  "kind": "pop",
+  "label": "l18 c"
+ },
+ {
+  "t": 126.407,
+  "kind": "pop",
+  "label": "l19 set 0"
+ },
+ {
+  "t": 126.587,
+  "kind": "pop",
+  "label": "l19 set 1"
+ },
+ {
+  "t": 126.767,
+  "kind": "pop",
+  "label": "l19 set 2"
+ },
+ {
+  "t": 126.753,
+  "kind": "whoosh",
+  "label": "card5 in"
+ },
+ {
+  "t": 127.213,
+  "kind": "pop",
+  "label": "card5 number"
+ },
+ {
+  "t": 128.643,
+  "kind": "whoosh",
+  "label": "card5 out"
+ },
+ {
+  "t": 128.843,
+  "kind": "pop",
+  "label": "l20 n"
+ },
+ {
+  "t": 129.773,
+  "kind": "pop",
+  "label": "l20 muscle label"
+ },
+ {
+  "t": 130.546,
+  "kind": "pop",
+  "label": "l20 p0"
+ },
+ {
+  "t": 131.001,
+  "kind": "pop",
+  "label": "l20 p1"
+ },
+ {
+  "t": 131.487,
+  "kind": "pop",
+  "label": "l20 c"
+ },
+ {
+  "t": 135.487,
+  "kind": "pop",
+  "label": "l21 i0"
+ },
+ {
+  "t": 135.871,
+  "kind": "pop",
+  "label": "l21 i1"
+ },
+ {
+  "t": 140.737,
+  "kind": "pop",
+  "label": "l21 i2"
+ },
+ {
+  "t": 144.633,
+  "kind": "pop",
+  "label": "l22 c"
+ },
+ {
+  "t": 145.399,
+  "kind": "pop",
+  "label": "l22 g"
+ },
+ {
+  "t": 145.871,
+  "kind": "whoosh",
+  "label": "card6 in"
+ },
+ {
+  "t": 146.331,
+  "kind": "pop",
+  "label": "card6 number"
+ },
+ {
+  "t": 147.701,
+  "kind": "whoosh",
+  "label": "card6 out"
+ },
+ {
+  "t": 147.901,
+  "kind": "pop",
+  "label": "l23 n"
+ },
+ {
+  "t": 149.725,
+  "kind": "pop",
+  "label": "l23 a"
+ },
+ {
+  "t": 150.566,
+  "kind": "pop",
+  "label": "l23 t"
+ },
+ {
+  "t": 153.35,
+  "kind": "pop",
+  "label": "l24 i0"
+ },
+ {
+  "t": 154.952,
+  "kind": "pop",
+  "label": "l24 i1"
+ },
+ {
+  "t": 156.767,
+  "kind": "pop",
+  "label": "l24 i2"
+ },
+ {
+  "t": 159.157,
+  "kind": "pop",
+  "label": "l25 k0"
+ },
+ {
+  "t": 159.457,
+  "kind": "pop",
+  "label": "l25 k1"
+ },
+ {
+  "t": 159.757,
+  "kind": "pop",
+  "label": "l25 k2"
+ },
+ {
+  "t": 160.433,
+  "kind": "pop",
+  "label": "l25 c"
+ },
+ {
+  "t": 161.949,
+  "kind": "whoosh",
+  "label": "card7 in"
+ },
+ {
+  "t": 162.409,
+  "kind": "pop",
+  "label": "card7 number"
+ },
+ {
+  "t": 163.839,
+  "kind": "whoosh",
+  "label": "card7 out"
+ },
+ {
+  "t": 165.014,
+  "kind": "pop",
+  "label": "l26 h"
+ },
+ {
+  "t": 167.18,
+  "kind": "pop",
+  "label": "l26 f1"
+ },
+ {
+  "t": 168.232,
+  "kind": "pop",
+  "label": "l26 f2"
+ },
+ {
+  "t": 169.202,
+  "kind": "pop",
+  "label": "l26 f3"
+ },
+ {
+  "t": 172.47,
+  "kind": "pop",
+  "label": "l27 p"
+ },
+ {
+  "t": 173.416,
+  "kind": "pop",
+  "label": "l27 f1"
+ },
+ {
+  "t": 173.708,
+  "kind": "pop",
+  "label": "l27 f2"
+ },
+ {
+  "t": 174.0,
+  "kind": "pop",
+  "label": "l27 f3"
+ },
+ {
+  "t": 174.292,
+  "kind": "pop",
+  "label": "l27 f4"
+ },
+ {
+  "t": 174.982,
+  "kind": "pop",
+  "label": "l27 f5"
+ },
+ {
+  "t": 177.439,
+  "kind": "pop",
+  "label": "l27 c"
+ },
+ {
+  "t": 179.266,
+  "kind": "pop",
+  "label": "l28 a"
+ },
+ {
+  "t": 181.542,
+  "kind": "pop",
+  "label": "l28 b"
+ },
+ {
+  "t": 183.109,
+  "kind": "pop",
+  "label": "l28 c"
+ },
+ {
+  "t": 184.056,
+  "kind": "whoosh",
+  "label": "card8 in"
+ },
+ {
+  "t": 184.516,
+  "kind": "pop",
+  "label": "card8 number"
+ },
+ {
+  "t": 185.886,
+  "kind": "whoosh",
+  "label": "card8 out"
+ },
+ {
+  "t": 188.05,
+  "kind": "pop",
+  "label": "l29 w0"
+ },
+ {
+  "t": 188.631,
+  "kind": "pop",
+  "label": "l29 w2"
+ },
+ {
+  "t": 189.184,
+  "kind": "pop",
+  "label": "l29 w4"
+ },
+ {
+  "t": 192.006,
+  "kind": "pop",
+  "label": "l30 walks"
+ },
+ {
+  "t": 192.585,
+  "kind": "pop",
+  "label": "l30 r"
+ },
+ {
+  "t": 194.789,
+  "kind": "pop",
+  "label": "l31 a"
+ },
+ {
+  "t": 197.842,
+  "kind": "pop",
+  "label": "l31 c"
+ },
+ {
+  "t": 202.79,
+  "kind": "pop",
+  "label": "l32 h"
+ },
+ {
+  "t": 205.28,
+  "kind": "pop",
+  "label": "l32 i1"
+ },
+ {
+  "t": 205.786,
+  "kind": "pop",
+  "label": "l32 i2"
+ },
+ {
+  "t": 206.291,
+  "kind": "pop",
+  "label": "l32 i3"
+ },
+ {
+  "t": 207.467,
+  "kind": "pop",
+  "label": "l33 p"
+ },
+ {
+  "t": 209.759,
+  "kind": "pop",
+  "label": "l33 b"
+ },
+ {
+  "t": 211.767,
+  "kind": "pop",
+  "label": "l34 q"
+ },
+ {
+  "t": 215.694,
+  "kind": "pop",
+  "label": "l34 b"
+ },
+ {
+  "t": 216.333,
+  "kind": "pop",
+  "label": "l34 s"
+ },
+ {
+  "t": 217.562,
+  "kind": "pop",
+  "label": "l34 e"
+ }
+]

@@ -1,0 +1,95 @@
+# Video 1 (FULL / lambi video) upload: "Pet ki charbi kaise kam kare" (copy-paste ke liye)
+
+Ye **Videos** section wali lambi video hai (16:9, leti hui, 3 minute 42 second). Isi topic ka Short alag hai: `videos/01-short/UPLOAD.md`.
+
+**Video file:** `videos/01-full/renders/kasrat-lab-01-full.mp4`
+**Thumbnail:** `videos/01-full/thumbnail-1280x720.jpg`
+
+---
+
+## Title (ye copy karein)
+
+```
+Pet Ki Charbi Kaise Kam Kare? Crunches Nahi, Ye 4 Kaam Karo | Ghar Par Exercise
+```
+
+(YouTube par log sab se zyada yahi likh kar dhoondte hain: "pet ki charbi kaise kam kare", "pet kam karne ki exercise", "ghar par".)
+
+## Description (ye copy karein)
+
+```
+Pet ki charbi kaise kam kare? Roz 100 crunches karte ho phir bhi pet wahin ka wahin? 🤔
+Is video mein science ke hisaab se samjho ke aisa kyun hota hai, aur ghar par, bina gym ke, pet kam karne ka asal tareeqa kya hai. Aakhir mein poore hafte ka aasaan plan bhi hai.
+
+Is video mein:
+✅ Spot reduction ka sach: sirf pet ki exercise se sirf pet ki charbi kyun nahi jalti
+✅ Charbi kam karne ka asal formula (calorie deficit)
+✅ Squats: 15 x 3 set
+✅ Push-ups: 10 x 3 set (mushkil lage to deewar ya ghutne wale push-ups)
+✅ Plank: 30 second se shuru, 1 minute tak
+✅ Walk: roz 8 se 10 hazaar qadam
+✅ Khana: meetha, cold drinks, tali hui cheezein kam; protein zyada
+✅ Hafte ka plan: Peer, Budh, Juma workout + roz walk + Itwaar aaram
+
+0:00 Shuruaat
+0:19 Crunches se pet kam kyun nahi hota?
+0:56 Charbi kam karne ka asal formula
+1:20 Exercise 1: Squats
+1:45 Exercise 2: Push-ups
+2:07 Exercise 3: Plank
+2:26 Exercise 4: Walk
+2:42 Khana: kya kam, kya zyada
+3:04 Hafte ka plan
+3:19 Yaad rakho
+
+Aap roz kitne qadam chalte ho? Comment mein batao! 👇
+Aisi aur videos ke liye Kasrat Lab ko SUBSCRIBE karo. 💪
+
+⚠️ Ye video sirf maloomat ke liye hai. Koi bimari, chot ya takleef ho to exercise shuru karne se pehle doctor se mashwara karein.
+
+#petkicharbi #bellyfat #kasratlab
+```
+
+> Upar ki timestamps ki wajah se YouTube video mein khud **chapters** bana deta hai (video ke neeche hisse nazar aate hain). In ko na badlein.
+
+## Tags (ye copy karein; "Show more" ke andar milega)
+
+```
+pet ki charbi kaise kam kare, pet kam karne ki exercise, pet ki charbi kam karne ki exercise ghar par, pet kam karne ka tarika, belly fat kaise kam kare, belly fat kaise kam kare at home, pet kam kaise kare, crunches se pet kam hota hai, calorie deficit, squats, push ups, plank, ghar par exercise, home workout, wazan kam karne ka tarika, kasrat lab
+```
+
+## Playlist
+
+**Fitness Myths Ka Sach**, aur **Ghar Par Workout (Bina Gym)** dono mein daal dein.
+
+## Upload kaise karein (computer ya phone par **YouTube Studio** se)
+
+Lambi video ke liye **YouTube Studio** behtar hai (phone par "YouTube Studio" app, ya computer par studio.youtube.com).
+
+1. **Create (➕)** → **Upload videos** → `kasrat-lab-01-full.mp4` chunein.
+2. **Title** aur **Description** upar se copy kar ke paste karein.
+3. **Thumbnail** → **Upload file** → `thumbnail-1280x720.jpg`.
+   - Agar thumbnail ka option band ho: pehle **youtube.com/verify** par phone number se channel verify karein (sirf ek dafa; SMS ka code sirf YouTube ki site par daalein, kisi ko na batayein).
+4. **Playlists** → upar wali playlist chunein.
+5. **Audience** → **No, it's not made for kids**.
+6. **Show more** → **Tags** paste karein. **Language: Hindi**. **Category: Education**.
+7. **Altered or synthetic content** → **No** (3D character saaf banaya hua hai, kisi asli insaan ki shakal ya awaaz ki naqal nahi).
+8. **Video elements** → **Add end screen** → **"1 video, 1 subscribe"** wala template chunein → **Save**.
+   (Video ke aakhri second mein "Subscribe" aur agli video ka button aa jata hai.)
+9. **Visibility** → **Public** → **Publish**.
+
+## Music (zaroori nahi)
+
+Video mein abhi sirf awaaz aur sound effects hain. Halka sa music chahiye to:
+YouTube Studio → **Content** → video par **Editor** → **Audio** → **Audio Library** se koi gaana chunein (ye copyright se mehfooz hain) → volume halka rakhein, taake baat saaf sunai de → **Save**.
+
+## Short aur lambi video ko jorna (views barhane ka tareeqa)
+
+Pehle lambi video upload karein. Phir Short upload karte waqt (ya baad mein Studio mein Short ki details mein):
+**Related video** → ye lambi video chunein. Is se Short dekhne walon ko neeche lambi video ka link nazar aata hai.
+
+## Upload ke baad
+
+- Pehla comment khud likh kar **pin** karein:
+  `Aap roz kitne qadam chalte ho? 👇 Comment mein batao! Hafte ka plan video mein 3:04 par hai.`
+- Pehle 1 ghante mein har comment ka jawab dein.

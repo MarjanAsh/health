@@ -100,15 +100,30 @@ Title, description aur hashtags yahan tayyar hain (dono videos ke liye same): `v
    Wajah: ye saaf saaf cartoon/3D character hai, kisi asli insaan ki shakal ya awaaz nahi.
 8. **Visibility: Public** → **Upload**. Bas! ✅
 
+### Isi topic ki lambi video (channel ke "Videos" section ke liye)
+
+Har topic ki ab **2 videos** banengi: ek **Short** (khari, 40 second) aur ek **lambi video** (leti hui 16:9, 3-4 minute).
+Lambi video mein wahi baat tafseel se hai, chapters ke saath, aur aakhir mein hafte ka plan.
+
+- Video: `videos/01-full/renders/kasrat-lab-01-full.mp4` (naya 3D character)
+- Thumbnail: `videos/01-full/thumbnail-1280x720.jpg`
+- Title, description (chapters ke saath), tags aur upload ka poora tareeqa: `videos/01-full/UPLOAD.md`
+
+**Pehle lambi video upload karein, phir Short.** Short upload karte waqt **"Related video"** mein lambi video chun lein:
+is se Short dekhne walon ko neeche lambi video ka link milta hai.
+
+Lambi videos se **4,000 ghante watch time** wala raasta bhi khulta hai (paison wali shart, Step 6).
+
 ## Step 5: Rozana ka routine
 
 | Kab | Kya karna hai |
 |---|---|
-| Har roz **shaam 7 se 9 baje** (Pakistan time) | 1 nayi video upload karein |
+| Har roz **shaam 7 se 9 baje** (Pakistan time) | 1 naya **Short** upload karein |
+| Hafte mein **2 dafa** (misaal: Budh aur Itwaar) | 1 **lambi video** upload karein (usi topic ka jis ka Short ho) |
 | Upload ke baad pehla 1 ghanta | Har comment ka jawab dein (❤️ laga dein ya chhota jawab) |
 | Hafte mein 1 baar | YouTube Studio app mein dekhein kaunsi video sab se zyada chali, aur mujhe batayein |
 
-**Agli video kaise milegi?** Mujhe bas likhein: **"Video 2 banao"**.
+**Agli video kaise milegi?** Mujhe bas likhein: **"Video 2 banao"**. Main us topic ka Short aur lambi video dono banaunga.
 Ideas ki list yahan hai: `channel/CONTENT-PLAN.md`. Aap koi bhi number chun sakte hain, jaise "Video 7 banao".
 
 ## Step 6: Paisay kab aur kaise milenge? 💰
@@ -165,6 +180,9 @@ Is se YouTube ko pata chalta hai ke channel ke peeche asli insaan hai, aur monet
 | Pehli video (naya 3D character) | `videos/01-short-3d/renders/kasrat-lab-01-crunches-myth-3d.mp4` |
 | Pehli video (purana cartoon character) | `videos/01-short/renders/kasrat-lab-01-crunches-myth.mp4` |
 | Pehli video ka title/description | `videos/01-short/UPLOAD.md` |
+| Pehli **lambi** video (3D character) | `videos/01-full/renders/kasrat-lab-01-full.mp4` |
+| Lambi video ka thumbnail | `videos/01-full/thumbnail-1280x720.jpg` |
+| Lambi video ka title/description/chapters | `videos/01-full/UPLOAD.md` |
 | Logo | `channel/logo-800x800.png` |
 | Banner | `channel/banner-2560x1440.png` |
 | 30 videos ka plan | `channel/CONTENT-PLAN.md` |

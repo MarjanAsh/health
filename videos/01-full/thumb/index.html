@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1920px; height:1080px; overflow:hidden; background:#0b0d11; }
+      #root { position:relative; width:1920px; height:1080px; overflow:hidden; font-family:"Archivo Black", sans-serif; color:#fff; }
+      .bg { position:absolute; inset:0; background:radial-gradient(ellipse 60% 90% at 24% 55%, #1d6a5c 0%, #12151b 62%, #08090c 100%); }
+      .rays { position:absolute; left:24%; top:55%; width:4400px; height:4400px; margin:-2200px 0 0 -2200px;
+        background:repeating-conic-gradient(from 8deg, rgba(255,255,255,.05) 0deg 5deg, rgba(255,255,255,0) 5deg 20deg); }
+      .char { position:absolute; left:70px; top:40px; width:729px; height:1500px; }
+      .blob { position:absolute; left:254px; top:430px; width:340px; height:300px; border-radius:50%;
+        background:radial-gradient(circle, rgba(255,150,40,.9) 0%, rgba(232,38,42,.6) 42%, rgba(232,38,42,0) 70%); }
+      .q { position:absolute; left:560px; top:40px; font-size:240px; line-height:1; color:#E8262A; transform:rotate(12deg);
+        -webkit-text-stroke:10px #fff; paint-order:stroke fill; text-shadow:0 12px 40px rgba(0,0,0,.6); }
+      .col { position:absolute; left:830px; top:230px; width:1010px; display:flex; flex-direction:column; align-items:flex-start; gap:26px; }
+      .l1 { position:relative; font-size:80px; line-height:1; white-space:nowrap; text-shadow:0 8px 30px rgba(0,0,0,.7); }
+      .l1 .x { position:absolute; left:-18px; right:-18px; top:46%; height:14px; background:#E8262A; border-radius:7px; transform:rotate(-4deg); box-shadow:0 0 30px rgba(232,38,42,.8); }
+      .l2 { font-size:136px; line-height:.94; color:#B8F23A; -webkit-text-stroke:12px #0b0d11; paint-order:stroke fill; text-shadow:0 12px 0 #0b0d11; white-space:nowrap; }
+      .pill { margin-top:18px; font-size:70px; line-height:1; padding:20px 44px 28px; background:#E8262A; border:8px solid #fff; border-radius:28px; box-shadow:0 16px 40px rgba(0,0,0,.55); white-space:nowrap; }
+      .brand { position:absolute; right:80px; top:56px; display:flex; align-items:center; gap:14px; font-size:44px; opacity:.92; }
+      .brand svg { width:64px; height:64px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="1" data-width="1920" data-height="1080">
+      <div id="art" class="clip" data-start="0" data-duration="1" style="position:absolute;inset:0">
+        <div class="bg"><div class="rays"></div></div>
+        <img class="char" src="assets/stand.png" alt="">
+        <div class="blob"></div>
+        <div class="q">?</div>
+        <div class="col">
+          <div class="l1">ROZ 100 CRUNCHES<span class="x"></span></div>
+          <div class="l2">PET KAM</div>
+          <div class="l2">NAHI HOGA!</div>
+          <div class="pill">YE 4 KAAM KARO</div>
+        </div>
+        <div class="brand"><svg viewBox="180 84 440 440" xmlns="http://www.w3.org/2000/svg">
+  <defs><clipPath id="fl"><path d="M346,130 L346,262 L208,452 Q190,478 206,496 Q216,506 236,506 L564,506 Q584,506 594,496 Q610,478 592,452 L454,262 L454,130 Z"/></clipPath></defs>
+  <path d="M346,130 L346,262 L208,452 Q190,478 206,496 Q216,506 236,506 L564,506 Q584,506 594,496 Q610,478 592,452 L454,262 L454,130 Z" fill="rgba(184,242,58,.10)"/>
+  <g clip-path="url(#fl)">
+    <path d="M150,360 Q225,336 300,360 T450,360 T600,360 T750,360 L750,530 L150,530 Z" fill="#E8262A"/>
+    <rect x="300" y="434" width="200" height="18" rx="6" fill="#fff"/>
+    <rect x="318" y="398" width="24" height="90" rx="9" fill="#fff"/>
+    <rect x="458" y="398" width="24" height="90" rx="9" fill="#fff"/>
+    <rect x="294" y="412" width="20" height="62" rx="8" fill="#fff"/>
+    <rect x="486" y="412" width="20" height="62" rx="8" fill="#fff"/>
+  </g>
+  <path d="M346,130 L346,262 L208,452 Q190,478 206,496 Q216,506 236,506 L564,506 Q584,506 594,496 Q610,478 592,452 L454,262 L454,130 Z" fill="none" stroke="#B8F23A" stroke-width="28" stroke-linejoin="round"/>
+  <rect x="316" y="100" width="168" height="36" rx="18" fill="#B8F23A"/>
+  <circle cx="384" cy="232" r="13" fill="#B8F23A"/><circle cx="416" cy="196" r="9" fill="#B8F23A"/><circle cx="394" cy="166" r="6" fill="#B8F23A"/>
+</svg><span>KASRAT LAB</span></div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

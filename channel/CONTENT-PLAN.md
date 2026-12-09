@@ -1,8 +1,9 @@
 # Kasrat Lab: 30 videos ka plan 📅
 
-**Roz 1 Short, shaam 7 se 9 baje (Pakistan time).**
+**Roz 1 Short, shaam 7 se 9 baje (Pakistan time). Hafte mein 2 lambi videos.**
 Koi bhi video banwani ho to mujhe bas likhein, misaal: **"Video 2 banao"**.
-Har video ka script, awaaz, animation aur upload ka text main tayyar karunga.
+Har topic ka **Short** (khara, 40 second) aur **lambi video** (16:9, 3-4 minute, chapters ke saath) dono banenge:
+script, awaaz, animation, thumbnail aur upload ka text main tayyar karunga.
 
 ## Hafte ka pattern
 
@@ -56,7 +57,8 @@ Myth wali videos sab se zyada chalti hain, kyun ke pehle hi second mein hairat h
 ## Har video ke liye ye niyam
 
 - **Pehle 2 second mein hook:** sawal ya hairat wali baat.
-- **30 se 45 second:** chhoti video poori dekhi jati hai, aur YouTube aisi videos aage badhata hai.
+- **Short: 30 se 45 second:** chhoti video poori dekhi jati hai, aur YouTube aisi videos aage badhata hai.
+- **Lambi video: 3 se 5 minute:** pehle 20 second mein wada ("aakhir mein hafte ka plan"), phir chapters, aakhir mein khulasa.
 - **Aakhir mein:** "Kasrat Lab ko follow karo!"
 - **Sirf sahi maloomat:** koi jhoota daawa nahi, aur har description mein doctor wali line.
 - **Naye poses:** jahan zaroorat ho (jumping jacks, stretch, paani peena) main Pehlwan ke naye poses bana loonga.
