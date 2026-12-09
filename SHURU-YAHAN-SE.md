@@ -79,11 +79,11 @@ Usi **Settings → Channel** mein:
 
 ## Step 4: Pehli video upload karein
 
-Pehli video wohi hogi jis character ko aap final karenge. Dono tayyar hain, dono ke aakhir mein "Kasrat Lab ko follow karo" hai:
-- Naya 3D character: `videos/01-short-3d/renders/kasrat-lab-01-crunches-myth-3d.mp4`
-- Purana cartoon character: `videos/01-short/renders/kasrat-lab-01-crunches-myth.mp4`
+**Final character: purana cartoon (Hara Pehlwan).** Ab har video isi character se banegi.
 
-Title, description aur hashtags yahan tayyar hain (dono videos ke liye same): `videos/01-short/UPLOAD.md`
+Pehli Short ki file: `videos/01-short/renders/kasrat-lab-01-crunches-myth.mp4` (aakhir mein "Kasrat Lab ko follow karo" hai)
+
+Title, description aur hashtags yahan tayyar hain: `videos/01-short/UPLOAD.md`
 
 1. Video file phone mein save karein.
 2. YouTube app mein neeche beech wala **➕ (plus)** button → **"Upload a video"** → video chunein.
@@ -97,7 +97,7 @@ Title, description aur hashtags yahan tayyar hain (dono videos ke liye same): `v
 6. **Audience** mein: **"No, it's not made for kids"** chunein. ⚠️ Ye bohat zaroori hai.
    "Made for kids" chunne se comments band ho jate hain aur kamai kam hoti hai.
 7. **"Altered or synthetic content"** ka sawal aaye to: **No**.
-   Wajah: ye saaf saaf cartoon/3D character hai, kisi asli insaan ki shakal ya awaaz nahi.
+   Wajah: ye saaf saaf cartoon character hai, kisi asli insaan ki shakal ya awaaz nahi.
 8. **Visibility: Public** → **Upload**. Bas! ✅
 
 ### Isi topic ki lambi video (channel ke "Videos" section ke liye)
@@ -105,8 +105,8 @@ Title, description aur hashtags yahan tayyar hain (dono videos ke liye same): `v
 Har topic ki ab **2 videos** banengi: ek **Short** (khari, 40 second) aur ek **lambi video** (leti hui 16:9, 3-4 minute).
 Lambi video mein wahi baat tafseel se hai, chapters ke saath, aur aakhir mein hafte ka plan.
 
-- Video: `videos/01-full/renders/kasrat-lab-01-full.mp4` (naya 3D character)
-- Thumbnails (3 naye catchy + 1 purana): `videos/01-full/thumbnails/` (pehle `A-crunches-bekaar.jpg` lagayein)
+- Video: `videos/01-full/renders/kasrat-lab-01-full.mp4` (cartoon character)
+- Thumbnails (4, sab cartoon character ke saath): `videos/01-full/thumbnails/` (pehle `A-crunches-bekaar.jpg` lagayein)
 - Title, description (chapters ke saath), tags aur upload ka poora tareeqa: `videos/01-full/UPLOAD.md`
 
 **Pehle lambi video upload karein, phir Short.** Short upload karte waqt **"Related video"** mein lambi video chun lein:
@@ -177,14 +177,13 @@ Is se YouTube ko pata chalta hai ke channel ke peeche asli insaan hai, aur monet
 
 | Cheez | File |
 |---|---|
-| Pehli video (naya 3D character) | `videos/01-short-3d/renders/kasrat-lab-01-crunches-myth-3d.mp4` |
-| Pehli video (purana cartoon character) | `videos/01-short/renders/kasrat-lab-01-crunches-myth.mp4` |
+| Pehli Short (cartoon character, final) | `videos/01-short/renders/kasrat-lab-01-crunches-myth.mp4` |
 | Pehli video ka title/description | `videos/01-short/UPLOAD.md` |
-| Pehli **lambi** video (3D character) | `videos/01-full/renders/kasrat-lab-01-full.mp4` |
+| Pehli **lambi** video (cartoon character) | `videos/01-full/renders/kasrat-lab-01-full.mp4` |
 | Lambi video ke thumbnails | `videos/01-full/thumbnails/` (A, B, C, D) |
 | Lambi video ka title/description/chapters | `videos/01-full/UPLOAD.md` |
 | Logo | `channel/logo-800x800.png` |
 | Banner | `channel/banner-2560x1440.png` |
 | 30 videos ka plan | `channel/CONTENT-PLAN.md` |
 | SEO ki ek dafa ki settings | `channel/SEO.md` |
-| Character ki tasveerein | Purana: `character/poses/`, naya: `character2/poses/` |
+| Character ki tasveerein | Final cartoon: `character/poses/` (3D wala sirf mehfooz rakha hai: `character2/poses/`) |

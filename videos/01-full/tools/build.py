@@ -6,7 +6,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W, H = 1920, 1080
 END_HOLD = 3.0
 script = json.load(open(f"{ROOT}/script.json"))
-POSES = json.load(open(f"{ROOT}/assets/poses.json"))["poses"]
+_pj = json.load(open(f"{ROOT}/assets/poses.json")); POSES = _pj["poses"]; CHARACTER = _pj["char"]
 
 if "--fake" in sys.argv:
     t = 0.35; timing = []; prev = 0
@@ -167,12 +167,15 @@ def d_l01(L):
     col(L, '<div id="l01-a" class="h1 xl">ROZ <span id="l01-n" class="num">100</span></div><div id="l01-b" class="h1 xl">CRUNCHES</div>'
            '<div id="l01-c" class="chip red">PHIR BHI PET WAHIN?</div><div id="l01-d" class="chip green">AAP AKELE NAHI HO</div>')
     b = place("thinking")
-    L.add(f'<div id="l01-q" class="qmarks" style="left:{b["cx"] + 70:.0f}px;top:{b["top"] - 10:.0f}px"><span>?</span><span>?</span><span>?</span></div>')
+    qmarks = not (CHARACTER == "cartoon" and POSES["thinking"]["real"])  # the cartoon's thinking pose draws its own
+    if qmarks:
+        L.add(f'<div id="l01-q" class="qmarks" style="left:{b["cx"] + 70:.0f}px;top:{b["top"] - 10:.0f}px"><span>?</span><span>?</span><span>?</span></div>')
     L.pop("a", L.v - 0.1, "{y:-40}"); L.pop("b", L.A("crunches") - 0.05, "{y:-40}")
     L.js(f'tl.to("#l01-n",{{scale:1.3,duration:.12,yoyo:true,repeat:1}},{L.A("100"):.3f});')
     L.pop("c", L.A("phir") - 0.05, "{y:30}"); L.pop("d", L.A("aap") - 0.05, "{y:30}")
-    L.js(f'tl.fromTo("#l01-q span",{{scale:0,opacity:0,y:30}},{{scale:1,opacity:1,y:0,duration:.35,ease:"back.out(2.5)",stagger:.12}},{L.v + 0.3:.3f});')
-    for i in range(3): CUES.append((round(L.v + 0.32 + 0.12 * i, 3), "pop", f"l01 ?{i}"))
+    if qmarks:
+        L.js(f'tl.fromTo("#l01-q span",{{scale:0,opacity:0,y:30}},{{scale:1,opacity:1,y:0,duration:.35,ease:"back.out(2.5)",stagger:.12}},{L.v + 0.3:.3f});')
+        for i in range(3): CUES.append((round(L.v + 0.32 + 0.12 * i, 3), "pop", f"l01 ?{i}"))
 
 def d_l02(L):
     col(L, '<div id="l02-h" class="h3">IS VIDEO MEIN</div><div class="items">'
@@ -277,7 +280,7 @@ def d_l10(L):
 def d_l11(L):
     tiles = ""
     for i, (p, name) in enumerate([("squat", "SQUATS"), ("pushup", "PUSH-UPS"), ("plank", "PLANK"), ("walking", "WALK")], 1):
-        P = POSES[p]; hmax, wmax = 180, 330
+        P = POSES[p]; hmax, wmax = 180, 300
         k = min(hmax / P["h"], wmax / P["w"])
         tiles += (f'<div id="l11-t{i}" class="tile"><div class="tn">{i}</div><img src="assets/{p}.png" style="width:{P["w"] * k:.0f}px;height:{P["h"] * k:.0f}px" alt="">'
                   f'<div class="tl">{name}</div></div>')
@@ -419,9 +422,9 @@ def d_l33(L):
     L.pop("p", L.v - 0.1, "{scale:.3}"); L.blur("a", L.A("bimari") - 0.1); L.pop("b", L.A("doctor") - 0.15, "{y:30}")
 
 def d_l34(L):
-    col(L, '<div id="l34-q" class="chip dark">COMMENT: AAP ROZ KITNE QADAM CHALTE HO?</div>'
+    col(L, '<div id="l34-q" class="chip dark" style="font-size:32px">COMMENT: AAP ROZ KITNE QADAM CHALTE HO?</div>'
            f'<div id="l34-b" class="brand">{flask()}<span>KASRAT <span class="lime">LAB</span></span></div>'
-           '<div id="l34-s" class="sub">SUBSCRIBE</div><div id="l34-e" class="h1">PET ANDAR, <span class="lime">JOSH BAHAR!</span></div>')
+           '<div id="l34-s" class="sub">SUBSCRIBE</div><div id="l34-e" class="h1" style="font-size:70px">PET ANDAR, <span class="lime">JOSH BAHAR!</span></div>')
     L.pop("q", L.A("comment") - 0.1, "{y:30}"); L.pop("b", L.A("kasrat") - 0.15, "{scale:.5}")
     L.pop("s", L.A("subscribe") - 0.15, "{scale:.5}")
     L.js(f'tl.to("#l34-s",{{scale:1.12,duration:.16,yoyo:true,repeat:3}},{L.A("subscribe") + 0.4:.3f});')

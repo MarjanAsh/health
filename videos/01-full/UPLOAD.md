@@ -7,9 +7,9 @@ Ye **Videos** section wali lambi video hai (16:9, leti hui, 3 minute 42 second).
 
 | | File | Kya dikhata hai |
 |---|---|---|
-| ⭐ A | `A-crunches-bekaar.jpg` | Peela background, 😱, pet par laal ghera + teer: **"100 CRUNCHES BEKAAR?!"** |
-| B | `B-ghalat-vs-sahi.jpg` | Aadha laal ❌ aadha hara ✅: **"100 CRUNCHES vs YE 4 KAAM"** |
-| C | `C-sirf-4-kaam.jpg` | Laal background, bada **"4"**: **"SIRF 4 KAAM, PET ANDAR!"** |
+| ⭐ A | `A-crunches-bekaar.jpg` | Peela background, sochta hua pehlwan (sar par ???), pet par laal ghera + teer: **"100 CRUNCHES BEKAAR?!"** |
+| B | `B-ghalat-vs-sahi.jpg` | Aadha laal ❌ (pareshan pehlwan) aadha hara ✅ (squat karta pehlwan): **"100 CRUNCHES vs YE 4 KAAM"** |
+| C | `C-sirf-4-kaam.jpg` | Laal background, bada **"4"**, dole dikhata pehlwan: **"SIRF 4 KAAM, PET ANDAR!"** |
 | D | `D-dark-original.jpg` | Pehla wala (andhera background) |
 
 **Sab se pehle A lagayein.** Peela rang YouTube ki kaali screen par sab se zyada chamakta hai, aur "BEKAAR?!" wala sawal dekh kar log ruk kar click karte hain.
@@ -96,7 +96,7 @@ Lambi video ke liye **YouTube Studio** behtar hai (phone par "YouTube Studio" ap
 4. **Playlists** → upar wali playlist chunein.
 5. **Audience** → **No, it's not made for kids**.
 6. **Show more** → **Tags** paste karein. **Language: Hindi**. **Category: Education**.
-7. **Altered or synthetic content** → **No** (3D character saaf banaya hua hai, kisi asli insaan ki shakal ya awaaz ki naqal nahi).
+7. **Altered or synthetic content** → **No** (saaf cartoon character hai, kisi asli insaan ki shakal ya awaaz ki naqal nahi).
 8. **Video elements** → **Add end screen** → **"1 video, 1 subscribe"** wala template chunein → **Save**.
    (Video ke aakhri second mein "Subscribe" aur agli video ka button aa jata hai.)
 9. **Visibility** → **Public** → **Publish**.

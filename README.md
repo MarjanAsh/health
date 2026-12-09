@@ -6,14 +6,14 @@
 
 | Folder | Kya hai |
 |---|---|
-| `character/poses/` | Purane cartoon character (Hara Pehlwan) ke 7 poses (transparent PNG): stand, thinking, squat, pushup, plank, walking, flex |
+| `character/poses/` | **Final character:** cartoon (Hara Pehlwan) ke 7 poses (transparent PNG): stand, thinking, squat, pushup, plank, walking, flex |
 | `character/canva-export/` | Wahi poses, safed background par (asal Canva export) |
 | `channel/` | Logo, banner aur 30 videos ka plan (`CONTENT-PLAN.md`) |
 | `videos/01-crunches-myth/` | Video 1 ka script (`script.json`) aur har line ki awaaz |
-| `character2/poses/` | Naye 3D character ke 6 poses (transparent PNG): stand, squat, pushup, plank, walking, flex |
-| `videos/01-short/` | Video 1, purane cartoon character ke saath: HyperFrames project, final MP4 (`renders/`) aur upload text (`UPLOAD.md`) |
-| `videos/01-short-3d/` | Video 1, naye 3D character ke saath: HyperFrames project aur final MP4 (`renders/`) |
-| `videos/01-full/` | Video 1 ki **lambi** 16:9 video (3D character): script, awaaz, HyperFrames project, MP4 (`renders/`), thumbnail aur `UPLOAD.md` |
+| `character2/poses/` | 3D character ke 6 poses (istemal nahi ho rahe, sirf mehfooz rakhe hain) |
+| `videos/01-short/` | Video 1 (final), cartoon character ke saath: HyperFrames project, final MP4 (`renders/`) aur upload text (`UPLOAD.md`) |
+| `videos/01-short-3d/` | Video 1 ka 3D character wala version (upload nahi karna, sirf mehfooz) |
+| `videos/01-full/` | Video 1 ki **lambi** 16:9 video (cartoon character): script, awaaz, HyperFrames project, MP4 (`renders/`), thumbnail aur `UPLOAD.md` |
 
 ## Video dobara banana (technical)
 
@@ -37,7 +37,7 @@ python3 tools/tts_chapters.py                 # har chapter ki awaaz (audio/chNN
 npx hyperframes transcribe audio/chNN.wav --model small --language hi --json   # word-level transcript (audio/transcripts/ mein rakha hai)
 python3 tools/split_lines.py audio/transcripts  # chapters ko script ki 34 lines mein kaatna (audio/lNN.wav)
 python3 tools/voice.py                        # lines ko ek track par: timing.json + assets/voice.wav
-python3 tools/prep_poses.py 3d                # character ke poses (3d ya cartoon)
+python3 tools/prep_poses.py cartoon           # character ke poses (final: cartoon; 3d bhi chalta hai)
 python3 tools/build.py && python3 tools/sfx.py
 npx hyperframes check
 npx hyperframes render --quality delivery --fps 30 -o renders/kasrat-lab-01-full.mp4

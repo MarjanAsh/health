@@ -74,7 +74,7 @@ html, body { width:1920px; height:1080px; overflow:hidden; background:#0b0d11; }
 .tile { position:relative; height:250px; border-radius:24px; background:rgba(255,255,255,.07); border:4px solid rgba(255,255,255,.5); overflow:hidden; }
 .tile img { position:absolute; left:50%; transform:translateX(-50%); bottom:58px; display:block; }
 .tile .tl { position:absolute; left:0; right:0; bottom:10px; font-size:34px; text-align:center; }
-.tile .tn { position:absolute; left:14px; top:12px; width:54px; height:54px; border-radius:50%; background:var(--accent); border:4px solid #fff; font-size:30px; line-height:44px; text-align:center; }
+.tile .tn { position:absolute; z-index:2; left:14px; top:12px; width:54px; height:54px; border-radius:50%; background:var(--accent); border:4px solid #fff; font-size:30px; line-height:44px; text-align:center; }
 /* reps */
 .reps { font-size:200px; line-height:1; color:#fff; text-shadow:0 10px 40px rgba(0,0,0,.6); white-space:nowrap; }
 .sets { display:flex; gap:30px; }
@@ -157,72 +157,72 @@ html, body { width:1920px; height:1080px; overflow:hidden; background:#0b0d11; }
       
       <div id="st1" class="clip stage" data-start="0.0" data-duration="6.736" data-track-index="1" data-track-kind="graphics" style="z-index:10">
         <div id="st1-cw" class="cw" style="transform-origin:440px 868px">
-          <img id="st1-char" class="char" src="assets/thinking.png" style="left:255px;top:125px;width:369px;height:760px;transform-origin:50% 100%" alt="">
+          <img id="st1-char" class="char" src="assets/thinking.png" style="left:257px;top:126px;width:367px;height:760px;transform-origin:50% 100%" alt="">
         </div>
       </div>
       <div id="st2" class="clip stage" data-start="6.336" data-duration="13.795" data-track-index="1" data-track-kind="graphics" style="z-index:11">
         <div id="st2-cw" class="cw" style="transform-origin:440px 868px">
-          <img id="st2-char" class="char" src="assets/stand.png" style="left:255px;top:125px;width:369px;height:760px;transform-origin:50% 100%" alt="">
+          <img id="st2-char" class="char" src="assets/stand.png" style="left:215px;top:127px;width:450px;height:760px;transform-origin:50% 100%" alt="">
         </div>
       </div>
       <div id="st3" class="clip stage" data-start="19.731" data-duration="10.951" data-track-index="1" data-track-kind="graphics" style="z-index:12">
         <div id="st3-cw" class="cw" style="transform-origin:440px 868px">
-          <img id="st3-char" class="char" src="assets/thinking.png" style="left:255px;top:125px;width:369px;height:760px;transform-origin:50% 100%" alt="">
+          <img id="st3-char" class="char" src="assets/thinking.png" style="left:257px;top:126px;width:367px;height:760px;transform-origin:50% 100%" alt="">
         </div>
       </div>
       <div id="st4" class="clip stage" data-start="30.282" data-duration="27.105" data-track-index="1" data-track-kind="graphics" style="z-index:13">
         <div id="st4-cw" class="cw" style="transform-origin:440px 868px">
-          <img id="st4-char" class="char" src="assets/stand.png" style="left:255px;top:125px;width:369px;height:760px;transform-origin:50% 100%" alt="">
+          <img id="st4-char" class="char" src="assets/stand.png" style="left:215px;top:127px;width:450px;height:760px;transform-origin:50% 100%" alt="">
         </div>
       </div>
       <div id="st5" class="clip stage" data-start="56.987" data-duration="24.55" data-track-index="1" data-track-kind="graphics" style="z-index:14">
         <div id="st5-cw" class="cw" style="transform-origin:440px 868px">
-          <img id="st5-char" class="char" src="assets/stand.png" style="left:255px;top:125px;width:369px;height:760px;transform-origin:50% 100%" alt="">
+          <img id="st5-char" class="char" src="assets/stand.png" style="left:215px;top:127px;width:450px;height:760px;transform-origin:50% 100%" alt="">
         </div>
       </div>
       <div id="st6" class="clip stage" data-start="81.137" data-duration="24.681" data-track-index="1" data-track-kind="graphics" style="z-index:15">
         <div id="st6-cw" class="cw" style="transform-origin:440px 868px">
-          <img id="st6-char" class="char" src="assets/squat.png" style="left:225px;top:293px;width:429px;height:600px;transform-origin:50% 100%" alt="">
+          <img id="st6-char" class="char" src="assets/squat.png" style="left:184px;top:289px;width:512px;height:600px;transform-origin:50% 100%" alt="">
         </div>
       </div>
       <div id="st7" class="clip stage" data-start="105.418" data-duration="22.375" data-track-index="1" data-track-kind="graphics" style="z-index:16">
         <div id="st7-cw" class="cw" style="transform-origin:470px 868px">
-          <img id="st7-char" class="char" src="assets/pushup.png" style="left:120px;top:662px;width:700px;height:228px;transform-origin:50% 100%" alt="">
+          <img id="st7-char" class="char" src="assets/pushup.png" style="left:120px;top:518px;width:700px;height:368px;transform-origin:50% 100%" alt="">
         </div>
       </div>
       <div id="st8" class="clip stage" data-start="127.393" data-duration="19.518" data-track-index="1" data-track-kind="graphics" style="z-index:17">
         <div id="st8-cw" class="cw" style="transform-origin:470px 868px">
-          <img id="st8-char" class="char" src="assets/plank.png" style="left:120px;top:667px;width:700px;height:223px;transform-origin:50% 100%" alt="">
+          <img id="st8-char" class="char" src="assets/plank.png" style="left:120px;top:579px;width:700px;height:307px;transform-origin:50% 100%" alt="">
         </div>
       </div>
       <div id="st9" class="clip stage" data-start="146.511" data-duration="16.478" data-track-index="1" data-track-kind="graphics" style="z-index:18">
         <div id="st9-cw" class="cw" style="transform-origin:440px 868px">
-          <img id="st9-char" class="char" src="assets/walking.png" style="left:242px;top:176px;width:396px;height:720px;transform-origin:50% 100%" alt="">
+          <img id="st9-char" class="char" src="assets/walking.png" style="left:224px;top:169px;width:432px;height:720px;transform-origin:50% 100%" alt="">
         </div>
       </div>
       <div id="st10" class="clip stage" data-start="162.589" data-duration="22.507" data-track-index="1" data-track-kind="graphics" style="z-index:19">
         <div id="st10-cw" class="cw" style="transform-origin:440px 868px">
-          <img id="st10-char" class="char" src="assets/stand.png" style="left:255px;top:125px;width:369px;height:760px;transform-origin:50% 100%" alt="">
+          <img id="st10-char" class="char" src="assets/stand.png" style="left:215px;top:127px;width:450px;height:760px;transform-origin:50% 100%" alt="">
         </div>
       </div>
       <div id="st11" class="clip stage" data-start="184.696" data-duration="15.427" data-track-index="1" data-track-kind="graphics" style="z-index:20">
         <div id="st11-cw" class="cw" style="transform-origin:440px 868px">
-          <img id="st11-char" class="char" src="assets/stand.png" style="left:255px;top:125px;width:369px;height:760px;transform-origin:50% 100%" alt="">
+          <img id="st11-char" class="char" src="assets/stand.png" style="left:215px;top:127px;width:450px;height:760px;transform-origin:50% 100%" alt="">
         </div>
       </div>
       <div id="st12" class="clip stage" data-start="199.723" data-duration="7.874" data-track-index="1" data-track-kind="graphics" style="z-index:21">
         <div id="st12-cw" class="cw" style="transform-origin:440px 868px">
-          <img id="st12-char" class="char" src="assets/flex.png" style="left:220px;top:194px;width:440px;height:700px;transform-origin:50% 100%" alt="">
+          <img id="st12-char" class="char" src="assets/flex.png" style="left:235px;top:185px;width:411px;height:700px;transform-origin:50% 100%" alt="">
         </div>
       </div>
       <div id="st13" class="clip stage" data-start="207.197" data-duration="4.7" data-track-index="1" data-track-kind="graphics" style="z-index:22">
         <div id="st13-cw" class="cw" style="transform-origin:440px 868px">
-          <img id="st13-char" class="char" src="assets/stand.png" style="left:255px;top:125px;width:369px;height:760px;transform-origin:50% 100%" alt="">
+          <img id="st13-char" class="char" src="assets/stand.png" style="left:215px;top:127px;width:450px;height:760px;transform-origin:50% 100%" alt="">
         </div>
       </div>
       <div id="st14" class="clip stage" data-start="211.497" data-duration="10.393" data-track-index="1" data-track-kind="graphics" style="z-index:23">
         <div id="st14-cw" class="cw" style="transform-origin:440px 868px">
-          <img id="st14-char" class="char" src="assets/flex.png" style="left:220px;top:194px;width:440px;height:700px;transform-origin:50% 100%" alt="">
+          <img id="st14-char" class="char" src="assets/flex.png" style="left:235px;top:185px;width:411px;height:700px;transform-origin:50% 100%" alt="">
         </div>
       </div>
       
@@ -258,7 +258,7 @@ html, body { width:1920px; height:1080px; overflow:hidden; background:#0b0d11; }
       </div>
       
       <div id="p-l01" class="clip panel" data-start="0.688" data-duration="5.898" data-track-index="2" data-track-kind="graphics" style="z-index:100">
-        <div id="p-l01-in" class="pin"><div class="col" style="top:176px;height:690px"><div id="l01-a" class="h1 xl">ROZ <span id="l01-n" class="num">100</span></div><div id="l01-b" class="h1 xl">CRUNCHES</div><div id="l01-c" class="chip red">PHIR BHI PET WAHIN?</div><div id="l01-d" class="chip green">AAP AKELE NAHI HO</div></div><div id="l01-q" class="qmarks" style="left:510px;top:115px"><span>?</span><span>?</span><span>?</span></div></div>
+        <div id="p-l01-in" class="pin"><div class="col" style="top:176px;height:690px"><div id="l01-a" class="h1 xl">ROZ <span id="l01-n" class="num">100</span></div><div id="l01-b" class="h1 xl">CRUNCHES</div><div id="l01-c" class="chip red">PHIR BHI PET WAHIN?</div><div id="l01-d" class="chip green">AAP AKELE NAHI HO</div></div></div>
       </div>
       <div id="p-l02" class="clip panel" data-start="6.536" data-duration="7.387" data-track-index="3" data-track-kind="graphics" style="z-index:101">
         <div id="p-l02-in" class="pin"><div class="col" style="top:176px;height:690px"><div id="l02-h" class="h3">IS VIDEO MEIN</div><div class="items"><div id="l02-i1" class="item"><span class="ic n">1</span><span>AISA KYUN HOTA HAI?</span></div><div id="l02-i2" class="item"><span class="ic n">2</span><span>ASAL TAREEQA</span></div><div id="l02-i3" class="item"><span class="ic n">3</span><span>GHAR PAR, BINA GYM</span></div></div></div></div>
@@ -270,7 +270,7 @@ html, body { width:1920px; height:1080px; overflow:hidden; background:#0b0d11; }
         <div id="p-l04-in" class="pin"><div class="col" style="top:176px;height:690px"><div id="l04-s" class="chip dark">SPOT REDUCTION</div><div id="l04-a" class="h1 strike-wrap">PET KI EXERCISE<span id="l04-x1" class="strike"></span></div><div id="l04-b" class="h2 strike-wrap">= SIRF PET KI CHARBI KAM<span id="l04-x2" class="strike"></span></div></div><div id="l04-st" class="stamp" style="left:1330px;top:700px">MYTH</div></div>
       </div>
       <div id="p-l05" class="clip panel" data-start="30.482" data-duration="8.617" data-track-index="2" data-track-kind="graphics" style="z-index:104">
-        <div id="p-l05-in" class="pin"><div id="l05-bface" class="blob" style="left:380px;top:129px;width:120px;height:120px"></div><div id="l05-barmL" class="blob" style="left:248px;top:273px;width:130px;height:130px"></div><div id="l05-barmR" class="blob" style="left:502px;top:273px;width:130px;height:130px"></div><div id="l05-bbelly" class="blob" style="left:340px;top:303px;width:200px;height:200px"></div><div id="l05-bthighL" class="blob" style="left:333px;top:566px;width:140px;height:140px"></div><div id="l05-bthighR" class="blob" style="left:407px;top:566px;width:140px;height:140px"></div><div class="col" style="top:176px;height:690px"><div id="l05-h" class="h2">CHARBI KAHAN JALTI HAI?</div><div class="pills" style="flex-wrap:wrap;max-width:760px"><div id="l05-p1" class="pill">CHEHRA</div><div id="l05-p2" class="pill">BAAZU</div><div id="l05-p3" class="pill">TAANGEIN</div><div id="l05-p4" class="pill no">PET BHI</div></div><div id="l05-c" class="chip green">POORE JISM SE</div></div></div>
+        <div id="p-l05-in" class="pin"><div id="l05-bface" class="blob" style="left:380px;top:158px;width:120px;height:120px"></div><div id="l05-barmL" class="blob" style="left:226px;top:333px;width:130px;height:130px"></div><div id="l05-barmR" class="blob" style="left:524px;top:333px;width:130px;height:130px"></div><div id="l05-bbelly" class="blob" style="left:340px;top:356px;width:200px;height:200px"></div><div id="l05-bthighL" class="blob" style="left:308px;top:552px;width:140px;height:140px"></div><div id="l05-bthighR" class="blob" style="left:432px;top:552px;width:140px;height:140px"></div><div class="col" style="top:176px;height:690px"><div id="l05-h" class="h2">CHARBI KAHAN JALTI HAI?</div><div class="pills" style="flex-wrap:wrap;max-width:760px"><div id="l05-p1" class="pill">CHEHRA</div><div id="l05-p2" class="pill">BAAZU</div><div id="l05-p3" class="pill">TAANGEIN</div><div id="l05-p4" class="pill no">PET BHI</div></div><div id="l05-c" class="chip green">POORE JISM SE</div></div></div>
       </div>
       <div id="p-l06" class="clip panel" data-start="39.049" data-duration="7.507" data-track-index="3" data-track-kind="graphics" style="z-index:105">
         <div id="p-l06-in" class="pin"><div class="col" style="top:176px;height:690px"><div id="l06-h" class="h2">PEHLE KAHAN SE KAM HOGI?</div><div id="l06-g" class="h1 xl lime">GENES</div><div id="l06-t" class="chip dark">TAY KARTE HAIN</div><div id="l06-c" class="chip green">PET AAKHIR MEIN? BILKUL NORMAL</div></div></div>
@@ -288,10 +288,10 @@ html, body { width:1920px; height:1080px; overflow:hidden; background:#0b0d11; }
         <div id="p-l10-in" class="pin"><div class="col" style="top:176px;height:690px"><div id="l10-a" class="h1 strike-wrap">BHOOKA RAHNA<span id="l10-x" class="strike"></span></div><div class="items"><div id="l10-i1" class="item"><span class="ic ok"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>THODA KAM, SAHI KHANA</span></div><div id="l10-i2" class="item"><span class="ic ok"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>ROZ THODA ZYADA HILNA JULNA</span></div></div></div></div>
       </div>
       <div id="p-l11" class="clip panel" data-start="76.850" data-duration="4.287" data-track-index="2" data-track-kind="graphics" style="z-index:110">
-        <div id="p-l11-in" class="pin"><div class="col" style="top:150px;height:720px"><div id="l11-h" class="h2">CHAAR KAAM</div><div class="tiles"><div id="l11-t1" class="tile"><div class="tn">1</div><img src="assets/squat.png" style="width:129px;height:180px" alt=""><div class="tl">SQUATS</div></div><div id="l11-t2" class="tile"><div class="tn">2</div><img src="assets/pushup.png" style="width:330px;height:107px" alt=""><div class="tl">PUSH-UPS</div></div><div id="l11-t3" class="tile"><div class="tn">3</div><img src="assets/plank.png" style="width:330px;height:105px" alt=""><div class="tl">PLANK</div></div><div id="l11-t4" class="tile"><div class="tn">4</div><img src="assets/walking.png" style="width:99px;height:180px" alt=""><div class="tl">WALK</div></div></div></div></div>
+        <div id="p-l11-in" class="pin"><div class="col" style="top:150px;height:720px"><div id="l11-h" class="h2">CHAAR KAAM</div><div class="tiles"><div id="l11-t1" class="tile"><div class="tn">1</div><img src="assets/squat.png" style="width:154px;height:180px" alt=""><div class="tl">SQUATS</div></div><div id="l11-t2" class="tile"><div class="tn">2</div><img src="assets/pushup.png" style="width:300px;height:158px" alt=""><div class="tl">PUSH-UPS</div></div><div id="l11-t3" class="tile"><div class="tn">3</div><img src="assets/plank.png" style="width:300px;height:132px" alt=""><div class="tl">PLANK</div></div><div id="l11-t4" class="tile"><div class="tn">4</div><img src="assets/walking.png" style="width:108px;height:180px" alt=""><div class="tl">WALK</div></div></div></div></div>
       </div>
       <div id="p-l12" class="clip panel" data-start="82.407" data-duration="8.325" data-track-index="3" data-track-kind="graphics" style="z-index:111">
-        <div id="p-l12-in" class="pin"><div class="col" style="top:176px;height:690px"><div class="row"><div id="l12-n" class="bignum">1</div><div id="l12-t" class="h1 xl">SQUATS</div></div><div class="pills"><div id="l12-p0" class="pill">TAANGEIN</div><div id="l12-p1" class="pill">KULHE</div></div><div id="l12-c" class="chip dark">BADE MUSCLES = ZYADA KHARCH</div></div><div id="l12-ml" class="mlabel" style="left:470px;top:623px;height:60px"><span class="dot"></span><span id="l12-mline" class="line" style="width:56px"></span><span id="l12-mtxt" class="txt">TAANGEIN</span></div></div>
+        <div id="p-l12-in" class="pin"><div class="col" style="top:176px;height:690px"><div class="row"><div id="l12-n" class="bignum">1</div><div id="l12-t" class="h1 xl">SQUATS</div></div><div class="pills"><div id="l12-p0" class="pill">TAANGEIN</div><div id="l12-p1" class="pill">KULHE</div></div><div id="l12-c" class="chip dark">BADE MUSCLES = ZYADA KHARCH</div></div><div id="l12-ml" class="mlabel" style="left:403px;top:604px;height:60px"><span class="dot"></span><span id="l12-mline" class="line" style="width:56px"></span><span id="l12-mtxt" class="txt">TAANGEIN</span></div></div>
       </div>
       <div id="p-l13" class="clip panel" data-start="90.682" data-duration="6.273" data-track-index="2" data-track-kind="graphics" style="z-index:112">
         <div id="p-l13-in" class="pin"><div class="col" style="top:176px;height:690px"><div id="l13-h" class="h3">SAHI TAREEQA</div><div class="items"><div id="l13-i0" class="item"><span class="ic ok"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>PAON KANDHON JITNE KHULE</span></div><div id="l13-i1" class="item"><span class="ic ok"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>SEENA SEEDHA</span></div><div id="l13-i2" class="item"><span class="ic ok"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>KURSI KI TARAH NEECHE BAITHO</span></div></div></div></div>
@@ -303,7 +303,7 @@ html, body { width:1920px; height:1080px; overflow:hidden; background:#0b0d11; }
         <div id="p-l15-in" class="pin"><div class="col" style="top:176px;height:690px"><div class="reps"><span id="l15-r" class="num">0</span> × 3</div><div class="sets"><div class="set"><div id="l15-s0" class="setf"></div></div><div class="set"><div id="l15-s1" class="setf"></div></div><div class="set"><div id="l15-s2" class="setf"></div></div></div><div class="h3">SETS</div><div id="l15-c" class="chip dark">SET KE BEECH 1 MINUTE AARAM</div></div></div>
       </div>
       <div id="p-l16" class="clip panel" data-start="106.688" data-duration="5.936" data-track-index="3" data-track-kind="graphics" style="z-index:115">
-        <div id="p-l16-in" class="pin"><div class="col" style="top:176px;height:690px"><div class="row"><div id="l16-n" class="bignum">2</div><div id="l16-t" class="h1 xl">PUSH-UPS</div></div><div class="pills"><div id="l16-p0" class="pill">SEENA</div><div id="l16-p1" class="pill">KANDHE</div><div id="l16-p2" class="pill">BAAZU</div></div><div id="l16-c" class="chip dark">TEENO EK SAATH</div></div><div id="l16-ml" class="mlabel" data-layout-allow-overflow style="left:286px;top:626px;flex-direction:column-reverse;width:26px;overflow:visible"><span class="dot"></span><span id="l16-mline" class="line" style="width:5px;height:80px;transform-origin:50% 100%"></span><span id="l16-mtxt" class="txt" style="position:absolute;bottom:106px;left:50%;transform:translateX(-50%)">SEENA</span></div></div>
+        <div id="p-l16-in" class="pin"><div class="col" style="top:176px;height:690px"><div class="row"><div id="l16-n" class="bignum">2</div><div id="l16-t" class="h1 xl">PUSH-UPS</div></div><div class="pills"><div id="l16-p0" class="pill">SEENA</div><div id="l16-p1" class="pill">KANDHE</div><div id="l16-p2" class="pill">BAAZU</div></div><div id="l16-c" class="chip dark">TEENO EK SAATH</div></div><div id="l16-ml" class="mlabel" data-layout-allow-overflow style="left:271px;top:552px;flex-direction:column-reverse;width:26px;overflow:visible"><span class="dot"></span><span id="l16-mline" class="line" style="width:5px;height:80px;transform-origin:50% 100%"></span><span id="l16-mtxt" class="txt" style="position:absolute;bottom:106px;left:50%;transform:translateX(-50%)">SEENA</span></div></div>
       </div>
       <div id="p-l17" class="clip panel" data-start="112.574" data-duration="6.820" data-track-index="2" data-track-kind="graphics" style="z-index:116">
         <div id="p-l17-in" class="pin"><div class="col" style="top:176px;height:690px"><div id="l17-h" class="h3">SAHI TAREEQA</div><div class="items"><div id="l17-i0" class="item"><span class="ic ok"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>HAATH KANDHON SE THODE KHULE</span></div><div id="l17-i1" class="item"><span class="ic ok"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>SAR SE AEDI TAK SEEDHI LINE</span></div><div id="l17-i2" class="item"><span class="ic no"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></span><span>KAMAR NA LATKE</span></div></div></div></div>
@@ -315,7 +315,7 @@ html, body { width:1920px; height:1080px; overflow:hidden; background:#0b0d11; }
         <div id="p-l19-in" class="pin"><div class="col" style="top:176px;height:690px"><div class="reps"><span id="l19-r" class="num">0</span> × 3</div><div class="sets"><div class="set"><div id="l19-s0" class="setf"></div></div><div class="set"><div id="l19-s1" class="setf"></div></div><div class="set"><div id="l19-s2" class="setf"></div></div></div><div class="h3">SETS</div></div></div>
       </div>
       <div id="p-l20" class="clip panel" data-start="128.723" data-duration="6.744" data-track-index="3" data-track-kind="graphics" style="z-index:119">
-        <div id="p-l20-in" class="pin"><div class="col" style="top:176px;height:690px"><div class="row"><div id="l20-n" class="bignum">3</div><div id="l20-t" class="h1 xl">PLANK</div></div><div class="pills"><div id="l20-p0" class="pill">PET</div><div id="l20-p1" class="pill">KAMAR</div></div><div id="l20-c" class="chip dark">ANDAR WALE MUSCLES</div></div><div id="l20-ml" class="mlabel" data-layout-allow-overflow style="left:341px;top:621px;flex-direction:column-reverse;width:26px;overflow:visible"><span class="dot"></span><span id="l20-mline" class="line" style="width:5px;height:80px;transform-origin:50% 100%"></span><span id="l20-mtxt" class="txt" style="position:absolute;bottom:106px;left:50%;transform:translateX(-50%)">PET</span></div></div>
+        <div id="p-l20-in" class="pin"><div class="col" style="top:176px;height:690px"><div class="row"><div id="l20-n" class="bignum">3</div><div id="l20-t" class="h1 xl">PLANK</div></div><div class="pills"><div id="l20-p0" class="pill">PET</div><div id="l20-p1" class="pill">KAMAR</div></div><div id="l20-c" class="chip dark">ANDAR WALE MUSCLES</div></div><div id="l20-ml" class="mlabel" data-layout-allow-overflow style="left:357px;top:588px;flex-direction:column-reverse;width:26px;overflow:visible"><span class="dot"></span><span id="l20-mline" class="line" style="width:5px;height:80px;transform-origin:50% 100%"></span><span id="l20-mtxt" class="txt" style="position:absolute;bottom:106px;left:50%;transform:translateX(-50%)">PET</span></div></div>
       </div>
       <div id="p-l21" class="clip panel" data-start="135.417" data-duration="6.922" data-track-index="2" data-track-kind="graphics" style="z-index:120">
         <div id="p-l21-in" class="pin"><div class="col" style="top:176px;height:690px"><div id="l21-h" class="h3">SAHI TAREEQA</div><div class="items"><div id="l21-i0" class="item"><span class="ic ok"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>KOHNIYAN KANDHON KE NEECHE</span></div><div id="l21-i1" class="item"><span class="ic ok"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>KULHE NA UPAR, NA NEECHE</span></div><div id="l21-i2" class="item"><span class="ic no"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></span><span>SAANS NA ROKO</span></div></div></div></div>
@@ -357,7 +357,7 @@ html, body { width:1920px; height:1080px; overflow:hidden; background:#0b0d11; }
         <div id="p-l33-in" class="pin"><div class="col" style="top:176px;height:690px"><div id="l33-p" class="plus"></div><div id="l33-a" class="h2">BIMARI YA CHOT?</div><div id="l33-b" class="chip green">PEHLE DOCTOR SE MASHWARA</div></div></div>
       </div>
       <div id="p-l34" class="clip panel" data-start="211.697" data-duration="10.193" data-track-index="3" data-track-kind="graphics" style="z-index:133">
-        <div id="p-l34-in" class="pin"><div class="col" style="top:176px;height:690px"><div id="l34-q" class="chip dark">COMMENT: AAP ROZ KITNE QADAM CHALTE HO?</div><div id="l34-b" class="brand"><svg viewBox="180 84 440 440" xmlns="http://www.w3.org/2000/svg">
+        <div id="p-l34-in" class="pin"><div class="col" style="top:176px;height:690px"><div id="l34-q" class="chip dark" style="font-size:32px">COMMENT: AAP ROZ KITNE QADAM CHALTE HO?</div><div id="l34-b" class="brand"><svg viewBox="180 84 440 440" xmlns="http://www.w3.org/2000/svg">
   <defs><clipPath id="fl1"><path d="M346,130 L346,262 L208,452 Q190,478 206,496 Q216,506 236,506 L564,506 Q584,506 594,496 Q610,478 592,452 L454,262 L454,130 Z"/></clipPath></defs>
   <path d="M346,130 L346,262 L208,452 Q190,478 206,496 Q216,506 236,506 L564,506 Q584,506 594,496 Q610,478 592,452 L454,262 L454,130 Z" fill="rgba(184,242,58,.10)"/>
   <g clip-path="url(#fl1)">
@@ -372,7 +372,7 @@ html, body { width:1920px; height:1080px; overflow:hidden; background:#0b0d11; }
   <rect x="316" y="100" width="168" height="36" rx="18" fill="#B8F23A"/>
   <circle cx="384" cy="232" r="13" fill="#B8F23A"/><circle cx="416" cy="196" r="9" fill="#B8F23A"/><circle cx="394" cy="166" r="6" fill="#B8F23A"/>
 </svg>
-<span>KASRAT <span class="lime">LAB</span></span></div><div id="l34-s" class="sub">SUBSCRIBE</div><div id="l34-e" class="h1">PET ANDAR, <span class="lime">JOSH BAHAR!</span></div></div></div>
+<span>KASRAT <span class="lime">LAB</span></span></div><div id="l34-s" class="sub">SUBSCRIBE</div><div id="l34-e" class="h1" style="font-size:70px">PET ANDAR, <span class="lime">JOSH BAHAR!</span></div></div></div>
       </div>
       
       <div id="card1" class="clip card" data-start="19.331" data-duration="1.94" data-track-index="4" data-track-kind="graphics" style="z-index:300">
@@ -512,7 +512,6 @@ html, body { width:1920px; height:1080px; overflow:hidden; background:#0b0d11; }
   tl.to("#l01-n",{scale:1.3,duration:.12,yoyo:true,repeat:1},1.076);
   pop("#l01-c",1.818,{y:30});
   pop("#l01-d",4.553,{y:30});
-  tl.fromTo("#l01-q span",{scale:0,opacity:0,y:30},{scale:1,opacity:1,y:0,duration:.35,ease:"back.out(2.5)",stagger:.12},1.138);
   tl.fromTo("#p-l01-in",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power2.out"},0.738);
   tl.to("#p-l01-in",{opacity:0,y:-16,duration:.22,ease:"power2.in"},6.346);
   blurIn("#l02-h",6.586);

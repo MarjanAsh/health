@@ -1,8 +1,7 @@
 # Video 1 upload: "Roz 100 crunches" (copy-paste ke liye)
 
-**Video file** (jo character final ho, wahi file; dono 42 second, khari/vertical, Short):
-- Naya 3D character: `videos/01-short-3d/renders/kasrat-lab-01-crunches-myth-3d.mp4`
-- Purana cartoon character: `videos/01-short/renders/kasrat-lab-01-crunches-myth.mp4`
+**Video file** (cartoon character, final; 42 second, khari/vertical, Short):
+`videos/01-short/renders/kasrat-lab-01-crunches-myth.mp4`
 
 ---
 
@@ -49,7 +48,7 @@ pet ki charbi kam karne ki exercise, pet kam karne ki exercise, pet kam kaise ka
 | Sawal | Jawab |
 |---|---|
 | Audience / Made for kids? | **No, it's not made for kids** |
-| Altered or synthetic content? | **No** (ye saaf cartoon/3D character hai) |
+| Altered or synthetic content? | **No** (ye saaf cartoon character hai) |
 | Visibility | **Public** |
 | Add sound 🎵 | Koi trending gana. **Original sound 100%**, **Added sound 10-15%** |
 
