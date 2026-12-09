@@ -1,0 +1,1258 @@
+{
+ "n": 2,
+ "slug": "02-garam-paani",
+ "topic": "Garam paani aur nimbu se charbi pighalti hai?",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "thinking",
+    "cap": "Subah khaali pet garam paani aur nimbu... kya sach mein pet ki charbi pighal jaati hai?",
+    "tts": "सुबह ख़ाली पेट गरम पानी और नींबू... क्या सच में पेट की चर्बी पिघल जाती है?",
+    "show": [
+     {
+      "h1": "GARAM PAANI",
+      "xl": true,
+      "at": "@"
+     },
+     {
+      "h1": "+ [NIMBU]",
+      "xl": true,
+      "at": "nimbu"
+     },
+     {
+      "chip": "CHARBI PIGHLEGI?",
+      "c": "red",
+      "at": "charbi"
+     },
+     {
+      "sticker": "glass",
+      "at": "garam"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "stand",
+    "cap": "Seedhi baat: koi bhi drink charbi ko pighla nahi sakti. Charbi tab ghatti hai jab aap khaate kam aur kharch zyada karte ho.",
+    "tts": "सीधी बात: कोई भी ड्रिंक चर्बी को पिघला नहीं सकती। चर्बी तब घटती है जब आप खाते कम और ख़र्च ज़्यादा करते हो।",
+    "show": [
+     {
+      "strike": [
+       "DRINK =",
+       "CHARBI GAYAB"
+      ],
+      "at": "@",
+      "x": "nahi",
+      "stamp": "MYTH",
+      "stamp_at": "sakti"
+     },
+     {
+      "chip": "KHAO KAM, KHARCH ZYADA",
+      "c": "green",
+      "at": "khaate"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "flex",
+    "cap": "Lekin ye bekaar bhi nahi! Is ke do asli faide hain.",
+    "tts": "लेकिन ये बेकार भी नहीं! इसके दो असली फ़ायदे हैं।",
+    "show": [
+     {
+      "h1": "BEKAAR?",
+      "xl": true,
+      "at": "bekaar"
+     },
+     {
+      "h1": "[NAHI!]",
+      "xl": true,
+      "at": "nahi"
+     },
+     {
+      "chip": "2 ASLI FAIDE",
+      "c": "dark",
+      "at": "do"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "stand",
+    "cap": "Number 1: cold drink ki jagah nimbu paani. Aik can mein lagbhag 8-9 chamach cheeni hoti hai!",
+    "tts": "नंबर एक: कोल्ड ड्रिंक की जगह नींबू पानी। एक कैन में लगभग आठ से नौ चम्मच चीनी होती है!",
+    "show": [
+     {
+      "num": 1,
+      "title": "CHEENI BACHAO",
+      "at": "number"
+     },
+     {
+      "h1": "[8-9] CHAMACH",
+      "at": "8-9"
+     },
+     {
+      "chip": "CHEENI, AIK CAN MEIN!",
+      "c": "red",
+      "at": "cheeni"
+     },
+     {
+      "sticker": "🥤",
+      "at": "cold"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "thinking",
+    "cap": "Number 2: khane se pehle aik glass paani. Pet thoda bhar jaata hai, to aap kam khaate ho.",
+    "tts": "नंबर दो: खाने से पहले एक गिलास पानी। पेट थोड़ा भर जाता है, तो आप कम खाते हो।",
+    "show": [
+     {
+      "num": 2,
+      "title": "KHANE SE PEHLE",
+      "at": "number"
+     },
+     {
+      "chip": "1 GLASS PAANI",
+      "c": "dark",
+      "at": "glass"
+     },
+     {
+      "pills": [
+       [
+        "PET BHARA",
+        "bhar"
+       ],
+       [
+        "KAM KHANA",
+        "kam"
+       ]
+      ]
+     },
+     {
+      "sticker": "glass",
+      "at": "glass"
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "stand",
+    "cap": "Dhyan rakhna: shehad daaloge to calories badhengi. Aur nimbu daanton ko nuqsaan de sakta hai, straw se piyo.",
+    "tts": "ध्यान रखना: शहद डालोगे तो कैलोरीज़ बढ़ेंगी। और नींबू दाँतों को नुक़सान दे सकता है, स्ट्रॉ से पियो।",
+    "show": [
+     {
+      "h2": "DHYAN RAKHNA!",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "SHEHAD = CALORIES",
+        "shehad",
+        "no"
+       ],
+       [
+        "DAANTON KO NUQSAAN",
+        "daanton",
+        "no"
+       ],
+       [
+        "STRAW SE PIYO",
+        "straw",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s7",
+    "pose": "walking",
+    "cap": "Asal kaam: thoda kam khao, roz walk karo. Aap subah kya peete ho? Comment karo, aur Kasrat Lab follow karo!",
+    "tts": "असल काम: थोड़ा कम खाओ, रोज़ वॉक करो। आप सुबह क्या पीते हो? कमेंट करो, और कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h1": "ASAL KAAM:",
+      "at": "@"
+     },
+     {
+      "chip": "KAM KHAO + ROZ WALK",
+      "c": "green",
+      "at": "kam"
+     },
+     {
+      "next": "comment"
+     },
+     {
+      "chip": "AAP SUBAH KYA PEETE HO?",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ]
+   }
+  ]
+ },
+ "full": {
+  "chapters": [
+   {
+    "n": 0,
+    "pill": "KASRAT LAB",
+    "yt": "Shuruaat"
+   },
+   {
+    "n": 1,
+    "title": "SACH KYA HAI?",
+    "label": "HISSA 1",
+    "yt": "Kya charbi pighalti hai?"
+   },
+   {
+    "n": 2,
+    "title": "METABOLISM",
+    "label": "HISSA 2",
+    "yt": "Metabolism ka sach"
+   },
+   {
+    "n": 3,
+    "title": "CHEENI KI JAGAH",
+    "label": "HISSA 3 · FAIDA 1",
+    "pill": "FAIDA 1 · CHEENI KI JAGAH",
+    "yt": "Faida 1: Cheeni ki jagah"
+   },
+   {
+    "n": 4,
+    "title": "KHANE SE PEHLE",
+    "label": "HISSA 4 · FAIDA 2",
+    "pill": "FAIDA 2 · KHANE SE PEHLE",
+    "yt": "Faida 2: Khane se pehle"
+   },
+   {
+    "n": 5,
+    "title": "SARDIYON MEIN",
+    "label": "HISSA 5",
+    "yt": "Sardiyon mein paani"
+   },
+   {
+    "n": 6,
+    "title": "DHYAN RAKHO",
+    "label": "HISSA 6",
+    "yt": "Dhyan rakho"
+   },
+   {
+    "n": 7,
+    "title": "SUBAH KA ROUTINE",
+    "label": "HISSA 7",
+    "yt": "Subah ka routine"
+   },
+   {
+    "n": 8,
+    "pill": "YAAD RAKHO",
+    "yt": "Yaad rakho",
+    "card": false
+   }
+  ],
+  "lines": [
+   {
+    "id": "l01",
+    "ch": 0,
+    "pose": "thinking",
+    "cap": "Subah uthte hi garam paani mein nimbu... log kehte hain is se pet ki charbi pighal jaati hai. Kya ye sach hai?",
+    "tts": "सुबह उठते ही गरम पानी में नींबू... लोग कहते हैं इससे पेट की चर्बी पिघल जाती है। क्या ये सच है?",
+    "show": [
+     {
+      "h1": "GARAM PAANI",
+      "xl": true,
+      "at": "@"
+     },
+     {
+      "h1": "+ [NIMBU]",
+      "at": "nimbu"
+     },
+     {
+      "chip": "CHARBI PIGHLEGI?",
+      "c": "red",
+      "at": "charbi"
+     },
+     {
+      "chip": "SACH YA MYTH?",
+      "c": "dark",
+      "at": "kya"
+     },
+     {
+      "sticker": "glass",
+      "at": "garam"
+     }
+    ]
+   },
+   {
+    "id": "l02",
+    "ch": 0,
+    "pose": "stand",
+    "cap": "Is video mein main bataunga ke ye drink asal mein kya karti hai, kya nahi karti, aur is ka sahi faida kaise uthana hai.",
+    "tts": "इस वीडियो में मैं बताऊँगा कि ये ड्रिंक असल में क्या करती है, क्या नहीं करती, और इसका सही फ़ायदा कैसे उठाना है।",
+    "show": [
+     {
+      "h3": "IS VIDEO MEIN",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "ASAL MEIN KYA KARTI HAI?",
+        "asal",
+        "n"
+       ],
+       [
+        "KYA NAHI KARTI?",
+        "nahi",
+        "n"
+       ],
+       [
+        "SAHI FAIDA KAISE?",
+        "sahi",
+        "n"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l03",
+    "ch": 0,
+    "pose": "stand",
+    "cap": "Aur aakhir mein sardiyon ke liye aik aasaan subah ka routine bhi. To aakhir tak zaroor dekhna!",
+    "tts": "और आख़िर में सर्दियों के लिए एक आसान सुबह का रूटीन भी। तो आख़िर तक ज़रूर देखना!",
+    "show": [
+     {
+      "h3": "AAKHIR MEIN",
+      "at": "@"
+     },
+     {
+      "h1": "SUBAH KA ROUTINE",
+      "at": "subah"
+     },
+     {
+      "chip": "AAKHIR TAK DEKHNA!",
+      "c": "red",
+      "at": "to"
+     },
+     {
+      "sticker": "❄️",
+      "at": "sardiyon"
+     }
+    ]
+   },
+   {
+    "id": "l04",
+    "ch": 1,
+    "pose": "thinking",
+    "cap": "Pehle seedhi baat. Koi bhi drink, chahe garam paani ho, nimbu ho ya green tea, charbi ko pighla nahi sakti.",
+    "tts": "पहले सीधी बात। कोई भी ड्रिंक, चाहे गरम पानी हो, नींबू हो या ग्रीन टी, चर्बी को पिघला नहीं सकती।",
+    "show": [
+     {
+      "chip": "SEEDHI BAAT",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "pills": [
+       [
+        "GARAM PAANI",
+        "garam"
+       ],
+       [
+        "NIMBU",
+        "nimbu"
+       ],
+       [
+        "GREEN TEA",
+        "green"
+       ]
+      ]
+     },
+     {
+      "strike": [
+       "= CHARBI GAYAB"
+      ],
+      "at": "charbi",
+      "x": "nahi",
+      "stamp": "MYTH",
+      "stamp_at": "sakti"
+     }
+    ]
+   },
+   {
+    "id": "l05",
+    "ch": 1,
+    "pose": "stand",
+    "cap": "Charbi garmi se nahi pighalti. Wo tab kam hoti hai jab khane se kam energy milti hai, aur jism jama charbi kharch karta hai.",
+    "tts": "चर्बी गर्मी से नहीं पिघलती। वो तब कम होती है जब खाने से कम एनर्जी मिलती है, और जिस्म जमा चर्बी ख़र्च करता है।",
+    "show": [
+     {
+      "h2": "CHARBI KAB GHATTI HAI?",
+      "at": "@"
+     },
+     {
+      "bars": true,
+      "in": "khane",
+      "out": "kharch"
+     },
+     {
+      "chip": "KHARCH > KHANA",
+      "c": "lime",
+      "at": "kharch+0.6"
+     }
+    ]
+   },
+   {
+    "id": "l06",
+    "ch": 1,
+    "pose": "stand",
+    "cap": "Isi ko calorie deficit kehte hain. Pichli video mein ye poora formula samjhaya tha, link description mein hai.",
+    "tts": "इसी को कैलोरी डेफ़िसिट कहते हैं। पिछली वीडियो में ये पूरा फ़ॉर्मूला समझाया था, लिंक डिस्क्रिप्शन में है।",
+    "show": [
+     {
+      "h1": "[CALORIE DEFICIT]",
+      "at": "calorie"
+     },
+     {
+      "chip": "PICHLI VIDEO: POORA FORMULA",
+      "c": "dark",
+      "at": "pichli"
+     },
+     {
+      "chip": "LINK DESCRIPTION MEIN",
+      "c": "red",
+      "at": "link"
+     }
+    ]
+   },
+   {
+    "id": "l07",
+    "ch": 1,
+    "pose": "thinking",
+    "cap": "Aur detox? Jism ki safai ka kaam aap ka liver aur kidneys roz khud karte hain. Is ke liye kisi khaas drink ki zaroorat nahi.",
+    "tts": "और डिटॉक्स? जिस्म की सफ़ाई का काम आपका लिवर और किडनीज़ रोज़ ख़ुद करते हैं। इसके लिए किसी ख़ास ड्रिंक की ज़रूरत नहीं।",
+    "show": [
+     {
+      "h1": "DETOX?",
+      "xl": true,
+      "at": "detox"
+     },
+     {
+      "pills": [
+       [
+        "LIVER",
+        "liver"
+       ],
+       [
+        "KIDNEYS",
+        "kidneys"
+       ]
+      ]
+     },
+     {
+      "chip": "ROZ KHUD SAFAI KARTE HAIN",
+      "c": "green",
+      "at": "roz"
+     },
+     {
+      "chip": "KHAAS DRINK? ZAROORAT NAHI",
+      "c": "dark",
+      "at": "khaas"
+     }
+    ]
+   },
+   {
+    "id": "l08",
+    "ch": 2,
+    "pose": "stand",
+    "cap": "Haan, paani peene ke baad metabolism thodi der ke liye halka sa tez hota hai.",
+    "tts": "हाँ, पानी पीने के बाद मेटाबॉलिज़्म थोड़ी देर के लिए हल्का सा तेज़ होता है।",
+    "show": [
+     {
+      "h3": "PAANI PEENE KE BAAD",
+      "at": "@"
+     },
+     {
+      "h1": "METABOLISM",
+      "xl": true,
+      "at": "metabolism"
+     },
+     {
+      "chip": "THODI DER KE LIYE",
+      "c": "dark",
+      "at": "thodi"
+     },
+     {
+      "chip": "HALKA SA TEZ",
+      "c": "green",
+      "at": "halka"
+     }
+    ]
+   },
+   {
+    "id": "l09",
+    "ch": 2,
+    "pose": "thinking",
+    "cap": "Lekin ye farq bohat chhota hai. Sirf is ke bharose wazan kam nahi hota.",
+    "tts": "लेकिन ये फ़र्क़ बहुत छोटा है। सिर्फ़ इसके भरोसे वज़न कम नहीं होता।",
+    "show": [
+     {
+      "meter": "FARQ",
+      "fill": 0.07,
+      "at": "farq"
+     },
+     {
+      "h1": "BOHAT CHHOTA",
+      "at": "chhota"
+     },
+     {
+      "chip": "SIRF IS SE WAZAN KAM NAHI",
+      "c": "red",
+      "at": "sirf"
+     }
+    ]
+   },
+   {
+    "id": "l10",
+    "ch": 2,
+    "pose": "stand",
+    "cap": "Aur garam ho ya thanda, dono mein koi bada farq nahi. Jo paani aap aasaani se zyada pee sako, wohi behtar.",
+    "tts": "और गरम हो या ठंडा, दोनों में कोई बड़ा फ़र्क़ नहीं। जो पानी आप आसानी से ज़्यादा पी सको, वही बेहतर।",
+    "show": [
+     {
+      "vs": [
+       {
+        "e": "🔥",
+        "label": "GARAM",
+        "at": "garam"
+       },
+       {
+        "e": "🧊",
+        "label": "THANDA",
+        "at": "thanda"
+       }
+      ],
+      "mid": "=",
+      "mid_at": "dono"
+     },
+     {
+      "chip": "JO ZYADA PEE SAKO, WOHI",
+      "c": "green",
+      "at": "jo"
+     }
+    ]
+   },
+   {
+    "id": "l11",
+    "ch": 3,
+    "pose": "stand",
+    "cap": "Ab asli faida. Number 1: subah meethi chai, juice ya cold drink ki jagah ye piyo, to bohat si cheeni bach jaati hai.",
+    "tts": "अब असली फ़ायदा। नंबर एक: सुबह मीठी चाय, जूस या कोल्ड ड्रिंक की जगह ये पियो, तो बहुत सी चीनी बच जाती है।",
+    "show": [
+     {
+      "num": 1,
+      "title": "CHEENI KI JAGAH",
+      "at": "number"
+     },
+     {
+      "foods": [
+       [
+        "MEETHI CHAI",
+        "meethi",
+        "no"
+       ],
+       [
+        "JUICE",
+        "juice",
+        "no"
+       ],
+       [
+        "COLD DRINK",
+        "cold",
+        "no"
+       ]
+      ]
+     },
+     {
+      "chip": "BOHAT SI CHEENI BACHI!",
+      "c": "green",
+      "at": "bohat"
+     }
+    ]
+   },
+   {
+    "id": "l12",
+    "ch": 3,
+    "pose": "thinking",
+    "cap": "Aik can cold drink mein lagbhag 8-9 chamach cheeni hoti hai. Yani takreeban 140 calories!",
+    "tts": "एक कैन कोल्ड ड्रिंक में लगभग आठ से नौ चम्मच चीनी होती है। यानी तक़रीबन एक सौ चालीस कैलोरीज़!",
+    "show": [
+     {
+      "h3": "AIK CAN COLD DRINK",
+      "at": "@"
+     },
+     {
+      "h1": "[8-9] CHAMACH CHEENI",
+      "at": "8-9"
+     },
+     {
+      "count": 140,
+      "fmt": "TAQREEBAN {n} CALORIES",
+      "style": "chip red",
+      "at": "140"
+     },
+     {
+      "sticker": "🥤",
+      "at": "can"
+     }
+    ]
+   },
+   {
+    "id": "l13",
+    "ch": 3,
+    "pose": "stand",
+    "cap": "Jab ke saade nimbu paani mein calories na hone ke barabar hain.",
+    "tts": "जबकि सादे नींबू पानी में कैलोरीज़ ना होने के बराबर हैं।",
+    "show": [
+     {
+      "vs": [
+       {
+        "e": "🥤",
+        "label": "COLD DRINK",
+        "val": "140 CAL",
+        "c": "red",
+        "at": "@"
+       },
+       {
+        "e": "🍋",
+        "label": "NIMBU PAANI",
+        "val": "BOHAT KAM",
+        "c": "green",
+        "at": "nimbu"
+       }
+      ],
+      "mid": "VS",
+      "mid_at": "@+0.3"
+     }
+    ]
+   },
+   {
+    "id": "l14",
+    "ch": 3,
+    "pose": "flex",
+    "cap": "Roz sirf aik cold drink chhodo, to aik mahine mein 4,000 se zyada calories bachti hain.",
+    "tts": "रोज़ सिर्फ़ एक कोल्ड ड्रिंक छोड़ो, तो एक महीने में चार हज़ार से ज़्यादा कैलोरीज़ बचती हैं।",
+    "show": [
+     {
+      "h3": "ROZ AIK COLD DRINK KAM",
+      "at": "@"
+     },
+     {
+      "h2": "30 DIN × 140 CALORIES",
+      "at": "mahine"
+     },
+     {
+      "count": 4200,
+      "fmt": "= {n}",
+      "big": true,
+      "style": "h1 xl lime",
+      "at": "4000"
+     },
+     {
+      "chip": "CALORIES BACHIN!",
+      "c": "green",
+      "at": "bachti"
+     }
+    ]
+   },
+   {
+    "id": "l15",
+    "ch": 4,
+    "pose": "stand",
+    "cap": "Number 2: khane se aadha ghanta pehle aik ya do glass paani piyo.",
+    "tts": "नंबर दो: खाने से आधा घंटा पहले एक या दो गिलास पानी पियो।",
+    "show": [
+     {
+      "num": 2,
+      "title": "KHANE SE PEHLE",
+      "at": "number"
+     },
+     {
+      "chip": "30 MINUTE PEHLE",
+      "c": "dark",
+      "at": "aadha"
+     },
+     {
+      "chip": "1-2 GLASS PAANI",
+      "c": "lime",
+      "at": "glass"
+     },
+     {
+      "sticker": "glass",
+      "at": "glass"
+     }
+    ]
+   },
+   {
+    "id": "l16",
+    "ch": 4,
+    "pose": "thinking",
+    "cap": "Pet thoda bhar jaata hai, aur kayi logon ko is se kam khaane mein madad milti hai.",
+    "tts": "पेट थोड़ा भर जाता है, और कई लोगों को इससे कम खाने में मदद मिलती है।",
+    "show": [
+     {
+      "items": [
+       [
+        "PET THODA BHAR JAATA HAI",
+        "pet",
+        "ok"
+       ],
+       [
+        "KAM KHANE MEIN MADAD",
+        "kam",
+        "ok"
+       ]
+      ]
+     },
+     {
+      "chip": "AASAAN TRICK!",
+      "c": "green",
+      "at": "madad"
+     }
+    ]
+   },
+   {
+    "id": "l17",
+    "ch": 4,
+    "pose": "stand",
+    "cap": "Aur kabhi kabhi jise hum bhook samajhte hain, wo asal mein pyaas hoti hai. Pehle paani, phir dekho.",
+    "tts": "और कभी कभी जिसे हम भूख समझते हैं, वो असल में प्यास होती है। पहले पानी, फिर देखो।",
+    "show": [
+     {
+      "h1": "[BHOOK] YA [PYAAS]?",
+      "at": "bhook"
+     },
+     {
+      "items": [
+       [
+        "PEHLE PAANI",
+        "pehle",
+        "n"
+       ],
+       [
+        "PHIR DEKHO",
+        "phir",
+        "n"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l18",
+    "ch": 5,
+    "pose": "thinking",
+    "cap": "Sardiyon mein pyaas kam lagti hai, is liye hum paani bhi kam peete hain.",
+    "tts": "सर्दियों में प्यास कम लगती है, इसलिए हम पानी भी कम पीते हैं।",
+    "show": [
+     {
+      "h1": "SARDIYON MEIN",
+      "at": "@"
+     },
+     {
+      "chip": "PYAAS KAM",
+      "c": "red",
+      "at": "pyaas"
+     },
+     {
+      "chip": "PAANI BHI KAM",
+      "c": "red",
+      "at": "paani"
+     },
+     {
+      "sticker": "❄️",
+      "at": "@"
+     }
+    ]
+   },
+   {
+    "id": "l19",
+    "ch": 5,
+    "pose": "stand",
+    "cap": "Lekin jism ko paani phir bhi chahiye. Yahan garam paani kaam aata hai, kyunke sardi mein ye peena aasaan lagta hai.",
+    "tts": "लेकिन जिस्म को पानी फिर भी चाहिए। यहाँ गरम पानी काम आता है, क्योंकि सर्दी में ये पीना आसान लगता है।",
+    "show": [
+     {
+      "h3": "JISM KO PAANI PHIR BHI CHAHIYE",
+      "at": "@"
+     },
+     {
+      "h1": "[GARAM PAANI]",
+      "xl": true,
+      "at": "garam"
+     },
+     {
+      "chip": "SARDI MEIN PEENA AASAAN",
+      "c": "green",
+      "at": "sardi"
+     },
+     {
+      "sticker": "glass",
+      "at": "garam"
+     }
+    ]
+   },
+   {
+    "id": "l20",
+    "ch": 5,
+    "pose": "thinking",
+    "cap": "Aasaan check: peshaab ka rang halka peela ho to theek, gehra peela ho to paani badhao.",
+    "tts": "आसान चेक: पेशाब का रंग हल्का पीला हो तो ठीक, गहरा पीला हो तो पानी बढ़ाओ।",
+    "show": [
+     {
+      "h2": "AASAAN CHECK",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "HALKA PEELA = THEEK",
+        "halka",
+        "#FFF2A0"
+       ],
+       [
+        "GEHRA PEELA = PAANI BADHAO",
+        "gehra",
+        "#E09A00"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l21",
+    "ch": 6,
+    "pose": "stand",
+    "cap": "Ab kuch zaroori baatein. Pehli: shehad daala to calories bhi aayengi. Aik bada chamach shehad, lagbhag 60 calories.",
+    "tts": "अब कुछ ज़रूरी बातें। पहली: शहद डाला तो कैलोरीज़ भी आएँगी। एक बड़ा चम्मच शहद, लगभग साठ कैलोरीज़।",
+    "show": [
+     {
+      "h3": "ZAROORI BAATEIN",
+      "at": "@"
+     },
+     {
+      "h1": "SHEHAD = CALORIES",
+      "at": "shehad"
+     },
+     {
+      "count": 60,
+      "fmt": "1 BADA CHAMACH: {n} CAL",
+      "style": "chip red",
+      "at": "60"
+     },
+     {
+      "sticker": "🍯",
+      "at": "shehad"
+     }
+    ]
+   },
+   {
+    "id": "l22",
+    "ch": 6,
+    "pose": "thinking",
+    "cap": "Doosri: nimbu ka khatta pan daanton ki upar wali tah ko kamzor kar sakta hai. Straw se piyo, baad mein saade paani se kulli karo.",
+    "tts": "दूसरी: नींबू का खट्टापन दाँतों की ऊपर वाली तह को कमज़ोर कर सकता है। स्ट्रॉ से पियो, बाद में सादे पानी से कुल्ली करो।",
+    "show": [
+     {
+      "h2": "NIMBU + DAANT",
+      "at": "@"
+     },
+     {
+      "chip": "UPAR KI TAH KAMZOR",
+      "c": "red",
+      "at": "kamzor"
+     },
+     {
+      "items": [
+       [
+        "STRAW SE PIYO",
+        "straw",
+        "ok"
+       ],
+       [
+        "BAAD MEIN KULLI",
+        "kulli",
+        "ok"
+       ]
+      ]
+     },
+     {
+      "sticker": "🦷",
+      "at": "daanton"
+     }
+    ]
+   },
+   {
+    "id": "l23",
+    "ch": 6,
+    "pose": "stand",
+    "cap": "Aur foran brush mat karo, aadha ghanta ruk jao.",
+    "tts": "और फ़ौरन ब्रश मत करो, आधा घंटा रुक जाओ।",
+    "show": [
+     {
+      "strike": [
+       "FORAN BRUSH"
+      ],
+      "at": "@",
+      "x": "mat"
+     },
+     {
+      "h1": "[30] MINUTE RUKO",
+      "at": "aadha"
+     }
+    ]
+   },
+   {
+    "id": "l24",
+    "ch": 6,
+    "pose": "thinking",
+    "cap": "Teesri: agar acidity ya seene mein jalan hoti hai aur nimbu se badhti hai, to nimbu chhod do. Saada neem garam paani bhi kaafi hai.",
+    "tts": "तीसरी: अगर एसिडिटी या सीने में जलन होती है और नींबू से बढ़ती है, तो नींबू छोड़ दो। सादा नीम गरम पानी भी काफ़ी है।",
+    "show": [
+     {
+      "h2": "ACIDITY YA JALAN?",
+      "at": "acidity"
+     },
+     {
+      "items": [
+       [
+        "NIMBU CHHOD DO",
+        "chhod",
+        "no"
+       ],
+       [
+        "SAADA NEEM GARAM PAANI",
+        "saada",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l25",
+    "ch": 6,
+    "pose": "stand",
+    "cap": "Aur paani bohat garam na ho. Utna hi garam jitna aaram se pee sako, warna munh aur gala jal sakta hai.",
+    "tts": "और पानी बहुत गरम ना हो। उतना ही गरम जितना आराम से पी सको, वरना मुँह और गला जल सकता है।",
+    "show": [
+     {
+      "strike": [
+       "BOHAT GARAM"
+      ],
+      "at": "@",
+      "x": "na"
+     },
+     {
+      "chip": "BAS NEEM GARAM",
+      "c": "green",
+      "at": "utna"
+     },
+     {
+      "chip": "WARNA MUNH, GALA JAL SAKTA HAI",
+      "c": "red",
+      "at": "warna"
+     },
+     {
+      "sticker": "🔥",
+      "at": "bohat"
+     }
+    ]
+   },
+   {
+    "id": "l26",
+    "ch": 7,
+    "pose": "stand",
+    "cap": "To ye raha sardiyon ka aasaan subah ka routine.",
+    "tts": "तो ये रहा सर्दियों का आसान सुबह का रूटीन।",
+    "show": [
+     {
+      "h3": "SARDIYON KA AASAAN",
+      "at": "@"
+     },
+     {
+      "h1": "SUBAH KA ROUTINE",
+      "xl": true,
+      "at": "subah"
+     },
+     {
+      "sticker": "❄️",
+      "at": "sardiyon"
+     }
+    ]
+   },
+   {
+    "id": "l27",
+    "ch": 7,
+    "pose": "stand",
+    "cap": "Uthte hi aik glass neem garam paani, chahe nimbu daal kar. Phir das minute walk ya halki kasrat.",
+    "tts": "उठते ही एक गिलास नीम गरम पानी, चाहे नींबू डालकर। फिर दस मिनट वॉक या हल्की कसरत।",
+    "show": [
+     {
+      "items": [
+       [
+        "1 GLASS NEEM GARAM PAANI",
+        "glass",
+        "n"
+       ],
+       [
+        "NIMBU? AAP KI MARZI",
+        "nimbu",
+        "n"
+       ],
+       [
+        "10 MINUTE WALK / KASRAT",
+        "das",
+        "n"
+       ]
+      ]
+     },
+     {
+      "sticker": "glass",
+      "at": "glass"
+     }
+    ]
+   },
+   {
+    "id": "l28",
+    "ch": 7,
+    "pose": "walking",
+    "cap": "Nashte mein protein rakho, jaise anda, daal ya dahi. Aur din bhar paani peete raho.",
+    "tts": "नाश्ते में प्रोटीन रखो, जैसे अंडा, दाल या दही। और दिन भर पानी पीते रहो।",
+    "show": [
+     {
+      "h3": "NASHTE MEIN",
+      "at": "@"
+     },
+     {
+      "h1": "[PROTEIN]",
+      "xl": true,
+      "at": "protein"
+     },
+     {
+      "foods": [
+       [
+        "ANDA",
+        "anda",
+        "ok"
+       ],
+       [
+        "DAAL",
+        "daal",
+        "ok"
+       ],
+       [
+        "DAHI",
+        "dahi",
+        "ok"
+       ]
+      ]
+     },
+     {
+      "chip": "DIN BHAR PAANI",
+      "c": "dark",
+      "at": "din"
+     }
+    ]
+   },
+   {
+    "id": "l29",
+    "ch": 8,
+    "pose": "stand",
+    "cap": "Yaad rakho: garam paani aur nimbu jaadu nahi, magar achi aadat zaroor hai. Asal kaam: thoda kam khao aur roz hilo.",
+    "tts": "याद रखो: गरम पानी और नींबू जादू नहीं, मगर अच्छी आदत ज़रूर है। असल काम: थोड़ा कम खाओ और रोज़ हिलो।",
+    "show": [
+     {
+      "strike": [
+       "JAADU"
+      ],
+      "at": "jaadu",
+      "x": "nahi"
+     },
+     {
+      "chip": "ACHI AADAT ZAROOR",
+      "c": "green",
+      "at": "achi"
+     },
+     {
+      "items": [
+       [
+        "THODA KAM KHAO",
+        "khao",
+        "ok"
+       ],
+       [
+        "ROZ HILO",
+        "hilo",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l30",
+    "ch": 8,
+    "pose": "thinking",
+    "cap": "Kidney, dil ki bimari ya koi aur masla ho, to paani kitna peena hai, ye apne doctor se pooch lo.",
+    "tts": "किडनी, दिल की बीमारी या कोई और मसला हो, तो पानी कितना पीना है, ये अपने डॉक्टर से पूछ लो।",
+    "show": [
+     {
+      "plus": true,
+      "at": "@"
+     },
+     {
+      "h2": "KIDNEY YA DIL KI BIMARI?",
+      "at": "kidney"
+     },
+     {
+      "chip": "PAANI KITNA? DOCTOR SE POOCHO",
+      "c": "green",
+      "at": "doctor"
+     }
+    ]
+   },
+   {
+    "id": "l31",
+    "ch": 8,
+    "pose": "flex",
+    "cap": "Comment mein batao, aap subah sab se pehle kya peete ho? Aur aisi aur videos ke liye Kasrat Lab ko subscribe karo!",
+    "tts": "कमेंट में बताओ, आप सुबह सबसे पहले क्या पीते हो? और ऐसी और वीडियोज़ के लिए कसरत लैब को सब्सक्राइब करो!",
+    "show": [
+     {
+      "chip": "COMMENT: AAP SUBAH KYA PEETE HO?",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "subscribe",
+      "at": "kasrat",
+      "bump": "subscribe"
+     },
+     {
+      "h1": "PAANI PIYO, [FIT RAHO!]",
+      "at": "subscribe+0.7"
+     }
+    ]
+   }
+  ]
+ },
+ "thumbs": {
+  "A": {
+   "name": "A-charbi-gayab",
+   "l1": "GARAM PAANI",
+   "l2": "+ NIMBU =",
+   "stamp": "CHARBI GAYAB?",
+   "sub": "SACH YA MYTH?",
+   "pose": "thinking",
+   "prop": "glass"
+  },
+  "B": {
+   "name": "B-jaadu-vs-sach",
+   "left": "CHARBI PIGHLEGI?",
+   "left_tag": "MYTH",
+   "left_pose": "thinking",
+   "left_prop": "glass",
+   "right": "2 ASLI FAIDE",
+   "right_tag": "YE SACH HAI",
+   "right_pose": "flex"
+  },
+  "C": {
+   "name": "C-2-asli-faide",
+   "num": "2",
+   "top": "ASLI",
+   "word": "FAIDE",
+   "chip": "GARAM PAANI + NIMBU",
+   "sub": "CHARBI? SACH SUNO",
+   "pose": "flex"
+  }
+ },
+ "upload": {
+  "short": {
+   "title": "Garam Paani + Nimbu = Charbi Gayab? 🍋 Sach Suno! #shorts",
+   "description": "Subah khaali pet garam paani aur nimbu se pet ki charbi pighalti hai? Seedhi baat: koi drink charbi nahi pighlati. Charbi tab ghatti hai jab khana kam aur kharch zyada ho.\n\nLekin ye bekaar bhi nahi:\n1) Cold drink / meethi chai ki jagah piyo: aik can cold drink mein lagbhag 8-9 chamach cheeni hoti hai.\n2) Khane se pehle aik glass paani: pet thoda bhar jaata hai, khana thoda kam.\n\nDhyan: shehad se calories badhti hain; nimbu daanton ke liye khatta hai, straw se piyo.\n\nAap subah sab se pehle kya peete ho? Comment mein batao!\n\nYe aam maloomat hai, ilaaj nahi. Koi bimari ho to doctor se mashwara karein.",
+   "hashtags": [
+    "#shorts",
+    "#garampaani",
+    "#nimbupaani",
+    "#weightloss",
+    "#kasratlab"
+   ],
+   "tags": [
+    "garam paani",
+    "nimbu paani",
+    "lemon water",
+    "garam paani se wazan kam",
+    "pet ki charbi",
+    "belly fat",
+    "weight loss tips urdu",
+    "weight loss hindi",
+    "detox water",
+    "subah khali pet garam paani",
+    "sardiyon mein paani",
+    "kasrat lab"
+   ],
+   "pinned": "Aap subah sab se pehle kya peete ho? 🍋 Garam paani, chai ya kuch aur? Neeche batao 👇"
+  },
+  "full": {
+   "title": "Garam Paani aur Nimbu se Charbi Pighalti Hai? Sach + 2 Asli Faide | Kasrat Lab",
+   "intro": "Subah uthte hi garam paani mein nimbu... kya is se pet ki charbi sach mein pighalti hai? Is video mein seedha sach: ye drink kya karti hai, kya nahi karti, aur is ke 2 asli faide kaise uthayein. Aakhir mein sardiyon ka aasaan subah ka routine bhi.",
+   "points": [
+    "Koi drink charbi nahi pighlati; charbi calorie deficit se ghatti hai",
+    "Detox ka kaam liver aur kidneys khud karte hain",
+    "Metabolism ka farq bohat chhota hai",
+    "Faida 1: cold drink / meethi chai ki jagah (aik can = lagbhag 8-9 chamach cheeni, ~140 calories)",
+    "Faida 2: khane se 30 minute pehle 1-2 glass paani",
+    "Sardiyon mein paani kam peete hain: garam paani madad karta hai",
+    "Dhyan: shehad ki calories, daanton ki hifazat, acidity, bohat garam paani"
+   ],
+   "hashtags": [
+    "#garampaani",
+    "#nimbupaani",
+    "#weightloss",
+    "#kasratlab"
+   ],
+   "tags": [
+    "garam paani aur nimbu",
+    "lemon water for weight loss",
+    "garam paani se pet kam",
+    "nimbu paani ke fayde",
+    "pet ki charbi kaise kam kare",
+    "belly fat urdu",
+    "weight loss tips in urdu",
+    "weight loss hindi",
+    "detox drink sach",
+    "metabolism",
+    "calorie deficit urdu",
+    "sardiyon mein paani",
+    "subah ka routine",
+    "kasrat lab"
+   ],
+   "pinned": "Aap subah sab se pehle kya peete ho? 🍋☕ Comment mein batao! Pichli video (pet ki charbi ka asal formula) bhi zaroor dekho.",
+   "related": "01-full"
+  }
+ }
+}

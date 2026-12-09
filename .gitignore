@@ -8,3 +8,16 @@
 # full video: big generated mixes, rebuilt by tools/voice.py and tools/sfx.py
 videos/01-full/assets/voice.wav
 videos/01-full/assets/sfx.wav
+
+# engine episodes: big generated audio (rebuilt by engine/tts.py, voice.py, sfx.py), logs, QA sheets
+videos/*/audio/*/blk*.wav
+videos/*/short/assets/voice.wav
+videos/*/short/assets/sfx.wav
+videos/*/full/assets/voice.wav
+videos/*/full/assets/sfx.wav
+videos/*/renders/qa-sheet.jpg
+videos/*/*/renders/qa-sheet.jpg
+videos/*/*.log
+videos/*/audio/*.log
+**/__pycache__/
+videos/*/audio/*/transcript.json

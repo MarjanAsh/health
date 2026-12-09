@@ -21,11 +21,13 @@ Myth wali videos sab se zyada chalti hain, kyun ke pehle hi second mein hairat h
 
 ## 30 videos
 
+Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon mein #3 sardiyon wala topic).
+
 | # | Topic | Shuru ki line (hook) |
 |---|---|---|
 | 1 | ✅ Crunches se pet kam nahi hota | "Roz 100 crunches... phir bhi pet wahin?" |
-| 2 | Garam paani aur lemon se charbi pighalti hai? | "Subah garam paani nimbu... charbi gayab? Ruko!" |
-| 3 | Roti bilkul chhod do to wazan kam? | "Roti band, wazan kam? Itna asaan nahi!" |
+| 2 | ✅ Garam paani aur lemon se charbi pighalti hai? | "Subah garam paani nimbu... charbi gayab? Ruko!" |
+| 3 | Sardiyon mein exercise ka bahana (abhi sardiyan hain) | "Thand hai, kal karenge? Bahana khatam!" |
 | 4 | 5 minute subah ki exercise, bina saman | "Gym nahi? Koi baat nahi, 5 minute do!" |
 | 5 | Push-up ki 3 aam ghaltiyan | "Push-up karte ho? 90% log ye ghalti karte hain!" |
 | 6 | Squat sahi kaise karein | "Squat se ghutne dukhte hain? Tareeqa ghalat hai!" |
@@ -41,7 +43,7 @@ Myth wali videos sab se zyada chalti hain, kyun ke pehle hi second mein hairat h
 | 16 | Core mazboot karne ki 3 exercises | "Pet ke muscles mazboot, kamar seedhi!" |
 | 17 | Cold drink mein kitni cheeni? | "Ek bottle cold drink... kitne chammach cheeni?" |
 | 18 | Paidal chalne ke 5 faide | "Sirf chalne se itna kuch? Suno!" |
-| 19 | Sardiyon mein exercise ka bahana | "Thand hai, kal karenge? Bahana khatam!" |
+| 19 | Roti bilkul chhod do to wazan kam? | "Roti band, wazan kam? Itna asaan nahi!" |
 | 20 | 1 minute jumping jacks challenge | "1 minute, kitne jumping jacks? Comment karo!" |
 | 21 | Dumbbell nahi? Paani ki bottle lo | "Ghar mein dumbbell nahi? Fridge kholo!" |
 | 22 | Protein sirf body builders ke liye? | "Protein? Wo to pehlwanon ke liye hai... ghalat!" |

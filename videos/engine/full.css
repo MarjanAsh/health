@@ -1,0 +1,37 @@
+:root { --ink:#141414; --accent:var(--color-accent, #E8262A); --word:var(--color-word, #B8F23A); --ok:#22A447; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1920px; height:1080px; overflow:hidden; background:#FFC531; }
+#root { position:relative; width:1920px; height:1080px; overflow:hidden; font-family:"Archivo Black", sans-serif; color:#fff; }
+.stage, .panel, .card { position:absolute; inset:0; }
+#bg { position:absolute; inset:0; overflow:hidden; --g:#FFC531; background:var(--g); }
+.rays { position:absolute; left:23%; top:58%; width:4400px; height:4400px; margin:-2200px 0 0 -2200px;
+  background:repeating-conic-gradient(from 0deg, rgba(255,255,255,.17) 0deg 6deg, rgba(255,255,255,0) 6deg 15deg); }
+.dots { position:absolute; inset:0; background-image:radial-gradient(rgba(0,0,0,.10) 2.4px, transparent 2.9px); background-size:26px 26px; }
+.floor { position:absolute; height:90px; border-radius:50%; background:rgba(0,0,0,.20); }
+.cw { position:absolute; inset:0; }
+.char { position:absolute; display:block; }
+.kicks { position:absolute; inset:0; }
+.kick { position:absolute; left:780px; top:112px; font-size:28px; line-height:1; color:var(--word); letter-spacing:.05em; padding:10px 22px 12px; border:4px solid var(--word); border-radius:999px; background:var(--ink); box-shadow:0 6px 0 rgba(0,0,0,.3); white-space:nowrap; }
+.wm { position:absolute; right:192px; top:108px; display:flex; align-items:center; gap:10px; font-size:24px; color:#fff; -webkit-text-stroke:6px var(--ink); paint-order:stroke fill; opacity:.9; white-space:nowrap; }
+.wm svg { width:42px; height:42px; }
+.pin { position:absolute; inset:0; }
+/* the text column, right of the character */
+.col { position:absolute; left:780px; top:176px; width:940px; height:690px; display:flex; align-items:center; justify-content:center; }
+.colz { display:flex; flex-direction:column; align-items:center; gap:26px; text-align:center; transform-origin:50% 50%; }
+:root { --h1:88px; --h1xl:120px; --h2:60px; --h3:38px; --chip:42px; --pill:40px; --item:50px; --ic:70px; --bn:150px; --gap:26px; --stk:1; }
+/* chapter card */
+.cin { position:absolute; inset:0; overflow:hidden; background:var(--g); display:flex; align-items:center; justify-content:center; gap:44px; }
+.crays { position:absolute; left:50%; top:50%; width:4400px; height:4400px; margin:-2200px 0 0 -2200px;
+  background:repeating-conic-gradient(from 0deg, rgba(255,255,255,.17) 0deg 6deg, rgba(255,255,255,0) 6deg 15deg); }
+.cnum, .ctit { position:relative; }
+.cnum { width:210px; height:210px; border-radius:50%; background:var(--accent); border:10px solid var(--ink); box-shadow:0 12px 0 var(--ink); -webkit-text-stroke:14px var(--ink); paint-order:stroke fill; font-size:140px; line-height:190px; text-align:center; flex:none; }
+.ctit { display:flex; flex-direction:column; gap:10px; }
+.ctit .k { font-size:40px; color:var(--word); letter-spacing:.06em; -webkit-text-stroke:10px var(--ink); paint-order:stroke fill; white-space:nowrap; }
+.ctit .t { font-size:120px; line-height:1; color:#fff; -webkit-text-stroke:18px var(--ink); paint-order:stroke fill; text-shadow:0 10px 0 var(--ink); white-space:nowrap; }
+.cbar { position:absolute; left:0; right:0; bottom:0; height:20px; border-top:5px solid var(--ink); background:linear-gradient(90deg, var(--accent), var(--word)); transform-origin:0 50%; }
+/* captions */
+#captions { position:absolute; inset:0; pointer-events:none; }
+.cg { position:absolute; left:210px; width:1500px; bottom:108px; text-align:center; font-size:58px; line-height:1.05; color:#fff;
+  -webkit-text-stroke:11px var(--ink); paint-order:stroke fill; text-shadow:0 6px 0 var(--ink); text-transform:uppercase; opacity:0; visibility:hidden;
+  display:flex; flex-wrap:wrap; justify-content:center; column-gap:.3em; }
+.w { display:inline-block; }

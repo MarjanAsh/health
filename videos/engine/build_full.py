@@ -1,0 +1,227 @@
+"""Builds <episode>/full/index.html (1920x1080) from episode.json + full/timing.json.
+
+usage: python3 engine/build_full.py <episode dir> [--fake]   (--fake: timing from text, for layout work)
+The character stands on the left (one stage per run of lines with the same chapter and pose),
+each line's "show" elements fill the column on the right, a title card opens every chapter
+that has a title, a pill names the chapter, captions run along the bottom.
+Writes full/index.html, full/chapters.json (YouTube chapters) and full/sfx-cues-plan.json."""
+import json, os, shutil, sys, wave
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from lib import ENGINE, Line, JS_HEAD, caption_groups, caption_html, esc, flask, project_files, show, word_times
+
+EP = os.path.abspath(sys.argv[1]); P = f"{EP}/full"
+ep = json.load(open(f"{EP}/episode.json")); script = ep["full"]["lines"]
+CH = {c["n"]: c for c in ep["full"]["chapters"]}
+project_files(P, f"{ep['slug']}-full")
+W, H, END_HOLD = 1920, 1080, 3.0
+_pj = json.load(open(f"{ENGINE}/assets/full/poses.json")); POSES = _pj["poses"]
+
+def has_card(ch): return bool(CH.get(ch, {}).get("title")) and CH[ch].get("card", True)
+
+if "--fake" in sys.argv:
+    t = 0.35; timing = []; prev = 0
+    for l in script:
+        if l["ch"] != prev: t += 1.45 if has_card(l["ch"]) else 0.7; prev = l["ch"]
+        d = len(l["cap"].split()) / 2.6 + 0.4
+        timing.append({"id": l["id"], "ch": l["ch"], "start": round(t, 3), "dur": round(d, 3), "speech": [0.2, round(d - 0.2, 3)], "pauses": []}); t += d + 0.32
+    VO_LEN = t
+else:
+    timing = json.load(open(f"{P}/timing.json"))
+    with wave.open(f"{P}/assets/voice.wav") as wf: VO_LEN = round(wf.getnframes() / wf.getframerate(), 3)
+T = {x["id"]: x for x in timing}
+TOTAL = round(timing[-1]["start"] + timing[-1]["speech"][1] + END_HOLD, 2)
+WORDS = {l["id"]: word_times(l["cap"], T[l["id"]]) for l in script}
+groups = caption_groups(script, WORDS, 4, TOTAL, 0.5)
+
+GROUND = ["#FFC531", "#2B9BF0", "#FF6B2C"]
+# a line "starts" when its voice starts and "ends" when its voice ends (files carry silent edges)
+slot = {l["id"]: round(T[l["id"]]["start"] + T[l["id"]]["speech"][0], 3) for l in script}
+ends = {l["id"]: round(T[l["id"]]["start"] + T[l["id"]]["speech"][1], 3) for l in script}
+cards = []
+for i, l in enumerate(script):
+    if i and l["ch"] != script[i - 1]["ch"] and has_card(l["ch"]):
+        c0 = ends[script[i - 1]["id"]] + 0.05; c1 = slot[l["id"]] + 0.12
+        cards.append({"id": f"card{l['ch']}", "ch": l["ch"], "start": round(c0, 3), "end": round(c1, 3), "line": l["id"]})
+card_at = {c["line"]: c for c in cards}
+stages = []
+for i, l in enumerate(script):
+    if stages and stages[-1]["ch"] == l["ch"] and stages[-1]["pose"] == l["pose"]:
+        stages[-1]["lines"].append(l["id"]); continue
+    if i == 0: st = 0.0
+    elif l["id"] in card_at: st = card_at[l["id"]]["start"] + 0.4
+    else: st = slot[l["id"]] - 0.35
+    stages.append({"id": f"st{len(stages) + 1}", "ch": l["ch"], "pose": l["pose"], "start": round(st, 3), "lines": [l["id"]], "card": l["id"] in card_at})
+for k, s in enumerate(stages):
+    s["end"] = round(stages[k + 1]["start"] + 0.4, 3) if k + 1 < len(stages) else TOTAL
+
+# ---------- character placement ----------
+FLOOR = 868
+BOX = {"thinking": ("h", 760), "stand": ("h", 760), "flex": ("h", 700), "walking": ("h", 720), "squat": ("h", 600),
+       "pushup": ("w", 700), "plank": ("w", 700)}
+def place(pose):
+    Pz = POSES[pose]; kind, size = BOX[pose]
+    w, h = (size * Pz["w"] / Pz["h"], size) if kind == "h" else (size, size * Pz["h"] / Pz["w"])
+    cx = 470 if kind == "w" else 440
+    pad = Pz["pad"] * h / Pz["h"]
+    return {"left": cx - w / 2, "top": FLOOR - h + pad, "w": w, "h": h, "cx": cx}
+
+JS, CUES = [], []
+
+def stage_html(k, s):
+    b = place(s["pose"]); shutil.copy(f"{ENGINE}/assets/full/{s['pose']}.png", f"{P}/assets/{s['pose']}.png")
+    return f'''
+      <div id="{s['id']}" class="clip stage" data-start="{s['start']}" data-duration="{round(s['end'] - s['start'], 3)}" data-track-index="1" data-track-kind="graphics" style="z-index:{10 + k}">
+        <div id="{s['id']}-cw" class="cw" style="transform-origin:{b['cx']:.0f}px {FLOOR}px">
+          <img id="{s['id']}-char" class="char" src="assets/{s['pose']}.png" style="left:{b['left']:.0f}px;top:{b['top']:.0f}px;width:{b['w']:.0f}px;height:{b['h']:.0f}px;transform-origin:50% 100%" alt="">
+        </div>
+      </div>'''
+
+def stage_js(k, s):
+    sid = s["id"]; out = []
+    g = GROUND[s["ch"] % 3]
+    if k and g != GROUND[stages[k - 1]["ch"] % 3]:
+        out.append(f'tl.to("#bg",{{"--g":"{g}",duration:.6,ease:"power1.inOut"}},{s["start"]:.3f});')
+    t0 = s["start"] + (0.5 if s["start"] > 0 else 0.2)
+    if s["start"] > 0:
+        out.append(f'tl.fromTo("#{sid}-char",{{scale:.7,y:90,opacity:0}},{{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"}},{t0 - 0.3:.3f});')
+    span = s["end"] - t0 - 0.4; p = s["pose"]
+    def rep(cycle): return max(1, int(span / cycle)) * 2 - 1
+    if p == "squat": out.append(f'tl.fromTo("#{sid}-cw",{{y:0}},{{y:22,duration:.6,ease:"sine.inOut",yoyo:true,repeat:{rep(1.2)}}},{t0:.3f});')
+    elif p == "pushup": out.append(f'tl.fromTo("#{sid}-cw",{{y:0}},{{y:16,duration:.5,ease:"sine.inOut",yoyo:true,repeat:{rep(1.0)}}},{t0:.3f});')
+    elif p == "walking":
+        out.append(f'tl.fromTo("#{sid}-cw",{{x:-40}},{{x:40,duration:{span:.3f},ease:"none"}},{t0:.3f});')
+        out.append(f'tl.to("#{sid}-char",{{y:-12,duration:.16,ease:"sine.out",yoyo:true,repeat:{rep(0.32)}}},{t0 + 0.3:.3f});')
+    elif p == "thinking": out.append(f'tl.fromTo("#{sid}-cw",{{rotation:-1.5}},{{rotation:1.5,duration:1.1,ease:"sine.inOut",yoyo:true,repeat:{rep(2.2)}}},{t0:.3f});')
+    else: out.append(f'tl.fromTo("#{sid}-cw",{{scaleY:1}},{{scaleY:1.012,duration:1.5,ease:"sine.inOut",yoyo:true,repeat:{rep(3.0)}}},{t0:.3f});')
+    for lid in s["lines"][1:]:
+        out.append(f'tl.to("#{sid}-char",{{scale:1.03,duration:.14,yoyo:true,repeat:1}},{slot[lid]:.3f});')
+    if k + 1 < len(stages) and not stages[k + 1]["card"]:
+        out.append(f'tl.to("#{sid}-char",{{opacity:0,duration:.3,ease:"power2.in"}},{s["end"] - 0.45:.3f});')
+    return out
+
+# chapter pills (one clip per chapter)
+def pill(ch):
+    c = CH.get(ch, {})
+    return c.get("pill") or (f"{ch} · {c['title']}" if c.get("title") else "KASRAT LAB")
+kicks = []
+for ch in sorted({l["ch"] for l in script}):
+    first = next(x for x in stages if x["ch"] == ch)
+    nxt = next((x for x in stages if x["ch"] > ch), None)
+    k0 = 0.0 if first["start"] == 0 else first["start"] + 0.2
+    k1 = (nxt["start"] - 0.1 if nxt["card"] else nxt["start"] + 0.3) if nxt else TOTAL
+    kicks.append((ch, round(k0, 3), round(k1, 3)))
+kick_html = "".join(f'''
+      <div id="kick{ch}" class="clip kicks" data-start="{a}" data-duration="{round(b - a, 3)}" data-track-index="7" data-track-kind="graphics" style="z-index:90">
+        <div id="kick{ch}-in" class="kick">{esc(pill(ch))}</div>
+      </div>''' for ch, a, b in kicks)
+kick_js = [f'pop("#kick{ch}-in",{a + 0.25:.3f},{{x:-30}});' for ch, a, b in kicks if a > 0]
+
+panels_html = []
+for i, l in enumerate(script):
+    st = slot[l["id"]] - 0.15
+    en = slot[script[i + 1]["id"]] - 0.1 if i + 1 < len(script) else TOTAL
+    if i + 1 < len(script) and script[i + 1]["id"] in card_at: en = card_at[script[i + 1]["id"]]["start"] + 0.4
+    L = Line(l, WORDS[l["id"]], slot[l["id"]], en - 0.25, "full", f"{P}/assets", JS, CUES)
+    body = show(L, l.get("show", []))
+    panels_html.append(f'''
+      <div id="p-{l['id']}" class="clip panel" data-start="{st:.3f}" data-duration="{en - st:.3f}" data-track-index="{2 + i % 2}" data-track-kind="graphics" style="z-index:{100 + i}">
+        <div id="p-{l['id']}-in" class="pin">{body}</div>
+      </div>''')
+    JS.append(f'tl.fromTo("#p-{l["id"]}-in",{{opacity:0,y:24}},{{opacity:1,y:0,duration:.3,ease:"power2.out"}},{st + 0.05:.3f});')
+    if i + 1 < len(script) and en < TOTAL:
+        JS.append(f'tl.to("#p-{l["id"]}-in",{{opacity:0,y:-16,duration:.22,ease:"power2.in"}},{en - 0.24:.3f});')
+
+cards_html = []
+for c in cards:
+    title, label = CH[c["ch"]]["title"], CH[c["ch"]].get("label", f"HISSA {c['ch']}")
+    cards_html.append(f'''
+      <div id="{c['id']}" class="clip card" data-start="{c['start']}" data-duration="{round(c['end'] - c['start'], 3)}" data-track-index="4" data-track-kind="graphics" style="z-index:300">
+        <div id="{c['id']}-in" class="cin" style="--g:{GROUND[c['ch'] % 3]}"><div class="crays" data-layout-ignore></div><div class="dots" data-layout-ignore></div><div id="{c['id']}-n" class="cnum">{c['ch']}</div>
+          <div class="ctit"><div id="{c['id']}-k" class="k">{esc(label)}</div><div id="{c['id']}-t" class="t">{esc(title)}</div></div>
+          <div id="{c['id']}-bar" class="cbar"></div></div>
+      </div>''')
+    s, e = c["start"], c["end"]
+    JS.append(f'tl.fromTo("#{c["id"]}-in",{{xPercent:-100}},{{xPercent:0,duration:.35,ease:"power3.out"}},{s:.3f});')
+    JS.append(f'pop("#{c["id"]}-n",{s + 0.2:.3f},{{rotation:-40}});')
+    JS.append(f'tl.fromTo("#{c["id"]}-t",{{x:80,opacity:0}},{{x:0,opacity:1,duration:.35,ease:"power3.out"}},{s + 0.3:.3f});')
+    JS.append(f'tl.fromTo("#{c["id"]}-k",{{opacity:0}},{{opacity:1,duration:.3}},{s + 0.25:.3f});')
+    JS.append(f'tl.fromTo("#{c["id"]}-bar",{{scaleX:0}},{{scaleX:1,duration:{e - s - 0.5:.2f},ease:"none"}},{s + 0.2:.3f});')
+    JS.append(f'tl.to("#{c["id"]}-in",{{xPercent:100,duration:.3,ease:"power3.in"}},{e - 0.32:.3f});')
+    CUES.append((round(s, 3), "whoosh", f"{c['id']} in")); CUES.append((round(s + 0.22, 3), "pop", f"{c['id']} number"))
+    CUES.append((round(e - 0.32, 3), "whoosh", f"{c['id']} out"))
+
+stage_js_all = [j for k, s in enumerate(stages) for j in stage_js(k, s)] + kick_js
+css = open(f"{ENGINE}/full.css").read() + open(f"{ENGINE}/elements.css").read()
+data = json.dumps({"groups": groups, "total": TOTAL})
+page = f'''<!doctype html>
+<html lang="en" data-composition-variables='[{{"id":"color-accent","type":"color","label":"Accent","default":"#E8262A"}},{{"id":"color-word","type":"color","label":"Active caption word","default":"#B8F23A"}}]'>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width={W}, height={H}" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>{css}</style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="{TOTAL}" data-width="{W}" data-height="{H}">
+      <audio id="vo" src="assets/voice.wav" data-start="0" data-duration="{min(TOTAL, VO_LEN)}" data-volume="1" data-track-index="0"></audio>
+      <audio id="sfx" src="assets/sfx.wav" data-start="0" data-duration="{TOTAL}" data-volume="0.8" data-track-index="6"></audio>
+      <div id="bgc" class="clip" data-start="0" data-duration="{TOTAL}" data-track-index="1" data-track-kind="graphics" style="position:absolute;inset:0;z-index:0">
+        <div id="bg"><div id="rays" class="rays" data-layout-ignore></div><div class="dots" data-layout-ignore></div>
+          <div class="floor" data-layout-ignore style="left:125px;width:640px;top:{FLOOR - 50}px"></div></div>
+      </div>
+      <div id="wmc" class="clip" data-start="0" data-duration="{TOTAL}" data-track-index="8" data-track-kind="graphics" style="position:absolute;inset:0;z-index:95">
+        <div class="wm" data-layout-ignore>{flask()}<span>KASRAT LAB</span></div>
+      </div>
+      {''.join(stage_html(k, s) for k, s in enumerate(stages))}
+      {kick_html}
+      {''.join(panels_html)}
+      {''.join(cards_html)}
+      <div id="captions" class="clip" data-start="0" data-duration="{TOTAL}" data-track-index="5" data-track-kind="captions" style="z-index:400">
+        {caption_html(groups)}
+      </div>
+    </div>
+    <script>
+      window.__DATA = {data};
+(function () {{
+  const D = window.__DATA;
+  const tl = gsap.timeline({{ paused: true }});
+{JS_HEAD}
+  const fit = window.__hyperframes && window.__hyperframes.fitTextFontSize;
+  D.groups.forEach((g, i) => {{
+    const el = q("#cg" + i); if (!el || !fit) return;
+    const r = fit(g.words.map((w) => w[0]).join(" ").toUpperCase(), {{ fontFamily: "Archivo Black", fontWeight: 400, maxWidth: 1500 / 1.12, baseFontSize: 58, minFontSize: 44, step: 2 }});
+    if (r && r.fontSize) el.style.fontSize = Math.min(r.fontSize, 60) + "px";
+  }});
+  tl.fromTo("#rays",{{rotation:0}},{{rotation:{TOTAL * 3:.1f},duration:{TOTAL},ease:"none"}},0);
+  {chr(10).join("  " + j for j in stage_js_all)}
+  {chr(10).join("  " + j for j in JS)}
+  D.groups.forEach((g, i) => {{
+    const el = "#cg" + i;
+    tl.set(el, {{ visibility: "visible" }}, g.start);
+    tl.fromTo(el, {{ opacity: 0, y: 14 }}, {{ opacity: 1, y: 0, duration: 0.1, ease: "power2.out" }}, g.start);
+    g.words.forEach((w, j) => {{
+      const ws = "#w" + i + "_" + j;
+      tl.set(ws, {{ color: "var(--word)" }}, w[1]);
+      const nextStart = j + 1 < g.words.length ? g.words[j + 1][1] : g.end;
+      tl.set(ws, {{ color: "#ffffff" }}, Math.min(nextStart, g.end - 0.001));
+    }});
+    tl.to(el, {{ opacity: 0, duration: 0.08, ease: "power2.in" }}, g.end - 0.08);
+    tl.set(el, {{ opacity: 0, visibility: "hidden" }}, g.end);
+  }});
+  window.__timelines = window.__timelines || {{}};
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+}})();
+    </script>
+  </body>
+</html>'''
+open(f"{P}/index.html", "w").write(page)
+json.dump(sorted(CUES), open(f"{P}/sfx-cues-plan.json", "w"), indent=0)
+chapters = []
+for ch in sorted(CH):
+    c = CH[ch]; first = next((l for l in script if l["ch"] == ch), None)
+    if first is None: continue
+    t = 0.0 if first is script[0] else (card_at[first["id"]]["start"] if first["id"] in card_at else slot[first["id"]] - 0.6)
+    chapters.append({"t": round(t, 1), "title": c.get("yt") or (c.get("title") or "").title()})
+json.dump(chapters, open(f"{P}/chapters.json", "w"), indent=1)
+print("full: total", TOTAL, "stages", len(stages), "cards", len(cards), "groups", len(groups), "cues", len(CUES))

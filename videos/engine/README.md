@@ -1,0 +1,118 @@
+# Kasrat Lab episode engine
+
+One `episode.json` per topic makes both videos (a 9:16 Short and a 16:9 full video), three
+thumbnails and the upload text. Everything is in the bright comic style of Video 1 (yellow /
+blue / orange grounds, white rays, dots, ink-outlined text) with the final cartoon character
+(Hara Pehlwan, `character/poses/`).
+
+## Make an episode
+
+```bash
+cd videos
+mkdir 03-topic && $EDITOR 03-topic/episode.json        # copy 02-garam-paani/episode.json as a start
+python3 engine/build_short.py 03-topic --fake          # optional: layout check before any voice
+python3 engine/build_full.py 03-topic --fake
+python3 engine/tts.py 03-topic short                   # voice: record (1 request) + cut into lines
+python3 engine/tts.py 03-topic full                    # voice: ~3 requests (blocks of whole chapters)
+python3 engine/voice.py 03-topic short && python3 engine/voice.py 03-topic full
+python3 engine/build_short.py 03-topic && python3 engine/sfx.py 03-topic/short
+python3 engine/build_full.py 03-topic && python3 engine/sfx.py 03-topic/full
+(cd 03-topic/short && npx --yes hyperframes@0.10.28 snapshot --at 2,8,15)   # look before rendering
+python3 engine/finish.py 03-topic short                # check, render, CRF 20 encode, -14 LUFS, QA
+python3 engine/finish.py 03-topic full
+python3 engine/thumbs.py 03-topic                      # thumbnails/A-…, B-…, C-….jpg
+python3 engine/upload.py 03-topic                      # UPLOAD.md (titles, descriptions, chapters, tags)
+```
+
+Then mark the topic ✅ in `channel/CONTENT-PLAN.md`, commit and push.
+
+## Voice (Gemini TTS through the proxy, voice "Puck")
+
+- Free tier: **10 requests a day per model**; the day turns at midnight Pacific time
+  (1 PM Pakistan in winter, 12 PM in summer). An episode needs about 4 requests.
+- `tts.py` tries `gemini-3.8-flash-tts`, then `gemini-3.1-flash-tts-preview`,
+  `gemini-2.5-flash-preview-tts`, `gemini-2.5-pro-preview-tts`, `gemini-3.8-flash-lite-tts`.
+  When a model's day is used up, the whole format is recorded again with the next one, so
+  one video never mixes two voices. The model used is in `audio/<fmt>/model.txt`.
+- No style prompt (the model sometimes reads it aloud). Every file ends in a ~0.18 s noise
+  burst; the last 0.2 s is dropped.
+- Cutting into lines: whisper (local, `hyperframes transcribe`, small model, Hindi) on
+  pieces of at most ~22 s gives word times; each line break goes to the pause nearest the
+  break whisper heard. `split-report.json` lists each cut and its speaking rate; lines far
+  off the median rate are transcribed again on their own and listed for a check. Fix a bad
+  cut by hand in episode.json: `"full": {"cuts": {"l15": [24.51, 28.83]}}` (seconds in that
+  line's block file; `null` keeps the computed edge).
+- Whisper is slow on this machine (~4-5x the audio length). The full video's cut takes
+  about 15-20 minutes: run it in the background and build the rest meanwhile.
+
+## episode.json
+
+```jsonc
+{
+ "n": 2, "slug": "02-garam-paani", "topic": "…",
+ "voice": {"name": "Puck"},                       // optional "models": [...] to change the order
+ "short": {"lines": [ LINE, … ]},                 // ~7 lines, ~45 s
+ "full": {
+   "chapters": [{"n": 0, "pill": "KASRAT LAB", "yt": "Shuruaat"},
+                {"n": 1, "title": "SACH KYA HAI?", "label": "HISSA 1", "yt": "Kya charbi pighalti hai?"},
+                {"n": 8, "pill": "YAAD RAKHO", "yt": "Yaad rakho", "card": false}],
+   "lines": [ LINE with "ch", … ]                 // ~30 lines, ~3-4 min
+ },
+ "thumbs": {"A": {…}, "B": {…}, "C": {…}},       // see thumbs.py
+ "upload": {"short": {…}, "full": {…}}            // see upload.py / 02-garam-paani
+}
+```
+
+A **LINE** is `{"id", "pose", "cap", "tts", "show": [ELEMENT, …]}`:
+- `pose`: thinking, stand, flex, walking, squat, pushup, plank.
+- `cap`: the caption in Roman Urdu (what is shown, word by word). `tts`: the same words in
+  Devanagari (what the voice reads; write numbers as words: "आठ से नौ").
+- Every element appears on a word of `cap`: `"at": "garam"`, `"garam#2"` (second time),
+  `"kharch+0.6"`, or `"@"` (the line's first word; headings at `"@"` blur in). Offsets need
+  a decimal point. A word that is not in the caption stops the build with a message.
+
+### Elements (`show`)
+
+| Element | Example |
+|---|---|
+| heading | `{"h1": "GARAM [PAANI]", "at": "@", "xl": true}` (`h2`, `h3`; `[ ]` = lime) |
+| chip | `{"chip": "PET BHARA", "c": "red\|green\|dark\|lime", "at": "bhar"}` |
+| pills | `{"pills": [["LIVER", "liver"], ["MEETHA", "meetha", "no"]]}` |
+| checklist | `{"items": [["STRAW SE PIYO", "straw", "ok\|no\|n\|#hex"]]}` (n = numbered) |
+| food tags | `{"foods": [["ANDA", "anda", "ok\|no"]]}` |
+| struck myth | `{"strike": ["DRINK =", "CHARBI GAYAB"], "at": "@", "x": "nahi", "stamp": "MYTH", "stamp_at": "sakti"}` |
+| numbered title | `{"num": 1, "title": "CHEENI KI JAGAH", "at": "number"}` |
+| counter | `{"count": 4200, "fmt": "= {n}", "big": true, "style": "h1 xl lime", "at": "4000"}` |
+| sticker | `{"sticker": "glass" or "🍋", "at": "nimbu"}` (beside the character; any emoji) |
+| versus | `{"vs": [{"e": "🔥", "label": "GARAM", "val": "…", "c": "red", "at": "garam"}, {…}], "mid": "VS", "mid_at": "dono"}` |
+| energy bars | `{"bars": true, "in": "khane", "out": "kharch"}` |
+| meter | `{"meter": "FARQ", "fill": 0.07, "at": "farq"}` |
+| doctor | `{"plus": true, "at": "@"}` |
+| call to action | `{"cta": "follow\|subscribe", "at": "kasrat", "bump": "follow"}` |
+| next page | `{"next": "comment"}` (the column so far leaves; the rest comes in on that word) |
+
+Elements stack in one column (above the character in the Short, right of it in the full
+video). Text wider than the column shrinks; a column taller than its box scales down. Keep
+it to 3-4 elements per line, the Short to about 3.
+
+## Files
+
+| File | Does |
+|---|---|
+| `lib.py` | caption timing, anchors, the element library, stickers (emoji → PNG with a white border), the flask logo |
+| `build_short.py`, `build_full.py` | write `<fmt>/index.html` (+ `sfx-cues-plan.json`; the full one also `chapters.json`) |
+| `short.css`, `full.css`, `elements.css` | the look; element sizes come from each format's `:root` variables |
+| `tts.py`, `voice.py` | voice: record + cut, then lay on one track (`timing.json`, `assets/voice.wav`) |
+| `sfx.py` | whoosh / pop / thud synthesised on the cue times (`assets/sfx.wav`) |
+| `finish.py` | check → render → encode → QA |
+| `thumbs.py`, `upload.py` | thumbnails and UPLOAD.md |
+| `assets/short`, `assets/full` | the character: raw poses (Short, thumbnails) and padded, shadowed poses (full; push-up mirrored) |
+
+Big generated audio (`voice.wav`, `sfx.wav`, the raw blocks) is not committed; the line
+files are, so a video can be rebuilt without new voice requests.
+
+## Rules that stay
+
+- Health claims must be true and safe; every episode ends with the doctor line.
+- Thumbnails and titles only promise what the video shows.
+- Captions in Roman Urdu; voice in Hindi script so the voice model pronounces it.
