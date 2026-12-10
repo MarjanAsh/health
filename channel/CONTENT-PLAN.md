@@ -2,6 +2,7 @@
 
 **Roz 1 Short, shaam 7 se 9 baje (Pakistan time). Hafte mein 2 lambi videos.**
 Koi bhi video banwani ho to mujhe bas likhein, misaal: **"Video 2 banao"**.
+Kaunsi video chali, ye [ANALYTICS.md](ANALYTICS.md) mein likha hai; agla topic aur title chunne se pehle wahan dekhein.
 Har topic ka **Short** (khara, 40 second) aur **lambi video** (16:9, 3-4 minute, chapters ke saath) dono banenge:
 script, awaaz, animation, thumbnail aur upload ka text main tayyar karunga.
 
