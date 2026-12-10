@@ -229,6 +229,18 @@ for model in ([used] if used else []) + [m for m in MODELS if m != used]:
             used = model; open(mfile, "w").write(model)
             print(f"blk{k:02d} recorded with {model}: {duration(wav):.1f}s", flush=True)
             if "lite" in model: print("  note: the lite model's voice is flatter; better to record again after the 1 PM PKT reset", flush=True)
+        # the voice sometimes reads a passage twice or skips one: a block far off the others'
+        # seconds per letter is recorded again (twice at most)
+        for again in range(2):
+            if len(blocks) < 3: break
+            spl = [duration(f"{OUT}/blk{k:02d}.wav") / sum(weight(l["tts"]) for l in L) for k, L in enumerate(blocks)]
+            med = sorted(spl)[len(spl) // 2]
+            odd = [k for k, x in enumerate(spl) if not 0.8 <= x / med <= 1.25]
+            for k in odd:
+                print(f"blk{k:02d}: {spl[k] / med:.2f}x the usual length for its text (read twice or skipped?): recording again", flush=True)
+                record("\n\n".join(l["tts"] for l in blocks[k]), f"{OUT}/blk{k:02d}.wav", model)
+                print(f"blk{k:02d} recorded with {model}: {duration(f'{OUT}/blk{k:02d}.wav'):.1f}s", flush=True)
+            if not odd: break
         break
     except DayQuota:
         print(f"{model}: free requests for today used up, next model", flush=True)

@@ -40,6 +40,9 @@ Then mark the topic ✅ in `channel/CONTENT-PLAN.md`, commit and push.
   recorded after 1 PM the day before.
 - A request sometimes ends with `RECITATION` or `SAFETY` instead of audio; `tts.py` retries,
   and each try counts against the day's 10.
+- The voice sometimes reads a passage twice (seen: a whole chapter, block 1.7x as long). The
+  full video's blocks are compared by seconds per letter; one outside 0.8-1.25x of the median
+  is recorded again by itself (twice at most).
 - No style prompt (the model sometimes reads it aloud). Every file ends in a ~0.18 s noise
   burst; the last 0.2 s is dropped.
 - Cutting into lines: whisper (local, `hyperframes transcribe`, small model, Hindi) on

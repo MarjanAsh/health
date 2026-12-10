@@ -27,7 +27,7 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 |---|---|---|
 | 1 | ✅ Crunches se pet kam nahi hota | "Roz 100 crunches... phir bhi pet wahin?" |
 | 2 | ✅ Garam paani aur lemon se charbi pighalti hai? | "Subah garam paani nimbu... charbi gayab? Ruko!" |
-| 3 | Sardiyon mein exercise ka bahana (abhi sardiyan hain) | "Thand hai, kal karenge? Bahana khatam!" |
+| 3 | ✅ Sardiyon mein exercise ka bahana (abhi sardiyan hain) | "Thand hai, kal karenge? Bahana khatam!" |
 | 4 | 5 minute subah ki exercise, bina saman | "Gym nahi? Koi baat nahi, 5 minute do!" |
 | 5 | Push-up ki 3 aam ghaltiyan | "Push-up karte ho? 90% log ye ghalti karte hain!" |
 | 6 | Squat sahi kaise karein | "Squat se ghutne dukhte hain? Tareeqa ghalat hai!" |
