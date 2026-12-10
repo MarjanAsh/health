@@ -1,0 +1,162 @@
+[
+ {
+  "t": 0.02,
+  "kind": "pop",
+  "label": "#s1-e3"
+ },
+ {
+  "t": 1.95,
+  "kind": "thud",
+  "label": "#s1-e1 stamp"
+ },
+ {
+  "t": 4.144,
+  "kind": "pop",
+  "label": "#s1-e2"
+ },
+ {
+  "t": 6.514,
+  "kind": "whoosh",
+  "label": "s2 in"
+ },
+ {
+  "t": 8.347,
+  "kind": "pop",
+  "label": "#s2-e3"
+ },
+ {
+  "t": 9.588,
+  "kind": "pop",
+  "label": "#s2-e4"
+ },
+ {
+  "t": 11.132,
+  "kind": "pop",
+  "label": "#s2-e6"
+ },
+ {
+  "t": 11.516,
+  "kind": "pop",
+  "label": "#s2-e7"
+ },
+ {
+  "t": 11.96,
+  "kind": "pop",
+  "label": "#s2-e8"
+ },
+ {
+  "t": 12.348,
+  "kind": "whoosh",
+  "label": "s3 in"
+ },
+ {
+  "t": 13.617,
+  "kind": "pop",
+  "label": "#s3-e1-n"
+ },
+ {
+  "t": 17.272,
+  "kind": "pop",
+  "label": "#s3-e2"
+ },
+ {
+  "t": 19.57,
+  "kind": "pop",
+  "label": "#s3-e3"
+ },
+ {
+  "t": 20.967,
+  "kind": "pop",
+  "label": "#s3-e4"
+ },
+ {
+  "t": 21.568,
+  "kind": "whoosh",
+  "label": "s4 in"
+ },
+ {
+  "t": 22.278,
+  "kind": "pop",
+  "label": "#s4-e1-n"
+ },
+ {
+  "t": 23.304,
+  "kind": "pop",
+  "label": "#s4-e6"
+ },
+ {
+  "t": 25.609,
+  "kind": "pop",
+  "label": "#s4-e2"
+ },
+ {
+  "t": 26.616,
+  "kind": "pop",
+  "label": "#s4-e4"
+ },
+ {
+  "t": 27.193,
+  "kind": "pop",
+  "label": "#s4-e5"
+ },
+ {
+  "t": 28.078,
+  "kind": "whoosh",
+  "label": "s5 in"
+ },
+ {
+  "t": 28.788,
+  "kind": "pop",
+  "label": "#s5-e1-n"
+ },
+ {
+  "t": 31.337,
+  "kind": "pop",
+  "label": "#s5-e2"
+ },
+ {
+  "t": 33.866,
+  "kind": "pop",
+  "label": "#s5-e3"
+ },
+ {
+  "t": 34.794,
+  "kind": "whoosh",
+  "label": "s6 in"
+ },
+ {
+  "t": 37.916,
+  "kind": "pop",
+  "label": "#s6-e3"
+ },
+ {
+  "t": 38.703,
+  "kind": "pop",
+  "label": "#s6-e4"
+ },
+ {
+  "t": 39.318,
+  "kind": "pop",
+  "label": "#s6-e5"
+ },
+ {
+  "t": 40.213,
+  "kind": "pop",
+  "label": "#s6-e6"
+ },
+ {
+  "t": 40.174,
+  "kind": "whoosh",
+  "label": "s7 in"
+ },
+ {
+  "t": 42.637,
+  "kind": "pop",
+  "label": "#s7-e2"
+ },
+ {
+  "t": 44.185,
+  "kind": "pop",
+  "label": "#s7-e3"
+ }
+]

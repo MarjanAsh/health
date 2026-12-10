@@ -26,11 +26,15 @@ thumb_desc = {
     "B": f'Aadha laal ❌ **"{T["B"]["left"]}"** ({T["B"]["left_tag"]}), aadha hara ✅ **"{T["B"]["right"]}"** ({T["B"]["right_tag"]})',
     "C": f'Laal background, bada **"{T["C"]["num"]}"**: **"{T["C"]["top"]} {T["C"]["word"]}"** + "{T["C"]["chip"]}"',
 }
+# per-episode text (episode.json upload.full), with Video 2's values as the fallback
+PREV = F.get("prev", {"n": 1, "about": "pet ki charbi ka asal formula"})
+ASK = F.get("ask", "Aap subah sab se pehle kya peete ho?")
+PLAYLIST = F.get("playlist", "Fitness Myths Ka Sach")
 DOC = "⚠️ Ye video sirf maloomat ke liye hai, ilaaj nahi. Koi bimari ho to pehle apne doctor se mashwara karein."
 full_desc = (F["intro"] + "\n\nIs video mein:\n" + "\n".join(f"✅ {p}" for p in F["points"]) + "\n\n"
              + "\n".join(f"{mmss(c['t'])} {c['title']}" for c in chapters) + "\n\n"
-             + "📌 Pichli video (pet ki charbi ka asal formula): [yahan Video 1 ka link paste karein]\n\n"
-             + "Aap subah sab se pehle kya peete ho? Comment mein batao! 👇\nAisi aur videos ke liye Kasrat Lab ko SUBSCRIBE karo. 💪\n\n"
+             + f"📌 Pichli video ({PREV['about']}): [yahan Video {PREV['n']} ka link paste karein]\n\n"
+             + f"{ASK} Comment mein batao! 👇\nAisi aur videos ke liye Kasrat Lab ko SUBSCRIBE karo. 💪\n\n"
              + DOC + "\n\n" + " ".join(F["hashtags"]))
 short_desc = S["description"] + "\n\n" + " ".join(S["hashtags"])
 
@@ -70,7 +74,7 @@ Is topic ki **do videos** hain: pehle **lambi video**, phir **Short**.
 ```
 
 > Timestamps ki wajah se YouTube khud **chapters** bana deta hai. In ko na badlein.
-> "[yahan Video 1 ka link paste karein]" ki jagah apni pehli lambi video ka link daalein (YouTube par video → Share → Copy link).
+> "[yahan Video {PREV['n']} ka link paste karein]" ki jagah Video {PREV['n']} (lambi) ka link daalein (YouTube par video → Share → Copy link).
 
 ### Tags ("Show more" ke andar)
 
@@ -83,11 +87,11 @@ Is topic ki **do videos** hain: pehle **lambi video**, phir **Short**.
 | Sawal | Jawab |
 |---|---|
 | Thumbnail | `{T['A']['name']}.jpg` (ya Test & compare: A, B, C) |
-| Playlist | **Fitness Myths Ka Sach** |
+| Playlist | **{PLAYLIST}**{F.get("playlist_note", "")} |
 | Audience / Made for kids? | **No, it's not made for kids** |
 | Altered or synthetic content? | **No** (saaf cartoon character hai) |
 | Language / Category | **Hindi** / **Education** |
-| End screen | **"1 video, 1 subscribe"** template (Video 1 ko "video" mein chunein) |
+| End screen | **"1 video, 1 subscribe"** template (Video {PREV['n']} ko "video" mein chunein) |
 | Visibility | **Public** |
 
 ### Pin wala comment

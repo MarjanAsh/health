@@ -104,7 +104,7 @@ html = f'''<!doctype html>
         <svg class="abs" style="left:1650px;top:600px;width:240px;height:240px" viewBox="0 0 100 100">
           <circle cx="50" cy="50" r="44" fill="#22A447" stroke="#fff" stroke-width="7"/><path d="M27 52 L43 68 L74 35" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <div class="tag" style="left:80px">{esc(B["left_tag"])}</div>
-        <div class="tag" style="left:1180px;color:#B8F23A">{esc(B["right_tag"])}</div>
+        <div class="tag" style="right:90px;color:#B8F23A">{esc(B["right_tag"])}</div>
         <div class="vs">VS</div>
       </div>
       <div id="C" class="clip v" data-start="2" data-duration="1">
@@ -117,6 +117,16 @@ html = f'''<!doctype html>
       </div>
     </div>
     <script>
+      // C: the words start right after the number, however many digits it has
+      (() => {{ const C = document.getElementById("C"), big = C.querySelector(".big"), LIMIT = 1640;
+        let right = big.offsetLeft + big.offsetWidth;
+        if (LIMIT - right - 24 < 560) {{ const k = (LIMIT - 560 - 24 - big.offsetLeft) / big.offsetWidth;
+          big.style.fontSize = (parseFloat(getComputedStyle(big).fontSize) * k) + "px"; right = big.offsetLeft + big.offsetWidth; }}
+        const L = right + 24;
+        C.querySelectorAll(".top,.word,.sub").forEach((e) => e.style.left = L + "px");
+        C.querySelector(".chip").style.left = (L - 30) + "px";
+        C.querySelectorAll(".word .fitw,.sub .fitw").forEach((e) => e.dataset.max = LIMIT - L);
+        C.querySelector(".chip .fitw").dataset.max = LIMIT + 120 - L; }})();
       document.querySelectorAll(".fitw").forEach((el) => {{
         const max = +el.dataset.max, w = el.offsetWidth;
         if (w > max) el.parentElement.style.fontSize = (parseFloat(getComputedStyle(el.parentElement).fontSize) * max / w) + "px"; }});

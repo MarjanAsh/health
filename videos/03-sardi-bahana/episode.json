@@ -1,0 +1,1325 @@
+{
+ "n": 3,
+ "slug": "03-sardi-bahana",
+ "topic": "Sardiyon mein exercise ka bahana",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "thinking",
+    "cap": "Thand hai, kal karenge... ye bahana har sardi chalta hai! Aur wazan chupke se badhta rehta hai.",
+    "tts": "ठंड है, कल करेंगे... ये बहाना हर सर्दी चलता है! और वज़न चुपके से बढ़ता रहता है।",
+    "show": [
+     {
+      "strike": [
+       "THAND HAI,",
+       "KAL KARENGE"
+      ],
+      "at": "@",
+      "x": "bahana",
+      "stamp": "BAHANA",
+      "stamp_at": "bahana"
+     },
+     {
+      "chip": "WAZAN BADHTA HAI",
+      "c": "red",
+      "at": "wazan"
+     },
+     {
+      "sticker": "🥶",
+      "at": "thand"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "stand",
+    "cap": "Sardiyon mein hum kam hilte hain aur zyada khaate hain: halwa, pakode, meethi chai.",
+    "tts": "सर्दियों में हम कम हिलते हैं और ज़्यादा खाते हैं: हलवा, पकौड़े, मीठी चाय।",
+    "show": [
+     {
+      "h2": "SARDIYON MEIN:",
+      "at": "@"
+     },
+     {
+      "pills": [
+       [
+        "KAM HILNA",
+        "kam"
+       ],
+       [
+        "ZYADA KHANA",
+        "zyada"
+       ]
+      ]
+     },
+     {
+      "foods": [
+       [
+        "HALWA",
+        "halwa",
+        "no"
+       ],
+       [
+        "PAKODE",
+        "pakode",
+        "no"
+       ],
+       [
+        "MEETHI CHAI",
+        "meethi",
+        "no"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "walking",
+    "cap": "Bahana number 1: bahar bohat thand hai. To bahar mat jao! Ghar ke andar do minute jagah par march karo, jism khud garam ho jaayega.",
+    "tts": "बहाना नंबर एक: बाहर बहुत ठंड है। तो बाहर मत जाओ! घर के अंदर दो मिनट जगह पर मार्च करो, जिस्म ख़ुद गरम हो जाएगा।",
+    "show": [
+     {
+      "num": 1,
+      "title": "BOHAT THAND HAI",
+      "at": "number"
+     },
+     {
+      "chip": "GHAR KE ANDAR",
+      "c": "green",
+      "at": "ghar"
+     },
+     {
+      "chip": "2 MINUTE MARCH = GARAM",
+      "c": "dark",
+      "at": "march"
+     },
+     {
+      "sticker": "🔥",
+      "at": "garam"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "thinking",
+    "cap": "Number 2: subah uthne ka mann nahi karta. To waqt badlo! Dopahar ya shaam, jab aasaan ho.",
+    "tts": "नंबर दो: सुबह उठने का मन नहीं करता। तो वक़्त बदलो! दोपहर या शाम, जब आसान हो।",
+    "show": [
+     {
+      "num": 2,
+      "title": "SUBAH NAHI UTHA JAATA",
+      "at": "number"
+     },
+     {
+      "h1": "WAQT [BADLO!]",
+      "at": "waqt"
+     },
+     {
+      "pills": [
+       [
+        "DOPAHAR",
+        "dopahar"
+       ],
+       [
+        "SHAAM",
+        "shaam"
+       ]
+      ]
+     },
+     {
+      "sticker": "⏰",
+      "at": "subah"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "squat",
+    "cap": "Number 3: waqt nahi hai. Roz bees minute bhi bada faida dete hain, ya das das minute do dafa.",
+    "tts": "नंबर तीन: वक़्त नहीं है। रोज़ बीस मिनट भी बड़ा फ़ायदा देते हैं, या दस दस मिनट दो दफ़ा।",
+    "show": [
+     {
+      "num": 3,
+      "title": "WAQT NAHI HAI",
+      "at": "number"
+     },
+     {
+      "h1": "ROZ [20] MINUTE",
+      "at": "bees"
+     },
+     {
+      "chip": "YA 10 + 10",
+      "c": "green",
+      "at": "das"
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "pushup",
+    "cap": "Thand mein warm-up mat chhodo: pehle march, phir squats, push-ups aur plank.",
+    "tts": "ठंड में वार्म-अप मत छोड़ो: पहले मार्च, फिर स्क्वैट्स, पुश-अप्स और प्लैंक।",
+    "show": [
+     {
+      "h2": "WARM-UP [ZAROORI]",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "MARCH",
+        "march",
+        "n"
+       ],
+       [
+        "SQUATS",
+        "squats",
+        "n"
+       ],
+       [
+        "PUSH-UPS",
+        "push-ups",
+        "n"
+       ],
+       [
+        "PLANK",
+        "plank",
+        "n"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s7",
+    "pose": "flex",
+    "cap": "Aap ka sab se bada bahana kya hai? Comment karo, aur Kasrat Lab follow karo!",
+    "tts": "आपका सब से बड़ा बहाना क्या है? कमेंट करो, और कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h1": "AAP KA [BAHANA?]",
+      "at": "@"
+     },
+     {
+      "next": "comment"
+     },
+     {
+      "chip": "COMMENT MEIN BATAO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ]
+   }
+  ],
+  "cuts": {
+   "s3": [
+    null,
+    21.95
+   ],
+   "s4": [
+    22.25,
+    null
+   ],
+   "s6": [
+    null,
+    40.51
+   ],
+   "s7": [
+    40.71,
+    null
+   ]
+  }
+ },
+ "full": {
+  "chapters": [
+   {
+    "n": 0,
+    "pill": "KASRAT LAB",
+    "yt": "Shuruaat"
+   },
+   {
+    "n": 1,
+    "title": "SARDI MEIN KYA HOTA HAI?",
+    "label": "HISSA 1",
+    "yt": "Sardi mein wazan kyun badhta hai?"
+   },
+   {
+    "n": 2,
+    "title": "BOHAT THAND HAI",
+    "label": "BAHANA 1",
+    "pill": "BAHANA 1 · BOHAT THAND HAI",
+    "yt": "Bahana 1: Bohat thand hai"
+   },
+   {
+    "n": 3,
+    "title": "SUBAH NAHI UTHA JAATA",
+    "label": "BAHANA 2",
+    "pill": "BAHANA 2 · SUBAH NAHI UTHA JAATA",
+    "yt": "Bahana 2: Subah nahi utha jaata"
+   },
+   {
+    "n": 4,
+    "title": "WAQT NAHI HAI",
+    "label": "BAHANA 3",
+    "pill": "BAHANA 3 · WAQT NAHI HAI",
+    "yt": "Bahana 3: Waqt nahi hai"
+   },
+   {
+    "n": 5,
+    "title": "WAZAN TO BADHTA HI HAI",
+    "label": "BAHANA 4",
+    "pill": "BAHANA 4 · WAZAN TO BADHTA HAI",
+    "yt": "Bahana 4: Wazan to badhta hi hai"
+   },
+   {
+    "n": 6,
+    "title": "10 MINUTE ROUTINE",
+    "label": "HISSA 6",
+    "yt": "10 minute ghar ka routine"
+   },
+   {
+    "n": 7,
+    "title": "DHYAN RAKHO",
+    "label": "HISSA 7",
+    "yt": "Dhyan rakho"
+   },
+   {
+    "n": 8,
+    "pill": "YAAD RAKHO",
+    "yt": "Yaad rakho",
+    "card": false
+   }
+  ],
+  "lines": [
+   {
+    "id": "l01",
+    "ch": 0,
+    "pose": "thinking",
+    "cap": "Bahar thand, andar garam razai... aur dimaagh kehta hai: aaj nahi, kal karenge.",
+    "tts": "बाहर ठंड, अंदर गरम रज़ाई... और दिमाग़ कहता है: आज नहीं, कल करेंगे।",
+    "show": [
+     {
+      "h1": "THAND HAI,",
+      "xl": true,
+      "at": "@"
+     },
+     {
+      "h1": "KAL [KARENGE!]",
+      "at": "kal"
+     },
+     {
+      "sticker": "🥶",
+      "at": "thand"
+     }
+    ]
+   },
+   {
+    "id": "l02",
+    "ch": 0,
+    "pose": "stand",
+    "cap": "Aur ye kal poori sardi nahi aata. Phir garmiyon mein pata chalta hai ke wazan badh gaya.",
+    "tts": "और ये कल पूरी सर्दी नहीं आता। फिर गर्मियों में पता चलता है कि वज़न बढ़ गया।",
+    "show": [
+     {
+      "strike": [
+       "KAL KARENGE"
+      ],
+      "at": "@",
+      "x": "nahi",
+      "stamp": "BAHANA",
+      "stamp_at": "aata"
+     },
+     {
+      "chip": "WAZAN BADH GAYA",
+      "c": "red",
+      "at": "wazan"
+     }
+    ]
+   },
+   {
+    "id": "l03",
+    "ch": 0,
+    "pose": "stand",
+    "cap": "Is video mein sardiyon ke chaar sab se bade bahane, aur har bahane ka seedha jawaab.",
+    "tts": "इस वीडियो में सर्दियों के चार सब से बड़े बहाने, और हर बहाने का सीधा जवाब।",
+    "show": [
+     {
+      "h3": "IS VIDEO MEIN",
+      "at": "@"
+     },
+     {
+      "h1": "[4] BADE BAHANE",
+      "xl": true,
+      "at": "chaar"
+     },
+     {
+      "chip": "+ HAR EK KA JAWAAB",
+      "c": "green",
+      "at": "jawaab"
+     }
+    ]
+   },
+   {
+    "id": "l04",
+    "ch": 0,
+    "pose": "flex",
+    "cap": "Aur aakhir mein das minute ka ghar wala routine, bina kisi saman ke. To aakhir tak dekhna!",
+    "tts": "और आख़िर में दस मिनट का घर वाला रूटीन, बिना किसी सामान के। तो आख़िर तक देखना!",
+    "show": [
+     {
+      "h3": "AAKHIR MEIN",
+      "at": "@"
+     },
+     {
+      "h1": "[10] MINUTE ROUTINE",
+      "at": "das"
+     },
+     {
+      "chip": "BINA SAMAN, GHAR PAR",
+      "c": "dark",
+      "at": "bina"
+     },
+     {
+      "chip": "AAKHIR TAK DEKHNA!",
+      "c": "red",
+      "at": "to"
+     }
+    ]
+   },
+   {
+    "id": "l05",
+    "ch": 1,
+    "pose": "thinking",
+    "cap": "Pehle ye samjho ke sardiyon mein hota kya hai.",
+    "tts": "पहले ये समझो कि सर्दियों में होता क्या है।",
+    "show": [
+     {
+      "h2": "SARDI MEIN KYA [HOTA HAI?]",
+      "at": "@"
+     },
+     {
+      "sticker": "❄️",
+      "at": "sardiyon"
+     }
+    ]
+   },
+   {
+    "id": "l06",
+    "ch": 1,
+    "pose": "stand",
+    "cap": "Din chhote ho jaate hain, bahar jaana kam hota hai, aur hum zyada der baith kar guzaarte hain.",
+    "tts": "दिन छोटे हो जाते हैं, बाहर जाना कम होता है, और हम ज़्यादा देर बैठ कर गुज़ारते हैं।",
+    "show": [
+     {
+      "items": [
+       [
+        "DIN CHHOTE",
+        "din",
+        "no"
+       ],
+       [
+        "BAHAR JAANA KAM",
+        "bahar",
+        "no"
+       ],
+       [
+        "ZYADA BAITHNA",
+        "baith",
+        "no"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l07",
+    "ch": 1,
+    "pose": "thinking",
+    "cap": "Upar se khana: gajar ka halwa, pakode, meethi chai aur garam garam paratha.",
+    "tts": "ऊपर से खाना: गाजर का हलवा, पकौड़े, मीठी चाय और गरम गरम पराठा।",
+    "show": [
+     {
+      "h2": "UPAR SE KHANA:",
+      "at": "@"
+     },
+     {
+      "pills": [
+       [
+        "GAJAR KA HALWA",
+        "gajar"
+       ],
+       [
+        "PAKODE",
+        "pakode"
+       ],
+       [
+        "MEETHI CHAI",
+        "meethi"
+       ],
+       [
+        "PARATHA",
+        "paratha"
+       ]
+      ]
+     },
+     {
+      "sticker": "☕",
+      "at": "chai"
+     }
+    ]
+   },
+   {
+    "id": "l08",
+    "ch": 1,
+    "pose": "stand",
+    "cap": "Kam hilna aur zyada khana. Yahi do cheezein mil kar wazan chupke se badhaati hain.",
+    "tts": "कम हिलना और ज़्यादा खाना। यही दो चीज़ें मिल कर वज़न चुपके से बढ़ाती हैं।",
+    "show": [
+     {
+      "chip": "KAM HILNA",
+      "c": "dark",
+      "at": "kam"
+     },
+     {
+      "chip": "+ ZYADA KHANA",
+      "c": "dark",
+      "at": "zyada"
+     },
+     {
+      "h1": "= WAZAN [BADHTA HAI]",
+      "at": "wazan"
+     }
+    ]
+   },
+   {
+    "id": "l09",
+    "ch": 1,
+    "pose": "flex",
+    "cap": "Achhi khabar ye hai ke ye zaroori nahi. Bas apne bahane pehchaano.",
+    "tts": "अच्छी ख़बर ये है कि ये ज़रूरी नहीं। बस अपने बहाने पहचानो।",
+    "show": [
+     {
+      "chip": "ACHHI KHABAR",
+      "c": "green",
+      "at": "@"
+     },
+     {
+      "h1": "BAHANE [PEHCHAANO]",
+      "at": "bahane"
+     }
+    ]
+   },
+   {
+    "id": "l10",
+    "ch": 2,
+    "pose": "thinking",
+    "cap": "Pehla bahana: bahar bohat thand hai.",
+    "tts": "पहला बहाना: बाहर बहुत ठंड है।",
+    "show": [
+     {
+      "num": 1,
+      "title": "BOHAT THAND HAI",
+      "at": "pehla"
+     },
+     {
+      "sticker": "🥶",
+      "at": "thand"
+     }
+    ]
+   },
+   {
+    "id": "l11",
+    "ch": 2,
+    "pose": "stand",
+    "cap": "Theek hai, to bahar mat jao. Exercise ke liye gym ya park zaroori nahi.",
+    "tts": "ठीक है, तो बाहर मत जाओ। एक्सरसाइज़ के लिए जिम या पार्क ज़रूरी नहीं।",
+    "show": [
+     {
+      "h1": "BAHAR [MAT JAO]",
+      "at": "bahar"
+     },
+     {
+      "strike": [
+       "GYM YA PARK ZAROORI"
+      ],
+      "at": "exercise",
+      "x": "nahi"
+     }
+    ]
+   },
+   {
+    "id": "l12",
+    "ch": 2,
+    "pose": "walking",
+    "cap": "Kamre mein do minute jagah par march karo aur baazu hilao. Chalte muscles garmi banaate hain, jism khud garam ho jaata hai.",
+    "tts": "कमरे में दो मिनट जगह पर मार्च करो और बाज़ू हिलाओ। चलते मसल्स गर्मी बनाते हैं, जिस्म ख़ुद गरम हो जाता है।",
+    "show": [
+     {
+      "h2": "GHAR KE ANDAR:",
+      "at": "@"
+     },
+     {
+      "chip": "2 MINUTE MARCH",
+      "c": "dark",
+      "at": "march"
+     },
+     {
+      "chip": "MUSCLES = GARMI",
+      "c": "lime",
+      "at": "muscles"
+     },
+     {
+      "sticker": "🔥",
+      "at": "garmi"
+     }
+    ]
+   },
+   {
+    "id": "l13",
+    "ch": 2,
+    "pose": "stand",
+    "cap": "Isi liye exercise ke baad thand kam lagti hai. Pehle do minute mushkil, phir mazaa.",
+    "tts": "इसी लिए एक्सरसाइज़ के बाद ठंड कम लगती है। पहले दो मिनट मुश्किल, फिर मज़ा।",
+    "show": [
+     {
+      "vs": [
+       {
+        "e": "🥶",
+        "label": "PEHLE",
+        "val": "THAND",
+        "c": "red",
+        "at": "@"
+       },
+       {
+        "e": "🔥",
+        "label": "BAAD MEIN",
+        "val": "GARAM",
+        "c": "green",
+        "at": "baad"
+       }
+      ],
+      "mid": "VS",
+      "mid_at": "@+0.3"
+     }
+    ]
+   },
+   {
+    "id": "l14",
+    "ch": 2,
+    "pose": "walking",
+    "cap": "Bahar walk karni ho to kapde layers mein pehno, aur garam hote hi aik layer utaar do.",
+    "tts": "बाहर वॉक करनी हो तो कपड़े लेयर्स में पहनो, और गरम होते ही एक लेयर उतार दो।",
+    "show": [
+     {
+      "h3": "BAHAR WALK?",
+      "at": "@"
+     },
+     {
+      "chip": "KAPDE LAYERS MEIN",
+      "c": "dark",
+      "at": "layers"
+     },
+     {
+      "chip": "GARAM HUE? 1 LAYER UTAARO",
+      "c": "green",
+      "at": "garam"
+     },
+     {
+      "sticker": "🧥",
+      "at": "kapde"
+     }
+    ]
+   },
+   {
+    "id": "l15",
+    "ch": 3,
+    "pose": "thinking",
+    "cap": "Doosra bahana: subah razai se nikla hi nahi jaata.",
+    "tts": "दूसरा बहाना: सुबह रज़ाई से निकला ही नहीं जाता।",
+    "show": [
+     {
+      "num": 2,
+      "title": "SUBAH NAHI UTHA JAATA",
+      "at": "doosra"
+     },
+     {
+      "sticker": "⏰",
+      "at": "subah"
+     }
+    ]
+   },
+   {
+    "id": "l16",
+    "ch": 3,
+    "pose": "stand",
+    "cap": "To subah zaroori kis ne kaha? Dopahar ya shaam ko karo. Jo waqt aap ke liye aasaan ho, wahi sab se achha.",
+    "tts": "तो सुबह ज़रूरी किसने कहा? दोपहर या शाम को करो। जो वक़्त आपके लिए आसान हो, वही सब से अच्छा।",
+    "show": [
+     {
+      "h1": "WAQT [BADLO]",
+      "at": "@"
+     },
+     {
+      "pills": [
+       [
+        "DOPAHAR",
+        "dopahar"
+       ],
+       [
+        "SHAAM",
+        "shaam"
+       ]
+      ]
+     },
+     {
+      "chip": "JO AASAAN, WAHI ACHHA",
+      "c": "green",
+      "at": "aasaan"
+     }
+    ]
+   },
+   {
+    "id": "l17",
+    "ch": 3,
+    "pose": "walking",
+    "cap": "Aur subah hi karni hai, to raat ko kapde aur joote saamne rakh do, aur alarm bistar se door.",
+    "tts": "और सुबह ही करनी है, तो रात को कपड़े और जूते सामने रख दो, और अलार्म बिस्तर से दूर।",
+    "show": [
+     {
+      "h3": "SUBAH HI KARNI HAI?",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "RAAT KO KAPDE TAYYAR",
+        "raat",
+        "ok"
+       ],
+       [
+        "JOOTE SAAMNE",
+        "joote",
+        "ok"
+       ],
+       [
+        "ALARM BISTAR SE DOOR",
+        "alarm",
+        "ok"
+       ]
+      ]
+     },
+     {
+      "sticker": "👟",
+      "at": "joote"
+     }
+    ]
+   },
+   {
+    "id": "l18",
+    "ch": 3,
+    "pose": "flex",
+    "cap": "Alarm band karne ke liye uthna padega, aur aadha kaam wahin ho gaya.",
+    "tts": "अलार्म बंद करने के लिए उठना पड़ेगा, और आधा काम वहीं हो गया।",
+    "show": [
+     {
+      "h1": "AADHA KAAM",
+      "xl": true,
+      "at": "aadha"
+     },
+     {
+      "h1": "[HO GAYA!]",
+      "at": "wahin"
+     },
+     {
+      "sticker": "⏰",
+      "at": "alarm"
+     }
+    ]
+   },
+   {
+    "id": "l19",
+    "ch": 4,
+    "pose": "thinking",
+    "cap": "Teesra bahana: waqt nahi hai.",
+    "tts": "तीसरा बहाना: वक़्त नहीं है।",
+    "show": [
+     {
+      "num": 3,
+      "title": "WAQT NAHI HAI",
+      "at": "teesra"
+     },
+     {
+      "sticker": "⏳",
+      "at": "waqt"
+     }
+    ]
+   },
+   {
+    "id": "l20",
+    "ch": 4,
+    "pose": "stand",
+    "cap": "Sehat ke maahir bade logon ko hafte mein kam se kam 150 minute darmiyani exercise ka mashwara dete hain, jaise tez walk.",
+    "tts": "सेहत के माहिर बड़े लोगों को हफ़्ते में कम से कम एक सौ पचास मिनट दरमियानी एक्सरसाइज़ का मशवरा देते हैं, जैसे तेज़ वॉक।",
+    "show": [
+     {
+      "h3": "SEHAT KE MAAHIR:",
+      "at": "@"
+     },
+     {
+      "chip": "HAR HAFTE",
+      "c": "dark",
+      "at": "hafte"
+     },
+     {
+      "count": 150,
+      "fmt": "{n} MINUTE",
+      "big": true,
+      "style": "h1 xl lime",
+      "at": "150"
+     },
+     {
+      "chip": "JAISE TEZ WALK",
+      "c": "green",
+      "at": "jaise"
+     }
+    ]
+   },
+   {
+    "id": "l21",
+    "ch": 4,
+    "pose": "stand",
+    "cap": "Ye roz sirf bees, baais minute bante hain. Aik drama episode se bhi kam.",
+    "tts": "ये रोज़ सिर्फ़ बीस, बाईस मिनट बनते हैं। एक ड्रामा एपिसोड से भी कम।",
+    "show": [
+     {
+      "h1": "ROZ SIRF [20-22] MINUTE",
+      "at": "bees"
+     },
+     {
+      "chip": "1 DRAMA EPISODE SE KAM",
+      "c": "green",
+      "at": "drama"
+     },
+     {
+      "sticker": "📺",
+      "at": "drama"
+     }
+    ]
+   },
+   {
+    "id": "l22",
+    "ch": 4,
+    "pose": "flex",
+    "cap": "Aur ye ek saath zaroori nahi: das minute subah, das minute shaam. Dono ginti mein aate hain.",
+    "tts": "और ये एक साथ ज़रूरी नहीं: दस मिनट सुबह, दस मिनट शाम। दोनों गिनती में आते हैं।",
+    "show": [
+     {
+      "h3": "EK SAATH ZAROORI NAHI",
+      "at": "@"
+     },
+     {
+      "h1": "[10] + [10]",
+      "xl": true,
+      "at": "das"
+     },
+     {
+      "pills": [
+       [
+        "SUBAH",
+        "subah"
+       ],
+       [
+        "SHAAM",
+        "shaam"
+       ]
+      ]
+     },
+     {
+      "chip": "DONO GINO!",
+      "c": "green",
+      "at": "dono"
+     }
+    ]
+   },
+   {
+    "id": "l23",
+    "ch": 5,
+    "pose": "thinking",
+    "cap": "Chautha bahana: sardi mein to sab ka wazan badhta hai, kya farq padta hai.",
+    "tts": "चौथा बहाना: सर्दी में तो सब का वज़न बढ़ता है, क्या फ़र्क़ पड़ता है।",
+    "show": [
+     {
+      "num": 4,
+      "title": "WAZAN TO BADHTA HAI",
+      "at": "chautha"
+     },
+     {
+      "sticker": "⚖️",
+      "at": "wazan"
+     }
+    ]
+   },
+   {
+    "id": "l24",
+    "ch": 5,
+    "pose": "stand",
+    "cap": "Farq padta hai, kyunke sardi mein badha hua wazan aksar garmiyon mein bhi wahin rehta hai.",
+    "tts": "फ़र्क़ पड़ता है, क्योंकि सर्दी में बढ़ा हुआ वज़न अक्सर गर्मियों में भी वहीं रहता है।",
+    "show": [
+     {
+      "h1": "FARQ [PADTA HAI]",
+      "at": "@"
+     },
+     {
+      "chip": "SARDI KA WAZAN",
+      "c": "dark",
+      "at": "sardi"
+     },
+     {
+      "chip": "GARMI MEIN BHI WAHIN!",
+      "c": "red",
+      "at": "garmiyon"
+     }
+    ]
+   },
+   {
+    "id": "l25",
+    "ch": 5,
+    "pose": "stand",
+    "cap": "Halwa aur pakode band karne ki zaroorat nahi. Bas plate chhoti rakho, aur roz ki aadat mat banao.",
+    "tts": "हलवा और पकौड़े बंद करने की ज़रूरत नहीं। बस प्लेट छोटी रखो, और रोज़ की आदत मत बनाओ।",
+    "show": [
+     {
+      "strike": [
+       "HALWA BAND KARO"
+      ],
+      "at": "@",
+      "x": "nahi"
+     },
+     {
+      "items": [
+       [
+        "CHHOTI PLATE",
+        "plate",
+        "ok"
+       ],
+       [
+        "ROZ NAHI, KABHI KABHI",
+        "roz",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l26",
+    "ch": 5,
+    "pose": "walking",
+    "cap": "Aur sardiyon mein pyaas kam lagti hai, magar paani phir bhi peete raho.",
+    "tts": "और सर्दियों में प्यास कम लगती है, मगर पानी फिर भी पीते रहो।",
+    "show": [
+     {
+      "chip": "PYAAS KAM",
+      "c": "dark",
+      "at": "pyaas"
+     },
+     {
+      "h1": "PAANI [PEETE RAHO]",
+      "at": "paani"
+     },
+     {
+      "sticker": "glass",
+      "at": "paani"
+     }
+    ]
+   },
+   {
+    "id": "l27",
+    "ch": 6,
+    "pose": "flex",
+    "cap": "Ab wada kiya hua routine. Das minute, ghar ke andar, bina saman.",
+    "tts": "अब वादा किया हुआ रूटीन। दस मिनट, घर के अंदर, बिना सामान।",
+    "show": [
+     {
+      "h3": "GHAR KA ROUTINE",
+      "at": "@"
+     },
+     {
+      "h1": "[10] MINUTE",
+      "xl": true,
+      "at": "das"
+     },
+     {
+      "chip": "BINA SAMAN",
+      "c": "green",
+      "at": "bina"
+     }
+    ]
+   },
+   {
+    "id": "l28",
+    "ch": 6,
+    "pose": "walking",
+    "cap": "Pehle do minute: jagah par march aur baazu ghumao. Ye warm-up hai, thand mein ise mat chhodo.",
+    "tts": "पहले दो मिनट: जगह पर मार्च और बाज़ू घुमाओ। ये वार्म-अप है, ठंड में इसे मत छोड़ो।",
+    "show": [
+     {
+      "num": 1,
+      "title": "WARM-UP: 2 MINUTE",
+      "at": "@"
+     },
+     {
+      "pills": [
+       [
+        "MARCH",
+        "march"
+       ],
+       [
+        "BAAZU GHUMAO",
+        "baazu"
+       ]
+      ]
+     },
+     {
+      "chip": "THAND MEIN ZAROORI!",
+      "c": "red",
+      "at": "thand"
+     }
+    ]
+   },
+   {
+    "id": "l29",
+    "ch": 6,
+    "pose": "squat",
+    "cap": "Phir teen round: aadha minute squats, aadha minute push-ups, aadha minute plank, aur aadha minute aaram.",
+    "tts": "फिर तीन राउंड: आधा मिनट स्क्वैट्स, आधा मिनट पुश-अप्स, आधा मिनट प्लैंक, और आधा मिनट आराम।",
+    "show": [
+     {
+      "num": 2,
+      "title": "3 ROUND",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "30 SEC SQUATS",
+        "squats",
+        "n"
+       ],
+       [
+        "30 SEC PUSH-UPS",
+        "push-ups",
+        "n"
+       ],
+       [
+        "30 SEC PLANK",
+        "plank",
+        "n"
+       ],
+       [
+        "30 SEC AARAM",
+        "aaram",
+        "n"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l30",
+    "ch": 6,
+    "pose": "pushup",
+    "cap": "Push-ups mushkil lagein to deewar ke saath karo, ya ghutne zameen par rakh kar.",
+    "tts": "पुश-अप्स मुश्किल लगें तो दीवार के साथ करो, या घुटने ज़मीन पर रख कर।",
+    "show": [
+     {
+      "h2": "PUSH-UPS [MUSHKIL?]",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "DEEWAR KE SAATH",
+        "deewar",
+        "ok"
+       ],
+       [
+        "GHUTNE ZAMEEN PAR",
+        "ghutne",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l31",
+    "ch": 6,
+    "pose": "stand",
+    "cap": "Aakhir mein do minute halki stretching aur gehri saans. Bas, das minute poore!",
+    "tts": "आख़िर में दो मिनट हल्की स्ट्रेचिंग और गहरी साँस। बस, दस मिनट पूरे!",
+    "show": [
+     {
+      "num": 3,
+      "title": "STRETCH: 2 MINUTE",
+      "at": "@"
+     },
+     {
+      "chip": "GEHRI SAANS",
+      "c": "dark",
+      "at": "gehri"
+     },
+     {
+      "h1": "[10] MINUTE POORE!",
+      "at": "bas"
+     }
+    ]
+   },
+   {
+    "id": "l32",
+    "ch": 7,
+    "pose": "thinking",
+    "cap": "Dil, BP ya asthma ka masla ho, to thand mein bahar sakht exercise se pehle apne doctor se pooch lo.",
+    "tts": "दिल, बीपी या अस्थमा का मसला हो, तो ठंड में बाहर सख़्त एक्सरसाइज़ से पहले अपने डॉक्टर से पूछ लो।",
+    "show": [
+     {
+      "plus": true,
+      "at": "@"
+     },
+     {
+      "pills": [
+       [
+        "DIL",
+        "dil"
+       ],
+       [
+        "BP",
+        "bp"
+       ],
+       [
+        "ASTHMA",
+        "asthma"
+       ]
+      ]
+     },
+     {
+      "chip": "PEHLE DOCTOR SE POOCHO",
+      "c": "red",
+      "at": "doctor"
+     }
+    ]
+   },
+   {
+    "id": "l33",
+    "ch": 7,
+    "pose": "stand",
+    "cap": "Aur seene mein dard ho, chakkar aaye ya saans hadd se zyada phoole, to foran ruk jao.",
+    "tts": "और सीने में दर्द हो, चक्कर आए या साँस हद से ज़्यादा फूले, तो फ़ौरन रुक जाओ।",
+    "show": [
+     {
+      "items": [
+       [
+        "SEENE MEIN DARD",
+        "seene",
+        "no"
+       ],
+       [
+        "CHAKKAR",
+        "chakkar",
+        "no"
+       ],
+       [
+        "SAANS HADD SE ZYADA",
+        "saans",
+        "no"
+       ]
+      ]
+     },
+     {
+      "chip": "FORAN RUKO!",
+      "c": "red",
+      "at": "foran"
+     }
+    ]
+   },
+   {
+    "id": "l34",
+    "ch": 8,
+    "pose": "flex",
+    "cap": "Yaad rakho: thand bahana hai, rukawat nahi. Das minute bhi zero se behtar hain.",
+    "tts": "याद रखो: ठंड बहाना है, रुकावट नहीं। दस मिनट भी ज़ीरो से बेहतर हैं।",
+    "show": [
+     {
+      "h1": "THAND = [BAHANA]",
+      "at": "@"
+     },
+     {
+      "strike": [
+       "RUKAWAT"
+      ],
+      "at": "rukawat",
+      "x": "nahi"
+     },
+     {
+      "chip": "10 MINUTE > 0 MINUTE",
+      "c": "green",
+      "at": "das"
+     }
+    ]
+   },
+   {
+    "id": "l35",
+    "ch": 8,
+    "pose": "flex",
+    "cap": "Aap ka sab se bada bahana kya hai? Comment mein likho, aur aaj se das minute shuru karo.",
+    "tts": "आपका सब से बड़ा बहाना क्या है? कमेंट में लिखो, और आज से दस मिनट शुरू करो।",
+    "show": [
+     {
+      "chip": "COMMENT: AAP KA BAHANA?",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "h1": "AAJ SE [10 MINUTE]",
+      "at": "aaj"
+     }
+    ]
+   },
+   {
+    "id": "l36",
+    "ch": 8,
+    "pose": "flex",
+    "cap": "Kasrat Lab ko subscribe karo. Hilte raho, fit raho!",
+    "tts": "कसरत लैब को सब्सक्राइब करो। हिलते रहो, फ़िट रहो!",
+    "show": [
+     {
+      "chip": "COMMENT: AAP KA BAHANA?",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "cta": "subscribe",
+      "at": "kasrat",
+      "bump": "subscribe"
+     },
+     {
+      "h1": "HILTE RAHO, [FIT RAHO!]",
+      "at": "hilte"
+     }
+    ]
+   }
+  ]
+ },
+ "thumbs": {
+  "A": {
+   "name": "A-thand-hai-kal-karenge",
+   "l1": "THAND HAI,",
+   "l2": "KAL KARENGE?",
+   "stamp": "BAHANA!",
+   "sub": "4 BAHANE, 4 JAWAAB",
+   "pose": "thinking",
+   "prop": "🥶"
+  },
+  "B": {
+   "name": "B-bahana-vs-10-minute",
+   "left": "THAND HAI, KAL KARENGE",
+   "left_tag": "BAHANA",
+   "left_pose": "thinking",
+   "left_prop": "🥶",
+   "right": "10 MINUTE GHAR PAR",
+   "right_tag": "BAHANA KHATAM",
+   "right_pose": "flex"
+  },
+  "C": {
+   "name": "C-10-minute-routine",
+   "num": "10",
+   "top": "SIRF",
+   "word": "MINUTE",
+   "chip": "SARDI KA GHAR ROUTINE",
+   "sub": "BINA SAMAN, BINA GYM",
+   "pose": "flex"
+  }
+ },
+ "upload": {
+  "short": {
+   "title": "Thand Hai, Kal Karenge? 🥶 Sardiyon Mein Exercise Ka Bahana Khatam! #shorts",
+   "description": "Sardiyon mein \"thand hai, kal karenge\" sab kehte hain... aur wazan chupke se badhta rehta hai.\n\n3 bahane, 3 jawaab:\n1) Bohat thand hai? Ghar ke andar exercise karo; 2 minute jagah par march se jism garam ho jaata hai.\n2) Subah uthne ka mann nahi karta? Waqt badlo: dopahar ya shaam bhi theek hai.\n3) Waqt nahi? Roz 20 minute, ya 10 + 10 minute.\n\nThand mein warm-up mat chhodo!\n\nAap ka sab se bada bahana kya hai? Comment mein batao!\n\nYe aam maloomat hai, ilaaj nahi. Dil, BP, asthma ya koi aur bimari ho to exercise se pehle doctor se mashwara karein.",
+   "hashtags": [
+    "#shorts",
+    "#winterworkout",
+    "#sardiyon",
+    "#homeworkout",
+    "#kasratlab"
+   ],
+   "tags": [
+    "sardiyon mein exercise",
+    "sardiyon mein exercise kaise karen",
+    "winter workout at home",
+    "winter exercise",
+    "sardi mein workout",
+    "thand mein exercise",
+    "winter weight loss",
+    "winter main weight loss kaise kare",
+    "subah uthne ka man nahi karta",
+    "ghar par exercise",
+    "home workout urdu",
+    "kasrat lab"
+   ],
+   "pinned": "Aap ka sab se bada bahana kya hai? 🥶 Thand, subah ki neend ya waqt? Neeche batao 👇"
+  },
+  "full": {
+   "title": "Sardiyon Mein Exercise Kaise Karein? 4 Bahane + 10 Minute Ghar Ka Routine | Kasrat Lab",
+   "intro": "Bahar thand, andar garam razai, aur dimaagh kehta hai: kal karenge. Is video mein sardiyon ke 4 sab se bade bahane aur har ek ka seedha jawaab, aur aakhir mein 10 minute ka ghar wala routine, bina kisi saman ke.",
+   "points": [
+    "Sardiyon mein wazan kyun badhta hai: kam hilna + zyada khana",
+    "Bahana 1: bohat thand hai → ghar ke andar exercise, 2 minute march se jism garam",
+    "Bahana 2: subah nahi utha jaata → dopahar ya shaam karo, ya raat ko tayyari",
+    "Bahana 3: waqt nahi → hafte mein 150 minute = roz 20-22 minute (10 + 10 bhi theek)",
+    "Bahana 4: sardi mein wazan to badhta hai → chhoti plate, paani peete raho",
+    "10 minute ka ghar ka routine: warm-up, 3 round (squats, push-ups, plank), stretching",
+    "Dhyan: dil, BP, asthma ho to pehle doctor se poocho; dard ya chakkar ho to ruk jao"
+   ],
+   "hashtags": [
+    "#winterworkout",
+    "#sardiyon",
+    "#homeworkout",
+    "#kasratlab"
+   ],
+   "tags": [
+    "sardiyon mein exercise kaise karen",
+    "sardiyon mein exercise",
+    "winter workout at home",
+    "winter exercise",
+    "winter workout",
+    "winter weight loss",
+    "winter main weight loss kaise kare",
+    "sardi mein wazan",
+    "thand mein exercise",
+    "subah uthne ka man nahi karta",
+    "10 minute workout",
+    "home workout urdu",
+    "ghar par exercise",
+    "kasrat lab"
+   ],
+   "pinned": "Aap ka sab se bada bahana kya hai? 🥶 Comment mein likho, aur aaj se 10 minute shuru karo! Pichli video (garam paani aur nimbu ka sach) bhi zaroor dekho.",
+   "prev": {
+    "n": 2,
+    "about": "garam paani aur nimbu ka sach"
+   },
+   "ask": "Aap ka sardiyon mein exercise na karne ka sab se bada bahana kya hai?",
+   "playlist": "Ghar Par Workout",
+   "playlist_note": " (pehli dafa: **+ New playlist** se ye naam bana lein)"
+  }
+ }
+}

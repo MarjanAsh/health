@@ -228,6 +228,7 @@ for model in ([used] if used else []) + [m for m in MODELS if m != used]:
             record("\n\n".join(l["tts"] for l in L), wav, model)
             used = model; open(mfile, "w").write(model)
             print(f"blk{k:02d} recorded with {model}: {duration(wav):.1f}s", flush=True)
+            if "lite" in model: print("  note: the lite model's voice is flatter; better to record again after the 1 PM PKT reset", flush=True)
         break
     except DayQuota:
         print(f"{model}: free requests for today used up, next model", flush=True)

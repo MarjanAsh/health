@@ -34,6 +34,12 @@ Then mark the topic ✅ in `channel/CONTENT-PLAN.md`, commit and push.
   `gemini-2.5-flash-preview-tts`, `gemini-2.5-pro-preview-tts`, `gemini-3.8-flash-lite-tts`.
   When a model's day is used up, the whole format is recorded again with the next one, so
   one video never mixes two voices. The model used is in `audio/<fmt>/model.txt`.
+- `gemini-3.8-flash-lite-tts` is a last resort: its intonation is much flatter (pitch spread about
+  half of the others'). If only it is left, wait for the reset (1 PM PKT) and record then;
+  `tts.py` says so when it falls to it. The 11 AM daily run shares its quota day with anything
+  recorded after 1 PM the day before.
+- A request sometimes ends with `RECITATION` or `SAFETY` instead of audio; `tts.py` retries,
+  and each try counts against the day's 10.
 - No style prompt (the model sometimes reads it aloud). Every file ends in a ~0.18 s noise
   burst; the last 0.2 s is dropped.
 - Cutting into lines: whisper (local, `hyperframes transcribe`, small model, Hindi) on

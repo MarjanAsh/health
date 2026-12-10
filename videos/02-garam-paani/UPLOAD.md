@@ -62,7 +62,7 @@ Aisi aur videos ke liye Kasrat Lab ko SUBSCRIBE karo. 💪
 ```
 
 > Timestamps ki wajah se YouTube khud **chapters** bana deta hai. In ko na badlein.
-> "[yahan Video 1 ka link paste karein]" ki jagah apni pehli lambi video ka link daalein (YouTube par video → Share → Copy link).
+> "[yahan Video 1 ka link paste karein]" ki jagah Video 1 (lambi) ka link daalein (YouTube par video → Share → Copy link).
 
 ### Tags ("Show more" ke andar)
 
