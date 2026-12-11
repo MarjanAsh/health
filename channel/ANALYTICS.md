@@ -3,6 +3,21 @@
 Har dafa jab aap YouTube Studio ka screenshot bhejein, main yahan number likh deta hoon.
 Rozana video banane se pehle main ye file dekhta hoon, taake wahi cheez zyada banayi jaye jo chal rahi hai.
 
+## 11 December 2026, subah 11:43 (Pakistan time)
+
+| Video | Kis tarah ki | Views | Likes | Note |
+|---|---|---|---|---|
+| Pet Ki Charbi Kam Karne Ki Exercise? (Video 1 ka Short) | Short | **822** | 13 | Raat se ab tak sirf +43 (779 se 822): pehla zor khatam, ab dheere dheere. |
+| Garam Paani + Nimbu (Video 2 ka Short) | Short | **386** | 6 | Raat 11:51 par upload, ~12 ghante mein (raat ke ghante shamil). Pehle Short jitni hi raftaar. |
+| Pet Ki Charbi Kaise Kam Kare? 😱 (Video 1, lambi) | Lambi | 10 | 2 | |
+| Garam Paani aur Nimbu (Video 2, lambi) | Lambi | 2 | 0 | Abhi abhi upload hui. |
+
+### Kya seekha
+
+- **Dono Shorts chale:** dono ka like ratio ~1.6% hai, aur doosre Short ne bhi raat ke waqt upload ho kar ~400 views le liye. Yani Shorts feed channel ko dikha raha hai; ye sirf pehle Short ki kismat nahi thi.
+- **Lambi videos ab bhi 10 aur 2 par hain.** Short se lambi video tak koi raasta nahi (Related video). Ye abhi bhi sab se zaroori kaam hai.
+- Short ki views ka zyada hissa pehle ~24 ghante mein aata hai; is liye roz naya Short zaroori hai.
+
 ## 10 December 2026, raat 11:50 (Pakistan time)
 
 **Channel:** 5 subscriber (dopahar 2:34 par 2 thay), 3 uploads.
