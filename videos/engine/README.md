@@ -130,4 +130,9 @@ files are, so a video can be rebuilt without new voice requests.
 
 - Health claims must be true and safe; every episode ends with the doctor line.
 - Thumbnails and titles only promise what the video shows.
+- A big number on screen is the number being said. A numbered title (`num`) must be said in its
+  line ("number 2", "doosra", "teesra"...) and its title holds no other number; to show a
+  quantity ("do minute", "teen round") use a heading with the number in it (`"h1": "[2] MINUTE"`).
+  A numbered list (`"n"`) item must not start with a number of its own ("1 · 30 SEC"): use ticks.
+  The build stops with a message on either.
 - Captions in Roman Urdu; voice in Hindi script so the voice model pronounces it.

@@ -34,7 +34,7 @@
    {"id": "l02", "ch": 0, "pose": "flex", "cap": "Jawaab hai: subah sirf paanch minute. Na gym, na saman, bas thodi si jagah.", "tts": "जवाब है: सुबह सिर्फ़ पाँच मिनट। न जिम, न सामान, बस थोड़ी सी जगह।",
     "show": [{"h3": "JAWAAB:", "at": "@"}, {"h1": "SUBAH SIRF [5] MINUTE", "xl": true, "at": "subah"}, {"pills": [["NA GYM", "gym"], ["NA SAMAN", "saman"]]}, {"chip": "BAS THODI SI JAGAH", "c": "green", "at": "bas"}]},
    {"id": "l03", "ch": 0, "pose": "stand", "cap": "Is video mein paanch minute ka poora routine, har exercise ka sahi tareeqa, aur shuru karne walon ke liye aasaan version bhi.", "tts": "इस वीडियो में पाँच मिनट का पूरा रूटीन, हर एक्सरसाइज़ का सही तरीक़ा, और शुरू करने वालों के लिए आसान वर्ज़न भी।",
-    "show": [{"h3": "IS VIDEO MEIN", "at": "@"}, {"items": [["5 MINUTE ROUTINE", "routine", "n"], ["SAHI TAREEQA", "sahi", "n"], ["AASAAN VERSION", "aasaan", "n"]]}]},
+    "show": [{"h3": "IS VIDEO MEIN", "at": "@"}, {"items": [["5 MINUTE ROUTINE", "routine", "ok"], ["SAHI TAREEQA", "sahi", "ok"], ["AASAAN VERSION", "aasaan", "ok"]]}]},
    {"id": "l04", "ch": 0, "pose": "flex", "cap": "Aur aakhir mein saat din ka challenge. To aakhir tak dekhna!", "tts": "और आख़िर में सात दिन का चैलेंज। तो आख़िर तक देखना!",
     "show": [{"h3": "AAKHIR MEIN", "at": "@"}, {"h1": "7 DIN KA [CHALLENGE]", "at": "saat"}, {"chip": "AAKHIR TAK DEKHNA!", "c": "red", "at": "to"}]},
 

@@ -162,12 +162,21 @@ def _rows(L, rows, cls):
         if cls == "item":
             if kind.startswith("#"): icon, kc = "", f'n" style="background:{kind}'
             else: icon, kc = (CHECK if kind == "ok" else CROSS if kind == "no" else str(i + 1)), kind or "n"
+            if kc == "n" and re.match(r"\W*\d", text):
+                raise SystemExit(f"{L.id}: numbered item '{text}' starts with a number, so it reads as "
+                                 f"'{i + 1} {text}': mark the items 'ok' (a tick) instead of 'n'")
             out.append(f'<div id="{rid}" class="item"><span class="ic {kc}">{icon}</span><span>{mk(text)}</span></div>')
             L.pop(f"#{rid}", L.A(at, -0.1), "{x:-40}")
         else:
             out.append(f'<div id="{rid}" class="{cls} {kind} fit">{mk(text)}</div>')
             L.pop(f"#{rid}", L.A(at, -0.08), "{y:30}")
     return "".join(out)
+
+
+SAID = {1: {"1", "pehla", "pehli", "ek", "aik"}, 2: {"2", "doosra", "doosri", "do"},
+        3: {"3", "teesra", "teesri", "teen"}, 4: {"4", "chautha", "chauthi", "chaar"},
+        5: {"5", "paanchwa", "paanchwi", "paanchwan", "paanch"}, 6: {"6", "chhata", "chhati", "chhe"},
+        7: {"7", "saatwa", "saatwan", "saat"}}
 
 
 def element(L, e):
@@ -198,6 +207,14 @@ def element(L, e):
         L.JS.append(f'tl.fromTo({json.dumps([f"#{i}-x{k}" for k in range(len(rows))])},{{scaleX:0}},{{scaleX:1,duration:.24,ease:"power3.inOut",stagger:.14}},{L.A(e["x"], -0.05):.3f});')
         return f'<div id="{i}" class="strikebox{" stamped" if st else ""}" data-layout-allow-overlap>{h}{st}</div>'
     if "num" in e:
+        said = {norm(w[0]) for w in L.words}
+        if not said & SAID.get(e["num"], {str(e["num"])}):
+            raise SystemExit(f"{L.id}: big number {e['num']} is not said in the line (say 'number {e['num']}' or its "
+                             f"ordinal, or use a heading): {L.l['cap']}")
+        other = [d for d in re.findall(r"\d+", e["title"]) if d != str(e["num"])]
+        if other:
+            raise SystemExit(f"{L.id}: big number {e['num']} sits beside '{e['title']}' ({', '.join(other)} is another "
+                             f"number): a viewer reads the wrong one. Show the said number big instead (h1 '[{other[0]}] ...').")
         t = L.A(e["at"])
         L.pop(f"#{i}-n", t - 0.05, "{rotation:-30}"); L.blur(f"#{i}-t", t + 0.3)
         return f'<div class="row"><div id="{i}-n" class="bignum">{e["num"]}</div><div id="{i}-t" class="h1 xl fit">{mk(e["title"])}</div></div>'

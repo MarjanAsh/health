@@ -975,9 +975,13 @@
     "tts": "पहले दो मिनट: जगह पर मार्च और बाज़ू घुमाओ। ये वार्म-अप है, ठंड में इसे मत छोड़ो।",
     "show": [
      {
-      "num": 1,
-      "title": "WARM-UP: 2 MINUTE",
+      "h3": "PEHLE: WARM-UP",
       "at": "@"
+     },
+     {
+      "h1": "[2] MINUTE",
+      "xl": true,
+      "at": "do"
      },
      {
       "pills": [
@@ -1006,31 +1010,34 @@
     "tts": "फिर तीन राउंड: आधा मिनट स्क्वैट्स, आधा मिनट पुश-अप्स, आधा मिनट प्लैंक, और आधा मिनट आराम।",
     "show": [
      {
-      "num": 2,
-      "title": "KASRAT: 3 ROUND",
+      "h3": "PHIR KASRAT",
       "at": "@"
+     },
+     {
+      "h1": "[3] ROUND",
+      "at": "teen"
      },
      {
       "items": [
        [
         "30 SEC SQUATS",
         "squats",
-        "n"
+        "ok"
        ],
        [
         "30 SEC PUSH-UPS",
         "push-ups",
-        "n"
+        "ok"
        ],
        [
         "30 SEC PLANK",
         "plank",
-        "n"
+        "ok"
        ],
        [
         "30 SEC AARAM",
         "aaram",
-        "n"
+        "ok"
        ]
       ]
      }
@@ -1071,9 +1078,12 @@
     "tts": "आख़िर में दो मिनट हल्की स्ट्रेचिंग और गहरी साँस। बस, दस मिनट पूरे!",
     "show": [
      {
-      "num": 3,
-      "title": "STRETCH: 2 MINUTE",
+      "h3": "AAKHIR MEIN: STRETCH",
       "at": "@"
+     },
+     {
+      "h1": "[2] MINUTE",
+      "at": "do"
      },
      {
       "chip": "GEHRI SAANS",
