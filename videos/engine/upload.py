@@ -133,6 +133,7 @@ Is topic ki **do videos** hain: pehle **lambi video**, phir **Short**.
 | Altered or synthetic content? | **No** |
 | Visibility | **Public** |
 | Related video | Upar wali **lambi video** (Video {n}) chunein (feature khulne ke baad) |
+| Cover | Cover par tap kar ke **pehla frame** chunein (title wala); warna YouTube beech ka koi frame laga deta hai |
 | Sound | Original sound 100%; trending gaana daalein to 10-15% |
 
 ### Pin wala comment

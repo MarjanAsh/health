@@ -4,8 +4,8 @@ Is topic ki **do videos** hain: pehle **lambi video**, phir **Short**.
 
 | | File | Lambai |
 |---|---|---|
-| Lambi video (16:9, Videos section) | `videos/04-subah-5-minute/full/renders/kasrat-lab-04-subah-5-minute-full.mp4` | ? |
-| Short (9:16) | `videos/04-subah-5-minute/short/renders/kasrat-lab-04-subah-5-minute-short.mp4` | ? second |
+| Lambi video (16:9, Videos section) | `videos/04-subah-5-minute/full/renders/kasrat-lab-04-subah-5-minute-full.mp4` | 3:08 |
+| Short (9:16) | `videos/04-subah-5-minute/short/renders/kasrat-lab-04-subah-5-minute-short.mp4` | 40 second |
 
 **Thumbnails (lambi video ke liye, folder `videos/04-subah-5-minute/thumbnails/`):**
 
@@ -128,6 +128,7 @@ Ye aam maloomat hai, ilaaj nahi. Ghutnon ya kamar mein dard, dil, BP ya koi aur 
 | Altered or synthetic content? | **No** |
 | Visibility | **Public** |
 | Related video | Upar wali **lambi video** (Video 4) chunein (feature khulne ke baad) |
+| Cover | Cover par tap kar ke **pehla frame** chunein (title wala); warna YouTube beech ka koi frame laga deta hai |
 | Sound | Original sound 100%; trending gaana daalein to 10-15% |
 
 ### Pin wala comment
