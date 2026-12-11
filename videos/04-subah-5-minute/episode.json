@@ -43,7 +43,7 @@
    {"id": "l06", "ch": 1, "pose": "stand", "cap": "Sehat ke maahir hafte mein kam se kam 150 minute darmiyani exercise ka mashwara dete hain.", "tts": "सेहत के माहिर हफ़्ते में कम से कम एक सौ पचास मिनट दरमियानी एक्सरसाइज़ का मशवरा देते हैं।",
     "show": [{"h3": "SEHAT KE MAAHIR:", "at": "@"}, {"chip": "HAR HAFTE", "c": "dark", "at": "hafte"}, {"count": 150, "fmt": "{n} MINUTE", "big": true, "style": "h1 xl lime", "at": "150"}]},
    {"id": "l07", "ch": 1, "pose": "stand", "cap": "To paanch minute manzil nahi, shuruaat hai.", "tts": "तो पाँच मिनट मंज़िल नहीं, शुरुआत है।",
-    "show": [{"strike": ["5 MINUTE = MANZIL"], "at": "@", "x": "nahi"}, {"h1": "5 MINUTE = [SHURUAAT]", "at": "shuruaat"}]},
+    "show": [{"strike": ["5 MINUTE = MANZIL"], "at": "@", "x": "nahi"}, {"h1": "5 MINUTE = [SHURUAAT]", "at": "nahi+0.3"}]},
    {"id": "l08", "ch": 1, "pose": "flex", "cap": "Magar maahir ye bhi kehte hain: thodi si harkat bhi bilkul na karne se behtar hai.", "tts": "मगर माहिर ये भी कहते हैं: थोड़ी सी हरकत भी बिलकुल न करने से बेहतर है।",
     "show": [{"chip": "MAAHIR YE BHI KEHTE HAIN", "c": "green", "at": "@"}, {"h1": "THODA > [ZERO]", "xl": true, "at": "thodi"}]},
    {"id": "l09", "ch": 1, "pose": "stand", "cap": "Aur asal faida aadat hai. Roz paanch minute se aadat banti hai, phir waqt badhana aasaan.", "tts": "और असल फ़ायदा आदत है। रोज़ पाँच मिनट से आदत बनती है, फिर वक़्त बढ़ाना आसान।",
