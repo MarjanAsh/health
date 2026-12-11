@@ -14,16 +14,24 @@
     "tts": "उन्नीस सौ उनचास, लंदन। एक डॉक्टर की टीम घंटों बस में बैठ कर सीढ़ियाँ गिनती थी। क्यों?",
     "show": [
      {
-      "h3": "SACHI KAHANI: LONDON, 1949",
+      "h3": "SACHI KAHANI",
       "at": "@"
      },
      {
-      "h1": "SEEDHIYAN [GINTI THI]",
-      "at": "seedhiyan"
+      "h1": "LONDON, [1949]",
+      "xl": true,
+      "at": "@"
      },
      {
       "sticker": "🚌",
       "at": "bus"
+     },
+     {
+      "next": "seedhiyan"
+     },
+     {
+      "h1": "SEEDHIYAN [GINTI THI]",
+      "at": "seedhiyan"
      },
      {
       "chip": "KYUN?",
@@ -173,12 +181,12 @@
       "at": "@"
      },
      {
-      "next": "comment"
-     },
-     {
       "chip": "COMMENT MEIN BATAO",
       "c": "dark",
       "at": "comment"
+     },
+     {
+      "next": "poori"
      },
      {
       "chip": "POORI KAHANI: LAMBI VIDEO",
@@ -192,7 +200,17 @@
      }
     ]
    }
-  ]
+  ],
+  "cuts": {
+   "s3": [
+    null,
+    19.45
+   ],
+   "s4": [
+    19.98,
+    null
+   ]
+  }
  },
  "full": {
   "chapters": [
