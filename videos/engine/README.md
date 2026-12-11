@@ -35,8 +35,8 @@ Then mark the topic ✅ in `channel/CONTENT-PLAN.md`, commit and push.
   When a model's day is used up, the whole format is recorded again with the next one, so
   one video never mixes two voices. The model used is in `audio/<fmt>/model.txt`.
 - `gemini-3.8-flash-lite-tts` is a last resort: its intonation is much flatter (pitch spread about
-  half of the others'). If only it is left, wait for the reset (1 PM PKT) and record then;
-  `tts.py` says so when it falls to it. The 11 AM daily run shares its quota day with anything
+  half of the others'). `tts.py` stops rather than use it (pass `--lite` to allow it): wait for the
+  reset (1 PM PKT) and record then. Other use of the same key can use up a day early (seen Dec 11). The 11 AM daily run shares its quota day with anything
   recorded after 1 PM the day before.
 - A request sometimes ends with `RECITATION` or `SAFETY` instead of audio; `tts.py` retries,
   and each try counts against the day's 10.
@@ -79,7 +79,13 @@ Then mark the topic ✅ in `channel/CONTENT-PLAN.md`, commit and push.
 ```
 
 A **LINE** is `{"id", "pose", "cap", "tts", "show": [ELEMENT, …]}`:
-- `pose`: thinking, stand, flex, walking, squat, pushup, plank.
+- `pose`: thinking, stand, flex, walking, squat, pushup, plank, plus any pose added with
+  `add_pose.py` (see `BOX` in the builders and `IDLE` in `motion.py` for the list).
+- Acting, all optional (`motion.py`): `"enter"` names the entrance (pop, slide-l, slide-r, drop,
+  rise, spin, hop, zoom, flip; first scene: settle, tilt, bounce, lean, squash), otherwise it
+  changes every scene by itself; `"idle"` picks the loop while the line plays; `"act": [["word",
+  "hop"]]` adds a beat on a word (hop, jump, shake, nod, zoom, spin, squash); `"pose2": ["word",
+  "surprised"]` switches to a second pose on a word (Short); `"flip": true` mirrors the pose (Short).
 - `cap`: the caption in Roman Urdu (what is shown, word by word). `tts`: the same words in
   Devanagari (what the voice reads; write numbers as words: "आठ से नौ").
 - Every element appears on a word of `cap`: `"at": "garam"`, `"garam#2"` (second time),
@@ -121,6 +127,8 @@ it to 3-4 elements per line, the Short to about 3.
 | `sfx.py` | whoosh / pop / thud synthesised on the cue times (`assets/sfx.wav`) |
 | `finish.py` | check → render → encode → QA |
 | `thumbs.py`, `upload.py` | thumbnails and UPLOAD.md |
+| `motion.py` | the character's acting: entrances, idle loops, beats, pose swaps, and the variety check |
+| `add_pose.py` | adds a pose from a white-background picture (cut out, outlined, padded for both formats) |
 | `assets/short`, `assets/full` | the character: raw poses (Short, thumbnails) and padded, shadowed poses (full; push-up mirrored) |
 
 Big generated audio (`voice.wav`, `sfx.wav`, the raw blocks) is not committed; the line
@@ -135,4 +143,9 @@ files are, so a video can be rebuilt without new voice requests.
   quantity ("do minute", "teen round") use a heading with the number in it (`"h1": "[2] MINUTE"`).
   A numbered list (`"n"`) item must not start with a number of its own ("1 · 30 SEC"): use ticks.
   The build stops with a message on either.
+- The character acts the line out, and no two reels move alike. From episode 5 on the build stops
+  if a Short opens thinking -> stand (the old routine), opens on the same pose as the previous
+  Short, or uses fewer than 4 poses; or if thinking + stand fill more than half the full video.
+  Pick poses for what is said (surprised on a twist, pointing at "aap", sitting for "baithe
+  rehna", tired after effort) and add a beat or a pose swap on the line's key word.
 - Captions in Roman Urdu; voice in Hindi script so the voice model pronounces it.

@@ -8,6 +8,7 @@ Writes full/index.html, full/chapters.json (YouTube chapters) and full/sfx-cues-
 import json, os, shutil, sys, wave
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import ENGINE, Line, JS_HEAD, caption_groups, caption_html, esc, flask, project_files, show, word_times
+from motion import beat_js, enter_js, idle_js, pick_enter, pick_idle
 
 EP = os.path.abspath(sys.argv[1]); P = f"{EP}/full"
 ep = json.load(open(f"{EP}/episode.json")); script = ep["full"]["lines"]
@@ -57,8 +58,10 @@ for k, s in enumerate(stages):
 # ---------- character placement ----------
 FLOOR = 868
 BOX = {"thinking": ("h", 760), "stand": ("h", 760), "flex": ("h", 700), "walking": ("h", 720), "squat": ("h", 600),
-       "pushup": ("w", 700), "plank": ("w", 700)}
+       "pushup": ("w", 700), "plank": ("w", 700), "explaining": ("h", 760), "surprised": ("h", 760), "pointing": ("h", 760),
+       "waving": ("h", 760), "sitting": ("h", 640), "running": ("h", 700), "tired": ("h", 660)}
 def place(pose):
+    if pose not in BOX or pose not in POSES: raise SystemExit(f"pose '{pose}' is not in BOX / assets/full/poses.json")
     Pz = POSES[pose]; kind, size = BOX[pose]
     w, h = (size * Pz["w"] / Pz["h"], size) if kind == "h" else (size, size * Pz["h"] / Pz["w"])
     cx = 470 if kind == "w" else 440
@@ -66,37 +69,38 @@ def place(pose):
     return {"left": cx - w / 2, "top": FLOOR - h + pad, "w": w, "h": h, "cx": cx}
 
 JS, CUES = [], []
+LN = {l["id"]: l for l in script}; N = ep.get("n", 0)
 
 def stage_html(k, s):
     b = place(s["pose"]); shutil.copy(f"{ENGINE}/assets/full/{s['pose']}.png", f"{P}/assets/{s['pose']}.png")
+    o = f"transform-origin:{b['cx']:.0f}px {FLOOR}px"
     return f'''
       <div id="{s['id']}" class="clip stage" data-start="{s['start']}" data-duration="{round(s['end'] - s['start'], 3)}" data-track-index="1" data-track-kind="graphics" style="z-index:{10 + k}">
-        <div id="{s['id']}-cw" class="cw" style="transform-origin:{b['cx']:.0f}px {FLOOR}px">
+        <div id="{s['id']}-en" class="cw" style="{o}"><div id="{s['id']}-cw" class="cw" style="{o}">
           <img id="{s['id']}-char" class="char" src="assets/{s['pose']}.png" style="left:{b['left']:.0f}px;top:{b['top']:.0f}px;width:{b['w']:.0f}px;height:{b['h']:.0f}px;transform-origin:50% 100%" alt="">
-        </div>
+        </div></div>
       </div>'''
 
+# the character acts (motion.py): layers -en (entrance, exit) > -cw (idle loop) > -char (line pulses, beats)
+_prev_enter = [None]
 def stage_js(k, s):
-    sid = s["id"]; out = []
+    sid = s["id"]; out = []; l0 = LN[s["lines"][0]]
     g = GROUND[s["ch"] % 3]
     if k and g != GROUND[stages[k - 1]["ch"] % 3]:
         out.append(f'tl.to("#bg",{{"--g":"{g}",duration:.6,ease:"power1.inOut"}},{s["start"]:.3f});')
     t0 = s["start"] + (0.5 if s["start"] > 0 else 0.2)
-    if s["start"] > 0:
-        out.append(f'tl.fromTo("#{sid}-char",{{scale:.7,y:90,opacity:0}},{{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"}},{t0 - 0.3:.3f});')
-    span = s["end"] - t0 - 0.4; p = s["pose"]
-    def rep(cycle): return max(1, int(span / cycle)) * 2 - 1
-    if p == "squat": out.append(f'tl.fromTo("#{sid}-cw",{{y:0}},{{y:22,duration:.6,ease:"sine.inOut",yoyo:true,repeat:{rep(1.2)}}},{t0:.3f});')
-    elif p == "pushup": out.append(f'tl.fromTo("#{sid}-cw",{{y:0}},{{y:16,duration:.5,ease:"sine.inOut",yoyo:true,repeat:{rep(1.0)}}},{t0:.3f});')
-    elif p == "walking":
-        out.append(f'tl.fromTo("#{sid}-cw",{{x:-40}},{{x:40,duration:{span:.3f},ease:"none"}},{t0:.3f});')
-        out.append(f'tl.to("#{sid}-char",{{y:-12,duration:.16,ease:"sine.out",yoyo:true,repeat:{rep(0.32)}}},{t0 + 0.3:.3f});')
-    elif p == "thinking": out.append(f'tl.fromTo("#{sid}-cw",{{rotation:-1.5}},{{rotation:1.5,duration:1.1,ease:"sine.inOut",yoyo:true,repeat:{rep(2.2)}}},{t0:.3f});')
-    else: out.append(f'tl.fromTo("#{sid}-cw",{{scaleY:1}},{{scaleY:1.012,duration:1.5,ease:"sine.inOut",yoyo:true,repeat:{rep(3.0)}}},{t0:.3f});')
+    ent = pick_enter(N, k, _prev_enter[0], l0); _prev_enter[0] = ent; s["enter"] = ent
+    out += enter_js(f"#{sid}-en", ent, t0 - 0.3 if s["start"] > 0 else 0, big=0.8)
+    span = s["end"] - t0 - 0.4
+    out += idle_js(f"#{sid}-cw", pick_idle(s["pose"], N, k, l0), t0 + 0.4, span - 0.4, amp=0.75, travel=40)
     for lid in s["lines"][1:]:
         out.append(f'tl.to("#{sid}-char",{{scale:1.03,duration:.14,yoyo:true,repeat:1}},{slot[lid]:.3f});')
+    for lid in s["lines"]:
+        if not LN[lid].get("act"): continue
+        L = Line(LN[lid], WORDS[lid], slot[lid], ends[lid], "full", f"{P}/assets", [], [])
+        for at, kind in LN[lid]["act"]: out += beat_js(f"#{sid}-char", kind, L.A(at, -0.05), amp=0.75)
     if k + 1 < len(stages) and not stages[k + 1]["card"]:
-        out.append(f'tl.to("#{sid}-char",{{opacity:0,duration:.3,ease:"power2.in"}},{s["end"] - 0.45:.3f});')
+        out.append(f'tl.to("#{sid}-en",{{opacity:0,duration:.3,ease:"power2.in"}},{s["end"] - 0.45:.3f});')
     return out
 
 # chapter pills (one clip per chapter)
@@ -224,4 +228,5 @@ for ch in sorted(CH):
     t = 0.0 if first is script[0] else (card_at[first["id"]]["start"] if first["id"] in card_at else slot[first["id"]] - 0.6)
     chapters.append({"t": round(t, 1), "title": c.get("yt") or (c.get("title") or "").title()})
 json.dump(chapters, open(f"{P}/chapters.json", "w"), indent=1)
+print("full acting:", " ".join(f"{x['id']}:{x['pose']}/{x.get('enter')}" for x in stages))
 print("full: total", TOTAL, "stages", len(stages), "cards", len(cards), "groups", len(groups), "cues", len(CUES))

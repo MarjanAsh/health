@@ -19,6 +19,7 @@ usage: python3 engine/tts.py <episode dir> short|full
   neighbour's edge too), then `tts.py <ep> <fmt> --recut` applies them to the last split in seconds.
   Whisper's words are also cached per block (words-blkNN.json), so a full re-run is quicker.
 - Blocks already recorded are kept; delete audio/<fmt>/blkNN.wav to record one again.
+- It stops instead of falling to the flat lite voice model; --lite allows it.
 """
 import base64, json, os, re, subprocess, sys, tempfile, time, unicodedata, wave
 from difflib import SequenceMatcher
@@ -221,6 +222,8 @@ def verify(rep):
 mfile = f"{OUT}/model.txt"
 used = open(mfile).read().strip() if os.path.exists(mfile) else None
 for model in ([used] if used else []) + [m for m in MODELS if m != used]:
+    if "lite" in model and "--lite" not in sys.argv:
+        raise SystemExit("only the flat lite voice is left today: record after the reset (1 PM PKT), or pass --lite to use it anyway")
     try:
         for k, L in enumerate(blocks):
             wav = f"{OUT}/blk{k:02d}.wav"

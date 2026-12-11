@@ -89,6 +89,13 @@
    "pad": 50,
    "real": true,
    "pts": {}
+  },
+  "explaining": {
+   "w": 1376,
+   "h": 2365,
+   "pad": 50,
+   "real": true,
+   "pts": {}
   }
  }
 }

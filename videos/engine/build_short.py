@@ -5,12 +5,15 @@ One scene per line: a flat ground (yellow / blue / orange in turn) with rays and
 character, the line's "show" elements in the clear band above it, and word-by-word captions.
 Writes short/index.html and short/sfx-cues-plan.json (for sfx.py)."""
 import json, os, shutil, sys, wave
-from PIL import Image
+from PIL import Image, ImageOps
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import ENGINE, Line, JS_HEAD, caption_groups, caption_html, project_files, show, word_times
+from motion import beat_js, check_variety, enter_js, idle_js, pick_enter, pick_idle
 
 EP = os.path.abspath(sys.argv[1]); P = f"{EP}/short"
 ep = json.load(open(f"{EP}/episode.json")); lines = ep["short"]["lines"]
+_prev = [d for d in os.listdir(os.path.dirname(EP)) if d.startswith(f"{ep.get('n', 0) - 1:02d}-") and os.path.exists(f"{os.path.dirname(EP)}/{d}/episode.json")]
+check_variety(ep, json.load(open(f"{os.path.dirname(EP)}/{_prev[0]}/episode.json")) if _prev else None)
 project_files(P, f"{ep['slug']}-short")
 W, H, END_HOLD, TR = 1080, 1920, 2.0, 0.38
 
@@ -37,17 +40,26 @@ for k, l in enumerate(lines):
 for k, s in enumerate(scenes):
     s["end"] = round(scenes[k + 1]["start"] + TR, 3) if k + 1 < len(scenes) else TOTAL
 
-# character: centred under the text band; size and top per pose
+# character: centred under the text band; size and top per pose. Layers: -en (entrance) > -bt (beats) > -char (idle)
 CX = 492
 BOX = {"thinking": ("h", 930, 700), "stand": ("h", 880, 735), "squat": ("h", 720, 690), "pushup": ("w", 860, 720),
-       "plank": ("w", 860, 790), "walking": ("h", 850, 760), "flex": ("h", 860, 770)}
-def char_html(sid, pose):
-    nw, nh = Image.open(f"{ENGINE}/assets/short/{pose}.png").size; kind, size, top = BOX[pose]
+       "plank": ("w", 860, 790), "walking": ("h", 850, 760), "flex": ("h", 860, 770), "explaining": ("h", 880, 735),
+       "surprised": ("h", 880, 735), "pointing": ("h", 880, 735), "waving": ("h", 880, 735), "sitting": ("h", 760, 800),
+       "running": ("h", 820, 770), "tired": ("h", 800, 790)}
+def asset(pose, flip):
+    """Copies the pose into the project (mirrored when flip) and returns its file name and size."""
+    name = f"{pose}{'-flip' if flip else ''}.png"; im = Image.open(f"{ENGINE}/assets/short/{pose}.png")
+    if flip: ImageOps.mirror(im).save(f"{P}/assets/{name}")
+    else: shutil.copy(f"{ENGINE}/assets/short/{pose}.png", f"{P}/assets/{name}")
+    return name, im.size
+def char_html(sid, pose, flip=False, hidden=False):
+    if pose not in BOX: raise SystemExit(f"{sid}: pose '{pose}' has no size in BOX (poses: {sorted(BOX)})")
+    name, (nw, nh) = asset(pose, flip); kind, size, top = BOX[pose]
     w, h = (size, size * nh / nw) if kind == "w" else (size * nw / nh, size)
     sw = w * (0.92 if kind == "w" else 0.85)
-    shutil.copy(f"{ENGINE}/assets/short/{pose}.png", f"{P}/assets/{pose}.png")
-    return (f'<div class="floor" data-layout-ignore style="left:{CX - sw / 2:.0f}px;width:{sw:.0f}px;top:{top + h - 48:.0f}px"></div>'
-            f'<img id="{sid}-char" class="char" src="assets/{pose}.png" style="left:{CX - w / 2:.0f}px;top:{top}px;width:{w:.0f}px;height:{h:.0f}px" alt="">')
+    floor = "" if hidden else f'<div id="{sid}-fl" class="floor" data-layout-ignore style="left:{CX - sw / 2:.0f}px;width:{sw:.0f}px;top:{top + h - 48:.0f}px"></div>'
+    return (floor + f'<div id="{sid}-en" class="cbox" style="left:{CX - w / 2:.0f}px;top:{top}px;width:{w:.0f}px;height:{h:.0f}px{";opacity:0" if hidden else ""}">'
+            f'<div id="{sid}-bt" class="cfill"><img id="{sid}-char" class="cfill" src="assets/{name}" alt=""></div></div>')
 
 JS, CUES = [], []
 scene_html = []
@@ -58,40 +70,44 @@ for k, (l, sc) in enumerate(zip(lines, scenes)):
       <div id="sc-{sc['id']}" class="clip scene" data-start="{sc['start']}" data-duration="{round(sc['end'] - sc['start'], 3)}" data-track-index="{1 + k % 2}" data-track-kind="graphics" style="z-index:{k + 1}">
         <div id="{sc['id']}-in" class="inner" style="--g:{sc['g']}">
           <div id="{sc['id']}-rays" class="rays" data-layout-ignore></div><div class="dots" data-layout-ignore></div>
-          {char_html(sc['id'], sc['pose'])}
+          {char_html(sc['id'], sc['pose'], l.get("flip", False))}{char_html(sc['id'] + "b", l["pose2"][1], l.get("flip", False), True) if l.get("pose2") else ""}
           {body}
         </div>
       </div>''')
 
-# scenes: transitions (iris / slide in turn), rays, character entrance and motion
-SJ = []
+# scenes: transitions (iris / slide in turn), rays, then the character acts (motion.py):
+# an entrance that changes scene to scene, an idle loop, beats on words, and an optional pose swap
+SJ = []; N = ep.get("n", 0); prev_enter = None; LN = {l["id"]: l for l in lines}
 for k, sc in enumerate(scenes):
-    sid, t0, dur = sc["id"], sc["start"], sc["end"] - sc["start"]
+    sid, t0, dur = sc["id"], sc["start"], sc["end"] - sc["start"]; l = LN[sid]
     SJ.append(f'tl.fromTo("#{sid}-rays",{{rotation:0}},{{rotation:{dur * 4:.1f},duration:{dur:.3f},ease:"none"}},{t0:.3f});')
-    ch = f"#{sid}-char"
-    if k == 0:
-        SJ.append(f'tl.fromTo("{ch}",{{scale:.94,y:16}},{{scale:1,y:0,duration:.6,ease:"back.out(2)"}},0);')
-    else:
+    if k:
         prev = scenes[k - 1]["id"]
         if k % 2:
             SJ.append(f'tl.fromTo("#{sid}-in",{{clipPath:"circle(0% at 50% 45%)"}},{{clipPath:"circle(78% at 50% 45%)",duration:{TR},ease:"power2.inOut"}},{t0:.3f});')
         else:
             SJ.append(f'tl.fromTo("#{sid}-in",{{xPercent:100}},{{xPercent:0,duration:{TR},ease:"power3.out"}},{t0:.3f});')
             SJ.append(f'tl.to("#{prev}-in",{{xPercent:-45,duration:{TR},ease:"power3.in"}},{t0:.3f});')
-        SJ.append(f'tl.fromTo("{ch}",{{scale:.55,y:140,opacity:0}},{{scale:1,y:0,opacity:1,duration:.5,ease:"back.out(1.7)"}},{t0 + TR * 0.5:.3f});')
         CUES.append((round(t0, 3), "whoosh", f"{sid} in"))
-    a = v[sid] + 0.4; b = sc["end"] - (TR + 0.1 if k + 1 < len(scenes) else 0.2); span = b - a
-    p = sc["pose"]
-    def rep(cycle): return max(1, int(span / cycle)) * 2 - 1
-    if span < 0.6: continue
-    if p == "thinking": SJ.append(f'tl.fromTo("{ch}",{{rotation:-2}},{{rotation:2,duration:.9,ease:"sine.inOut",yoyo:true,repeat:{rep(1.8)}}},{a:.3f});')
-    elif p == "squat": SJ.append(f'tl.fromTo("{ch}",{{y:0,scaleY:1}},{{y:30,scaleY:.965,duration:.55,ease:"sine.inOut",yoyo:true,repeat:{rep(1.1)}}},{a:.3f});')
-    elif p == "pushup": SJ.append(f'tl.fromTo("{ch}",{{y:0}},{{y:26,duration:.45,ease:"sine.inOut",yoyo:true,repeat:{rep(0.9)}}},{a:.3f});')
-    elif p == "plank": SJ.append(f'tl.fromTo("{ch}",{{x:-3}},{{x:3,duration:.07,ease:"sine.inOut",yoyo:true,repeat:{rep(0.14)}}},{a:.3f});')
-    elif p == "walking":
-        SJ.append(f'tl.fromTo("{ch}",{{x:-60}},{{x:60,duration:{span:.3f},ease:"none"}},{a:.3f});')
-        SJ.append(f'tl.fromTo("{ch}",{{y:0}},{{y:-16,duration:.16,ease:"sine.out",yoyo:true,repeat:{rep(0.32)}}},{a:.3f});')
-    else: SJ.append(f'tl.fromTo("{ch}",{{scaleY:1}},{{scaleY:1.015,duration:1.4,ease:"sine.inOut",yoyo:true,repeat:{rep(2.8)}}},{a:.3f});')
+    ent = pick_enter(N, k, prev_enter, l); prev_enter = ent
+    te = 0 if k == 0 else t0 + TR * 0.5
+    SJ += enter_js(f"#{sid}-en", ent, te)
+    if k: SJ.append(f'tl.fromTo("#{sid}-fl",{{scaleX:0,opacity:0}},{{scaleX:1,opacity:1,duration:.35,ease:"power2.out"}},{te + 0.25:.3f});')
+    sc["enter"] = ent
+    L = Line(l, WORDS[sid], v[sid], sc["end"], "short", f"{P}/assets", [], [])
+    a = max(v[sid] + 0.4, te + 0.75); b = sc["end"] - (TR + 0.1 if k + 1 < len(scenes) else 0.2)
+    swap = L.A(l["pose2"][0], -0.05) if l.get("pose2") else None
+    SJ += idle_js(f"#{sid}-char", pick_idle(sc["pose"], N, k, l), a, (swap or b) - a)
+    if swap:
+        p2 = l["pose2"][1]
+        SJ.append(f'tl.set("#{sid}-en",{{opacity:0}},{swap:.3f});')
+        SJ.append(f'tl.set("#{sid}b-en",{{opacity:1}},{swap:.3f});')
+        SJ.append(f'tl.fromTo("#{sid}b-en",{{scaleX:1.15,scaleY:.8}},{{scaleX:1,scaleY:1,duration:.45,ease:"elastic.out(1,.35)",immediateRender:false}},{swap:.3f});')
+        SJ += idle_js(f"#{sid}b-char", pick_idle(p2, N, k + 1, {}), swap + 0.5, b - swap - 0.5)
+        CUES.append((round(swap, 3), "pop", f"{sid} pose2"))
+    for at, kind in l.get("act", []):
+        SJ += beat_js(f"#{sid}{'b' if swap and L.A(at) >= swap else ''}-bt", kind, L.A(at, -0.05))
+print("short acting:", " ".join(f"{sc['id']}:{sc['pose']}/{sc['enter']}" for sc in scenes))
 
 css = open(f"{ENGINE}/short.css").read() + open(f"{ENGINE}/elements.css").read()
 data = json.dumps({"groups": groups, "total": TOTAL})
