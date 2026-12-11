@@ -1,0 +1,1188 @@
+{
+ "n": 5,
+ "slug": "05-bus-ki-kahani",
+ "topic": "Sachi kahani: London ki bus ne bataya dil ka raaz (1949, driver vs conductor)",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "explaining",
+    "cap": "1949, London. Ek doctor ki team ghanton bus mein baith kar seedhiyan ginti thi. Kyun?",
+    "tts": "उन्नीस सौ उनचास, लंदन। एक डॉक्टर की टीम घंटों बस में बैठ कर सीढ़ियाँ गिनती थी। क्यों?",
+    "show": [
+     {
+      "h3": "SACHI KAHANI: LONDON, 1949",
+      "at": "@"
+     },
+     {
+      "h1": "SEEDHIYAN [GINTI THI]",
+      "at": "seedhiyan"
+     },
+     {
+      "sticker": "🚌",
+      "at": "bus"
+     },
+     {
+      "chip": "KYUN?",
+      "c": "red",
+      "at": "kyun"
+     }
+    ],
+    "act": [
+     [
+      "kyun",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "walking",
+    "cap": "Double-decker bus par do aadmi: driver saara din baitha rehta, conductor roz 500 se 750 seedhiyan chadhta utarta.",
+    "tts": "डबल डेकर बस पर दो आदमी: ड्राइवर सारा दिन बैठा रहता, कंडक्टर रोज़ पाँच सौ से साढ़े सात सौ सीढ़ियाँ चढ़ता उतरता।",
+    "show": [
+     {
+      "vs": [
+       {
+        "e": "🪑",
+        "label": "DRIVER",
+        "val": "SAARA DIN BAITHA",
+        "c": "red",
+        "at": "driver"
+       },
+       {
+        "e": "🪜",
+        "label": "CONDUCTOR",
+        "val": "500-750 SEEDHIYAN",
+        "c": "green",
+        "at": "conductor"
+       }
+      ],
+      "mid": "VS",
+      "mid_at": "conductor-0.3"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "thinking",
+    "cap": "Doctor Jerry Morris ka sawaal tha: kya kaam ki harkat dil ko bachati hai?",
+    "tts": "डॉक्टर जेरी मॉरिस का सवाल था: क्या काम की हरकत दिल को बचाती है?",
+    "show": [
+     {
+      "h3": "DR. JERRY MORRIS",
+      "at": "@"
+     },
+     {
+      "h1": "HARKAT = [DIL KA BACHAO?]",
+      "at": "harkat"
+     },
+     {
+      "sticker": "🫀",
+      "at": "dil"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "explaining",
+    "cap": "Nateeja: conductors ko dil ki bimari drivers se kam hui.",
+    "tts": "नतीजा: कंडक्टर्स को दिल की बीमारी ड्राइवर्स से कम हुई।",
+    "show": [
+     {
+      "h3": "NATEEJA:",
+      "at": "@"
+     },
+     {
+      "h1": "CONDUCTOR = [KAM BIMARI]",
+      "xl": true,
+      "at": "conductors"
+     }
+    ],
+    "pose2": [
+     "kam",
+     "flex"
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "stand",
+    "cap": "Aur achanak dil ke daure se maut ka khatra un mein takreeban aadha tha.",
+    "tts": "और अचानक दिल के दौरे से मौत का ख़तरा उन में तक़रीबन आधा था।",
+    "show": [
+     {
+      "h2": "ACHANAK MAUT KA KHATRA",
+      "at": "@"
+     },
+     {
+      "h1": "TAKREEBAN [AADHA]",
+      "xl": true,
+      "at": "aadha"
+     }
+    ],
+    "act": [
+     [
+      "aadha",
+      "nod"
+     ]
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "walking",
+    "cap": "Sabaq: lift ki jagah seedhiyan, aur roz tez qadmon se walk.",
+    "tts": "सबक़: लिफ़्ट की जगह सीढ़ियाँ, और रोज़ तेज़ क़दमों से वॉक।",
+    "show": [
+     {
+      "h3": "SABAQ:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "LIFT NAHI, SEEDHIYAN",
+        "seedhiyan",
+        "ok"
+       ],
+       [
+        "ROZ TEZ WALK",
+        "walk",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "act": [
+     [
+      "seedhiyan",
+      "hop"
+     ]
+    ]
+   },
+   {
+    "id": "s7",
+    "pose": "flex",
+    "cap": "Aap driver ho ya conductor? Comment mein batao! Poori kahani lambi video mein. Kasrat Lab follow karo!",
+    "tts": "आप ड्राइवर हो या कंडक्टर? कमेंट में बताओ! पूरी कहानी लंबी वीडियो में। कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "DRIVER YA [CONDUCTOR?]",
+      "at": "@"
+     },
+     {
+      "next": "comment"
+     },
+     {
+      "chip": "COMMENT MEIN BATAO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "chip": "POORI KAHANI: LAMBI VIDEO",
+      "c": "green",
+      "at": "poori"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ]
+   }
+  ]
+ },
+ "full": {
+  "chapters": [
+   {
+    "n": 0,
+    "pill": "KASRAT LAB",
+    "yt": "Shuruaat"
+   },
+   {
+    "n": 1,
+    "title": "DO AADMI, EK BUS",
+    "label": "HISSA 1",
+    "yt": "Do aadmi, ek bus: driver aur conductor"
+   },
+   {
+    "n": 2,
+    "title": "DOCTOR KA SAWAAL",
+    "label": "HISSA 2",
+    "yt": "Dr. Jerry Morris ka sawaal"
+   },
+   {
+    "n": 3,
+    "title": "NATEEJA",
+    "label": "HISSA 3",
+    "yt": "Nateeja: kis ka dil mehfooz tha?"
+   },
+   {
+    "n": 4,
+    "title": "DAAKIYE BHI",
+    "label": "HISSA 4",
+    "yt": "Daakiye aur clerk, aur kaisi harkat chahiye"
+   },
+   {
+    "n": 5,
+    "title": "BAAD MEIN KYA HUA",
+    "label": "HISSA 5",
+    "yt": "50 saal ki research aur Olympic gold medal"
+   },
+   {
+    "n": 6,
+    "title": "AAP KE LIYE SABAQ",
+    "label": "SABAQ",
+    "yt": "Aap driver ho ya conductor? Sabaq"
+   }
+  ],
+  "lines": [
+   {
+    "id": "l01",
+    "ch": 0,
+    "pose": "explaining",
+    "cap": "Ye kahani hai 1949 ke London ki: ek doctor, ek laal bus, aur kuch seedhiyan.",
+    "tts": "ये कहानी है उन्नीस सौ उनचास के लंदन की: एक डॉक्टर, एक लाल बस, और कुछ सीढ़ियाँ।",
+    "show": [
+     {
+      "h3": "SACHI KAHANI",
+      "at": "@"
+     },
+     {
+      "h1": "LONDON, [1949]",
+      "xl": true,
+      "at": "1949"
+     },
+     {
+      "pills": [
+       [
+        "DOCTOR",
+        "doctor"
+       ],
+       [
+        "BUS",
+        "bus"
+       ],
+       [
+        "SEEDHIYAN",
+        "seedhiyan"
+       ]
+      ]
+     },
+     {
+      "sticker": "🚌",
+      "at": "bus"
+     }
+    ]
+   },
+   {
+    "id": "l02",
+    "ch": 0,
+    "pose": "thinking",
+    "cap": "In seedhiyon ne duniya ko dil ke baare mein ek aisi baat batayi jo aaj har doctor kehta hai.",
+    "tts": "इन सीढ़ियों ने दुनिया को दिल के बारे में एक ऐसी बात बताई जो आज हर डॉक्टर कहता है।",
+    "show": [
+     {
+      "h2": "SEEDHIYON KA [RAAZ]",
+      "at": "@"
+     },
+     {
+      "sticker": "🫀",
+      "at": "dil"
+     },
+     {
+      "chip": "AAJ HAR DOCTOR KEHTA HAI",
+      "c": "dark",
+      "at": "aaj"
+     }
+    ]
+   },
+   {
+    "id": "l03",
+    "ch": 0,
+    "pose": "flex",
+    "cap": "Aakhir tak suno, kyunki is kahani ka sabaq aap ke dil ke bohat kaam ka hai.",
+    "tts": "आख़िर तक सुनो, क्योंकि इस कहानी का सबक़ आप के दिल के बहुत काम का है।",
+    "show": [
+     {
+      "chip": "AAKHIR TAK SUNO",
+      "c": "red",
+      "at": "@"
+     },
+     {
+      "h1": "SABAQ = [AAP KA DIL]",
+      "at": "sabaq"
+     }
+    ]
+   },
+   {
+    "id": "l04",
+    "ch": 1,
+    "pose": "walking",
+    "cap": "London ki laal double-decker bus. Har bus par do aadmi kaam karte the.",
+    "tts": "लंदन की लाल डबल डेकर बस। हर बस पर दो आदमी काम करते थे।",
+    "show": [
+     {
+      "h2": "DOUBLE-DECKER [BUS]",
+      "at": "@"
+     },
+     {
+      "sticker": "🚌",
+      "at": "laal"
+     },
+     {
+      "chip": "HAR BUS PAR DO AADMI",
+      "c": "dark",
+      "at": "har"
+     }
+    ]
+   },
+   {
+    "id": "l05",
+    "ch": 1,
+    "pose": "squat",
+    "cap": "Ek driver: poori shift seat par baitha, haath steering par.",
+    "tts": "एक ड्राइवर: पूरी शिफ़्ट सीट पर बैठा, हाथ स्टीयरिंग पर।",
+    "show": [
+     {
+      "h1": "[DRIVER]",
+      "xl": true,
+      "at": "@"
+     },
+     {
+      "chip": "POORI SHIFT BAITHA",
+      "c": "red",
+      "at": "poori"
+     }
+    ]
+   },
+   {
+    "id": "l06",
+    "ch": 1,
+    "pose": "walking",
+    "cap": "Doosra, conductor: neeche se upar, upar se neeche, ticket kaatta hua, poora din.",
+    "tts": "दूसरा, कंडक्टर: नीचे से ऊपर, ऊपर से नीचे, टिकट काटता हुआ, पूरा दिन।",
+    "show": [
+     {
+      "h1": "[CONDUCTOR]",
+      "xl": true,
+      "at": "conductor"
+     },
+     {
+      "sticker": "🎫",
+      "at": "ticket"
+     },
+     {
+      "chip": "POORA DIN SEEDHIYAN",
+      "c": "green",
+      "at": "poora"
+     }
+    ],
+    "act": [
+     [
+      "upar",
+      "hop"
+     ],
+     [
+      "neeche#2",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "id": "l07",
+    "ch": 1,
+    "pose": "explaining",
+    "cap": "Andaza hai ke ek conductor roz 500 se 750 seedhiyan chadhta utarta tha.",
+    "tts": "अंदाज़ा है कि एक कंडक्टर रोज़ पाँच सौ से साढ़े सात सौ सीढ़ियाँ चढ़ता उतरता था।",
+    "show": [
+     {
+      "h3": "ROZ:",
+      "at": "@"
+     },
+     {
+      "h1": "[500-750] SEEDHIYAN",
+      "xl": true,
+      "at": "500"
+     },
+     {
+      "sticker": "🪜",
+      "at": "seedhiyan"
+     }
+    ]
+   },
+   {
+    "id": "l08",
+    "ch": 1,
+    "pose": "thinking",
+    "cap": "Dono ek hi shehar, ek hi bus, takreeban ek jaise log. Farq sirf ek: ek baitha, ek chalta.",
+    "tts": "दोनों एक ही शहर, एक ही बस, तक़रीबन एक जैसे लोग। फ़र्क़ सिर्फ़ एक: एक बैठा, एक चलता।",
+    "show": [
+     {
+      "h3": "FARQ SIRF EK",
+      "at": "farq"
+     },
+     {
+      "vs": [
+       {
+        "e": "🪑",
+        "label": "DRIVER",
+        "val": "BAITHA",
+        "c": "red",
+        "at": "baitha"
+       },
+       {
+        "e": "🚶",
+        "label": "CONDUCTOR",
+        "val": "CHALTA",
+        "c": "green",
+        "at": "chalta"
+       }
+      ],
+      "mid": "VS",
+      "mid_at": "baitha+0.2"
+     }
+    ]
+   },
+   {
+    "id": "l09",
+    "ch": 2,
+    "pose": "explaining",
+    "cap": "Is kahani ke hero hain Doctor Jerry Morris. Bachpan Glasgow mein gurbat mein guzra, phir doctor bane.",
+    "tts": "इस कहानी के हीरो हैं डॉक्टर जेरी मॉरिस। बचपन ग्लासगो में ग़ुरबत में गुज़रा, फिर डॉक्टर बने।",
+    "show": [
+     {
+      "h2": "DR. [JERRY MORRIS]",
+      "at": "doctor"
+     },
+     {
+      "chip": "BACHPAN: GURBAT",
+      "c": "dark",
+      "at": "bachpan"
+     },
+     {
+      "sticker": "🩺",
+      "at": "doctor#2"
+     }
+    ]
+   },
+   {
+    "id": "l10",
+    "ch": 2,
+    "pose": "thinking",
+    "cap": "Us zamane mein dil ki bimari ek bara masla ban rahi thi, aur Morris jaanna chahte the: kyun?",
+    "tts": "उस ज़माने में दिल की बीमारी एक बड़ा मसला बन रही थी, और मॉरिस जानना चाहते थे: क्यों?",
+    "show": [
+     {
+      "h2": "DIL KI BIMARI = [BARA MASLA]",
+      "at": "dil"
+     },
+     {
+      "sticker": "🫀",
+      "at": "bimari"
+     },
+     {
+      "chip": "KYUN?",
+      "c": "red",
+      "at": "kyun"
+     }
+    ]
+   },
+   {
+    "id": "l11",
+    "ch": 2,
+    "pose": "walking",
+    "cap": "Unhon ne kaha: hum ne ghanton bus mein baith kar gina ke conductor kitni seedhiyan chadhte hain.",
+    "tts": "उन्होंने कहा: हम ने घंटों बस में बैठ कर गिना कि कंडक्टर कितनी सीढ़ियाँ चढ़ते हैं।",
+    "show": [
+     {
+      "h3": "MORRIS NE KAHA:",
+      "at": "@"
+     },
+     {
+      "h2": "\"GHANTON BUS MEIN [GINA]\"",
+      "at": "ghanton"
+     },
+     {
+      "sticker": "📝",
+      "at": "gina"
+     }
+    ]
+   },
+   {
+    "id": "l12",
+    "ch": 2,
+    "pose": "explaining",
+    "cap": "Phir bohat saare drivers aur conductors ke sehat ke record dekhe: kis ko dil ki bimari hui, kis ko nahi.",
+    "tts": "फिर बहुत सारे ड्राइवर्स और कंडक्टर्स के सेहत के रिकॉर्ड देखे: किस को दिल की बीमारी हुई, किस को नहीं।",
+    "show": [
+     {
+      "sticker": "📋",
+      "at": "record"
+     },
+     {
+      "h2": "SEHAT KA [RECORD]",
+      "at": "sehat"
+     },
+     {
+      "items": [
+       [
+        "DIL KI BIMARI HUI",
+        "hui",
+        "no"
+       ],
+       [
+        "NAHI HUI",
+        "nahi",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l13",
+    "ch": 3,
+    "pose": "thinking",
+    "cap": "To nateeja kya nikla? Zara socho: kis ka dil zyada mehfooz tha?",
+    "tts": "तो नतीजा क्या निकला? ज़रा सोचो: किस का दिल ज़्यादा महफ़ूज़ था?",
+    "show": [
+     {
+      "h2": "KIS KA DIL [MEHFOOZ?]",
+      "at": "kis"
+     },
+     {
+      "sticker": "🤔",
+      "at": "socho"
+     }
+    ],
+    "act": [
+     [
+      "socho",
+      "nod"
+     ]
+    ]
+   },
+   {
+    "id": "l14",
+    "ch": 3,
+    "pose": "flex",
+    "cap": "Conductor ka! Umar ke hisaab se dekha to conductors ko dil ki bimari drivers se kam hui.",
+    "tts": "कंडक्टर का! उम्र के हिसाब से देखा तो कंडक्टर्स को दिल की बीमारी ड्राइवर्स से कम हुई।",
+    "show": [
+     {
+      "h1": "[CONDUCTOR] KA!",
+      "xl": true,
+      "at": "@"
+     },
+     {
+      "chip": "DIL KI BIMARI KAM",
+      "c": "green",
+      "at": "kam"
+     }
+    ],
+    "act": [
+     [
+      "conductor",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "id": "l15",
+    "ch": 3,
+    "pose": "explaining",
+    "cap": "Aur jinhein bimari hui bhi, un conductors mein wo aksar halki thi, aur bachne ka imkaan zyada tha.",
+    "tts": "और जिन्हें बीमारी हुई भी, उन कंडक्टर्स में वो अक्सर हल्की थी, और बचने का इमकान ज़्यादा था।",
+    "show": [
+     {
+      "h3": "BIMARI HUI BHI TO:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "AKSAR HALKI",
+        "halki",
+        "ok"
+       ],
+       [
+        "BACHNE KA IMKAAN ZYADA",
+        "bachne",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l16",
+    "ch": 3,
+    "pose": "stand",
+    "cap": "Achanak dil ke daure se maut, conductors mein drivers ke muqable takreeban aadhi thi.",
+    "tts": "अचानक दिल के दौरे से मौत, कंडक्टर्स में ड्राइवर्स के मुक़ाबले तक़रीबन आधी थी।",
+    "show": [
+     {
+      "h3": "ACHANAK MAUT",
+      "at": "@"
+     },
+     {
+      "h1": "TAKREEBAN [AADHI]",
+      "xl": true,
+      "at": "aadhi"
+     }
+    ],
+    "act": [
+     [
+      "aadhi",
+      "nod"
+     ]
+    ]
+   },
+   {
+    "id": "l17",
+    "ch": 3,
+    "pose": "explaining",
+    "cap": "Ye research 1953 mein mashhoor medical journal The Lancet mein chhapi.",
+    "tts": "ये रिसर्च उन्नीस सौ तिरपन में मशहूर मेडिकल जर्नल द लैंसेट में छपी।",
+    "show": [
+     {
+      "chip": "1953",
+      "c": "dark",
+      "at": "1953"
+     },
+     {
+      "h2": "THE [LANCET]",
+      "at": "lancet"
+     },
+     {
+      "sticker": "📜",
+      "at": "chhapi"
+     }
+    ]
+   },
+   {
+    "id": "l18",
+    "ch": 4,
+    "pose": "walking",
+    "cap": "Morris ne doosre kaam bhi dekhe. Daakiye, jo paidal ya cycle par daak baantte the,",
+    "tts": "मॉरिस ने दूसरे काम भी देखे। डाकिये, जो पैदल या साइकिल पर डाक बाँटते थे,",
+    "show": [
+     {
+      "h2": "[DAAKIYE]",
+      "at": "daakiye"
+     },
+     {
+      "pills": [
+       [
+        "PAIDAL",
+        "paidal"
+       ],
+       [
+        "CYCLE",
+        "cycle"
+       ]
+      ]
+     },
+     {
+      "sticker": "✉️",
+      "at": "daak"
+     }
+    ]
+   },
+   {
+    "id": "l19",
+    "ch": 4,
+    "pose": "squat",
+    "cap": "un ko counter ke peeche baithne wale clerks aur telephone operators se kam dil ke daure pade.",
+    "tts": "उन को काउंटर के पीछे बैठने वाले क्लर्क्स और टेलीफ़ोन ऑपरेटर्स से कम दिल के दौरे पड़े।",
+    "show": [
+     {
+      "vs": [
+       {
+        "e": "🚲",
+        "label": "DAAKIYE",
+        "val": "KAM DAURE",
+        "c": "green",
+        "at": "@"
+       },
+       {
+        "e": "☎️",
+        "label": "CLERK",
+        "val": "ZYADA DAURE",
+        "c": "red",
+        "at": "clerks"
+       }
+      ],
+      "mid": "VS",
+      "mid_at": "counter"
+     }
+    ]
+   },
+   {
+    "id": "l20",
+    "ch": 4,
+    "pose": "explaining",
+    "cap": "Yaani baat bus ki nahi thi. Baat ye thi: aap din bhar hilte ho, ya baithe rehte ho.",
+    "tts": "यानी बात बस की नहीं थी। बात ये थी: आप दिन भर हिलते हो, या बैठे रहते हो।",
+    "show": [
+     {
+      "h3": "BAAT BUS KI NAHI",
+      "at": "@"
+     },
+     {
+      "vs": [
+       {
+        "e": "🏃",
+        "label": "HILTE HO",
+        "c": "green",
+        "at": "hilte"
+       },
+       {
+        "e": "🛋️",
+        "label": "BAITHE HO",
+        "c": "red",
+        "at": "baithe"
+       }
+      ],
+      "mid": "YA",
+      "mid_at": "ya"
+     }
+    ]
+   },
+   {
+    "id": "l21",
+    "ch": 4,
+    "pose": "thinking",
+    "cap": "Morris ne baad mein ye bhi dekha ke bohat dheemi harkat, jaise halki baaghbani, se kam faida hota hai.",
+    "tts": "मॉरिस ने बाद में ये भी देखा कि बहुत धीमी हरकत, जैसे हल्की बाग़बानी, से कम फ़ायदा होता है।",
+    "show": [
+     {
+      "chip": "BOHAT DHEEMI HARKAT",
+      "c": "dark",
+      "at": "dheemi"
+     },
+     {
+      "sticker": "🌱",
+      "at": "baaghbani"
+     },
+     {
+      "h2": "FAIDA [KAM]",
+      "at": "kam"
+     }
+    ]
+   },
+   {
+    "id": "l22",
+    "ch": 4,
+    "pose": "walking",
+    "cap": "Faida tab hai jab harkat itni tez ho ke saans thodi phool jaye: tez walk, seedhiyan, cycle.",
+    "tts": "फ़ायदा तब है जब हरकत इतनी तेज़ हो कि साँस थोड़ी फूल जाए: तेज़ वॉक, सीढ़ियाँ, साइकिल।",
+    "show": [
+     {
+      "h2": "SAANS THODI [PHOOLE]",
+      "at": "saans"
+     },
+     {
+      "pills": [
+       [
+        "TEZ WALK",
+        "walk"
+       ],
+       [
+        "SEEDHIYAN",
+        "seedhiyan"
+       ],
+       [
+        "CYCLE",
+        "cycle"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l23",
+    "ch": 5,
+    "pose": "explaining",
+    "cap": "Pehli research mein kamiyan bhi thin, is liye Morris aur doosre scientists ne baad mein aur gehri jaanch ki.",
+    "tts": "पहली रिसर्च में कमियाँ भी थीं, इस लिए मॉरिस और दूसरे साइंटिस्ट्स ने बाद में और गहरी जाँच की।",
+    "show": [
+     {
+      "chip": "PEHLI RESEARCH: KAMIYAN BHI",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "h2": "AUR GEHRI [JAANCH]",
+      "at": "gehri"
+     },
+     {
+      "sticker": "🔬",
+      "at": "jaanch"
+     }
+    ]
+   },
+   {
+    "id": "l24",
+    "ch": 5,
+    "pose": "flex",
+    "cap": "Pachaas saal ki research ke baad baat pakki hui: jo log zyada hilte hain, un mein dil ki bimari kam hoti hai.",
+    "tts": "पचास साल की रिसर्च के बाद बात पक्की हुई: जो लोग ज़्यादा हिलते हैं, उन में दिल की बीमारी कम होती है।",
+    "show": [
+     {
+      "h3": "50 SAAL KI RESEARCH",
+      "at": "@"
+     },
+     {
+      "h1": "ZYADA HARKAT = [KAM BIMARI]",
+      "at": "zyada"
+     }
+    ]
+   },
+   {
+    "id": "l25",
+    "ch": 5,
+    "pose": "explaining",
+    "cap": "1996 mein Morris ko exercise ki science par kaam ke liye Olympic gold medal diya gaya.",
+    "tts": "उन्नीस सौ छियानवे में मॉरिस को एक्सरसाइज़ की साइंस पर काम के लिए ओलंपिक गोल्ड मेडल दिया गया।",
+    "show": [
+     {
+      "chip": "1996",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "h1": "OLYMPIC [GOLD MEDAL]",
+      "at": "olympic"
+     },
+     {
+      "sticker": "🥇",
+      "at": "gold"
+     }
+    ]
+   },
+   {
+    "id": "l26",
+    "ch": 5,
+    "pose": "stand",
+    "cap": "Kuch log unhein mazaaq mein kehte hain: wo aadmi jis ne exercise ijaad ki!",
+    "tts": "कुछ लोग उन्हें मज़ाक़ में कहते हैं: वो आदमी जिस ने एक्सरसाइज़ ईजाद की!",
+    "show": [
+     {
+      "sticker": "😄",
+      "at": "mazaaq"
+     },
+     {
+      "h2": "\"EXERCISE [IJAAD] KI!\"",
+      "at": "aadmi"
+     }
+    ],
+    "act": [
+     [
+      "ijaad",
+      "zoom"
+     ]
+    ]
+   },
+   {
+    "id": "l27",
+    "ch": 5,
+    "pose": "explaining",
+    "cap": "Morris 2009 mein 99 saal ki umar mein duniya se gaye.",
+    "tts": "मॉरिस दो हज़ार नौ में निन्यानवे साल की उम्र में दुनिया से गए।",
+    "show": [
+     {
+      "h1": "[99] SAAL",
+      "xl": true,
+      "at": "99"
+     },
+     {
+      "chip": "2009",
+      "c": "dark",
+      "at": "2009"
+     }
+    ]
+   },
+   {
+    "id": "l28",
+    "ch": 6,
+    "pose": "explaining",
+    "cap": "Ab sawaal aap se: aap ki zindagi driver jaisi hai, ya conductor jaisi?",
+    "tts": "अब सवाल आप से: आप की ज़िंदगी ड्राइवर जैसी है, या कंडक्टर जैसी?",
+    "show": [
+     {
+      "h3": "SAWAAL AAP SE",
+      "at": "@"
+     },
+     {
+      "vs": [
+       {
+        "e": "🪑",
+        "label": "DRIVER",
+        "c": "red",
+        "at": "driver"
+       },
+       {
+        "e": "🪜",
+        "label": "CONDUCTOR",
+        "c": "green",
+        "at": "conductor"
+       }
+      ],
+      "mid": "YA",
+      "mid_at": "ya"
+     }
+    ]
+   },
+   {
+    "id": "l29",
+    "ch": 6,
+    "pose": "squat",
+    "cap": "Agar kaam saara din baith kar hai, to aap driver ho. Koi baat nahi: conductor ban jao!",
+    "tts": "अगर काम सारा दिन बैठ कर है, तो आप ड्राइवर हो। कोई बात नहीं: कंडक्टर बन जाओ!",
+    "show": [
+     {
+      "chip": "SAARA DIN BAITHE?",
+      "c": "red",
+      "at": "@"
+     },
+     {
+      "h1": "CONDUCTOR [BAN JAO!]",
+      "at": "conductor"
+     }
+    ],
+    "act": [
+     [
+      "ban",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "id": "l30",
+    "ch": 6,
+    "pose": "walking",
+    "cap": "Lift ki jagah seedhiyan. Har ghante uth kar do minute chalo. Phone par baat karte hue tehlo.",
+    "tts": "लिफ़्ट की जगह सीढ़ियाँ। हर घंटे उठ कर दो मिनट चलो। फ़ोन पर बात करते हुए टहलो।",
+    "show": [
+     {
+      "items": [
+       [
+        "LIFT NAHI, SEEDHIYAN",
+        "seedhiyan",
+        "ok"
+       ],
+       [
+        "HAR GHANTE 2 MINUTE CHALO",
+        "ghante",
+        "ok"
+       ],
+       [
+        "PHONE PAR TEHLO",
+        "tehlo",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l31",
+    "ch": 6,
+    "pose": "flex",
+    "cap": "Aur hafte mein kam se kam paanch din, tees minute tez walk.",
+    "tts": "और हफ़्ते में कम से कम पाँच दिन, तीस मिनट तेज़ वॉक।",
+    "show": [
+     {
+      "chip": "HAFTE MEIN 5 DIN",
+      "c": "dark",
+      "at": "paanch"
+     },
+     {
+      "h1": "[30] MINUTE TEZ WALK",
+      "xl": true,
+      "at": "tees"
+     }
+    ]
+   },
+   {
+    "id": "l32",
+    "ch": 6,
+    "pose": "stand",
+    "cap": "Dil ki bimari, BP, ya ghutnon ka masla ho to nayi exercise se pehle doctor se mashwara karein.",
+    "tts": "दिल की बीमारी, बीपी, या घुटनों का मसला हो तो नई एक्सरसाइज़ से पहले डॉक्टर से मशवरा करें।",
+    "show": [
+     {
+      "plus": true,
+      "at": "@"
+     },
+     {
+      "pills": [
+       [
+        "DIL",
+        "dil"
+       ],
+       [
+        "BP",
+        "bp"
+       ],
+       [
+        "GHUTNE",
+        "ghutnon"
+       ]
+      ]
+     },
+     {
+      "chip": "PEHLE DOCTOR SE MASHWARA",
+      "c": "red",
+      "at": "doctor"
+     }
+    ]
+   },
+   {
+    "id": "l33",
+    "ch": 6,
+    "pose": "explaining",
+    "cap": "Comment mein batao: aap driver ho ya conductor? Aur aaj kitni seedhiyan chadhe?",
+    "tts": "कमेंट में बताओ: आप ड्राइवर हो या कंडक्टर? और आज कितनी सीढ़ियाँ चढ़े?",
+    "show": [
+     {
+      "chip": "COMMENT MEIN BATAO",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "h2": "DRIVER YA [CONDUCTOR?]",
+      "at": "driver"
+     },
+     {
+      "sticker": "🪜",
+      "at": "seedhiyan"
+     }
+    ]
+   },
+   {
+    "id": "l34",
+    "ch": 6,
+    "pose": "flex",
+    "cap": "Kasrat Lab ko subscribe karo. Hilte raho, fit raho!",
+    "tts": "कसरत लैब को सब्सक्राइब करो। हिलते रहो, फ़िट रहो!",
+    "show": [
+     {
+      "cta": "subscribe",
+      "at": "kasrat",
+      "bump": "subscribe"
+     },
+     {
+      "h1": "HILTE RAHO, [FIT RAHO!]",
+      "at": "hilte"
+     }
+    ]
+   }
+  ]
+ },
+ "thumbs": {
+  "A": {
+   "name": "A-driver-ya-conductor",
+   "l1": "DRIVER YA CONDUCTOR?",
+   "l2": "KIS KA DIL BACHA?",
+   "stamp": "SACHI KAHANI",
+   "sub": "LONDON, 1949",
+   "pose": "thinking",
+   "prop": "🚌"
+  },
+  "B": {
+   "name": "B-baitha-vs-seedhiyan",
+   "left": "DRIVER: SAARA DIN BAITHA",
+   "left_tag": "DIL KI BIMARI ZYADA",
+   "left_pose": "squat",
+   "left_prop": "🪑",
+   "right": "CONDUCTOR: ROZ SEEDHIYAN",
+   "right_tag": "DIL KI BIMARI KAM",
+   "right_pose": "walking"
+  },
+  "C": {
+   "name": "C-500-plus-seedhiyan",
+   "num": "500+",
+   "top": "ROZ",
+   "word": "SEEDHIYAN",
+   "chip": "SACHI KAHANI, 1949",
+   "sub": "DIL KA RAAZ",
+   "pose": "explaining"
+  }
+ },
+ "upload": {
+  "short": {
+   "title": "Driver Ya Conductor: Kis Ka Dil Mehfooz Tha? 🚌 Sachi Kahani, 1949 #shorts",
+   "description": "1949, London. Dr. Jerry Morris ki team ne double-decker buses par dekha: driver saara din baitha rehta, conductor roz 500 se 750 seedhiyan chadhta utarta.\n\nNateeja (The Lancet, 1953): conductors ko dil ki bimari drivers se kam hui, aur achanak dil ke daure se maut ka khatra takreeban aadha tha.\n\nSabaq: lift ki jagah seedhiyan, aur roz tez walk. Poori kahani lambi video mein.\n\nYe aam maloomat hai, ilaaj nahi. Dil ki bimari, BP ya ghutnon ka masla ho to nayi exercise se pehle doctor se mashwara karein.",
+   "hashtags": [
+    "#shorts",
+    "#sachikahani",
+    "#hearthealth",
+    "#seedhiyan",
+    "#kasratlab"
+   ],
+   "tags": [
+    "sachi kahani",
+    "seedhi chadhne ke fayde",
+    "roj sidhi chadhne ke fayde",
+    "heart attack se kaise bache exercise",
+    "heart ke liye exercise",
+    "dil ki bimari",
+    "walk karne ke fayde",
+    "jyada baithne se kya hota hai",
+    "london bus study",
+    "jerry morris",
+    "kasrat lab"
+   ],
+   "pinned": "Aap driver ho ya conductor? 🚌 Aaj kitni seedhiyan chadhe? Neeche likho 👇"
+  },
+  "full": {
+   "title": "Seedhi Chadhne Ke Fayde: London Bus Ki Sachi Kahani (1949) | Driver vs Conductor | Kasrat Lab",
+   "intro": "1949 ke London ki sachi kahani: ek doctor, ek laal double-decker bus, aur kuch seedhiyan. Dr. Jerry Morris ne dekha ke saara din baithne wale drivers aur roz seedhiyan chadhne wale conductors ke dil mein kya farq tha, aur is research ne duniya ko bataya ke harkat dil ki hifazat karti hai.",
+   "points": [
+    "Do aadmi, ek bus: driver saara din baitha, conductor roz takreeban 500-750 seedhiyan",
+    "Dr. Jerry Morris aur un ki team ne ghanton buson mein baith kar seedhiyan gini, phir sehat ke record dekhe",
+    "Nateeja (The Lancet, 1953): conductors ko dil ki bimari kam hui; hui bhi to aksar halki, aur achanak maut takreeban aadhi",
+    "Daakiye (paidal/cycle) bhi clerks aur telephone operators se kam dil ke daure",
+    "Bohat dheemi harkat se kam faida; harkat itni tez ho ke saans thodi phool jaye",
+    "50 saal ki research ne baat pakki ki; 1996 mein Morris ko Olympic gold medal; 99 saal ki umar paayi",
+    "Sabaq: lift ki jagah seedhiyan, har ghante 2 minute chalo, hafte mein 5 din 30 minute tez walk"
+   ],
+   "sources": "Morris JN et al. Coronary heart-disease and physical activity of work. The Lancet, 1953.",
+   "hashtags": [
+    "#sachikahani",
+    "#hearthealth",
+    "#seedhiyan",
+    "#kasratlab"
+   ],
+   "tags": [
+    "sachi kahani",
+    "seedhi chadhne ke fayde",
+    "roj sidhi chadhne ke fayde",
+    "sidhi chadhne ke fayde aur nuksan",
+    "heart attack se kaise bache exercise",
+    "heart ke liye exercise",
+    "dil ki bimari",
+    "walk karne ke fayde",
+    "daily walk karne ke fayde",
+    "jyada baithne se kya hota hai",
+    "london bus study",
+    "jerry morris",
+    "bus driver conductor study",
+    "kasrat lab"
+   ],
+   "pinned": "Aap driver ho ya conductor? 🚌 Aur aaj kitni seedhiyan chadhe? Comment mein likho! Pichli video (subah ki 5 minute exercise) bhi zaroor dekho.",
+   "prev": {
+    "n": 4,
+    "about": "subah ki 5 minute exercise, bina saman"
+   },
+   "ask": "Aap ki zindagi driver jaisi hai ya conductor jaisi? Aur aaj kitni seedhiyan chadhe? Comment mein batao!",
+   "playlist": "Sehat Ki Sachi Kahaniyan",
+   "playlist_note": " (nayi playlist: **+ New playlist** se ye naam bana lein)"
+  }
+ }
+}

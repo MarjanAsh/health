@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1920px; height:1080px; overflow:hidden; background:#000; }
+      #root { position:relative; width:1920px; height:1080px; overflow:hidden; font-family:"Archivo Black", sans-serif; color:#fff; }
+      .v { position:absolute; inset:0; overflow:hidden; }
+      .rays { position:absolute; width:4400px; height:4400px; margin:-2200px 0 0 -2200px; }
+      .abs { position:absolute; display:block; }
+      .lg { font-family:"League Gothic", sans-serif; text-transform:uppercase; line-height:.86; white-space:nowrap; }
+      .stroke { -webkit-text-stroke:var(--sw, 14px) #0b0d11; paint-order:stroke fill; }
+      .glow { position:absolute; border-radius:50%; background:radial-gradient(circle, rgba(255,140,30,.95) 0%, rgba(232,38,42,.7) 40%, rgba(232,38,42,0) 70%); }
+      .brand { position:absolute; display:flex; align-items:center; gap:10px; font-size:34px; color:#fff; padding:8px 18px 10px 12px; border-radius:16px; background:rgba(11,13,17,.82); white-space:nowrap; }
+      .brand svg { width:46px; height:46px; }
+      .fitw { display:inline-block; }
+      #A { background:radial-gradient(ellipse 70% 80% at 35% 50%, #FFE45C 0%, #FFC400 55%, #F59E00 100%); }
+      #A .rays { left:24%; top:55%; background:repeating-conic-gradient(from 4deg, rgba(255,255,255,.28) 0deg 6deg, rgba(255,255,255,0) 6deg 18deg); }
+      #A .t1 { position:absolute; left:880px; top:70px; width:990px; font-size:210px; color:#0b0d11; }
+      #A .t1 b { color:#E8262A; font-weight:400; }
+      #A .stamp { position:absolute; left:905px; top:520px; max-width:960px; font-size:170px; line-height:.9; padding:10px 40px 18px; color:#fff; background:#E8262A; border:12px solid #fff; border-radius:30px; box-shadow:0 22px 0 rgba(0,0,0,.35), 0 0 60px rgba(232,38,42,.45); white-space:nowrap; transform:rotate(-6deg); }
+      #A .sub { position:absolute; left:930px; top:850px; font-size:72px; color:#0b0d11; white-space:nowrap; }
+      #B .left { position:absolute; inset:0; background:linear-gradient(160deg, #ff4d4d 0%, #b3121b 60%, #5c0509 100%); }
+      #B .right { position:absolute; inset:0; background:linear-gradient(160deg, #6CFF6C 0%, #17a34a 55%, #064d22 100%); clip-path:polygon(1030px 0, 1920px 0, 1920px 1080px, 890px 1080px); }
+      #B .seam { position:absolute; inset:0; background:#fff; clip-path:polygon(1012px 0, 1048px 0, 908px 1080px, 872px 1080px); }
+      #B .lbl { position:absolute; top:44px; font-size:150px; color:#fff; --sw:16px; }
+      #B .tag { position:absolute; top:880px; font-size:70px; line-height:1; padding:12px 34px 22px; border:8px solid #fff; border-radius:24px; white-space:nowrap; box-shadow:0 14px 0 rgba(0,0,0,.35); background:#0b0d11; }
+      #B .vs { position:absolute; left:880px; top:440px; width:160px; height:160px; border-radius:50%; background:#FFD400; border:10px solid #0b0d11; color:#0b0d11; font-size:72px; line-height:132px; text-align:center; box-shadow:0 10px 30px rgba(0,0,0,.5); }
+      #C { background:radial-gradient(ellipse 70% 90% at 72% 55%, #ff5a3c 0%, #d3121c 50%, #6a0207 100%); }
+      #C .rays { left:72%; top:55%; background:repeating-conic-gradient(from 0deg, rgba(255,255,255,.12) 0deg 6deg, rgba(255,255,255,0) 6deg 18deg); }
+      #C .big { position:absolute; left:70px; top:40px; font-size:860px; color:#FFD400; --sw:26px; text-shadow:0 26px 0 rgba(0,0,0,.35); }
+      #C .top { position:absolute; left:470px; top:110px; font-size:150px; color:#fff; --sw:14px; }
+      #C .word { position:absolute; left:470px; top:250px; font-size:300px; color:#fff; --sw:18px; }
+      #C .chip { position:absolute; left:440px; top:640px; font-size:100px; line-height:1; padding:18px 44px 30px; color:#0b0d11; background:#B8F23A; border:12px solid #0b0d11; border-radius:30px; transform:rotate(-4deg); white-space:nowrap; box-shadow:0 18px 0 rgba(0,0,0,.35); }
+      #C .sub { position:absolute; left:470px; top:880px; font-size:110px; --sw:14px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="3" data-width="1920" data-height="1080">
+      <div id="A" class="clip v" data-start="0" data-duration="1">
+        <div class="rays"></div>
+        <div class="glow" style="left:222px;top:600px;width:340px;height:280px"></div>
+        <img class="abs" src="assets/thinking.png" style="left:48px;top:10px;width:685px;height:1500px" alt="">
+        <img class="abs" src="assets/e-1f68c.png" style="left:560px;top:470px;width:330px;height:420px;object-fit:contain" alt="">
+        <div class="t1 lg stroke" style="--sw:0px"><span class="fitw" data-max="990">DRIVER YA CONDUCTOR?</span><br><b class="fitw" data-max="990">KIS KA DIL BACHA?</b></div>
+        <div class="stamp lg"><span class="fitw" data-max="880">SACHI KAHANI</span></div>
+        <div class="sub"><span class="fitw" data-max="940">LONDON, 1949</span></div>
+      </div>
+      <div id="B" class="clip v" data-start="1" data-duration="1">
+        <div class="left"></div><div class="right"></div><div class="seam"></div>
+        <div class="glow" style="left:310px;top:540px;width:300px;height:250px"></div>
+        <img class="abs" src="assets/squat.png" style="left:39px;top:200px;width:842px;height:1000px" alt="">
+        <img class="abs" src="assets/e-1fa91.png" style="left:610px;top:430px;width:230px;height:290px;object-fit:contain" alt="">
+        <img class="abs" src="assets/walking.png" style="left:1181px;top:220px;width:518px;height:900px" alt="">
+        <div class="lbl lg stroke" style="left:60px"><span class="fitw" data-max="800">DRIVER: SAARA DIN BAITHA</span></div>
+        <div class="lbl lg stroke" style="left:1100px;color:#FFD400"><span class="fitw" data-max="780">CONDUCTOR: ROZ SEEDHIYAN</span></div>
+        <svg class="abs" style="left:620px;top:720px;width:220px;height:220px" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="44" fill="#E8262A" stroke="#fff" stroke-width="7"/><path d="M31 31 L69 69 M69 31 L31 69" stroke="#fff" stroke-width="13" stroke-linecap="round"/></svg>
+        <svg class="abs" style="left:1650px;top:600px;width:240px;height:240px" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="44" fill="#22A447" stroke="#fff" stroke-width="7"/><path d="M27 52 L43 68 L74 35" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div class="tag" style="left:80px">DIL KI BIMARI ZYADA</div>
+        <div class="tag" style="right:90px;color:#B8F23A">DIL KI BIMARI KAM</div>
+        <div class="vs">VS</div>
+      </div>
+      <div id="C" class="clip v" data-start="2" data-duration="1">
+        <div class="rays"></div>
+        <img class="abs" src="assets/explaining.png" style="left:1231px;top:70px;width:611px;height:1084px" alt="">
+        <div class="big lg stroke">500+</div>
+        <div class="top lg stroke">ROZ</div><div class="word lg stroke"><span class="fitw" data-max="760">SEEDHIYAN</span></div>
+        <div class="chip"><span class="fitw" data-max="900">SACHI KAHANI, 1949</span></div>
+        <div class="sub lg stroke"><span class="fitw" data-max="760">DIL KA RAAZ</span></div>
+      </div>
+    </div>
+    <script>
+      // C: the words start right after the number, however many digits it has
+      (() => { const C = document.getElementById("C"), big = C.querySelector(".big"), LIMIT = 1640;
+        let right = big.offsetLeft + big.offsetWidth;
+        if (LIMIT - right - 24 < 560) { const k = (LIMIT - 560 - 24 - big.offsetLeft) / big.offsetWidth;
+          big.style.fontSize = (parseFloat(getComputedStyle(big).fontSize) * k) + "px"; right = big.offsetLeft + big.offsetWidth; }
+        const L = right + 24;
+        C.querySelectorAll(".top,.word,.sub").forEach((e) => e.style.left = L + "px");
+        C.querySelector(".chip").style.left = (L - 30) + "px";
+        C.querySelectorAll(".word .fitw,.sub .fitw").forEach((e) => e.dataset.max = LIMIT - L);
+        C.querySelector(".chip .fitw").dataset.max = LIMIT + 120 - L; })();
+      document.querySelectorAll(".fitw").forEach((el) => {
+        const max = +el.dataset.max, w = el.offsetWidth;
+        if (w > max) el.parentElement.style.fontSize = (parseFloat(getComputedStyle(el.parentElement).fontSize) * max / w) + "px"; });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>
