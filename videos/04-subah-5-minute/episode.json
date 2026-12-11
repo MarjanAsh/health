@@ -18,6 +18,7 @@
    "show": [{"h1": "7 DIN KA [CHALLENGE]", "at": "@"}, {"next": "comment"}, {"chip": "COMMENT: DIN 1, DIN 2...", "c": "dark", "at": "comment"}, {"cta": "follow", "at": "kasrat", "bump": "follow"}]}
  ]},
  "full": {
+  "cuts": {"l07": [28.38, 31.07], "l08": [31.47, 35.37], "l09": [36.05, null], "l13": [null, 16.8], "l14": [17.11, 20.28], "l15": [21.11, 27.72], "l16": [28.21, 31.25], "l17": [32.19, 38.18], "l18": [39.1, null], "l21": [null, 60.17], "l22": [60.89, null], "l32": [30.79, 35.79], "l33": [36.12, 41.81], "l34": [42.27, null]},
   "chapters": [
    {"n": 0, "pill": "KASRAT LAB", "yt": "Shuruaat"},
    {"n": 1, "title": "5 MINUTE KAAFI HAIN?", "label": "HISSA 1", "yt": "Kya 5 minute kaafi hain?"},
