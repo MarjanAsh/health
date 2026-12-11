@@ -16,7 +16,7 @@
    "show": [{"num": 5, "title": "STRETCH + SAANS", "at": "@"}, {"h1": "[5] MINUTE POORE!", "at": "bas"}]},
   {"id": "s7", "pose": "flex", "cap": "Saat din ka challenge: roz subah karo, aur comment mein likho din ek, din do! Kasrat Lab follow karo!", "tts": "सात दिन का चैलेंज: रोज़ सुबह करो, और कमेंट में लिखो दिन एक, दिन दो! कसरत लैब फ़ॉलो करो!",
    "show": [{"h1": "7 DIN KA [CHALLENGE]", "at": "@"}, {"next": "comment"}, {"chip": "COMMENT: DIN 1, DIN 2...", "c": "dark", "at": "comment"}, {"cta": "follow", "at": "kasrat", "bump": "follow"}]}
- ]},
+ ], "cuts": {"s4": [null, 20.94], "s5": [21.51, null]}},
  "full": {
   "cuts": {"l07": [28.38, 31.07], "l08": [31.47, 35.37], "l09": [36.05, null], "l13": [null, 16.8], "l14": [17.11, 20.28], "l15": [21.11, 27.72], "l16": [28.21, 31.25], "l17": [32.19, 38.18], "l18": [39.1, null], "l21": [null, 60.17], "l22": [60.89, null], "l32": [30.79, 35.79], "l33": [36.12, 41.81], "l34": [42.27, null]},
   "chapters": [

@@ -21,8 +21,11 @@ def dur(p):
 
 sf = f"videos/{slug}/short/renders/kasrat-lab-{slug}-short.mp4"; ff = f"videos/{slug}/full/renders/kasrat-lab-{slug}-full.mp4"
 sd = dur(os.path.join(EP, "..", "..", sf)); fd = dur(os.path.join(EP, "..", "..", ff))
+POSE = {"thinking": "sochta hua pehlwan", "flex": "baazu dikhata pehlwan", "stand": "khada pehlwan",
+        "walking": "chalta hua pehlwan", "squat": "squat karta pehlwan", "pushup": "push-up karta pehlwan",
+        "plank": "plank karta pehlwan"}
 thumb_desc = {
-    "A": f'Peela background, sochta hua pehlwan: **"{T["A"]["l1"]} {T["A"]["l2"]} {T["A"]["stamp"]}"** + "{T["A"]["sub"]}"',
+    "A": f'Peela background, {POSE.get(T["A"].get("pose"), "pehlwan")}: **"{T["A"]["l1"]} {T["A"]["l2"]} {T["A"]["stamp"]}"** + "{T["A"]["sub"]}"',
     "B": f'Aadha laal ❌ **"{T["B"]["left"]}"** ({T["B"]["left_tag"]}), aadha hara ✅ **"{T["B"]["right"]}"** ({T["B"]["right_tag"]})',
     "C": f'Laal background, bada **"{T["C"]["num"]}"**: **"{T["C"]["top"]} {T["C"]["word"]}"** + "{T["C"]["chip"]}"',
 }
@@ -34,7 +37,7 @@ DOC = "⚠️ Ye video sirf maloomat ke liye hai, ilaaj nahi. Koi bimari ho to p
 full_desc = (F["intro"] + "\n\nIs video mein:\n" + "\n".join(f"✅ {p}" for p in F["points"]) + "\n\n"
              + "\n".join(f"{mmss(c['t'])} {c['title']}" for c in chapters) + "\n\n"
              + f"📌 Pichli video ({PREV['about']}): [yahan Video {PREV['n']} ka link paste karein]\n\n"
-             + f"{ASK} Comment mein batao! 👇\nAisi aur videos ke liye Kasrat Lab ko SUBSCRIBE karo. 💪\n\n"
+             + f"{ASK}{'' if 'comment' in ASK.lower() else ' Comment mein batao!'} 👇\nAisi aur videos ke liye Kasrat Lab ko SUBSCRIBE karo. 💪\n\n"
              + DOC + "\n\n" + " ".join(F["hashtags"]))
 short_desc = S["description"] + "\n\n" + " ".join(S["hashtags"])
 
