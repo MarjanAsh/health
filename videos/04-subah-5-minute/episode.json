@@ -1,0 +1,143 @@
+{
+ "n": 4, "slug": "04-subah-5-minute", "topic": "5 minute subah ki exercise, bina saman (7 din ka challenge)",
+ "voice": {"name": "Puck"},
+ "short": {"lines": [
+  {"id": "s1", "pose": "thinking", "cap": "Gym nahi? Koi baat nahi! Subah sirf paanch minute do, aur saman bhi nahi chahiye.", "tts": "जिम नहीं? कोई बात नहीं! सुबह सिर्फ़ पाँच मिनट दो, और सामान भी नहीं चाहिए।",
+   "show": [{"h1": "GYM [NAHI?]", "at": "@"}, {"h1": "SIRF [5] MINUTE", "xl": true, "at": "paanch"}, {"chip": "BINA SAMAN", "c": "green", "at": "saman"}, {"sticker": "⏰", "at": "subah"}]},
+  {"id": "s2", "pose": "walking", "cap": "Paanch exercises, har ek ek minute. Pehla: jagah par march, ghutne upar, baazu tez!", "tts": "पाँच एक्सरसाइज़ेज़, हर एक एक मिनट। पहला: जगह पर मार्च, घुटने ऊपर, बाज़ू तेज़!",
+   "show": [{"h2": "5 EXERCISES", "at": "@"}, {"chip": "HAR EK: 1 MINUTE", "c": "dark", "at": "har"}, {"next": "pehla"}, {"num": 1, "title": "JAGAH PAR MARCH", "at": "pehla"}, {"chip": "GHUTNE UPAR!", "c": "green", "at": "ghutne"}]},
+  {"id": "s3", "pose": "squat", "cap": "Doosra: squats. Aise neeche jao jaise kursi par baith rahe ho, kamar seedhi.", "tts": "दूसरा: स्क्वैट्स। ऐसे नीचे जाओ जैसे कुर्सी पर बैठ रहे हो, कमर सीधी।",
+   "show": [{"num": 2, "title": "SQUATS", "at": "@"}, {"chip": "JAISE KURSI PAR BAITHNA", "c": "dark", "at": "kursi"}, {"chip": "KAMAR SEEDHI", "c": "green", "at": "kamar"}]},
+  {"id": "s4", "pose": "pushup", "cap": "Teesra: push-ups. Mushkil lagein to ghutne zameen par, ya deewar ke saath.", "tts": "तीसरा: पुश-अप्स। मुश्किल लगें तो घुटने ज़मीन पर, या दीवार के साथ।",
+   "show": [{"num": 3, "title": "PUSH-UPS", "at": "@"}, {"items": [["GHUTNE ZAMEEN PAR", "ghutne", "ok"], ["DEEWAR KE SAATH", "deewar", "ok"]]}]},
+  {"id": "s5", "pose": "plank", "cap": "Chautha: plank. Pet andar, kamar seedhi. Minute na ho sake to bees second bhi kaafi hain.", "tts": "चौथा: प्लैंक। पेट अंदर, कमर सीधी। मिनट न हो सके तो बीस सेकंड भी काफ़ी हैं।",
+   "show": [{"num": 4, "title": "PLANK", "at": "@"}, {"chip": "PET ANDAR, KAMAR SEEDHI", "c": "dark", "at": "pet"}, {"h1": "[20] SECOND BHI KAAFI", "at": "bees"}]},
+  {"id": "s6", "pose": "stand", "cap": "Aur paanchwa: stretching aur teen gehri saansein. Bas, paanch minute poore!", "tts": "और पाँचवाँ: स्ट्रेचिंग और तीन गहरी साँसें। बस, पाँच मिनट पूरे!",
+   "show": [{"num": 5, "title": "STRETCH + SAANS", "at": "@"}, {"h1": "[5] MINUTE POORE!", "at": "bas"}]},
+  {"id": "s7", "pose": "flex", "cap": "Saat din ka challenge: roz subah karo, aur comment mein likho din ek, din do! Kasrat Lab follow karo!", "tts": "सात दिन का चैलेंज: रोज़ सुबह करो, और कमेंट में लिखो दिन एक, दिन दो! कसरत लैब फ़ॉलो करो!",
+   "show": [{"h1": "7 DIN KA [CHALLENGE]", "at": "@"}, {"next": "comment"}, {"chip": "COMMENT: DIN 1, DIN 2...", "c": "dark", "at": "comment"}, {"cta": "follow", "at": "kasrat", "bump": "follow"}]}
+ ]},
+ "full": {
+  "chapters": [
+   {"n": 0, "pill": "KASRAT LAB", "yt": "Shuruaat"},
+   {"n": 1, "title": "5 MINUTE KAAFI HAIN?", "label": "HISSA 1", "yt": "Kya 5 minute kaafi hain?"},
+   {"n": 2, "title": "SUBAH HI KYUN?", "label": "HISSA 2", "yt": "Subah hi kyun?"},
+   {"n": 3, "title": "5 MINUTE ROUTINE", "label": "HISSA 3", "yt": "5 minute ka routine: march, squats, push-ups, plank, stretching"},
+   {"n": 4, "title": "AAGE KAISE BADHO", "label": "HISSA 4", "yt": "Aage kaise badhein (aur wazan)"},
+   {"n": 5, "title": "DHYAN RAKHO", "label": "HISSA 5", "yt": "Dhyan rakho"},
+   {"n": 6, "title": "7 DIN KA CHALLENGE", "label": "CHALLENGE", "yt": "7 din ka challenge"}
+  ],
+  "lines": [
+   {"id": "l01", "ch": 0, "pose": "thinking", "cap": "Gym ki fees nahi, waqt nahi, ghar mein koi saman nahi... to exercise kaise karein?", "tts": "जिम की फ़ीस नहीं, वक़्त नहीं, घर में कोई सामान नहीं... तो एक्सरसाइज़ कैसे करें?",
+    "show": [{"items": [["GYM KI FEES", "gym", "no"], ["WAQT", "waqt", "no"], ["SAMAN", "saman", "no"]]}, {"h1": "EXERCISE [KAISE?]", "at": "exercise"}, {"sticker": "🤔", "at": "kaise"}]},
+   {"id": "l02", "ch": 0, "pose": "flex", "cap": "Jawaab hai: subah sirf paanch minute. Na gym, na saman, bas thodi si jagah.", "tts": "जवाब है: सुबह सिर्फ़ पाँच मिनट। न जिम, न सामान, बस थोड़ी सी जगह।",
+    "show": [{"h3": "JAWAAB:", "at": "@"}, {"h1": "SUBAH SIRF [5] MINUTE", "xl": true, "at": "subah"}, {"pills": [["NA GYM", "gym"], ["NA SAMAN", "saman"]]}, {"chip": "BAS THODI SI JAGAH", "c": "green", "at": "bas"}]},
+   {"id": "l03", "ch": 0, "pose": "stand", "cap": "Is video mein paanch minute ka poora routine, har exercise ka sahi tareeqa, aur shuru karne walon ke liye aasaan version bhi.", "tts": "इस वीडियो में पाँच मिनट का पूरा रूटीन, हर एक्सरसाइज़ का सही तरीक़ा, और शुरू करने वालों के लिए आसान वर्ज़न भी।",
+    "show": [{"h3": "IS VIDEO MEIN", "at": "@"}, {"items": [["5 MINUTE ROUTINE", "routine", "n"], ["SAHI TAREEQA", "sahi", "n"], ["AASAAN VERSION", "aasaan", "n"]]}]},
+   {"id": "l04", "ch": 0, "pose": "flex", "cap": "Aur aakhir mein saat din ka challenge. To aakhir tak dekhna!", "tts": "और आख़िर में सात दिन का चैलेंज। तो आख़िर तक देखना!",
+    "show": [{"h3": "AAKHIR MEIN", "at": "@"}, {"h1": "7 DIN KA [CHALLENGE]", "at": "saat"}, {"chip": "AAKHIR TAK DEKHNA!", "c": "red", "at": "to"}]},
+
+   {"id": "l05", "ch": 1, "pose": "thinking", "cap": "Pehle seedhi baat: kya sirf paanch minute kaafi hain?", "tts": "पहले सीधी बात: क्या सिर्फ़ पाँच मिनट काफ़ी हैं?",
+    "show": [{"h2": "5 MINUTE [KAAFI HAIN?]", "at": "@"}, {"sticker": "🤔", "at": "kaafi"}]},
+   {"id": "l06", "ch": 1, "pose": "stand", "cap": "Sehat ke maahir hafte mein kam se kam 150 minute darmiyani exercise ka mashwara dete hain.", "tts": "सेहत के माहिर हफ़्ते में कम से कम एक सौ पचास मिनट दरमियानी एक्सरसाइज़ का मशवरा देते हैं।",
+    "show": [{"h3": "SEHAT KE MAAHIR:", "at": "@"}, {"chip": "HAR HAFTE", "c": "dark", "at": "hafte"}, {"count": 150, "fmt": "{n} MINUTE", "big": true, "style": "h1 xl lime", "at": "150"}]},
+   {"id": "l07", "ch": 1, "pose": "stand", "cap": "To paanch minute manzil nahi, shuruaat hai.", "tts": "तो पाँच मिनट मंज़िल नहीं, शुरुआत है।",
+    "show": [{"strike": ["5 MINUTE = MANZIL"], "at": "@", "x": "nahi"}, {"h1": "5 MINUTE = [SHURUAAT]", "at": "shuruaat"}]},
+   {"id": "l08", "ch": 1, "pose": "flex", "cap": "Magar maahir ye bhi kehte hain: thodi si harkat bhi bilkul na karne se behtar hai.", "tts": "मगर माहिर ये भी कहते हैं: थोड़ी सी हरकत भी बिलकुल न करने से बेहतर है।",
+    "show": [{"chip": "MAAHIR YE BHI KEHTE HAIN", "c": "green", "at": "@"}, {"h1": "THODA > [ZERO]", "xl": true, "at": "thodi"}]},
+   {"id": "l09", "ch": 1, "pose": "stand", "cap": "Aur asal faida aadat hai. Roz paanch minute se aadat banti hai, phir waqt badhana aasaan.", "tts": "और असल फ़ायदा आदत है। रोज़ पाँच मिनट से आदत बनती है, फिर वक़्त बढ़ाना आसान।",
+    "show": [{"h1": "ASAL FAIDA: [AADAT]", "at": "@"}, {"chip": "ROZ 5 MINUTE", "c": "dark", "at": "roz"}, {"chip": "PHIR WAQT BADHAO", "c": "green", "at": "phir"}]},
+
+   {"id": "l10", "ch": 2, "pose": "thinking", "cap": "Ab ye ke subah hi kyun?", "tts": "अब ये कि सुबह ही क्यों?",
+    "show": [{"h2": "SUBAH [HI KYUN?]", "at": "@"}, {"sticker": "🌅", "at": "subah"}]},
+   {"id": "l11", "ch": 2, "pose": "stand", "cap": "Kyunke din mein kaam, mehmaan aur thakan aa jaati hai, aur exercise reh jaati hai.", "tts": "क्योंकि दिन में काम, मेहमान और थकान आ जाती है, और एक्सरसाइज़ रह जाती है।",
+    "show": [{"h3": "DIN MEIN:", "at": "@"}, {"pills": [["KAAM", "kaam"], ["MEHMAAN", "mehmaan"], ["THAKAN", "thakan"]]}, {"chip": "EXERCISE REH JAATI HAI", "c": "red", "at": "exercise"}]},
+   {"id": "l12", "ch": 2, "pose": "walking", "cap": "Subah kar li, to din ka pehla kaam ho gaya. Phir koi bahana nahi bachta.", "tts": "सुबह कर ली, तो दिन का पहला काम हो गया। फिर कोई बहाना नहीं बचता।",
+    "show": [{"chip": "SUBAH KAR LI", "c": "dark", "at": "@"}, {"h1": "PEHLA KAAM [HO GAYA!]", "at": "pehla"}, {"strike": ["BAHANA"], "at": "phir", "x": "bachta"}]},
+   {"id": "l13", "ch": 2, "pose": "stand", "cap": "Raat bhar lete rehne ke baad jism akda hua lagta hai. Halki harkat se wo khul jaata hai.", "tts": "रात भर लेटे रहने के बाद जिस्म अकड़ा हुआ लगता है। हल्की हरकत से वो खुल जाता है।",
+    "show": [{"chip": "SUBAH JISM AKDA", "c": "red", "at": "@"}, {"h1": "HALKI HARKAT = [ARAAM]", "at": "halki"}]},
+   {"id": "l14", "ch": 2, "pose": "walking", "cap": "Aur sardi ki subah mein to paanch minute mein jism garam bhi ho jaata hai.", "tts": "और सर्दी की सुबह में तो पाँच मिनट में जिस्म गरम भी हो जाता है।",
+    "show": [{"h3": "SARDI KI SUBAH?", "at": "@"}, {"h1": "5 MINUTE = [GARAM!]", "at": "garam"}, {"sticker": "🔥", "at": "jism"}]},
+
+   {"id": "l15", "ch": 3, "pose": "flex", "cap": "Ab routine. Paanch exercises, har ek ek minute: chaalees second kaam, bees second aaram.", "tts": "अब रूटीन। पाँच एक्सरसाइज़ेज़, हर एक एक मिनट: चालीस सेकंड काम, बीस सेकंड आराम।",
+    "show": [{"h3": "ROUTINE", "at": "@"}, {"h1": "5 EXERCISES", "xl": true, "at": "paanch"}, {"chip": "40 SEC KAAM", "c": "green", "at": "chaalees"}, {"chip": "20 SEC AARAM", "c": "dark", "at": "bees"}]},
+   {"id": "l16", "ch": 3, "pose": "stand", "cap": "Phone par timer laga lo, aur thodi si jagah bana lo. Bas.", "tts": "फ़ोन पर टाइमर लगा लो, और थोड़ी सी जगह बना लो। बस।",
+    "show": [{"chip": "PHONE PAR TIMER", "c": "dark", "at": "@"}, {"chip": "THODI SI JAGAH", "c": "dark", "at": "thodi"}, {"sticker": "⏱️", "at": "timer"}]},
+   {"id": "l17", "ch": 3, "pose": "walking", "cap": "Pehla minute: jagah par march. Ghutne upar, aur baazu tezi se hilao. Ye warm-up hai.", "tts": "पहला मिनट: जगह पर मार्च। घुटने ऊपर, और बाज़ू तेज़ी से हिलाओ। ये वार्म-अप है।",
+    "show": [{"num": 1, "title": "JAGAH PAR MARCH", "at": "@"}, {"items": [["GHUTNE UPAR", "ghutne", "ok"], ["BAAZU TEZ", "baazu", "ok"]]}, {"chip": "= WARM-UP", "c": "green", "at": "warm-up"}]},
+   {"id": "l18", "ch": 3, "pose": "squat", "cap": "Doosra minute: squats. Paon kandhon jitne khule, aur neeche aise jao jaise kursi par baith rahe ho.", "tts": "दूसरा मिनट: स्क्वैट्स। पाँव कंधों जितने खुले, और नीचे ऐसे जाओ जैसे कुर्सी पर बैठ रहे हो।",
+    "show": [{"num": 2, "title": "SQUATS", "at": "@"}, {"chip": "PAON KANDHON JITNE KHULE", "c": "dark", "at": "paon"}, {"chip": "JAISE KURSI PAR BAITHNA", "c": "green", "at": "kursi"}]},
+   {"id": "l19", "ch": 3, "pose": "squat", "cap": "Kamar seedhi, seena upar, aur ghutne paon ki seedh mein.", "tts": "कमर सीधी, सीना ऊपर, और घुटने पाँव की सीध में।",
+    "show": [{"items": [["KAMAR SEEDHI", "kamar", "ok"], ["SEENA UPAR", "seena", "ok"], ["GHUTNE PAON KI SEEDH MEIN", "ghutne", "ok"]]}]},
+   {"id": "l20", "ch": 3, "pose": "pushup", "cap": "Teesra minute: push-ups. Haath kandhon ke neeche, aur sar se paon tak jism seedha.", "tts": "तीसरा मिनट: पुश-अप्स। हाथ कंधों के नीचे, और सर से पाँव तक जिस्म सीधा।",
+    "show": [{"num": 3, "title": "PUSH-UPS", "at": "@"}, {"items": [["HAATH KANDHON KE NEECHE", "haath", "ok"], ["SAR SE PAON TAK SEEDHA", "sar", "ok"]]}]},
+   {"id": "l21", "ch": 3, "pose": "pushup", "cap": "Mushkil lagein to ghutne zameen par rakho, ya deewar ke saath khade ho kar karo.", "tts": "मुश्किल लगें तो घुटने ज़मीन पर रखो, या दीवार के साथ खड़े हो कर करो।",
+    "show": [{"h2": "PUSH-UPS [MUSHKIL?]", "at": "@"}, {"items": [["GHUTNE ZAMEEN PAR", "ghutne", "ok"], ["DEEWAR KE SAATH", "deewar", "ok"]]}]},
+   {"id": "l22", "ch": 3, "pose": "plank", "cap": "Chautha minute: plank. Kohniyaan kandhon ke neeche, pet andar, kamar na upar na neeche.", "tts": "चौथा मिनट: प्लैंक। कोहनियाँ कंधों के नीचे, पेट अंदर, कमर न ऊपर न नीचे।",
+    "show": [{"num": 4, "title": "PLANK", "at": "@"}, {"items": [["KOHNIYAAN KANDHON KE NEECHE", "kohniyaan", "ok"], ["PET ANDAR", "pet", "ok"], ["KAMAR SEEDHI", "kamar", "ok"]]}]},
+   {"id": "l23", "ch": 3, "pose": "plank", "cap": "Chaalees second na ho sake to bees second karo, thoda ruko, phir dobara. Aur saans mat roko!", "tts": "चालीस सेकंड न हो सके तो बीस सेकंड करो, थोड़ा रुको, फिर दोबारा। और साँस मत रोको!",
+    "show": [{"chip": "40 SEC MUSHKIL?", "c": "red", "at": "@"}, {"h1": "[20] + [20] SECOND", "at": "bees"}, {"chip": "SAANS MAT ROKO!", "c": "dark", "at": "saans"}]},
+   {"id": "l24", "ch": 3, "pose": "stand", "cap": "Paanchwa minute: stretching. Haath upar kar ke jism lamba khincho, phir aage jhuko, halke se.", "tts": "पाँचवाँ मिनट: स्ट्रेचिंग। हाथ ऊपर कर के जिस्म लंबा खींचो, फिर आगे झुको, हल्के से।",
+    "show": [{"num": 5, "title": "STRETCHING", "at": "@"}, {"items": [["HAATH UPAR, LAMBA KHINCHO", "haath", "ok"], ["AAGE JHUKO, HALKE SE", "aage", "ok"]]}]},
+   {"id": "l25", "ch": 3, "pose": "flex", "cap": "Aur aakhir mein teen gehri saansein. Bas, paanch minute poore!", "tts": "और आख़िर में तीन गहरी साँसें। बस, पाँच मिनट पूरे!",
+    "show": [{"chip": "3 GEHRI SAANSEIN", "c": "dark", "at": "@"}, {"h1": "[5] MINUTE POORE!", "xl": true, "at": "bas"}]},
+
+   {"id": "l26", "ch": 4, "pose": "thinking", "cap": "Pehle hafte ek round kaafi hai: paanch minute.", "tts": "पहले हफ़्ते एक राउंड काफ़ी है: पाँच मिनट।",
+    "show": [{"h3": "PEHLA HAFTA", "at": "@"}, {"h1": "1 ROUND = [5 MINUTE]", "at": "ek"}]},
+   {"id": "l27", "ch": 4, "pose": "stand", "cap": "Aasaan lagne lage to do round karo, phir teen. Teen round matlab pandrah minute.", "tts": "आसान लगने लगे तो दो राउंड करो, फिर तीन। तीन राउंड मतलब पंद्रह मिनट।",
+    "show": [{"chip": "AASAAN LAGE? BADHAO!", "c": "green", "at": "@"}, {"items": [["2 ROUND = 10 MINUTE", "do", "ok"], ["3 ROUND = 15 MINUTE", "teen", "ok"]]}]},
+   {"id": "l28", "ch": 4, "pose": "walking", "cap": "Wazan kam karna hai to saath mein roz walk karo, aur cheeni aur tali hui cheezein kam karo.", "tts": "वज़न कम करना है तो साथ में रोज़ वॉक करो, और चीनी और तली हुई चीज़ें कम करो।",
+    "show": [{"h3": "WAZAN KAM KARNA HAI?", "at": "@"}, {"items": [["ROZ WALK", "walk", "ok"], ["CHEENI KAM", "cheeni", "ok"], ["TALI HUI CHEEZEIN KAM", "tali", "ok"]]}]},
+   {"id": "l29", "ch": 4, "pose": "stand", "cap": "Sirf paanch minute se wazan kam nahi hoga. Magar ye pehli seedhi hai.", "tts": "सिर्फ़ पाँच मिनट से वज़न कम नहीं होगा। मगर ये पहली सीढ़ी है।",
+    "show": [{"strike": ["SIRF 5 MINUTE = WAZAN KAM"], "at": "@", "x": "nahi"}, {"h1": "PEHLI [SEEDHI]", "at": "pehli"}, {"sticker": "🪜", "at": "seedhi"}]},
+
+   {"id": "l30", "ch": 5, "pose": "thinking", "cap": "Ghutnon ya kamar mein dard rehta ho, ya dil aur BP ka masla ho, to shuru karne se pehle doctor se pooch lo.", "tts": "घुटनों या कमर में दर्द रहता हो, या दिल और बीपी का मसला हो, तो शुरू करने से पहले डॉक्टर से पूछ लो।",
+    "show": [{"plus": true, "at": "@"}, {"pills": [["GHUTNE", "ghutnon"], ["KAMAR", "kamar"], ["DIL", "dil"], ["BP", "bp"]]}, {"chip": "PEHLE DOCTOR SE POOCHO", "c": "red", "at": "doctor"}]},
+   {"id": "l31", "ch": 5, "pose": "stand", "cap": "Aur exercise ke dauraan seene mein dard, chakkar ya saans hadd se zyada phoole, to foran ruk jao.", "tts": "और एक्सरसाइज़ के दौरान सीने में दर्द, चक्कर या साँस हद से ज़्यादा फूले, तो फ़ौरन रुक जाओ।",
+    "show": [{"h3": "EXERCISE KE DAURAAN", "at": "@"}, {"items": [["SEENE MEIN DARD", "seene", "no"], ["CHAKKAR", "chakkar", "no"], ["SAANS HADD SE ZYADA", "saans", "no"]]}, {"chip": "FORAN RUKO!", "c": "red", "at": "foran"}]},
+
+   {"id": "l32", "ch": 6, "pose": "flex", "cap": "Ab challenge! Saat din, roz subah paanch minute. Kaun saath hai?", "tts": "अब चैलेंज! सात दिन, रोज़ सुबह पाँच मिनट। कौन साथ है?",
+    "show": [{"h1": "7 DIN KA [CHALLENGE]", "xl": true, "at": "@"}, {"chip": "ROZ SUBAH 5 MINUTE", "c": "dark", "at": "roz"}, {"h2": "KAUN [SAATH HAI?]", "at": "kaun"}]},
+   {"id": "l33", "ch": 6, "pose": "flex", "cap": "Har din comment mein likho: din ek, din do... dekhte hain kaun saaton din poore karta hai!", "tts": "हर दिन कमेंट में लिखो: दिन एक, दिन दो... देखते हैं कौन सातों दिन पूरे करता है!",
+    "show": [{"chip": "COMMENT MEIN LIKHO", "c": "dark", "at": "@"}, {"items": [["DIN 1", "ek", "ok"], ["DIN 2", "do", "ok"], ["... DIN 7", "saaton", "ok"]]}]},
+   {"id": "l34", "ch": 6, "pose": "flex", "cap": "Yaad rakho: paanch minute chhote lagte hain, magar zero se bohat behtar hain.", "tts": "याद रखो: पाँच मिनट छोटे लगते हैं, मगर ज़ीरो से बहुत बेहतर हैं।",
+    "show": [{"h3": "YAAD RAKHO", "at": "@"}, {"h1": "5 MINUTE > [0 MINUTE]", "xl": true, "at": "zero"}]},
+   {"id": "l35", "ch": 6, "pose": "flex", "cap": "Kasrat Lab ko subscribe karo. Hilte raho, fit raho!", "tts": "कसरत लैब को सब्सक्राइब करो। हिलते रहो, फ़िट रहो!",
+    "show": [{"chip": "COMMENT: DIN 1", "c": "dark", "at": "@"}, {"cta": "subscribe", "at": "kasrat", "bump": "subscribe"}, {"h1": "HILTE RAHO, [FIT RAHO!]", "at": "hilte"}]}
+  ]
+ },
+ "thumbs": {
+  "A": {"name": "A-gym-nahi-5-minute", "l1": "GYM NAHI?", "l2": "SIRF 5 MINUTE", "stamp": "BINA SAMAN!", "sub": "SUBAH KA GHAR ROUTINE", "pose": "flex", "prop": "⏰"},
+  "B": {"name": "B-gym-vs-5-minute", "left": "GYM + SAMAN", "left_tag": "ZAROORI NAHI", "left_pose": "thinking", "left_prop": "🏋️", "right": "SUBAH 5 MINUTE GHAR PAR", "right_tag": "SHURU KARO", "right_pose": "squat"},
+  "C": {"name": "C-5-minute-7-din", "num": "5", "top": "SUBAH", "word": "MINUTE", "chip": "7 DIN KA CHALLENGE", "sub": "BINA SAMAN, GHAR PAR", "pose": "squat"}
+ },
+ "upload": {
+  "short": {
+   "title": "Gym Nahi? Subah Sirf 5 Minute Do! 🔥 Ghar Par Exercise, Bina Saman #shorts",
+   "description": "Gym nahi, saman nahi? Koi baat nahi. Subah sirf 5 minute, ghar par:\n\n1) Jagah par march (warm-up)\n2) Squats: jaise kursi par baithna, kamar seedhi\n3) Push-ups: mushkil lagein to ghutne zameen par ya deewar ke saath\n4) Plank: pet andar, kamar seedhi (20 second bhi kaafi)\n5) Stretching + 3 gehri saansein\n\nHar exercise 1 minute. 7 din ka challenge: roz karo aur comment mein likho \"Din 1\", \"Din 2\"...\n\nYe aam maloomat hai, ilaaj nahi. Ghutnon ya kamar mein dard, dil, BP ya koi aur bimari ho to exercise se pehle doctor se mashwara karein.",
+   "hashtags": ["#shorts", "#5minuteworkout", "#homeworkout", "#subahkiexercise", "#kasratlab"],
+   "tags": ["5 minute exercise", "subah ki exercise", "morning exercise for beginners", "5 minute exercise for beginners", "5 minute workout at home", "5 minute exercise full body", "ghar par exercise kaise kare", "bina saman ki exercise kaise karen", "home workout urdu", "7 day challenge", "kasrat lab"],
+   "pinned": "7 din ka challenge! 💪 Aaj ki exercise ho gayi? Neeche likho: \"Din 1\" 👇"
+  },
+  "full": {
+   "title": "Subah Ki 5 Minute Exercise Bina Saman | Ghar Par Full Body Routine | Kasrat Lab",
+   "intro": "Gym ki fees nahi, waqt nahi, saman nahi? Subah sirf 5 minute do. Is video mein 5 minute ka poora ghar wala routine, har exercise ka sahi tareeqa, shuru karne walon ke liye aasaan version, aur aakhir mein 7 din ka challenge.",
+   "points": [
+    "Kya 5 minute kaafi hain? Maahir hafte mein 150 minute kehte hain; 5 minute shuruaat hai, aur thoda bhi zero se behtar",
+    "Subah hi kyun: din ka pehla kaam ho gaya, phir bahana nahi; akda hua jism khulta hai",
+    "Routine (har exercise 40 second kaam + 20 second aaram): march, squats, push-ups, plank, stretching",
+    "Aasaan version: ghutne zameen par ya deewar ke saath push-ups; plank 20 + 20 second",
+    "Aage kaise badhein: 1 round → 2 round → 3 round (15 minute)",
+    "Wazan kam karna hai to roz walk, aur cheeni aur tali hui cheezein kam",
+    "Dhyan: ghutne, kamar, dil ya BP ka masla ho to pehle doctor se poocho; dard ya chakkar ho to ruk jao"
+   ],
+   "hashtags": ["#5minuteworkout", "#homeworkout", "#subahkiexercise", "#kasratlab"],
+   "tags": ["subah ki exercise", "5 minute exercise", "5 minute exercise for beginners", "5 minute exercise full body", "5 minute workout at home", "morning exercise for beginners", "morning exercise for weight loss at home", "ghar par exercise kaise kare", "bina saman ki exercise kaise karen", "full body workout at home", "home workout urdu", "beginners workout", "7 day challenge", "kasrat lab"],
+   "pinned": "7 din ka challenge! 💪 Har din yahan likho: \"Din 1\", \"Din 2\"... Dekhte hain kaun 7 din poore karta hai! Pichli video (sardiyon mein exercise ke bahane) bhi zaroor dekho.",
+   "prev": {"n": 3, "about": "sardiyon mein exercise ke 4 bahane"},
+   "ask": "7 din ka challenge le rahe ho? Aaj ki exercise ke baad comment mein \"Din 1\" likho!",
+   "playlist": "Ghar Par Workout",
+   "playlist_note": " (Video 3 wali playlist; abhi nahi bani to **+ New playlist** se ye naam bana lein)"
+  }
+ }
+}
