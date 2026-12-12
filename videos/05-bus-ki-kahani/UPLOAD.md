@@ -1,12 +1,10 @@
 # Video 5 upload: "Sachi kahani: London ki bus ne bataya dil ka raaz (1949, driver vs conductor)" (copy-paste ke liye)
 
-> **Abhi sirf Short tayar hai.** Lambi video ki awaaz kal (12 December) 1 baje ke baad record hogi, phir ye file dobara banegi aur lambai/chapters sahi aa jayenge. Tab tak Short abhi upload kar sakte hain; "Related video" baad mein jor dein.
-
 Is topic ki **do videos** hain: pehle **lambi video**, phir **Short**.
 
 | | File | Lambai |
 |---|---|---|
-| Lambi video (16:9, Videos section) | `videos/05-bus-ki-kahani/full/renders/kasrat-lab-05-bus-ki-kahani-full.mp4` | ? |
+| Lambi video (16:9, Videos section) | `videos/05-bus-ki-kahani/full/renders/kasrat-lab-05-bus-ki-kahani-full.mp4` | 3:13 |
 | Short (9:16) | `videos/05-bus-ki-kahani/short/renders/kasrat-lab-05-bus-ki-kahani-short.mp4` | 39 second |
 
 **Thumbnails (lambi video ke liye, folder `videos/05-bus-ki-kahani/thumbnails/`):**
@@ -44,12 +42,12 @@ Is video mein:
 ✅ Sabaq: lift ki jagah seedhiyan, har ghante 2 minute chalo, hafte mein 5 din 30 minute tez walk
 
 0:00 Shuruaat
-0:21 Do aadmi, ek bus: driver aur conductor
-0:52 Dr. Jerry Morris ka sawaal
-1:24 Nateeja: kis ka dil mehfooz tha?
-1:56 Daakiye aur clerk, aur kaisi harkat chahiye
-2:35 50 saal ki research aur Olympic gold medal
-3:11 Aap driver ho ya conductor? Sabaq
+0:17 Do aadmi, ek bus: driver aur conductor
+0:45 Dr. Jerry Morris ka sawaal
+1:09 Nateeja: kis ka dil mehfooz tha?
+1:36 Daakiye aur clerk, aur kaisi harkat chahiye
+2:08 50 saal ki research aur Olympic gold medal
+2:36 Aap driver ho ya conductor? Sabaq
 
 📌 Pichli video (subah ki 5 minute exercise, bina saman): [yahan Video 4 ka link paste karein]
 
