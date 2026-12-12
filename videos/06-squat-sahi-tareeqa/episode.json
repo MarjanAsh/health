@@ -1,0 +1,1131 @@
+{
+ "n": 6,
+ "slug": "06-squat-sahi-tareeqa",
+ "topic": "Squat sahi kaise karein",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "surprised",
+    "cap": "Squat karte hue ghutne dukhte hain? Ruko! Shayad tareeqa ghalat hai.",
+    "tts": "स्क्वाट करते हुए घुटने दुखते हैं? रुको! शायद तरीक़ा ग़लत है।",
+    "show": [
+     {
+      "h3": "SQUAT KARTE HUE",
+      "at": "@"
+     },
+     {
+      "h1": "GHUTNE [DARD?]",
+      "xl": true,
+      "at": "@"
+     },
+     {
+      "sticker": "🦵",
+      "at": "ghutne"
+     },
+     {
+      "next": "shayad"
+     },
+     {
+      "h1": "TAREEQA [GHALAT?]",
+      "xl": true,
+      "at": "tareeqa"
+     }
+    ],
+    "act": [
+     [
+      "ruko",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "explaining",
+    "cap": "Sahi tareeqa: pair kandhon jitne khule, aur hips peeche, jaise kursi par baith rahe ho.",
+    "tts": "सही तरीक़ा: पैर कंधों जितने खुले, और हिप्स पीछे, जैसे कुर्सी पर बैठ रहे हो।",
+    "show": [
+     {
+      "h3": "SAHI TAREEQA:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "PAIR KANDHON JITNE KHULE",
+        "pair",
+        "ok"
+       ],
+       [
+        "HIPS PEECHE",
+        "hips",
+        "ok"
+       ]
+      ]
+     },
+     {
+      "sticker": "🪑",
+      "at": "kursi"
+     }
+    ],
+    "pose2": [
+     "kursi",
+     "squat"
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "stand",
+    "cap": "Ghalti number ek: ghutne andar ki taraf girna. Ghutne pair ki ungliyon ki seedh mein rakho.",
+    "tts": "ग़लती नंबर एक: घुटने अंदर की तरफ़ गिरना। घुटने पैर की उंगलियों की सीध में रखो।",
+    "show": [
+     {
+      "num": 1,
+      "title": "GHUTNE ANDAR GIRNA",
+      "at": "number"
+     },
+     {
+      "chip": "GHUTNE UNGLIYON KI SEEDH MEIN",
+      "c": "green",
+      "at": "seedh"
+     }
+    ],
+    "act": [
+     [
+      "andar",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "squat",
+    "cap": "Ghalti number do: eriyan uth jana. Poora pair zameen par jama rahe.",
+    "tts": "ग़लती नंबर दो: एड़ियाँ उठ जाना। पूरा पैर ज़मीन पर जमा रहे।",
+    "show": [
+     {
+      "num": 2,
+      "title": "ERIYAN UTHNA",
+      "at": "number"
+     },
+     {
+      "chip": "POORA PAIR ZAMEEN PAR",
+      "c": "green",
+      "at": "poora"
+     }
+    ],
+    "act": [
+     [
+      "zameen",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "flex",
+    "cap": "Ghalti number teen: kamar gol karna. Seena upar, nazar saamne.",
+    "tts": "ग़लती नंबर तीन: कमर गोल करना। सीना ऊपर, नज़र सामने।",
+    "show": [
+     {
+      "num": 3,
+      "title": "KAMAR GOL KARNA",
+      "at": "number"
+     },
+     {
+      "chip": "SEENA UPAR, NAZAR SAAMNE",
+      "c": "green",
+      "at": "seena"
+     }
+    ],
+    "act": [
+     [
+      "seena",
+      "hop"
+     ]
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "squat",
+    "flip": true,
+    "cap": "Naye ho to kursi ke saath shuru karo: 10 baar baitho aur utho. Dard ho to ruk jao.",
+    "tts": "नए हो तो कुर्सी के साथ शुरू करो: दस बार बैठो और उठो। दर्द हो तो रुक जाओ।",
+    "show": [
+     {
+      "h3": "NAYE HO?",
+      "at": "@"
+     },
+     {
+      "h1": "KURSI KE SAATH [10] BAAR",
+      "at": "kursi"
+     },
+     {
+      "chip": "DARD HO TO RUK JAO",
+      "c": "red",
+      "at": "dard"
+     }
+    ]
+   },
+   {
+    "id": "s7",
+    "pose": "walking",
+    "cap": "Aap roz kitne squats karte ho? Comment karo! Poora tareeqa lambi video mein. Kasrat Lab follow karo!",
+    "tts": "आप रोज़ कितने स्क्वाट्स करते हो? कमेंट करो! पूरा तरीक़ा लंबी वीडियो में। कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "ROZ KITNE [SQUATS?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "next": "poora"
+     },
+     {
+      "chip": "POORA TAREEQA: LAMBI VIDEO",
+      "c": "green",
+      "at": "poora"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ]
+ },
+ "full": {
+  "chapters": [
+   {
+    "n": 0,
+    "pill": "KASRAT LAB",
+    "yt": "Shuruaat"
+   },
+   {
+    "n": 1,
+    "title": "SQUAT KYUN?",
+    "label": "HISSA 1",
+    "yt": "Squat ke fayde"
+   },
+   {
+    "n": 2,
+    "title": "SAHI TAREEQA",
+    "label": "HISSA 2",
+    "yt": "Squat ka sahi tareeqa, qadam ba qadam"
+   },
+   {
+    "n": 3,
+    "title": "3 AAM GHALTIYAN",
+    "label": "HISSA 3",
+    "yt": "3 aam ghaltiyan"
+   },
+   {
+    "n": 4,
+    "title": "GHUTNE AAGE?",
+    "label": "HISSA 4",
+    "yt": "Kya ghutne ungliyon se aage ja sakte hain?"
+   },
+   {
+    "n": 5,
+    "title": "SHURUAAT KAISE",
+    "label": "HISSA 5",
+    "yt": "Shuru karne walon ke liye plan"
+   },
+   {
+    "n": 6,
+    "title": "DHYAN RAKHO",
+    "label": "AAKHIR MEIN",
+    "yt": "Dhyan rakho"
+   }
+  ],
+  "lines": [
+   {
+    "id": "l01",
+    "ch": 0,
+    "pose": "surprised",
+    "cap": "Squat ke baad ghutne dukhte hain? Ya kamar mein khinchaav aata hai?",
+    "tts": "स्क्वाट के बाद घुटने दुखते हैं? या कमर में खिंचाव आता है?",
+    "show": [
+     {
+      "h3": "SQUAT KE BAAD:",
+      "at": "@"
+     },
+     {
+      "pills": [
+       [
+        "GHUTNE",
+        "ghutne"
+       ],
+       [
+        "KAMAR",
+        "kamar"
+       ]
+      ]
+     },
+     {
+      "sticker": "😣",
+      "at": "dukhte"
+     }
+    ]
+   },
+   {
+    "id": "l02",
+    "ch": 0,
+    "pose": "explaining",
+    "cap": "Kai baar wajah sirf ek hoti hai: tareeqa.",
+    "tts": "कई बार वजह सिर्फ़ एक होती है: तरीक़ा।",
+    "show": [
+     {
+      "h3": "KAI BAAR WAJAH:",
+      "at": "@"
+     },
+     {
+      "h1": "[TAREEQA]",
+      "xl": true,
+      "at": "tareeqa"
+     }
+    ]
+   },
+   {
+    "id": "l03",
+    "ch": 0,
+    "pose": "stand",
+    "cap": "Is video mein squat ka sahi tareeqa, teen aam ghaltiyan, aur shuru karne walon ke liye aasaan plan.",
+    "tts": "इस वीडियो में स्क्वाट का सही तरीक़ा, तीन आम ग़लतियाँ, और शुरू करने वालों के लिए आसान प्लान।",
+    "show": [
+     {
+      "h3": "IS VIDEO MEIN",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "SAHI TAREEQA",
+        "sahi",
+        "ok"
+       ],
+       [
+        "AAM GHALTIYAN",
+        "ghaltiyan",
+        "ok"
+       ],
+       [
+        "AASAAN PLAN",
+        "aasaan",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l04",
+    "ch": 0,
+    "pose": "thinking",
+    "cap": "Aur ek purani baat ka sach: kya ghutne ungliyon se aage jaana mana hai?",
+    "tts": "और एक पुरानी बात का सच: क्या घुटने उंगलियों से आगे जाना मना है?",
+    "show": [
+     {
+      "h3": "PURANI BAAT KA SACH:",
+      "at": "@"
+     },
+     {
+      "h2": "GHUTNE UNGLIYON SE [AAGE?]",
+      "at": "ghutne"
+     },
+     {
+      "chip": "MANA HAI?",
+      "c": "red",
+      "at": "mana"
+     }
+    ]
+   },
+   {
+    "id": "l05",
+    "ch": 1,
+    "pose": "pointing",
+    "cap": "Pehle ye ke squat kyun karein?",
+    "tts": "पहले ये कि स्क्वाट क्यों करें?",
+    "show": [
+     {
+      "h1": "SQUAT [KYUN?]",
+      "xl": true,
+      "at": "squat"
+     }
+    ]
+   },
+   {
+    "id": "l06",
+    "ch": 1,
+    "pose": "squat",
+    "cap": "Squat se taangon aur kulhon ke bade muscles mazboot hote hain.",
+    "tts": "स्क्वाट से टांगों और कूल्हों के बड़े मसल्स मज़बूत होते हैं।",
+    "show": [
+     {
+      "h3": "MAZBOOT HOTE HAIN:",
+      "at": "@"
+     },
+     {
+      "pills": [
+       [
+        "TAANGEIN",
+        "taangon"
+       ],
+       [
+        "KULHE",
+        "kulhon"
+       ]
+      ]
+     },
+     {
+      "sticker": "💪",
+      "at": "mazboot"
+     }
+    ]
+   },
+   {
+    "id": "l07",
+    "ch": 1,
+    "pose": "walking",
+    "cap": "Aur yahi muscles roz ke kaam karte hain: kursi se uthna, seedhiyan chadhna, saman uthana.",
+    "tts": "और यही मसल्स रोज़ के काम करते हैं: कुर्सी से उठना, सीढ़ियाँ चढ़ना, सामान उठाना।",
+    "show": [
+     {
+      "h3": "ROZ KE KAAM:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "KURSI SE UTHNA",
+        "kursi",
+        "ok"
+       ],
+       [
+        "SEEDHIYAN CHADHNA",
+        "seedhiyan",
+        "ok"
+       ],
+       [
+        "SAMAN UTHANA",
+        "saman",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l08",
+    "ch": 1,
+    "pose": "flex",
+    "cap": "Aur is ke liye na gym chahiye, na koi saman. Bas aap ka apna wazan.",
+    "tts": "और इस के लिए न जिम चाहिए, न कोई सामान। बस आप का अपना वज़न।",
+    "show": [
+     {
+      "pills": [
+       [
+        "NA GYM",
+        "gym"
+       ],
+       [
+        "NA SAMAN",
+        "saman"
+       ]
+      ]
+     },
+     {
+      "h1": "BAS [APNA WAZAN]",
+      "at": "bas"
+     }
+    ]
+   },
+   {
+    "id": "l09",
+    "ch": 2,
+    "pose": "explaining",
+    "cap": "Ab sahi tareeqa, qadam ba qadam.",
+    "tts": "अब सही तरीक़ा, क़दम ब क़दम।",
+    "show": [
+     {
+      "h1": "SAHI [TAREEQA]",
+      "xl": true,
+      "at": "sahi"
+     },
+     {
+      "chip": "QADAM BA QADAM",
+      "c": "dark",
+      "at": "qadam"
+     }
+    ]
+   },
+   {
+    "id": "l10",
+    "ch": 2,
+    "pose": "stand",
+    "cap": "Seedhe khade ho jao. Pair kandhon jitne khule, aur pair ki ungliyan thodi si bahar ki taraf.",
+    "tts": "सीधे खड़े हो जाओ। पैर कंधों जितने खुले, और पैर की उंगलियाँ थोड़ी सी बाहर की तरफ़।",
+    "show": [
+     {
+      "h3": "SEEDHE KHADE HO JAO",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "PAIR KANDHON JITNE KHULE",
+        "pair",
+        "n"
+       ],
+       [
+        "UNGLIYAN THODI BAHAR",
+        "ungliyan",
+        "n"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l11",
+    "ch": 2,
+    "pose": "squat",
+    "cap": "Ab hips peeche le jao, jaise peeche rakhi kursi par baith rahe ho.",
+    "tts": "अब हिप्स पीछे ले जाओ, जैसे पीछे रखी कुर्सी पर बैठ रहे हो।",
+    "show": [
+     {
+      "h1": "HIPS [PEECHE]",
+      "xl": true,
+      "at": "hips"
+     },
+     {
+      "sticker": "🪑",
+      "at": "kursi"
+     },
+     {
+      "chip": "JAISE KURSI PAR BAITHNA",
+      "c": "green",
+      "at": "kursi"
+     }
+    ]
+   },
+   {
+    "id": "l12",
+    "ch": 2,
+    "pose": "flex",
+    "cap": "Seena upar, kamar seedhi, aur nazar saamne.",
+    "tts": "सीना ऊपर, कमर सीधी, और नज़र सामने।",
+    "show": [
+     {
+      "items": [
+       [
+        "SEENA UPAR",
+        "seena",
+        "ok"
+       ],
+       [
+        "KAMAR SEEDHI",
+        "kamar",
+        "ok"
+       ],
+       [
+        "NAZAR SAAMNE",
+        "nazar",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l13",
+    "ch": 2,
+    "pose": "squat",
+    "cap": "Jitna aaram se ho, utna neeche jao. Koshish karo ke jaangh zameen ke barabar aa jaye.",
+    "tts": "जितना आराम से हो, उतना नीचे जाओ। कोशिश करो कि जांघ ज़मीन के बराबर आ जाए।",
+    "show": [
+     {
+      "chip": "JITNA AARAM SE HO",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "h1": "JAANGH [ZAMEEN KE BARABAR]",
+      "at": "jaangh"
+     }
+    ]
+   },
+   {
+    "id": "l14",
+    "ch": 2,
+    "pose": "stand",
+    "cap": "Phir poore pair se zameen ko dabate hue upar utho.",
+    "tts": "फिर पूरे पैर से ज़मीन को दबाते हुए ऊपर उठो।",
+    "show": [
+     {
+      "chip": "POORE PAIR SE DABAO",
+      "c": "green",
+      "at": "poore"
+     },
+     {
+      "h1": "UPAR [UTHO]",
+      "xl": true,
+      "at": "upar"
+     }
+    ],
+    "act": [
+     [
+      "upar",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "id": "l15",
+    "ch": 2,
+    "pose": "explaining",
+    "cap": "Aur saans: neeche jaate hue saans andar, upar aate hue saans bahar.",
+    "tts": "और साँस: नीचे जाते हुए साँस अंदर, ऊपर आते हुए साँस बाहर।",
+    "show": [
+     {
+      "vs": [
+       {
+        "e": "⬇️",
+        "label": "NEECHE",
+        "val": "SAANS ANDAR",
+        "c": "dark",
+        "at": "neeche"
+       },
+       {
+        "e": "⬆️",
+        "label": "UPAR",
+        "val": "SAANS BAHAR",
+        "c": "green",
+        "at": "upar"
+       }
+      ],
+      "mid": "+",
+      "mid_at": "upar-0.3"
+     }
+    ]
+   },
+   {
+    "id": "l16",
+    "ch": 3,
+    "pose": "surprised",
+    "cap": "Ab woh teen ghaltiyan jo aksar log karte hain.",
+    "tts": "अब वो तीन ग़लतियाँ जो अक्सर लोग करते हैं।",
+    "show": [
+     {
+      "h1": "[3] AAM GHALTIYAN",
+      "xl": true,
+      "at": "teen"
+     }
+    ]
+   },
+   {
+    "id": "l17",
+    "ch": 3,
+    "pose": "pointing",
+    "cap": "Ghalti number ek: ghutne andar ki taraf girna.",
+    "tts": "ग़लती नंबर एक: घुटने अंदर की तरफ़ गिरना।",
+    "show": [
+     {
+      "num": 1,
+      "title": "GHUTNE ANDAR GIRNA",
+      "at": "number"
+     }
+    ],
+    "act": [
+     [
+      "andar",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "l18",
+    "ch": 3,
+    "pose": "explaining",
+    "cap": "Is se ghutne par ghalat zor padta hai. Ghutne hamesha pair ki ungliyon ki seedh mein rakho.",
+    "tts": "इस से घुटने पर ग़लत ज़ोर पड़ता है। घुटने हमेशा पैर की उंगलियों की सीध में रखो।",
+    "show": [
+     {
+      "chip": "GHUTNE PAR GHALAT ZOR",
+      "c": "red",
+      "at": "ghalat"
+     },
+     {
+      "h2": "GHUTNE [UNGLIYON KI SEEDH] MEIN",
+      "at": "hamesha"
+     }
+    ]
+   },
+   {
+    "id": "l19",
+    "ch": 3,
+    "pose": "stand",
+    "cap": "Ghalti number do: eriyan zameen se uth jana.",
+    "tts": "ग़लती नंबर दो: एड़ियाँ ज़मीन से उठ जाना।",
+    "show": [
+     {
+      "num": 2,
+      "title": "ERIYAN UTHNA",
+      "at": "number"
+     }
+    ]
+   },
+   {
+    "id": "l20",
+    "ch": 3,
+    "pose": "squat",
+    "cap": "Is se wazan panjon par aa jata hai aur balance bigadta hai. Poora pair zameen par jama rahe.",
+    "tts": "इस से वज़न पंजों पर आ जाता है और बैलेंस बिगड़ता है। पूरा पैर ज़मीन पर जमा रहे।",
+    "show": [
+     {
+      "chip": "WAZAN PANJON PAR",
+      "c": "red",
+      "at": "wazan"
+     },
+     {
+      "chip": "BALANCE BIGADTA HAI",
+      "c": "red",
+      "at": "balance"
+     },
+     {
+      "h2": "POORA PAIR [ZAMEEN PAR]",
+      "at": "poora"
+     }
+    ]
+   },
+   {
+    "id": "l21",
+    "ch": 3,
+    "pose": "thinking",
+    "cap": "Ghalti number teen: kamar gol karna, ya bohat aage jhuk jana.",
+    "tts": "ग़लती नंबर तीन: कमर गोल करना, या बहुत आगे झुक जाना।",
+    "show": [
+     {
+      "num": 3,
+      "title": "KAMAR GOL KARNA",
+      "at": "number"
+     },
+     {
+      "chip": "BOHAT AAGE JHUKNA",
+      "c": "red",
+      "at": "bohat"
+     }
+    ]
+   },
+   {
+    "id": "l22",
+    "ch": 3,
+    "pose": "flex",
+    "cap": "Seena upar rakho aur pet ko halka sa kas lo. Kamar seedhi rahegi.",
+    "tts": "सीना ऊपर रखो और पेट को हल्का सा कस लो। कमर सीधी रहेगी।",
+    "show": [
+     {
+      "items": [
+       [
+        "SEENA UPAR",
+        "seena",
+        "ok"
+       ],
+       [
+        "PET HALKA SA KASO",
+        "pet",
+        "ok"
+       ]
+      ]
+     },
+     {
+      "h2": "KAMAR [SEEDHI]",
+      "at": "kamar"
+     }
+    ]
+   },
+   {
+    "id": "l23",
+    "ch": 4,
+    "pose": "thinking",
+    "cap": "Ab woh purani baat: kya squat mein ghutne ungliyon se aage jaana mana hai?",
+    "tts": "अब वो पुरानी बात: क्या स्क्वाट में घुटने उंगलियों से आगे जाना मना है?",
+    "show": [
+     {
+      "h2": "GHUTNE UNGLIYON SE [AAGE?]",
+      "at": "ghutne"
+     },
+     {
+      "chip": "MANA HAI?",
+      "c": "red",
+      "at": "mana"
+     }
+    ]
+   },
+   {
+    "id": "l24",
+    "ch": 4,
+    "pose": "explaining",
+    "cap": "Research ke mutabiq ghutnon ka thoda sa aage jaana aam baat hai.",
+    "tts": "रिसर्च के मुताबिक़ घुटनों का थोड़ा सा आगे जाना आम बात है।",
+    "show": [
+     {
+      "h3": "RESEARCH:",
+      "at": "@"
+     },
+     {
+      "h1": "THODA AAGE = [THEEK]",
+      "at": "thoda"
+     }
+    ]
+   },
+   {
+    "id": "l25",
+    "ch": 4,
+    "pose": "stand",
+    "cap": "Ghutne zabardasti peeche rokne se zor kulhon aur kamar par chala jata hai.",
+    "tts": "घुटने ज़बरदस्ती पीछे रोकने से ज़ोर कूल्हों और कमर पर चला जाता है।",
+    "show": [
+     {
+      "strike": [
+       "GHUTNE ZABARDASTI ROKO"
+      ],
+      "at": "@",
+      "x": "rokne"
+     },
+     {
+      "chip": "ZOR KULHON AUR KAMAR PAR",
+      "c": "red",
+      "at": "zor"
+     }
+    ]
+   },
+   {
+    "id": "l26",
+    "ch": 4,
+    "pose": "pointing",
+    "cap": "Asal baat ye hai: ghutna andar na gire, aur eriyan zameen par rahein.",
+    "tts": "असल बात ये है: घुटना अंदर न गिरे, और एड़ियाँ ज़मीन पर रहें।",
+    "show": [
+     {
+      "h3": "ASAL BAAT:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "GHUTNA ANDAR NA GIRE",
+        "ghutna",
+        "ok"
+       ],
+       [
+        "ERIYAN ZAMEEN PAR",
+        "eriyan",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l27",
+    "ch": 5,
+    "pose": "squat",
+    "cap": "Naye ho? To kursi ke saath shuru karo. Kursi par baitho, phir bina haath lagaye utho.",
+    "tts": "नए हो? तो कुर्सी के साथ शुरू करो। कुर्सी पर बैठो, फिर बिना हाथ लगाए उठो।",
+    "show": [
+     {
+      "h1": "KURSI [SQUAT]",
+      "xl": true,
+      "at": "kursi"
+     },
+     {
+      "sticker": "🪑",
+      "at": "kursi"
+     },
+     {
+      "chip": "BINA HAATH LAGAYE UTHO",
+      "c": "green",
+      "at": "bina"
+     }
+    ]
+   },
+   {
+    "id": "l28",
+    "ch": 5,
+    "pose": "explaining",
+    "cap": "Das baar karo. Ye ek round hua.",
+    "tts": "दस बार करो। ये एक राउंड हुआ।",
+    "show": [
+     {
+      "h1": "[10] BAAR = 1 ROUND",
+      "xl": true,
+      "at": "das"
+     }
+    ]
+   },
+   {
+    "id": "l29",
+    "ch": 5,
+    "pose": "walking",
+    "cap": "Shuru mein do round karo, beech mein ek minute aaram. Aur hafte mein kam se kam do din.",
+    "tts": "शुरू में दो राउंड करो, बीच में एक मिनट आराम। और हफ़्ते में कम से कम दो दिन।",
+    "show": [
+     {
+      "items": [
+       [
+        "2 ROUND",
+        "do",
+        "ok"
+       ],
+       [
+        "BEECH MEIN 1 MINUTE AARAM",
+        "beech",
+        "ok"
+       ],
+       [
+        "HAFTE MEIN KAM SE KAM 2 DIN",
+        "hafte",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l30",
+    "ch": 5,
+    "pose": "flex",
+    "cap": "Aasaan lagne lage to kursi hata do, ya round badhao.",
+    "tts": "आसान लगने लगे तो कुर्सी हटा दो, या राउंड बढ़ाओ।",
+    "show": [
+     {
+      "chip": "AASAAN LAGNE LAGE?",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "KURSI HATAO",
+        "kursi",
+        "ok"
+       ],
+       [
+        "ROUND BADHAO",
+        "round",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "act": [
+     [
+      "badhao",
+      "hop"
+     ]
+    ]
+   },
+   {
+    "id": "l31",
+    "ch": 6,
+    "pose": "explaining",
+    "cap": "Ghutne ya kamar mein pehle se dard ho, ya koi operation hua ho, to pehle doctor se mashwara karein.",
+    "tts": "घुटने या कमर में पहले से दर्द हो, या कोई ऑपरेशन हुआ हो, तो पहले डॉक्टर से मशवरा करें।",
+    "show": [
+     {
+      "plus": true,
+      "at": "@"
+     },
+     {
+      "pills": [
+       [
+        "GHUTNE",
+        "ghutne"
+       ],
+       [
+        "KAMAR",
+        "kamar"
+       ],
+       [
+        "OPERATION",
+        "operation"
+       ]
+      ]
+     },
+     {
+      "chip": "PEHLE DOCTOR SE MASHWARA",
+      "c": "red",
+      "at": "doctor"
+     }
+    ]
+   },
+   {
+    "id": "l32",
+    "ch": 6,
+    "pose": "stand",
+    "cap": "Aur squat karte hue tez dard ho to wahin ruk jao.",
+    "tts": "और स्क्वाट करते हुए तेज़ दर्द हो तो वहीं रुक जाओ।",
+    "show": [
+     {
+      "h1": "TEZ DARD = [RUK JAO]",
+      "at": "tez"
+     }
+    ],
+    "act": [
+     [
+      "ruk",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "l33",
+    "ch": 6,
+    "pose": "pointing",
+    "cap": "Comment mein batao: aap roz kitne squats karte ho?",
+    "tts": "कमेंट में बताओ: आप रोज़ कितने स्क्वाट्स करते हो?",
+    "show": [
+     {
+      "chip": "COMMENT MEIN BATAO",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "h2": "ROZ KITNE [SQUATS?]",
+      "at": "roz"
+     }
+    ]
+   },
+   {
+    "id": "l34",
+    "ch": 6,
+    "pose": "flex",
+    "cap": "Kasrat Lab ko subscribe karo. Hilte raho, fit raho!",
+    "tts": "कसरत लैब को सब्सक्राइब करो। हिलते रहो, फ़िट रहो!",
+    "show": [
+     {
+      "cta": "subscribe",
+      "at": "kasrat",
+      "bump": "subscribe"
+     },
+     {
+      "h1": "HILTE RAHO, [FIT RAHO!]",
+      "at": "hilte"
+     }
+    ]
+   }
+  ]
+ },
+ "thumbs": {
+  "A": {
+   "name": "A-squat-sahi-hai",
+   "l1": "SQUAT SAHI HAI?",
+   "l2": "3 AAM GHALTIYAN",
+   "stamp": "SAHI TAREEQA",
+   "sub": "GHAR PAR, BINA SAMAN",
+   "pose": "squat",
+   "prop": "🦵"
+  },
+  "B": {
+   "name": "B-ghalat-vs-sahi",
+   "left": "GHUTNE ANDAR, ERIYAN UPAR",
+   "left_tag": "GHALAT",
+   "left_pose": "surprised",
+   "left_prop": "😣",
+   "right": "GHUTNE SEEDH MEIN, PAIR ZAMEEN PAR",
+   "right_tag": "SAHI",
+   "right_pose": "squat"
+  },
+  "C": {
+   "name": "C-3-ghaltiyan",
+   "num": "3",
+   "top": "SQUAT KI",
+   "word": "GHALTIYAN",
+   "chip": "AAP BHI TO NAHI KAR RAHE?",
+   "sub": "SAHI TAREEQA, QADAM BA QADAM",
+   "pose": "surprised"
+  }
+ },
+ "upload": {
+  "short": {
+   "title": "Squat Se Ghutne Dukhte Hain? Ye 3 Ghaltiyan Check Karo 🦵 #shorts",
+   "description": "Squat ka sahi tareeqa: pair kandhon jitne khule, hips peeche jaise kursi par baith rahe ho.\n\n3 aam ghaltiyan:\n1. Ghutne andar girna: ghutne pair ki ungliyon ki seedh mein rakho\n2. Eriyan uthna: poora pair zameen par\n3. Kamar gol karna: seena upar, nazar saamne\n\nNaye ho to kursi ke saath 10 baar baitho aur utho. Poora tareeqa lambi video mein.\n\nYe aam maloomat hai, ilaaj nahi. Ghutne ya kamar mein dard ho to pehle doctor se mashwara karein; squat karte hue tez dard ho to ruk jayein.",
+   "hashtags": [
+    "#shorts",
+    "#squats",
+    "#ghutnedard",
+    "#kasratlab"
+   ],
+   "tags": [
+    "squat kaise kare",
+    "squat karne ka sahi tarika",
+    "squats for beginners",
+    "squats kaise kare hindi",
+    "squats ke fayde",
+    "squats lagane ke fayde",
+    "squat exercise",
+    "ghutno ka dard",
+    "home workout",
+    "kasrat lab"
+   ],
+   "pinned": "Aap roz kitne squats karte ho? 🦵 Neeche likho 👇"
+  },
+  "full": {
+   "title": "Squat Karne Ka Sahi Tarika | 3 Aam Ghaltiyan | Ghutne Ungliyon Se Aage? | Kasrat Lab",
+   "intro": "Squat ke baad ghutne ya kamar mein khinchaav? Kai baar wajah tareeqa hoti hai. Is video mein squat ka sahi tareeqa qadam ba qadam, 3 aam ghaltiyan, ghutne ungliyon se aage jaane wali purani baat ka sach, aur shuru karne walon ke liye kursi wala aasaan plan.",
+   "points": [
+    "Squat kyun: taangon aur kulhon ke bade muscles; kursi se uthna, seedhiyan chadhna, saman uthana",
+    "Sahi tareeqa: pair kandhon jitne khule, ungliyan thodi bahar, hips peeche, seena upar, jitna aaram se ho utna neeche",
+    "Saans: neeche jaate hue andar, upar aate hue bahar",
+    "Ghalti 1: ghutne andar girna. Ghalti 2: eriyan uthna. Ghalti 3: kamar gol karna",
+    "Ghutne ungliyon se thoda aage jayen to aam baat hai; asal baat ghutne ki seedh aur eriyan zameen par",
+    "Shuruaat: kursi squat, 10 baar = 1 round, 2 round, hafte mein kam se kam 2 din",
+    "Ghutne ya kamar ka masla ho to pehle doctor se poocho; tez dard ho to ruk jao"
+   ],
+   "sources": "Fry AC, Smith JC, Schilling BK. Effect of knee position on hip and knee torques during the barbell squat. J Strength Cond Res, 2003. WHO: hafte mein kam se kam 2 din muscle mazboot karne wali exercise.",
+   "hashtags": [
+    "#squats",
+    "#ghutnedard",
+    "#homeworkout",
+    "#kasratlab"
+   ],
+   "tags": [
+    "squat kaise kare",
+    "squat karne ka sahi tarika",
+    "squats karne ka sahi tarika",
+    "squats for beginners",
+    "squats kaise kare hindi",
+    "squat kaise maarte hain",
+    "squats ke fayde",
+    "squats lagane ke fayde",
+    "squat karne se kya hota hai",
+    "squat exercise",
+    "knees over toes squat",
+    "ghutno ka dard",
+    "home workout urdu",
+    "kasrat lab"
+   ],
+   "pinned": "Aap roz kitne squats karte ho? 🦵 Aur kaun si ghalti aap bhi karte the? Comment mein likho! Pichli video (London bus ki sachi kahani) bhi zaroor dekho.",
+   "prev": {
+    "n": 5,
+    "about": "London bus ki sachi kahani: driver vs conductor"
+   },
+   "ask": "Aap roz kitne squats karte ho? Aur in 3 ghaltiyon mein se kaun si aap bhi karte the? Comment mein batao!",
+   "playlist": "Ghar Par Workout",
+   "playlist_note": " (Video 3 aur 4 wali playlist)"
+  }
+ }
+}
