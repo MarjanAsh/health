@@ -69,15 +69,23 @@ def record(text, out, model):
     raise SystemExit(f"voice request failed: {out}")
 
 
+FAILED = []
+
+
 def transcribe(wav):
-    d = tempfile.mkdtemp()
-    r = subprocess.run(["npx", "--yes", HF, "transcribe", wav, "--model", "small", "--language", "hi", "--json"],
-                       capture_output=True, text=True, cwd=d)
-    try:
-        info = json.loads(r.stdout)
-        return json.load(open(info["transcriptPath"]))
-    except Exception:
-        print("  transcribe failed:", r.stderr[-300:]); return []
+    # whisper sometimes fails when the machine is busy (seen while a render ran): try 3 times;
+    # a piece that still fails is noted so its block's words are not cached
+    for attempt in range(3):
+        d = tempfile.mkdtemp()
+        r = subprocess.run(["npx", "--yes", HF, "transcribe", wav, "--model", "small", "--language", "hi", "--json"],
+                           capture_output=True, text=True, cwd=d)
+        try:
+            try: info = json.loads(r.stdout)
+            except ValueError: info = json.loads(r.stdout.strip().splitlines()[-1])
+            return json.load(open(info["transcriptPath"]))
+        except Exception:
+            print(f"  transcribe failed (try {attempt + 1}, exit {r.returncode}):", (r.stdout[-200:] + " | " + r.stderr[-300:]).replace("\n", " "))
+    FAILED.append(wav); return []
 
 
 def norm(w):
@@ -156,12 +164,12 @@ def cut_block(k, L):
         c = json.load(open(cache)) if os.path.exists(cache) else {}
         if c.get("key") == key: W = c["words"]
         else:
-            tmp = tempfile.mkdtemp()
+            tmp = tempfile.mkdtemp(); nfail = len(FAILED)
             for a, b in zip(edges, edges[1:]):
                 seg = f"{tmp}/{a:.2f}.wav"
                 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-ss", f"{max(0, a - 0.05):.3f}", "-to", f"{b + 0.05:.3f}", seg], check=True)
                 W += [dict(w, start=w["start"] + max(0, a - 0.05), end=w["end"] + max(0, a - 0.05)) for w in transcribe(seg)]
-            json.dump({"key": key, "words": W}, open(cache, "w"), ensure_ascii=False)
+            if len(FAILED) == nfail: json.dump({"key": key, "words": W}, open(cache, "w"), ensure_ascii=False)
     S, owner, match = align(L, W) if W else ([], [], [None] * 0)
     firsts, lasts = {}, {}
     for idx, mt in enumerate(match):
