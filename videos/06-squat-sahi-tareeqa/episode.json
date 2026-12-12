@@ -78,7 +78,7 @@
    },
    {
     "id": "s3",
-    "pose": "stand",
+    "pose": "pointing",
     "cap": "Ghalti number ek: ghutne andar ki taraf girna. Ghutne pair ki ungliyon ki seedh mein rakho.",
     "tts": "ग़लती नंबर एक: घुटने अंदर की तरफ़ गिरना। घुटने पैर की उंगलियों की सीध में रखो।",
     "show": [
@@ -1056,7 +1056,7 @@
    "word": "GHALTIYAN",
    "chip": "AAP BHI TO NAHI KAR RAHE?",
    "sub": "SAHI TAREEQA, QADAM BA QADAM",
-   "pose": "surprised"
+   "pose": "pointing"
   }
  },
  "upload": {

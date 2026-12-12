@@ -103,6 +103,13 @@
    "pad": 50,
    "real": true,
    "pts": {}
+  },
+  "pointing": {
+   "w": 1279,
+   "h": 2396,
+   "pad": 50,
+   "real": true,
+   "pts": {}
   }
  }
 }
