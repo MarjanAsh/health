@@ -41,6 +41,8 @@ Is video mein:
 ✅ 50 saal ki research ne baat pakki ki; 1996 mein Morris ko Olympic gold medal; 99 saal ki umar paayi
 ✅ Sabaq: lift ki jagah seedhiyan, har ghante 2 minute chalo, hafte mein 5 din 30 minute tez walk
 
+📚 Source: Morris JN et al. Coronary heart-disease and physical activity of work. The Lancet, 1953.
+
 0:00 Shuruaat
 0:17 Do aadmi, ek bus: driver aur conductor
 0:45 Dr. Jerry Morris ka sawaal

@@ -34,7 +34,8 @@ PREV = F.get("prev", {"n": 1, "about": "pet ki charbi ka asal formula"})
 ASK = F.get("ask", "Aap subah sab se pehle kya peete ho?")
 PLAYLIST = F.get("playlist", "Fitness Myths Ka Sach")
 DOC = "⚠️ Ye video sirf maloomat ke liye hai, ilaaj nahi. Koi bimari ho to pehle apne doctor se mashwara karein."
-full_desc = (F["intro"] + "\n\nIs video mein:\n" + "\n".join(f"✅ {p}" for p in F["points"]) + "\n\n"
+SRC = f"📚 Source: {F['sources']}\n\n" if F.get("sources") else ""
+full_desc = (F["intro"] + "\n\nIs video mein:\n" + "\n".join(f"✅ {p}" for p in F["points"]) + "\n\n" + SRC
              + "\n".join(f"{mmss(c['t'])} {c['title']}" for c in chapters) + "\n\n"
              + f"📌 Pichli video ({PREV['about']}): [yahan Video {PREV['n']} ka link paste karein]\n\n"
              + f"{ASK}{'' if 'comment' in ASK.lower() else ' Comment mein batao!'} 👇\nAisi aur videos ke liye Kasrat Lab ko SUBSCRIBE karo. 💪\n\n"
