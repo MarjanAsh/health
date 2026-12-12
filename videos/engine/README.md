@@ -56,6 +56,9 @@ Then mark the topic ✅ in `channel/CONTENT-PLAN.md`, commit and push.
   `hyperframes transcribe` on it (word times at a clip's very start or end are unreliable),
   then match the words to `silencedetect` pauses. A break between two lines is usually the
   longest pause near it (0.3-0.5 s).
+- Whisper sometimes fails on a piece when the machine is busy (seen while a render ran): `tts.py`
+  tries each piece 3 times and does not cache a block whose piece still failed. Its word times
+  inside a piece can also drift; when a cut looks wrong, set it by hand at the real pause.
 - Whisper is slow on this machine (~4-5x the audio length). The full video's cut takes
   about 25 minutes: run it in the background (not while rendering: they fight for the CPU)
   and build the Short meanwhile. Its words are cached in `audio/<fmt>/words-blkNN.json`.
@@ -79,7 +82,7 @@ Then mark the topic ✅ in `channel/CONTENT-PLAN.md`, commit and push.
 ```
 
 A **LINE** is `{"id", "pose", "cap", "tts", "show": [ELEMENT, …]}`:
-- `pose`: thinking, stand, flex, walking, squat, pushup, plank, plus any pose added with
+- `pose`: thinking, stand, flex, walking, squat, pushup, plank, explaining, surprised, pointing, plus any pose added with
   `add_pose.py` (see `BOX` in the builders and `IDLE` in `motion.py` for the list).
 - Acting, all optional (`motion.py`): `"enter"` names the entrance (pop, slide-l, slide-r, drop,
   rise, spin, hop, zoom, flip; first scene: settle, tilt, bounce, lean, squash), otherwise it

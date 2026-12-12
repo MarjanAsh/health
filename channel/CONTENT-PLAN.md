@@ -32,7 +32,7 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 | 3 | ✅ Sardiyon mein exercise ka bahana (abhi sardiyan hain) | "Thand hai, kal karenge? Bahana khatam!" |
 | 4 | ✅ 5 minute subah ki exercise, bina saman (7 din ka challenge) | "Gym nahi? Koi baat nahi, 5 minute do!" |
 | 5 | ✅ Sachi kahani: London ki bus ne bataya dil ka raaz (1949, driver vs conductor) | "1949, London. Ek doctor ki team bus mein seedhiyan ginti thi. Kyun?" |
-| 6 | Squat sahi kaise karein | "Squat se ghutne dukhte hain? Tareeqa ghalat hai!" |
+| 6 | ✅ Squat sahi kaise karein (3 aam ghaltiyan) | "Squat se ghutne dukhte hain? Tareeqa ghalat hai!" |
 | 7 | Chai ke saath biscuit: chhupi hui calories | "Ek cup chai, do biscuit... jaante ho kitna meetha hai?" |
 | 8 | Paani kitna peena chahiye? | "Pyaas lagne ka intezaar? Ye ghalti mat karo!" |
 | 9 | Kam neend = zyada bhook | "Raat ko kam soye? Kal zyada khaoge!" |
