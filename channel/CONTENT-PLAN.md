@@ -34,9 +34,10 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 | 2 | ✅ Garam paani aur lemon se charbi pighalti hai? | "Subah garam paani nimbu... charbi gayab? Ruko!" |
 | 3 | ✅ Sardiyon mein exercise ka bahana (abhi sardiyan hain) | "Thand hai, kal karenge? Bahana khatam!" |
 | 4 | ✅ 5 minute subah ki exercise, bina saman (7 din ka challenge) | "Gym nahi? Koi baat nahi, 5 minute do!" |
+| 4b | ✅ Sirf Short: Subah 5 minute, Part 2 (jumping jacks, lunges, wall sit). Video 4 ka Short sab se zyada chala (12 ghante mein 1.1K), is liye agla hissa | "Paanch minute aasaan lagne lage? Ye raha Part 2!" |
 | 5 | ✅ Sachi kahani: London ki bus ne bataya dil ka raaz (1949, driver vs conductor) | "1949, London. Ek doctor ki team bus mein seedhiyan ginti thi. Kyun?" |
 | 6 | ✅ Squat sahi kaise karein (3 aam ghaltiyan) | "Squat se ghutne dukhte hain? Tareeqa ghalat hai!" |
-| 7 | Kahani: Rafiq chacha ki sardi wali tond (sardi mein wazan kyun badhta hai + ghar par 10 minute ki warzish) | "Rafiq chacha ki jacket ka button... tadaak se toot gaya!" |
+| 7 | ✅ Kahani: Rafiq chacha ki sardi wali tond (sardi mein wazan kyun badhta hai + ghar par 10 minute ki warzish) | "Rafiq chacha ki jacket ka button... tadaak se toot gaya!" |
 | 8 | Sachi kahani: treadmill pehle qaidiyon ki saza thi (1818) | "Jis machine par aap daudte ho, woh qaidiyon ki saza thi!" |
 | 9 | Thand mein warm-up kyun zaroori (3 minute ka warm-up) | "Thand mein seedha exercise? Pehle ye 3 minute!" |
 | 10 | Kahani: Office wale Asif ki akdi kamar (kursi par baith kar 3 exercises) | "8 ghante kursi... aur ek din Asif uth hi na saka!" |

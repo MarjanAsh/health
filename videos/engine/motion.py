@@ -243,8 +243,12 @@ def plan_acts(lines, base, have, lo, hi):
             if not any(abs(t - b) < GAP for b, _ in beats): beats.append((t, "zoom"))
             continue
         switches.append((t, a)); cur = a
-        if st: home = a; continue
         nxt = sw[i + 1][0] if i + 1 < len(sw) else hi
+        if st:      # "pose2": stays to the end of its line; the next line in the stage starts on the base pose
+            nl = [x - 0.05 for x in starts if x > t + 0.3]
+            if nl and nl[0] < nxt - 0.3 and nl[0] < hi - 0.4: switches.append((round(nl[0], 3), base)); cur = home = base
+            else: home = a
+            continue
         back = min([t + HOLD] + [x - 0.05 for x in starts if x > t + 0.3])
         if back < nxt - 0.6 and back < hi - 0.4 and cur != home:
             switches.append((round(back, 3), home)); cur = home
