@@ -159,7 +159,7 @@ cards_html = []
 for c in cards:
     title, label = CH[c["ch"]]["title"], CH[c["ch"]].get("label", f"HISSA {c['ch']}")
     cards_html.append(f'''
-      <div id="{c['id']}" class="clip card" data-start="{c['start']}" data-duration="{round(c['end'] - c['start'], 3)}" data-track-index="4" data-track-kind="graphics" style="z-index:300">
+      <div id="{c['id']}" class="clip card" data-layout-allow-occlusion data-start="{c['start']}" data-duration="{round(c['end'] - c['start'], 3)}" data-track-index="4" data-track-kind="graphics" style="z-index:300">
         <div id="{c['id']}-in" class="cin" style="--g:{GROUND[c['ch'] % 3]}"><div class="crays" data-layout-ignore></div><div class="dots" data-layout-ignore></div><div id="{c['id']}-n" class="cnum">{c['ch']}</div>
           <div class="ctit"><div id="{c['id']}-k" class="k">{esc(label)}</div><div id="{c['id']}-t" class="t">{esc(title)}</div></div>
           <div id="{c['id']}-bar" class="cbar"></div></div>
