@@ -17,13 +17,15 @@ script, awaaz, animation, thumbnail aur upload ka text main tayyar karunga.
 | Juma | **Challenge** (log comment mein batayen) |
 | Hafta | **Asaan tips** |
 | Itwaar | **Aap ke sawal** (comments se sawal le kar jawab) |
-| Har 5vi video | **Sachi kahani** (sehat ki asli tareekh, jise log gaur se sunte hain) |
+| Har 3-4 video ke baad | **Sachi kahani** (warzish aur sehat ki asli tareekh, jise log gaur se sunte hain) |
 
 Myth wali videos sab se zyada chalti hain, kyun ke pehle hi second mein hairat hoti hai ("Kya? Ye ghalat hai?").
 
 ## 30 videos
 
 Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon mein #3 sardiyon wala topic).
+
+**Aap ki farmaish (13 December):** agli videos **warzish**, **sardi** ya **sachi kahani** se related. Is liye #7 se list nayi tarteeb mein hai; khane wale topics baad mein, aur kuch neeche "Baad mein" list mein.
 
 | # | Topic | Shuru ki line (hook) |
 |---|---|---|
@@ -33,30 +35,40 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 | 4 | ✅ 5 minute subah ki exercise, bina saman (7 din ka challenge) | "Gym nahi? Koi baat nahi, 5 minute do!" |
 | 5 | ✅ Sachi kahani: London ki bus ne bataya dil ka raaz (1949, driver vs conductor) | "1949, London. Ek doctor ki team bus mein seedhiyan ginti thi. Kyun?" |
 | 6 | ✅ Squat sahi kaise karein (3 aam ghaltiyan) | "Squat se ghutne dukhte hain? Tareeqa ghalat hai!" |
-| 7 | Chai ke saath biscuit: chhupi hui calories | "Ek cup chai, do biscuit... jaante ho kitna meetha hai?" |
-| 8 | Paani kitna peena chahiye? | "Pyaas lagne ka intezaar? Ye ghalti mat karo!" |
-| 9 | Kam neend = zyada bhook | "Raat ko kam soye? Kal zyada khaoge!" |
-| 10 | Push-up ki 3 aam ghaltiyan (seedhiyon wala topic #5 ki kahani mein aa gaya) | "Push-up karte ho? Ye ghalti to nahi kar rahe?" |
-| 11 | Plank ki 3 ghaltiyan | "Plank mein kamar neeche? Ruko!" |
-| 12 | Exercise ke baad kya khayein (anda, daal, dahi, chana) | "Workout ke baad samosa? Nahi bhai!" |
-| 13 | Sirf cardio kaafi nahi | "Sirf daudte ho? Muscles bhi chahiye!" |
-| 14 | Kamar ke liye 3 halki stretches | "Kursi par baith baith kar kamar akad gayi?" |
-| 15 | Baith kar 3 exercises (ghar ya office) | "Kursi se uthe baghair exercise? Haan!" |
-| 16 | Core mazboot karne ki 3 exercises | "Pet ke muscles mazboot, kamar seedhi!" |
-| 17 | Cold drink mein kitni cheeni? | "Ek bottle cold drink... kitne chammach cheeni?" |
-| 18 | Paidal chalne ke 5 faide | "Sirf chalne se itna kuch? Suno!" |
-| 19 | Roti bilkul chhod do to wazan kam? | "Roti band, wazan kam? Itna asaan nahi!" |
-| 20 | 1 minute jumping jacks challenge | "1 minute, kitne jumping jacks? Comment karo!" |
-| 21 | Dumbbell nahi? Paani ki bottle lo | "Ghar mein dumbbell nahi? Fridge kholo!" |
-| 22 | Protein sirf body builders ke liye? | "Protein? Wo to pehlwanon ke liye hai... ghalat!" |
-| 23 | Ande ki zardi: dost ya dushman? | "Anda khao magar zardi phenk do? Suno pehle!" |
-| 24 | Raat ka khana chhodne se wazan kam? | "Raat ka khana band? Ulta nuksaan ho sakta hai!" |
-| 25 | Desi ghee: kitna theek hai? | "Ghee khana chhod doon? Pehle ye suno!" |
-| 26 | 30 second wall sit challenge | "Deewar ke saath 30 second? Asaan lagta hai!" |
-| 27 | Warm-up kyun zaroori hai | "Seedha exercise? Chot lag sakti hai!" |
-| 28 | Hafte mein kitni exercise chahiye? | "Roz gym zaroori? Asal jawab suno!" |
-| 29 | 7 din ka challenge: roz 20 squats | "7 din, roz 20 squats. Kaun saath hai?" |
+| 7 | Sardi mein wazan kyun badhta hai? Ghar par 10 minute ki warzish | "Sardi aayi, wazan badha? Ye 10 minute karo!" |
+| 8 | Sachi kahani: treadmill pehle qaidiyon ki saza thi (1818) | "Jis machine par aap daudte ho, woh qaidiyon ki saza thi!" |
+| 9 | Thand mein warm-up kyun zaroori (3 minute ka warm-up) | "Thand mein seedha exercise? Pehle ye 3 minute!" |
+| 10 | Push-up ki 3 aam ghaltiyan | "Push-up karte ho? Ye ghalti to nahi kar rahe?" |
+| 11 | Sachi kahani: Roger Bannister, 4 minute mein ek meel (1954) | "Sab kehte the namumkin hai... phir ek student ne kar dikhaya" |
+| 12 | Plank ki 3 ghaltiyan | "Plank mein kamar neeche? Ruko!" |
+| 13 | Sardi mein akda hua jism: kamar aur gardan ki 3 halki stretches | "Subah uthe to jism akda hua? Ye 3 stretch karo!" |
+| 14 | Sachi kahani: Joseph Pilates, qaidi camp mein bani exercise | "Ek qaidi ne camp mein jo exercise banayi, aaj duniya karti hai" |
+| 15 | Paidal chalne ke 5 faide (sardi ki dhoop mein walk) | "Sirf chalne se itna kuch? Suno!" |
+| 16 | Baith kar 3 exercises (ghar ya office) | "Kursi se uthe baghair exercise? Haan!" |
+| 17 | Core mazboot karne ki 3 exercises | "Pet ke muscles mazboot, kamar seedhi!" |
+| 18 | Sirf cardio kaafi nahi | "Sirf daudte ho? Muscles bhi chahiye!" |
+| 19 | 1 minute jumping jacks challenge | "1 minute, kitne jumping jacks? Comment karo!" |
+| 20 | Dumbbell nahi? Paani ki bottle lo | "Ghar mein dumbbell nahi? Fridge kholo!" |
+| 21 | 30 second wall sit challenge | "Deewar ke saath 30 second? Asaan lagta hai!" |
+| 22 | Hafte mein kitni exercise chahiye? | "Roz gym zaroori? Asal jawab suno!" |
+| 23 | 7 din ka challenge: roz 20 squats | "7 din, roz 20 squats. Kaun saath hai?" |
+| 24 | Sachi kahani: James Lind aur nimbu, samundar ke beemar mallah (1747) | "Mallah mar rahe the... ilaaj ek nimbu tha?" |
+| 25 | Exercise ke baad kya khayein (anda, daal, dahi, chana) | "Workout ke baad samosa? Nahi bhai!" |
+| 26 | Chai ke saath biscuit: chhupi hui calories | "Ek cup chai, do biscuit... jaante ho kitna meetha hai?" |
+| 27 | Paani kitna peena chahiye? | "Pyaas lagne ka intezaar? Ye ghalti mat karo!" |
+| 28 | Kam neend = zyada bhook | "Raat ko kam soye? Kal zyada khaoge!" |
+| 29 | Protein sirf body builders ke liye? | "Protein? Wo to pehlwanon ke liye hai... ghalat!" |
 | 30 | Aap ke sawalon ke jawab | "Aap ne poocha, Kasrat Lab ne jawab diya!" |
+
+## Baad mein (khana aur sehat)
+
+| Topic | Hook |
+|---|---|
+| Cold drink mein kitni cheeni? | "Ek bottle cold drink... kitne chammach cheeni?" |
+| Roti bilkul chhod do to wazan kam? | "Roti band, wazan kam? Itna asaan nahi!" |
+| Ande ki zardi: dost ya dushman? | "Anda khao magar zardi phenk do? Suno pehle!" |
+| Raat ka khana chhodne se wazan kam? | "Raat ka khana band? Ulta nuksaan ho sakta hai!" |
+| Desi ghee: kitna theek hai? | "Ghee khana chhod doon? Pehle ye suno!" |
 
 ## Har video ke liye ye niyam
 
