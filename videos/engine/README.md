@@ -26,6 +26,10 @@ python3 engine/upload.py 03-topic                      # UPLOAD.md (titles, desc
 
 Then mark the topic ✅ in `channel/CONTENT-PLAN.md`, commit and push.
 
+A Short on its own (a part 2 of a Short that did well, e.g. `04b-subah-5-minute-part-2`): an episode.json
+with only `short`, and an `n` no real episode has (104); run the Short steps only and write its UPLOAD.md
+by hand, with the earlier video as its Related video.
+
 ## Voice (Gemini TTS through the proxy, voice "Puck")
 
 - Free tier: **10 requests a day per model**; the day turns at midnight Pacific time
@@ -56,6 +60,8 @@ Then mark the topic ✅ in `channel/CONTENT-PLAN.md`, commit and push.
   `hyperframes transcribe` on it (word times at a clip's very start or end are unreliable),
   then match the words to `silencedetect` pauses. A break between two lines is usually the
   longest pause near it (0.3-0.5 s).
+- Do not cut two voices at once (two whispers on this 4-core CPU time out); `tts.py` gives whisper
+  20 minutes a piece (HYPERFRAMES_TRANSCRIBE_TIMEOUT_MS).
 - Whisper sometimes fails on a piece when the machine is busy (seen while a render ran): `tts.py`
   tries each piece 3 times and does not cache a block whose piece still failed. Its word times
   inside a piece can also drift; when a cut looks wrong, set it by hand at the real pause.

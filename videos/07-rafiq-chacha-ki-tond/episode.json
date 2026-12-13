@@ -1,0 +1,1115 @@
+{
+ "n": 7,
+ "slug": "07-rafiq-chacha-ki-tond",
+ "topic": "Kahani (khayali): Rafiq chacha ki sardi wali tond. Sardi mein wazan kyun badhta hai, pet ki exercise se pet ki charbi kyun nahi jaati, aur ghar par 10 minute ki warzish",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "explaining",
+    "cap": "Ek kahani suniye: Rafiq chacha ne jacket ka button band kiya, aur tadaak! Button seedha chachi ki chai mein!",
+    "tts": "एक कहानी सुनिए: रफ़ीक़ चचा ने जैकेट का बटन बंद किया, और तड़ाक! बटन सीधा चची की चाय में!",
+    "show": [
+     {
+      "h3": "EK KAHANI",
+      "at": "@"
+     },
+     {
+      "sticker": "🧥",
+      "at": "jacket"
+     },
+     {
+      "h1": "[TADAAK!]",
+      "xl": true,
+      "at": "tadaak"
+     },
+     {
+      "chip": "BUTTON CHAI MEIN!",
+      "c": "red",
+      "at": "seedha"
+     }
+    ],
+    "pose2": [
+     "tadaak",
+     "surprised"
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "stand",
+    "cap": "Sardi aate hi chacha ka routine: razai, gajar ka halwa, pakoray, aur meethi chai. Walk band!",
+    "tts": "सर्दी आते ही चचा का रूटीन: रज़ाई, गाजर का हलवा, पकौड़े, और मीठी चाय। वॉक बंद!",
+    "show": [
+     {
+      "h3": "SARDI KA ROUTINE:",
+      "at": "@"
+     },
+     {
+      "foods": [
+       [
+        "GAJAR KA HALWA",
+        "halwa",
+        "no"
+       ],
+       [
+        "PAKORAY",
+        "pakoray",
+        "no"
+       ],
+       [
+        "MEETHI CHAI",
+        "meethi",
+        "no"
+       ]
+      ]
+     },
+     {
+      "chip": "WALK BAND",
+      "c": "red",
+      "at": "walk"
+     }
+    ],
+    "act": [
+     [
+      "halwa",
+      "puff"
+     ]
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "pointing",
+    "cap": "Har saal thoda wazan badha, aur kabhi utra hi nahi. Ek research mein bhi sardiyon ka badha wazan agle saal tak nahi utra.",
+    "tts": "हर साल थोड़ा वज़न बढ़ा, और कभी उतरा ही नहीं। एक रिसर्च में भी सर्दियों का बढ़ा वज़न अगले साल तक नहीं उतरा।",
+    "show": [
+     {
+      "h2": "HAR SAAL [THODA THODA]",
+      "at": "@"
+     },
+     {
+      "chip": "RESEARCH:",
+      "c": "dark",
+      "at": "research"
+     },
+     {
+      "chip": "AGLE SAAL TAK NAHI UTRA",
+      "c": "red",
+      "at": "agle"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "plank",
+    "cap": "Phir chacha ne roz sau crunches shuru kiye. Teesre din kamar akad gayi, aur tond wahin ki wahin!",
+    "tts": "फिर चचा ने रोज़ सौ क्रंचेस शुरू किए। तीसरे दिन कमर अकड़ गई, और तोंद वहीं की वहीं!",
+    "show": [
+     {
+      "h1": "ROZ [100] CRUNCHES",
+      "at": "sau"
+     },
+     {
+      "chip": "KAMAR AKAD GAYI",
+      "c": "red",
+      "at": "kamar"
+     },
+     {
+      "chip": "TOND WAHIN KI WAHIN",
+      "c": "dark",
+      "at": "tond"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "surprised",
+    "cap": "Twist ye hai: research mein chhe hafte sirf pet ki exercise ki gayi, aur pet ki charbi kam nahi hui!",
+    "tts": "ट्विस्ट ये है: रिसर्च में छह हफ़्ते सिर्फ़ पेट की एक्सरसाइज़ की गई, और पेट की चर्बी कम नहीं हुई!",
+    "show": [
+     {
+      "h3": "TWIST:",
+      "at": "@"
+     },
+     {
+      "h1": "[6] HAFTE PET KI EXERCISE",
+      "at": "chhe"
+     },
+     {
+      "chip": "PET KI CHARBI KAM NAHI HUI",
+      "c": "red",
+      "at": "charbi"
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "walking",
+    "cap": "Asal hal: roz das minute poore jism ki warzish, thodi walk, aur halwa kam. Teen mahine mein button aaram se band hone laga!",
+    "tts": "असल हल: रोज़ दस मिनट पूरे जिस्म की वर्ज़िश, थोड़ी वॉक, और हलवा कम। तीन महीने में बटन आराम से बंद होने लगा!",
+    "show": [
+     {
+      "h3": "ASAL HAL:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "ROZ 10 MINUTE WARZISH",
+        "das",
+        "ok"
+       ],
+       [
+        "THODI WALK",
+        "walk",
+        "ok"
+       ],
+       [
+        "HALWA KAM",
+        "halwa",
+        "ok"
+       ]
+      ]
+     },
+     {
+      "next": "teen"
+     },
+     {
+      "h1": "[3] MAHINE BAAD",
+      "at": "teen"
+     },
+     {
+      "chip": "BUTTON BAND HONE LAGA!",
+      "c": "green",
+      "at": "button"
+     }
+    ]
+   },
+   {
+    "id": "s7",
+    "pose": "pointing",
+    "cap": "Aap ke ghar mein bhi koi Rafiq chacha hai? Comment karo! Poora plan lambi video mein. Kasrat Lab follow karo!",
+    "tts": "आप के घर में भी कोई रफ़ीक़ चचा है? कमेंट करो! पूरा प्लान लंबी वीडियो में। कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "GHAR MEIN KOI [RAFIQ CHACHA?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "next": "poora"
+     },
+     {
+      "chip": "POORA PLAN: LAMBI VIDEO",
+      "c": "green",
+      "at": "poora"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ]
+ },
+ "full": {
+  "chapters": [
+   {
+    "n": 0,
+    "pill": "KASRAT LAB",
+    "yt": "Shuruaat: tadaak!"
+   },
+   {
+    "n": 1,
+    "title": "SARDI KI TOND",
+    "label": "HISSA 1",
+    "yt": "Sardi mein tond kyun badhti hai"
+   },
+   {
+    "n": 2,
+    "title": "100 CRUNCHES?",
+    "label": "HISSA 2",
+    "yt": "Chacha ki ghalti: roz 100 crunches"
+   },
+   {
+    "n": 3,
+    "title": "10 MINUTE PLAN",
+    "label": "HISSA 3",
+    "yt": "Ghar par 10 minute ki warzish"
+   },
+   {
+    "n": 4,
+    "title": "KHANA BHI",
+    "label": "HISSA 4",
+    "yt": "Khane mein chhoti tabdeeliyan"
+   },
+   {
+    "n": 5,
+    "title": "NATEEJA",
+    "label": "HISSA 5",
+    "yt": "Teen mahine baad"
+   },
+   {
+    "n": 6,
+    "title": "DHYAN RAKHO",
+    "label": "AAKHIR MEIN",
+    "yt": "Dhyan rakho"
+   }
+  ],
+  "lines": [
+   {
+    "id": "l01",
+    "ch": 0,
+    "pose": "explaining",
+    "cap": "Ek kahani suniye. Sardi ki subah, Rafiq chacha ne jacket ka button band kiya, aur tadaak! Button seedha chachi ki chai mein!",
+    "tts": "एक कहानी सुनिए। सर्दी की सुबह, रफ़ीक़ चचा ने जैकेट का बटन बंद किया, और तड़ाक! बटन सीधा चची की चाय में!",
+    "show": [
+     {
+      "h3": "EK KAHANI",
+      "at": "@"
+     },
+     {
+      "sticker": "🧥",
+      "at": "jacket"
+     },
+     {
+      "h1": "[TADAAK!]",
+      "xl": true,
+      "at": "tadaak"
+     },
+     {
+      "chip": "BUTTON SEEDHA CHAI MEIN",
+      "c": "red",
+      "at": "seedha"
+     }
+    ],
+    "pose2": [
+     "tadaak",
+     "surprised"
+    ]
+   },
+   {
+    "id": "l02",
+    "ch": 0,
+    "pose": "explaining",
+    "cap": "Ye kahani aur is ke kirdar khayali hain. Magar is mein sehat ki har baat sach hai.",
+    "tts": "ये कहानी और इस के किरदार ख़याली हैं। मगर इस में सेहत की हर बात सच है।",
+    "show": [
+     {
+      "chip": "KAHANI AUR KIRDAR: KHAYALI",
+      "c": "dark",
+      "at": "khayali"
+     },
+     {
+      "chip": "SEHAT KI BAATEIN: SACH",
+      "c": "green",
+      "at": "sehat"
+     }
+    ]
+   },
+   {
+    "id": "l03",
+    "ch": 0,
+    "pose": "stand",
+    "cap": "Is video mein: sardi mein tond kyun badhti hai, Rafiq chacha ki sab se badi ghalti, aur ghar par das minute ki warzish.",
+    "tts": "इस वीडियो में: सर्दी में तोंद क्यों बढ़ती है, रफ़ीक़ चचा की सब से बड़ी ग़लती, और घर पर दस मिनट की वर्ज़िश।",
+    "show": [
+     {
+      "h3": "IS VIDEO MEIN",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "TOND KYUN BADHTI HAI",
+        "tond",
+        "ok"
+       ],
+       [
+        "SAB SE BADI GHALTI",
+        "badi",
+        "ok"
+       ],
+       [
+        "10 MINUTE KI WARZISH",
+        "das",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l04",
+    "ch": 1,
+    "pose": "thinking",
+    "cap": "Rafiq chacha har saal kehte: sardi hai bhai, thoda zyada khana to banta hai!",
+    "tts": "रफ़ीक़ चचा हर साल कहते: सर्दी है भाई, थोड़ा ज़्यादा खाना तो बनता है!",
+    "show": [
+     {
+      "sticker": "👴",
+      "at": "rafiq"
+     },
+     {
+      "h2": "SARDI HAI [BHAI!]",
+      "at": "sardi"
+     }
+    ]
+   },
+   {
+    "id": "l05",
+    "ch": 1,
+    "pose": "stand",
+    "cap": "Subah razai, dopahar gajar ka halwa, shaam ko pakoray, aur do chamach cheeni wali chai.",
+    "tts": "सुबह रज़ाई, दोपहर गाजर का हलवा, शाम को पकौड़े, और दो चम्मच चीनी वाली चाय।",
+    "show": [
+     {
+      "h3": "CHACHA KA DIN:",
+      "at": "@"
+     },
+     {
+      "foods": [
+       [
+        "GAJAR KA HALWA",
+        "halwa",
+        "no"
+       ],
+       [
+        "PAKORAY",
+        "pakoray",
+        "no"
+       ],
+       [
+        "2 CHAMACH CHEENI",
+        "chamach",
+        "no"
+       ]
+      ]
+     }
+    ],
+    "act": [
+     [
+      "halwa",
+      "puff"
+     ]
+    ]
+   },
+   {
+    "id": "l06",
+    "ch": 1,
+    "pose": "walking",
+    "cap": "Aur walk? Wo to band! Kehte, itni thand mein bahar kaun jaaye?",
+    "tts": "और वॉक? वो तो बंद! कहते, इतनी ठंड में बाहर कौन जाए?",
+    "show": [
+     {
+      "chip": "WALK BAND",
+      "c": "red",
+      "at": "band"
+     },
+     {
+      "sticker": "🥶",
+      "at": "thand"
+     }
+    ]
+   },
+   {
+    "id": "l07",
+    "ch": 1,
+    "pose": "explaining",
+    "cap": "Sach ye hai ke sardi mein aksar log kam chalte phirte hain, aur khana bhaari ho jaata hai.",
+    "tts": "सच ये है कि सर्दी में अक्सर लोग कम चलते फिरते हैं, और खाना भारी हो जाता है।",
+    "show": [
+     {
+      "h3": "SARDI MEIN AKSAR:",
+      "at": "@"
+     },
+     {
+      "pills": [
+       [
+        "KAM HARKAT",
+        "kam"
+       ],
+       [
+        "BHAARI KHANA",
+        "bhaari",
+        "no"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l08",
+    "ch": 1,
+    "pose": "pointing",
+    "cap": "Amreeka ki ek research mein sardiyon ki chhuttiyon mein logon ka wazan aadha kilo se bhi kam badha.",
+    "tts": "अमरीका की एक रिसर्च में सर्दियों की छुट्टियों में लोगों का वज़न आधा किलो से भी कम बढ़ा।",
+    "show": [
+     {
+      "h3": "EK RESEARCH:",
+      "at": "@"
+     },
+     {
+      "h2": "SARDI KI CHHUTTIYAN",
+      "at": "sardiyon"
+     },
+     {
+      "h1": "AADHA KILO SE [KAM]",
+      "at": "aadha"
+     }
+    ]
+   },
+   {
+    "id": "l09",
+    "ch": 1,
+    "pose": "surprised",
+    "cap": "Magar asal baat ye: wo wazan agle saal tak utra hi nahi. Har saal thoda thoda, aur tond tayyar!",
+    "tts": "मगर असल बात ये: वो वज़न अगले साल तक उतरा ही नहीं। हर साल थोड़ा थोड़ा, और तोंद तैयार!",
+    "show": [
+     {
+      "chip": "AGLE SAAL TAK NAHI UTRA",
+      "c": "red",
+      "at": "agle"
+     },
+     {
+      "h1": "[TOND] TAYYAR!",
+      "at": "tond"
+     }
+    ]
+   },
+   {
+    "id": "l10",
+    "ch": 2,
+    "pose": "flex",
+    "cap": "Phir ek din Rafiq chacha ne elaan kiya: kal se roz sau crunches! Tond khatam!",
+    "tts": "फिर एक दिन रफ़ीक़ चचा ने ऐलान किया: कल से रोज़ सौ क्रंचेस! तोंद ख़त्म!",
+    "show": [
+     {
+      "h3": "ELAAN:",
+      "at": "elaan"
+     },
+     {
+      "h1": "ROZ [100] CRUNCHES!",
+      "at": "sau"
+     },
+     {
+      "sticker": "😤",
+      "at": "tond"
+     }
+    ]
+   },
+   {
+    "id": "l11",
+    "ch": 2,
+    "pose": "plank",
+    "cap": "Pehle din sau, doosre din pachaas, aur teesre din... kamar akad gayi!",
+    "tts": "पहले दिन सौ, दूसरे दिन पचास, और तीसरे दिन... कमर अकड़ गई!",
+    "show": [
+     {
+      "items": [
+       [
+        "DIN 1: 100",
+        "pehle",
+        "ok"
+       ],
+       [
+        "DIN 2: 50",
+        "doosre",
+        "ok"
+       ],
+       [
+        "DIN 3: KAMAR AKAD GAYI",
+        "teesre",
+        "no"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l12",
+    "ch": 2,
+    "pose": "thinking",
+    "cap": "Aur tond? Wo wahin ki wahin.",
+    "tts": "और तोंद? वो वहीं की वहीं।",
+    "show": [
+     {
+      "h1": "TOND [WAHIN KI WAHIN]",
+      "at": "tond"
+     }
+    ]
+   },
+   {
+    "id": "l13",
+    "ch": 2,
+    "pose": "explaining",
+    "cap": "Tab pote Bilal ne phone par ek research dikhayi.",
+    "tts": "तब पोते बिलाल ने फ़ोन पर एक रिसर्च दिखाई।",
+    "show": [
+     {
+      "sticker": "👦",
+      "at": "bilal"
+     },
+     {
+      "chip": "EK RESEARCH",
+      "c": "dark",
+      "at": "research"
+     }
+    ]
+   },
+   {
+    "id": "l14",
+    "ch": 2,
+    "pose": "plank",
+    "cap": "Logon ne chhe hafte, hafte mein paanch din, pet ki exercises kin.",
+    "tts": "लोगों ने छह हफ़्ते, हफ़्ते में पाँच दिन, पेट की एक्सरसाइज़ कीं।",
+    "show": [
+     {
+      "h3": "RESEARCH:",
+      "at": "@"
+     },
+     {
+      "h1": "[6] HAFTE",
+      "at": "chhe"
+     },
+     {
+      "chip": "HAFTE MEIN 5 DIN PET KI EXERCISE",
+      "c": "dark",
+      "at": "paanch"
+     }
+    ]
+   },
+   {
+    "id": "l15",
+    "ch": 2,
+    "pose": "surprised",
+    "cap": "Pet ke muscles mazboot hue, magar pet ki charbi kam nahi hui!",
+    "tts": "पेट के मसल्स मज़बूत हुए, मगर पेट की चर्बी कम नहीं हुई!",
+    "show": [
+     {
+      "pills": [
+       [
+        "MUSCLES MAZBOOT",
+        "mazboot"
+       ],
+       [
+        "CHARBI KAM NAHI",
+        "charbi",
+        "no"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l16",
+    "ch": 2,
+    "pose": "pointing",
+    "cap": "Matlab sirf pet ki exercise se sirf pet ki charbi nahi jaati. Charbi poore jism se ghatti hai.",
+    "tts": "मतलब सिर्फ़ पेट की एक्सरसाइज़ से सिर्फ़ पेट की चर्बी नहीं जाती। चर्बी पूरे जिस्म से घटती है।",
+    "show": [
+     {
+      "strike": [
+       "PET KI EXERCISE =",
+       "PET KI CHARBI GAYAB"
+      ],
+      "at": "@",
+      "x": "nahi",
+      "stamp": "MYTH",
+      "stamp_at": "charbi#2"
+     },
+     {
+      "chip": "CHARBI POORE JISM SE GHATTI HAI",
+      "c": "green",
+      "at": "poore"
+     }
+    ]
+   },
+   {
+    "id": "l17",
+    "ch": 2,
+    "pose": "thinking",
+    "cap": "Rafiq chacha bole: to ab kya karoon? Bilal ne kaha: roz das minute poore jism ki warzish, aur halwa thoda kam!",
+    "tts": "रफ़ीक़ चचा बोले: तो अब क्या करूँ? बिलाल ने कहा: रोज़ दस मिनट पूरे जिस्म की वर्ज़िश, और हलवा थोड़ा कम!",
+    "show": [
+     {
+      "h3": "BILAL KA NUSKHA:",
+      "at": "bilal"
+     },
+     {
+      "items": [
+       [
+        "ROZ 10 MINUTE WARZISH",
+        "das",
+        "ok"
+       ],
+       [
+        "HALWA THODA KAM",
+        "halwa",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "pose2": [
+     "roz",
+     "flex"
+    ]
+   },
+   {
+    "id": "l18",
+    "ch": 3,
+    "pose": "stand",
+    "cap": "To ye raha Rafiq chacha ka das minute ka plan. Ghar par, bina saman.",
+    "tts": "तो ये रहा रफ़ीक़ चचा का दस मिनट का प्लान। घर पर, बिना सामान।",
+    "show": [
+     {
+      "h1": "[10] MINUTE PLAN",
+      "at": "das"
+     },
+     {
+      "chip": "GHAR PAR, BINA SAMAN",
+      "c": "green",
+      "at": "ghar"
+     }
+    ]
+   },
+   {
+    "id": "l19",
+    "ch": 3,
+    "pose": "walking",
+    "cap": "Pehla: do minute jagah par march. Ghutne upar, baazu tez. Jism garam ho jaata hai.",
+    "tts": "पहला: दो मिनट जगह पर मार्च। घुटने ऊपर, बाज़ू तेज़। जिस्म गरम हो जाता है।",
+    "show": [
+     {
+      "num": 1,
+      "title": "JAGAH PAR MARCH",
+      "at": "pehla"
+     },
+     {
+      "chip": "2 MINUTE",
+      "c": "dark",
+      "at": "do"
+     },
+     {
+      "chip": "JISM GARAM",
+      "c": "green",
+      "at": "garam"
+     }
+    ]
+   },
+   {
+    "id": "l20",
+    "ch": 3,
+    "pose": "squat",
+    "cap": "Doosra: do minute kursi squats. Kursi ke saamne khade ho kar baitho aur utho, aaram se.",
+    "tts": "दूसरा: दो मिनट कुर्सी स्क्वाट्स। कुर्सी के सामने खड़े हो कर बैठो और उठो, आराम से।",
+    "show": [
+     {
+      "num": 2,
+      "title": "KURSI SQUATS",
+      "at": "doosra"
+     },
+     {
+      "sticker": "🪑",
+      "at": "kursi#2"
+     },
+     {
+      "chip": "BAITHO AUR UTHO",
+      "c": "green",
+      "at": "baitho"
+     }
+    ]
+   },
+   {
+    "id": "l21",
+    "ch": 3,
+    "pose": "pushup",
+    "cap": "Teesra: do minute deewar push-ups. Haath deewar par rakho, seena deewar ki taraf le jao, phir wapas.",
+    "tts": "तीसरा: दो मिनट दीवार पुश-अप्स। हाथ दीवार पर रखो, सीना दीवार की तरफ़ ले जाओ, फिर वापस।",
+    "show": [
+     {
+      "num": 3,
+      "title": "DEEWAR PUSH-UPS",
+      "at": "teesra"
+     },
+     {
+      "sticker": "🧱",
+      "at": "deewar#2"
+     },
+     {
+      "chip": "SEENA DEEWAR KI TARAF",
+      "c": "green",
+      "at": "seena"
+     }
+    ]
+   },
+   {
+    "id": "l22",
+    "ch": 3,
+    "pose": "walking",
+    "cap": "Chautha: do minute khade khade ghutne upar. Baari baari ek ghutna pet ki taraf.",
+    "tts": "चौथा: दो मिनट खड़े खड़े घुटने ऊपर। बारी बारी एक घुटना पेट की तरफ़।",
+    "show": [
+     {
+      "num": 4,
+      "title": "GHUTNE UPAR",
+      "at": "chautha"
+     },
+     {
+      "chip": "BAARI BAARI",
+      "c": "green",
+      "at": "baari"
+     }
+    ]
+   },
+   {
+    "id": "l23",
+    "ch": 3,
+    "pose": "stand",
+    "cap": "Paanchwa: do minute stretching aur gehri saansein. Bas, das minute poore!",
+    "tts": "पाँचवाँ: दो मिनट स्ट्रेचिंग और गहरी साँसें। बस, दस मिनट पूरे!",
+    "show": [
+     {
+      "num": 5,
+      "title": "STRETCHING + SAANS",
+      "at": "paanchwa"
+     },
+     {
+      "h1": "[10] MINUTE POORE!",
+      "at": "das"
+     }
+    ],
+    "pose2": [
+     "bas",
+     "flex"
+    ]
+   },
+   {
+    "id": "l24",
+    "ch": 3,
+    "pose": "explaining",
+    "cap": "Shuru mein ek round kaafi hai. Aasaan lagne lage to do round karo.",
+    "tts": "शुरू में एक राउंड काफ़ी है। आसान लगने लगे तो दो राउंड करो।",
+    "show": [
+     {
+      "h2": "SHURU MEIN [1] ROUND",
+      "at": "ek"
+     },
+     {
+      "chip": "AASAAN LAGE TO 2 ROUND",
+      "c": "dark",
+      "at": "aasaan"
+     }
+    ]
+   },
+   {
+    "id": "l25",
+    "ch": 4,
+    "pose": "pointing",
+    "cap": "Magar sirf warzish kaafi nahi. Khane ka khayal bhi zaroori hai.",
+    "tts": "मगर सिर्फ़ वर्ज़िश काफ़ी नहीं। खाने का ख़याल भी ज़रूरी है।",
+    "show": [
+     {
+      "h2": "WARZISH + [KHANA]",
+      "at": "khane"
+     }
+    ]
+   },
+   {
+    "id": "l26",
+    "ch": 4,
+    "pose": "explaining",
+    "cap": "Rafiq chacha ne chai mein cheeni do chamach se aadhi kar di.",
+    "tts": "रफ़ीक़ चचा ने चाय में चीनी दो चम्मच से आधी कर दी।",
+    "show": [
+     {
+      "sticker": "☕",
+      "at": "chai"
+     },
+     {
+      "foods": [
+       [
+        "CHEENI AADHI",
+        "aadhi",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l27",
+    "ch": 4,
+    "pose": "stand",
+    "cap": "Gajar ka halwa roz ki jagah hafte mein ek dafa. Aur pakoron ki jagah bhune chane.",
+    "tts": "गाजर का हलवा रोज़ की जगह हफ़्ते में एक दफ़ा। और पकौड़ों की जगह भुने चने।",
+    "show": [
+     {
+      "foods": [
+       [
+        "HALWA: HAFTE MEIN 1 DAFA",
+        "hafte",
+        "ok"
+       ],
+       [
+        "PAKORON KI JAGAH BHUNE CHANE",
+        "bhune",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l28",
+    "ch": 4,
+    "pose": "walking",
+    "cap": "Aur dhoop nikle to dopahar mein bees minute ki walk.",
+    "tts": "और धूप निकले तो दोपहर में बीस मिनट की वॉक।",
+    "show": [
+     {
+      "sticker": "☀️",
+      "at": "dhoop"
+     },
+     {
+      "h1": "[20] MINUTE WALK",
+      "at": "bees"
+     }
+    ]
+   },
+   {
+    "id": "l29",
+    "ch": 5,
+    "pose": "thinking",
+    "cap": "Teen mahine baad kya hua?",
+    "tts": "तीन महीने बाद क्या हुआ?",
+    "show": [
+     {
+      "h1": "[3] MAHINE BAAD...",
+      "xl": true,
+      "at": "teen"
+     }
+    ]
+   },
+   {
+    "id": "l30",
+    "ch": 5,
+    "pose": "flex",
+    "cap": "Tond gayab nahi hui. Magar jacket ka button aaram se band hone laga!",
+    "tts": "तोंद ग़ायब नहीं हुई। मगर जैकेट का बटन आराम से बंद होने लगा!",
+    "show": [
+     {
+      "chip": "TOND GAYAB? NAHI",
+      "c": "dark",
+      "at": "tond"
+     },
+     {
+      "sticker": "🧥",
+      "at": "jacket"
+     },
+     {
+      "chip": "BUTTON BAND HONE LAGA!",
+      "c": "green",
+      "at": "button"
+     }
+    ]
+   },
+   {
+    "id": "l31",
+    "ch": 5,
+    "pose": "walking",
+    "cap": "Aur seedhiyan chadhte hue saans bhi kam phoolne lagi.",
+    "tts": "और सीढ़ियाँ चढ़ते हुए साँस भी कम फूलने लगी।",
+    "show": [
+     {
+      "chip": "SEEDHIYON PAR SAANS KAM PHOOLTI",
+      "c": "green",
+      "at": "saans"
+     }
+    ]
+   },
+   {
+    "id": "l32",
+    "ch": 5,
+    "pose": "explaining",
+    "cap": "Sabaq ye hai: tond ek din mein nahi bani, to ek din mein jaayegi bhi nahi. Roz thoda thoda.",
+    "tts": "सबक़ ये है: तोंद एक दिन में नहीं बनी, तो एक दिन में जाएगी भी नहीं। रोज़ थोड़ा थोड़ा।",
+    "show": [
+     {
+      "h3": "SABAQ:",
+      "at": "@"
+     },
+     {
+      "h1": "ROZ [THODA THODA]",
+      "at": "roz"
+     }
+    ]
+   },
+   {
+    "id": "l33",
+    "ch": 6,
+    "pose": "thinking",
+    "cap": "Ghutnon, kamar, dil ya BP ka masla ho, to warzish shuru karne se pehle doctor se poocho.",
+    "tts": "घुटनों, कमर, दिल या बीपी का मसला हो, तो वर्ज़िश शुरू करने से पहले डॉक्टर से पूछो।",
+    "show": [
+     {
+      "plus": true,
+      "at": "@"
+     },
+     {
+      "chip": "PEHLE DOCTOR SE POOCHO",
+      "c": "dark",
+      "at": "doctor"
+     }
+    ]
+   },
+   {
+    "id": "l34",
+    "ch": 6,
+    "pose": "pointing",
+    "cap": "Aap ke ghar mein bhi koi Rafiq chacha hai? Comment mein batao, aur unhein ye video zaroor dikhao!",
+    "tts": "आप के घर में भी कोई रफ़ीक़ चचा है? कमेंट में बताओ, और उन्हें ये वीडियो ज़रूर दिखाओ!",
+    "show": [
+     {
+      "h2": "GHAR MEIN KOI [RAFIQ CHACHA?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT MEIN BATAO",
+      "c": "dark",
+      "at": "comment"
+     }
+    ]
+   },
+   {
+    "id": "l35",
+    "ch": 6,
+    "pose": "flex",
+    "cap": "Kasrat Lab ko subscribe karo. Hilte raho, fit raho!",
+    "tts": "कसरत लैब को सब्सक्राइब करो। हिलते रहो, फ़िट रहो!",
+    "show": [
+     {
+      "cta": "subscribe",
+      "at": "kasrat",
+      "bump": "subscribe"
+     },
+     {
+      "h2": "HILTE RAHO, [FIT RAHO!]",
+      "at": "hilte"
+     }
+    ]
+   }
+  ]
+ },
+ "thumbs": {
+  "A": {
+   "name": "A-rafiq-chacha-ki-tond",
+   "l1": "RAFIQ CHACHA KI TOND",
+   "l2": "BUTTON... TADAAK!",
+   "stamp": "KAHANI",
+   "sub": "+ GHAR PAR 10 MINUTE",
+   "pose": "surprised",
+   "prop": "🧥"
+  },
+  "B": {
+   "name": "B-crunches-vs-10-minute",
+   "left": "ROZ 100 CRUNCHES",
+   "left_tag": "GHALTI",
+   "left_pose": "surprised",
+   "left_prop": "😫",
+   "right": "10 MINUTE POORA JISM + KHANA",
+   "right_tag": "SAHI",
+   "right_pose": "flex"
+  },
+  "C": {
+   "name": "C-10-minute-tond",
+   "num": "10",
+   "top": "TOND KE LIYE",
+   "word": "MINUTE",
+   "chip": "SARDI KI KAHANI",
+   "sub": "GHAR PAR, BINA SAMAN",
+   "pose": "pointing"
+  }
+ },
+ "upload": {
+  "short": {
+   "title": "Rafiq Chacha Ki Tond Ki Kahani 😂 Roz 100 Crunches Ka Twist! #shorts",
+   "description": "Ek kahani: Rafiq chacha ki jacket ka button tadaak se toot gaya. Roz 100 crunches kiye, kamar akad gayi aur tond wahin ki wahin. Twist: sirf pet ki exercise se pet ki charbi nahi ghatti. Asal hal: roz 10 minute poore jism ki warzish, thodi walk aur halwa kam. Poora plan lambi video mein.\n\nYe kahani aur kirdar khayali hain; sehat ki baatein sach hain.\n\nYe aam maloomat hai, ilaaj nahi. Ghutnon, kamar, dil ya BP ka masla ho to warzish se pehle doctor se mashwara karein.",
+   "hashtags": [
+    "#shorts",
+    "#tond",
+    "#bellyfat",
+    "#kasratlab"
+   ],
+   "tags": [
+    "tond kaise kam kare",
+    "pet kam karne ki exercise",
+    "pet ki charbi kam karne ka tarika",
+    "belly fat kaise kam kare",
+    "crunches se pet kam hota hai",
+    "sardi mein wazan",
+    "10 minute exercise",
+    "ghar par exercise",
+    "kahani",
+    "kasrat lab"
+   ],
+   "pinned": "Aap ke ghar mein bhi koi Rafiq chacha hai? 😂 Neeche likho 👇 (Kahani khayali hai, sehat ki baatein sach.)"
+  },
+  "full": {
+   "title": "Tond Kaise Kam Kare? Rafiq Chacha Ki Sardi Wali Kahani | Ghar Par 10 Minute Exercise | Kasrat Lab",
+   "intro": "Ek kahani suniye: sardi ki subah Rafiq chacha ki jacket ka button tadaak se toot gaya! Is kahani mein sardi mein tond kyun badhti hai, roz 100 crunches wali ghalti, research ka twist, aur ghar par bina saman 10 minute ki warzish.\n\nYe kahani aur kirdar khayali hain; sehat ki baatein sach hain.",
+   "points": [
+    "Sardi mein aksar harkat kam aur khana bhaari: razai, gajar ka halwa, pakoray, meethi chai",
+    "Research: sardiyon ki chhuttiyon mein wazan aadha kilo se kam badha, magar agle saal tak nahi utra",
+    "Ghalti: sirf crunches. 6 hafte pet ki exercise se pet ki charbi kam nahi hui; charbi poore jism se ghatti hai",
+    "10 minute plan: march, kursi squats, deewar push-ups, khade khade ghutne upar, stretching (har ek 2 minute)",
+    "Khana: chai mein cheeni aadhi, halwa hafte mein ek dafa, pakoron ki jagah bhune chane, dhoop mein 20 minute walk",
+    "Sabaq: tond ek din mein nahi bani, ek din mein jaayegi bhi nahi. Roz thoda thoda",
+    "Ghutnon, kamar, dil ya BP ka masla ho to pehle doctor se poocho"
+   ],
+   "sources": "Vispute SS, Smith JD, LeCheminant JD, Hurley KS. The effect of abdominal exercise on abdominal fat. J Strength Cond Res, 2011. Yanovski JA et al. A prospective study of holiday weight gain. N Engl J Med, 2000.",
+   "hashtags": [
+    "#tond",
+    "#bellyfat",
+    "#homeworkout",
+    "#kasratlab"
+   ],
+   "tags": [
+    "tond kaise kam kare",
+    "tond kaise kam kare exercise",
+    "tond ki charbi kaise kam kare",
+    "pet kam karne ki exercise",
+    "pet ki charbi kam karne ka tarika",
+    "pet ki charbi kam karne ka tarika exercise",
+    "10 minute exercise",
+    "10 minute exercise for belly fat",
+    "10 minute exercise for beginners",
+    "sardi mein wazan kyun badhta hai",
+    "crunches se pet kam hota hai",
+    "home workout urdu",
+    "kahani",
+    "kasrat lab"
+   ],
+   "pinned": "Aap ke ghar mein bhi koi Rafiq chacha hai? 😂 Comment mein batao! (Kahani khayali hai, sehat ki baatein sach.) Pichli video (squat ka sahi tareeqa) bhi zaroor dekho.",
+   "prev": {
+    "n": 6,
+    "about": "Squat ka sahi tareeqa aur 3 aam ghaltiyan"
+   },
+   "ask": "Aap ke ghar mein bhi koi Rafiq chacha hai? Aur aap ki sardi wali kamzori kya hai: halwa, pakoray ya razai? Comment mein batao!",
+   "playlist": "Ghar Par Workout",
+   "playlist_note": " (Video 3, 4 aur 6 wali playlist)"
+  }
+ }
+}

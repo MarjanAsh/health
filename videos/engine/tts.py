@@ -78,7 +78,9 @@ def transcribe(wav):
     for attempt in range(3):
         d = tempfile.mkdtemp()
         r = subprocess.run(["npx", "--yes", HF, "transcribe", wav, "--model", "small", "--language", "hi", "--json"],
-                           capture_output=True, text=True, cwd=d)
+                           capture_output=True, text=True, cwd=d,
+                           # whisper's own limit is too tight when the CPU is shared (seen: two cuts at once)
+                           env={**os.environ, "HYPERFRAMES_TRANSCRIBE_TIMEOUT_MS": "1200000"})
         try:
             try: info = json.loads(r.stdout)
             except ValueError: info = json.loads(r.stdout.strip().splitlines()[-1])
