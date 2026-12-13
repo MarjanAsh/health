@@ -8,7 +8,7 @@ import json, os, shutil, sys, wave
 from PIL import Image, ImageOps
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import ENGINE, Line, JS_HEAD, caption_groups, caption_html, project_files, show, word_times
-from motion import beat_js, check_variety, enter_js, idle_js, pick_enter, pick_idle
+from motion import beat_js, check_variety, enter_js, idle_js, pick_enter, pick_idle, plan_acts, talk_js
 
 EP = os.path.abspath(sys.argv[1]); P = f"{EP}/short"
 ep = json.load(open(f"{EP}/episode.json")); lines = ep["short"]["lines"]
@@ -40,7 +40,8 @@ for k, l in enumerate(lines):
 for k, s in enumerate(scenes):
     s["end"] = round(scenes[k + 1]["start"] + TR, 3) if k + 1 < len(scenes) else TOTAL
 
-# character: centred under the text band; size and top per pose. Layers: -en (entrance) > -bt (beats) > -char (idle)
+# character: centred under the text band; size and top per pose.
+# Layers: -ac (beats) > -tk (talking bob) > a stack per pose: -en (entrance, shown/hidden) > -bt (swap pop) > -char (idle)
 CX = 492
 BOX = {"thinking": ("h", 930, 700), "stand": ("h", 880, 735), "squat": ("h", 720, 690), "pushup": ("w", 860, 720),
        "plank": ("w", 860, 790), "walking": ("h", 850, 760), "flex": ("h", 860, 770), "explaining": ("h", 880, 735),
@@ -52,16 +53,41 @@ def asset(pose, flip):
     if flip: ImageOps.mirror(im).save(f"{P}/assets/{name}")
     else: shutil.copy(f"{ENGINE}/assets/short/{pose}.png", f"{P}/assets/{name}")
     return name, im.size
-def char_html(sid, pose, flip=False, hidden=False):
+def char_html(sid, pose, flip=False, hidden=False, feet=None):
+    """feet: stand on this line (a swapped-in pose stands where the scene's own pose stands)."""
     if pose not in BOX: raise SystemExit(f"{sid}: pose '{pose}' has no size in BOX (poses: {sorted(BOX)})")
     name, (nw, nh) = asset(pose, flip); kind, size, top = BOX[pose]
     w, h = (size, size * nh / nw) if kind == "w" else (size * nw / nh, size)
+    if feet is not None:
+        if feet - h < top - 150: w, h = w * (feet - top + 150) / h, feet - top + 150   # not up into the text band
+        top = round(feet - h)
     sw = w * (0.92 if kind == "w" else 0.85)
     floor = "" if hidden else f'<div id="{sid}-fl" class="floor" data-layout-ignore style="left:{CX - sw / 2:.0f}px;width:{sw:.0f}px;top:{top + h - 48:.0f}px"></div>'
     return (floor + f'<div id="{sid}-en" class="cbox" style="left:{CX - w / 2:.0f}px;top:{top}px;width:{w:.0f}px;height:{h:.0f}px{";opacity:0" if hidden else ""}">'
             f'<div id="{sid}-bt" class="cfill"><img id="{sid}-char" class="cfill" src="assets/{name}" alt=""></div></div>')
 
 JS, CUES = [], []
+LN = {l["id"]: l for l in lines}; HAVE = {f[:-4] for f in os.listdir(f"{ENGINE}/assets/short") if f.endswith(".png")}
+
+# the acting plan: when each scene's character swaps pose, beats and bobs, word by word (motion.py)
+for k, sc in enumerate(scenes):
+    sid = sc["id"]; l = LN[sid]
+    sc["te"] = 0 if k == 0 else sc["start"] + TR * 0.5
+    sc["b"] = sc["end"] - (TR + 0.1 if k + 1 < len(scenes) else 0.2)
+    L = Line(l, WORDS[sid], v[sid], sc["end"], "short", f"{P}/assets", [], [])
+    sc["plan"] = plan_acts([(l, WORDS[sid], L.A, v[sid], sc["b"])], sc["pose"], HAVE, sc["te"] + 0.8, sc["b"])
+    sc["stacks"] = {sc["pose"]: sid}
+    for t, pose in sc["plan"]["switches"]:
+        if pose not in sc["stacks"]: sc["stacks"][pose] = sid + "bcdefgh"[len(sc["stacks"]) - 1]
+
+def actor_html(sc, flip):
+    kind, size, top = BOX[sc["pose"]]; nw, nh = Image.open(f"{ENGINE}/assets/short/{sc['pose']}.png").size
+    feet = top + (size if kind == "h" else size * nh / nw)
+    o = f"transform-origin:{CX}px {feet:.0f}px"
+    stacks = "".join(char_html(st, pose, flip, st != sc["id"], None if st == sc["id"] else feet) for pose, st in sc["stacks"].items())
+    return (f'<div id="{sc["id"]}-ac" class="actor" style="{o}"><div id="{sc["id"]}-tk" class="actor" style="{o}">'
+            f'{stacks}</div></div>')
+
 scene_html = []
 for k, (l, sc) in enumerate(zip(lines, scenes)):
     L = Line(l, WORDS[l["id"]], v[l["id"]], sc["end"] - (TR if k + 1 < len(scenes) else 0), "short", f"{P}/assets", JS, CUES)
@@ -70,14 +96,14 @@ for k, (l, sc) in enumerate(zip(lines, scenes)):
       <div id="sc-{sc['id']}" class="clip scene" data-start="{sc['start']}" data-duration="{round(sc['end'] - sc['start'], 3)}" data-track-index="{1 + k % 2}" data-track-kind="graphics" style="z-index:{k + 1}">
         <div id="{sc['id']}-in" class="inner" style="--g:{sc['g']}">
           <div id="{sc['id']}-rays" class="rays" data-layout-ignore></div><div class="dots" data-layout-ignore></div>
-          {char_html(sc['id'], sc['pose'], l.get("flip", False))}{char_html(sc['id'] + "b", l["pose2"][1], l.get("flip", False), True) if l.get("pose2") else ""}
+          {actor_html(sc, l.get("flip", False))}
           {body}
         </div>
       </div>''')
 
 # scenes: transitions (iris / slide in turn), rays, then the character acts (motion.py):
-# an entrance that changes scene to scene, an idle loop, beats on words, and an optional pose swap
-SJ = []; N = ep.get("n", 0); prev_enter = None; LN = {l["id"]: l for l in lines}
+# an entrance that changes scene to scene, an idle loop, and the words acted out (swaps, beats, bobs)
+SJ = []; N = ep.get("n", 0); prev_enter = None
 for k, sc in enumerate(scenes):
     sid, t0, dur = sc["id"], sc["start"], sc["end"] - sc["start"]; l = LN[sid]
     SJ.append(f'tl.fromTo("#{sid}-rays",{{rotation:0}},{{rotation:{dur * 4:.1f},duration:{dur:.3f},ease:"none"}},{t0:.3f});')
@@ -90,24 +116,29 @@ for k, sc in enumerate(scenes):
             SJ.append(f'tl.to("#{prev}-in",{{xPercent:-45,duration:{TR},ease:"power3.in"}},{t0:.3f});')
         CUES.append((round(t0, 3), "whoosh", f"{sid} in"))
     ent = pick_enter(N, k, prev_enter, l); prev_enter = ent
-    te = 0 if k == 0 else t0 + TR * 0.5
+    te = sc["te"]
     SJ += enter_js(f"#{sid}-en", ent, te)
     if k: SJ.append(f'tl.fromTo("#{sid}-fl",{{scaleX:0,opacity:0}},{{scaleX:1,opacity:1,duration:.35,ease:"power2.out"}},{te + 0.25:.3f});')
     sc["enter"] = ent
-    L = Line(l, WORDS[sid], v[sid], sc["end"], "short", f"{P}/assets", [], [])
-    a = max(v[sid] + 0.4, te + 0.75); b = sc["end"] - (TR + 0.1 if k + 1 < len(scenes) else 0.2)
-    swap = L.A(l["pose2"][0], -0.05) if l.get("pose2") else None
-    SJ += idle_js(f"#{sid}-char", pick_idle(sc["pose"], N, k, l), a, (swap or b) - a)
-    if swap:
-        p2 = l["pose2"][1]
-        SJ.append(f'tl.set("#{sid}-en",{{opacity:0}},{swap:.3f});')
-        SJ.append(f'tl.set("#{sid}b-en",{{opacity:1}},{swap:.3f});')
-        SJ.append(f'tl.fromTo("#{sid}b-en",{{scaleX:1.15,scaleY:.8}},{{scaleX:1,scaleY:1,duration:.45,ease:"elastic.out(1,.35)",immediateRender:false}},{swap:.3f});')
-        SJ += idle_js(f"#{sid}b-char", pick_idle(p2, N, k + 1, {}), swap + 0.5, b - swap - 0.5)
-        CUES.append((round(swap, 3), "pop", f"{sid} pose2"))
-    for at, kind in l.get("act", []):
-        SJ += beat_js(f"#{sid}{'b' if swap and L.A(at) >= swap else ''}-bt", kind, L.A(at, -0.05))
+    a = max(v[sid] + 0.4, te + 0.75); b = sc["b"]; pl = sc["plan"]; ST = sc["stacks"]
+    SJ += idle_js(f"#{sid}-char", pick_idle(sc["pose"], N, k, l), a, b - a)   # runs on, hidden or not
+    cur = sc["pose"]; sw = pl["switches"]
+    for j, (t, pose) in enumerate(sw):
+        SJ.append(f'tl.set("#{ST[cur]}-en",{{opacity:0}},{t:.3f});')
+        SJ.append(f'tl.set("#{ST[pose]}-en",{{opacity:1}},{t:.3f});')
+        SJ.append(f'tl.fromTo("#{ST[pose]}-bt",{{scaleX:1.15,scaleY:.8}},{{scaleX:1,scaleY:1,duration:.45,ease:"elastic.out(1,.35)",immediateRender:false}},{t:.3f});')
+        if pose != sc["pose"]:
+            t1 = sw[j + 1][0] if j + 1 < len(sw) else b
+            SJ += idle_js(f"#{ST[pose]}-char", pick_idle(pose, N, k + j + 1, {}), t + 0.45, t1 - t - 0.5)
+            CUES.append((round(t, 3), "pop", f"{sid} {pose}"))
+        cur = pose
+    for t, kind in pl["beats"]: SJ += beat_js(f"#{sid}-ac", kind, t)
+    for t, st in pl["talk"]: SJ += talk_js(f"#{sid}-tk", t, st)
 print("short acting:", " ".join(f"{sc['id']}:{sc['pose']}/{sc['enter']}" for sc in scenes))
+for sc in scenes:
+    pl = sc["plan"]; at = lambda t: min(WORDS[sc["id"]], key=lambda w: abs(w[1] - 0.05 - t))[0]
+    print(f"  {sc['id']}:", ", ".join([f"{at(t)}->{p}" for t, p in pl["switches"]] + [f"{at(t)}~{b}" for t, b in pl["beats"]]),
+          f"| {len(pl['talk'])} bobs")
 
 css = open(f"{ENGINE}/short.css").read() + open(f"{ENGINE}/elements.css").read()
 data = json.dumps({"groups": groups, "total": TOTAL})

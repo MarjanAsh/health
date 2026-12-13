@@ -8,7 +8,7 @@ Writes full/index.html, full/chapters.json (YouTube chapters) and full/sfx-cues-
 import json, os, shutil, sys, wave
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import ENGINE, Line, JS_HEAD, caption_groups, caption_html, esc, flask, project_files, show, word_times
-from motion import beat_js, enter_js, idle_js, pick_enter, pick_idle
+from motion import beat_js, enter_js, idle_js, pick_enter, pick_idle, plan_acts, talk_js
 
 EP = os.path.abspath(sys.argv[1]); P = f"{EP}/full"
 ep = json.load(open(f"{EP}/episode.json")); script = ep["full"]["lines"]
@@ -72,16 +72,24 @@ JS, CUES = [], []
 LN = {l["id"]: l for l in script}; N = ep.get("n", 0)
 
 def stage_html(k, s):
-    b = place(s["pose"]); shutil.copy(f"{ENGINE}/assets/full/{s['pose']}.png", f"{P}/assets/{s['pose']}.png")
-    o = f"transform-origin:{b['cx']:.0f}px {FLOOR}px"
+    o = f"transform-origin:{place(s['pose'])['cx']:.0f}px {FLOOR}px"
+    def stack(pose, st):
+        b = place(pose); shutil.copy(f"{ENGINE}/assets/full/{pose}.png", f"{P}/assets/{pose}.png")
+        ob = f"transform-origin:{b['cx']:.0f}px {FLOOR}px"
+        img = (f'<img id="{st}-char" class="char" src="assets/{pose}.png" style="left:{b['left']:.0f}px;top:{b['top']:.0f}px;'
+               f'width:{b['w']:.0f}px;height:{b['h']:.0f}px;transform-origin:50% 100%" alt="">')
+        if st == s["id"]: return f'<div id="{st}-cw" class="cw" style="{ob}">{img}</div>'
+        return f'<div id="{st}" class="cw" style="{ob};opacity:0"><div id="{st}-cw" class="cw" style="{ob}">{img}</div></div>'
+    stacks = "".join(stack(pose, st) for pose, st in s["stacks"].items())
     return f'''
       <div id="{s['id']}" class="clip stage" data-start="{s['start']}" data-duration="{round(s['end'] - s['start'], 3)}" data-track-index="1" data-track-kind="graphics" style="z-index:{10 + k}">
-        <div id="{s['id']}-en" class="cw" style="{o}"><div id="{s['id']}-cw" class="cw" style="{o}">
-          <img id="{s['id']}-char" class="char" src="assets/{s['pose']}.png" style="left:{b['left']:.0f}px;top:{b['top']:.0f}px;width:{b['w']:.0f}px;height:{b['h']:.0f}px;transform-origin:50% 100%" alt="">
-        </div></div>
+        <div id="{s['id']}-en" class="cw" style="{o}"><div id="{s['id']}-ac" class="cw" style="{o}"><div id="{s['id']}-tk" class="cw" style="{o}">
+          {stacks}
+        </div></div></div>
       </div>'''
 
-# the character acts (motion.py): layers -en (entrance, exit) > -cw (idle loop) > -char (line pulses, beats)
+# the character acts (motion.py): layers -en (entrance, exit) > -ac (beats) > -tk (talking bob) >
+# a stack per pose (base: -cw; swapped-in poses: -x1, -x2 ... > -cw) > -char (swap pop); idle loops on -cw
 _prev_enter = [None]
 def stage_js(k, s):
     sid = s["id"]; out = []; l0 = LN[s["lines"][0]]
@@ -93,12 +101,24 @@ def stage_js(k, s):
     out += enter_js(f"#{sid}-en", ent, t0 - 0.3 if s["start"] > 0 else 0, big=0.8)
     span = s["end"] - t0 - 0.4
     out += idle_js(f"#{sid}-cw", pick_idle(s["pose"], N, k, l0), t0 + 0.4, span - 0.4, amp=0.75, travel=40)
-    for lid in s["lines"][1:]:
-        out.append(f'tl.to("#{sid}-char",{{scale:1.03,duration:.14,yoyo:true,repeat:1}},{slot[lid]:.3f});')
-    for lid in s["lines"]:
-        if not LN[lid].get("act"): continue
-        L = Line(LN[lid], WORDS[lid], slot[lid], ends[lid], "full", f"{P}/assets", [], [])
-        for at, kind in LN[lid]["act"]: out += beat_js(f"#{sid}-char", kind, L.A(at, -0.05), amp=0.75)
+    # the words acted out: pose swaps, beats and a talking bob, word by word
+    lines = [(LN[lid], WORDS[lid], Line(LN[lid], WORDS[lid], slot[lid], ends[lid], "full", f"{P}/assets", [], []).A, slot[lid], ends[lid])
+             for lid in s["lines"]]
+    pl = plan_acts(lines, s["pose"], HAVE, t0 + 0.5, s["end"] - 0.55)
+    ST = s["stacks"]; sw = pl["switches"]; cur = s["pose"]
+    box = lambda pose: f"#{ST[pose]}" if ST[pose] != sid else f"#{sid}-cw"
+    for j, (t, pose) in enumerate(sw):
+        out.append(f'tl.set("{box(cur)}",{{opacity:0}},{t:.3f});')
+        out.append(f'tl.set("{box(pose)}",{{opacity:1}},{t:.3f});')
+        out.append(f'tl.fromTo("#{ST[pose]}-char",{{scaleX:1.12,scaleY:.84}},{{scaleX:1,scaleY:1,duration:.45,ease:"elastic.out(1,.35)",immediateRender:false}},{t:.3f});')
+        if pose != s["pose"]:
+            t1 = sw[j + 1][0] if j + 1 < len(sw) else s["end"] - 0.5
+            out += idle_js(f"#{ST[pose]}-cw", pick_idle(pose, N, k + j + 1, {}), t + 0.45, t1 - t - 0.5, amp=0.75, travel=40)
+            CUES.append((round(t, 3), "pop", f"{sid} {pose}"))
+        cur = pose
+    for t, kind in pl["beats"]: out += beat_js(f"#{sid}-ac", kind, t, amp=0.75)
+    for t, st in pl["talk"]: out += talk_js(f"#{sid}-tk", t, st, amp=0.8)
+    s["plan"] = pl
     if k + 1 < len(stages) and not stages[k + 1]["card"]:
         out.append(f'tl.to("#{sid}-en",{{opacity:0,duration:.3,ease:"power2.in"}},{s["end"] - 0.45:.3f});')
     return out
@@ -154,6 +174,16 @@ for c in cards:
     CUES.append((round(s, 3), "whoosh", f"{c['id']} in")); CUES.append((round(s + 0.22, 3), "pop", f"{c['id']} number"))
     CUES.append((round(e - 0.32, 3), "whoosh", f"{c['id']} out"))
 
+HAVE = set(POSES)
+def plan_stacks(s):
+    """Which poses a stage swaps into (a dry run of the plan; stage_js makes the real one)."""
+    lines = [(LN[lid], WORDS[lid], Line(LN[lid], WORDS[lid], slot[lid], ends[lid], "full", f"{P}/assets", [], []).A, slot[lid], ends[lid])
+             for lid in s["lines"]]
+    t0 = s["start"] + (0.5 if s["start"] > 0 else 0.2)
+    s["stacks"] = {s["pose"]: s["id"]}
+    for t, pose in plan_acts(lines, s["pose"], HAVE, t0 + 0.5, s["end"] - 0.55)["switches"]:
+        if pose not in s["stacks"]: s["stacks"][pose] = f"{s['id']}-x{len(s['stacks'])}"
+for s in stages: plan_stacks(s)
 stage_js_all = [j for k, s in enumerate(stages) for j in stage_js(k, s)] + kick_js
 css = open(f"{ENGINE}/full.css").read() + open(f"{ENGINE}/elements.css").read()
 data = json.dumps({"groups": groups, "total": TOTAL})
@@ -229,4 +259,9 @@ for ch in sorted(CH):
     chapters.append({"t": round(t, 1), "title": c.get("yt") or (c.get("title") or "").title()})
 json.dump(chapters, open(f"{P}/chapters.json", "w"), indent=1)
 print("full acting:", " ".join(f"{x['id']}:{x['pose']}/{x.get('enter')}" for x in stages))
+for x in stages:
+    ws = [w for lid in x["lines"] for w in WORDS[lid]]; at = lambda t: min(ws, key=lambda w: abs(w[1] - 0.05 - t))[0]
+    pl = x["plan"]
+    print(f"  {x['id']}:", ", ".join([f"{at(t)}->{p}" for t, p in pl["switches"]] + [f"{at(t)}~{b}" for t, b in pl["beats"]]),
+          f"| {len(pl['talk'])} bobs")
 print("full: total", TOTAL, "stages", len(stages), "cards", len(cards), "groups", len(groups), "cues", len(CUES))

@@ -18,6 +18,7 @@ script, awaaz, animation, thumbnail aur upload ka text main tayyar karunga.
 | Hafta | **Asaan tips** |
 | Itwaar | **Aap ke sawal** (comments se sawal le kar jawab) |
 | Har 3-4 video ke baad | **Sachi kahani** (warzish aur sehat ki asli tareekh, jise log gaur se sunte hain) |
+| Har 3-4 video ke baad | **Kahani** (khayali kirdar, desi zindagi, mazedaar mod; andar sehat ki baatein sach) |
 
 Myth wali videos sab se zyada chalti hain, kyun ke pehle hi second mein hairat hoti hai ("Kya? Ye ghalat hai?").
 
@@ -35,23 +36,23 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 | 4 | ✅ 5 minute subah ki exercise, bina saman (7 din ka challenge) | "Gym nahi? Koi baat nahi, 5 minute do!" |
 | 5 | ✅ Sachi kahani: London ki bus ne bataya dil ka raaz (1949, driver vs conductor) | "1949, London. Ek doctor ki team bus mein seedhiyan ginti thi. Kyun?" |
 | 6 | ✅ Squat sahi kaise karein (3 aam ghaltiyan) | "Squat se ghutne dukhte hain? Tareeqa ghalat hai!" |
-| 7 | Sardi mein wazan kyun badhta hai? Ghar par 10 minute ki warzish | "Sardi aayi, wazan badha? Ye 10 minute karo!" |
+| 7 | Kahani: Rafiq chacha ki sardi wali tond (sardi mein wazan kyun badhta hai + ghar par 10 minute ki warzish) | "Rafiq chacha ki jacket ka button... tadaak se toot gaya!" |
 | 8 | Sachi kahani: treadmill pehle qaidiyon ki saza thi (1818) | "Jis machine par aap daudte ho, woh qaidiyon ki saza thi!" |
 | 9 | Thand mein warm-up kyun zaroori (3 minute ka warm-up) | "Thand mein seedha exercise? Pehle ye 3 minute!" |
-| 10 | Push-up ki 3 aam ghaltiyan | "Push-up karte ho? Ye ghalti to nahi kar rahe?" |
-| 11 | Sachi kahani: Roger Bannister, 4 minute mein ek meel (1954) | "Sab kehte the namumkin hai... phir ek student ne kar dikhaya" |
-| 12 | Plank ki 3 ghaltiyan | "Plank mein kamar neeche? Ruko!" |
-| 13 | Sardi mein akda hua jism: kamar aur gardan ki 3 halki stretches | "Subah uthe to jism akda hua? Ye 3 stretch karo!" |
-| 14 | Sachi kahani: Joseph Pilates, qaidi camp mein bani exercise | "Ek qaidi ne camp mein jo exercise banayi, aaj duniya karti hai" |
-| 15 | Paidal chalne ke 5 faide (sardi ki dhoop mein walk) | "Sirf chalne se itna kuch? Suno!" |
-| 16 | Baith kar 3 exercises (ghar ya office) | "Kursi se uthe baghair exercise? Haan!" |
-| 17 | Core mazboot karne ki 3 exercises | "Pet ke muscles mazboot, kamar seedhi!" |
-| 18 | Sirf cardio kaafi nahi | "Sirf daudte ho? Muscles bhi chahiye!" |
-| 19 | 1 minute jumping jacks challenge | "1 minute, kitne jumping jacks? Comment karo!" |
-| 20 | Dumbbell nahi? Paani ki bottle lo | "Ghar mein dumbbell nahi? Fridge kholo!" |
-| 21 | 30 second wall sit challenge | "Deewar ke saath 30 second? Asaan lagta hai!" |
-| 22 | Hafte mein kitni exercise chahiye? | "Roz gym zaroori? Asal jawab suno!" |
-| 23 | 7 din ka challenge: roz 20 squats | "7 din, roz 20 squats. Kaun saath hai?" |
+| 10 | Kahani: Office wale Asif ki akdi kamar (kursi par baith kar 3 exercises) | "8 ghante kursi... aur ek din Asif uth hi na saka!" |
+| 11 | Push-up ki 3 aam ghaltiyan | "Push-up karte ho? Ye ghalti to nahi kar rahe?" |
+| 12 | Sachi kahani: Roger Bannister, 4 minute mein ek meel (1954) | "Sab kehte the namumkin hai... phir ek student ne kar dikhaya" |
+| 13 | Plank ki 3 ghaltiyan | "Plank mein kamar neeche? Ruko!" |
+| 14 | Kahani: Do dost, 7 din ka squat challenge (kaun jeeta?) | "Bilal ne kaha 100 squats, Hamza ne kaha 20... 7 din baad kya hua?" |
+| 15 | Sardi mein akda hua jism: kamar aur gardan ki 3 halki stretches | "Subah uthe to jism akda hua? Ye 3 stretch karo!" |
+| 16 | Sachi kahani: Joseph Pilates, qaidi camp mein bani exercise | "Ek qaidi ne camp mein jo exercise banayi, aaj duniya karti hai" |
+| 17 | Paidal chalne ke 5 faide (sardi ki dhoop mein walk) | "Sirf chalne se itna kuch? Suno!" |
+| 18 | Core mazboot karne ki 3 exercises | "Pet ke muscles mazboot, kamar seedhi!" |
+| 19 | Sirf cardio kaafi nahi | "Sirf daudte ho? Muscles bhi chahiye!" |
+| 20 | 1 minute jumping jacks challenge | "1 minute, kitne jumping jacks? Comment karo!" |
+| 21 | Dumbbell nahi? Paani ki bottle lo | "Ghar mein dumbbell nahi? Fridge kholo!" |
+| 22 | 30 second wall sit challenge | "Deewar ke saath 30 second? Asaan lagta hai!" |
+| 23 | Hafte mein kitni exercise chahiye? | "Roz gym zaroori? Asal jawab suno!" |
 | 24 | Sachi kahani: James Lind aur nimbu, samundar ke beemar mallah (1747) | "Mallah mar rahe the... ilaaj ek nimbu tha?" |
 | 25 | Exercise ke baad kya khayein (anda, daal, dahi, chana) | "Workout ke baad samosa? Nahi bhai!" |
 | 26 | Chai ke saath biscuit: chhupi hui calories | "Ek cup chai, do biscuit... jaante ho kitna meetha hai?" |
@@ -80,6 +81,8 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 - **Naye poses:** jahan zaroorat ho (jumping jacks, stretch, paani peena) main Pehlwan ke naye poses bana loonga.
 - **Pehlwan ki harkat har reel mein alag:** har scene mein aane ka tareeqa badalta hai (ghoom kar, gir kar, uchhal kar, saath se), lafz par uchhalna ya pose badalna. "Sochta hua → kamar par haath" wali purani shuruaat ab nahi (engine khud rok deta hai).
 - **Sachi kahani:** sirf woh baatein jo web par tasdeeq ho jayein; source description mein. Jo pakka na ho, woh kahani mein nahi.
+- **Khayali kahani ("Kahani: ..."):** kirdar aur waqia hum khud banate hain, magar video kabhi use "sachi" nahi kehti. Shuru mein "Ek kahani suniye", aur description mein: "Ye kahani aur kirdar khayali hain; sehat ki baatein sach hain." Kisi asli insaan ka naam nahi. Kahani mein jo sehat ki baat ho, woh tasdeeq shuda.
+- **Kahani engaging kaise:** pehle 2 second mein mushkil ya mazedaar lamha (button toot gaya, kamar akad gayi), aisa kirdar jo har ghar mein milta hai, beech mein mod (twist), aakhir mein nateeja aur sabaq, phir sawal: "Aap ke ghar mein bhi koi Rafiq chacha hai?"
 
 ## Sachi kahaniyan: agle idea (har ek ke facts banate waqt dobara check honge)
 

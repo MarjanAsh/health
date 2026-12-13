@@ -7,11 +7,18 @@ and optional beats. Nothing repeats by habit:
 - the first scene of a Short uses a FIRST entrance: frame 0 is the Short's cover, so the
   character must already be on screen there;
 - each pose has one to three idle loops, picked the same way ("idle": "sway-x" picks one);
-- "act": [["word", "hop"], ...] adds a beat on a word (hop, shake, nod, zoom, spin, squash, jump);
-- "pose2": ["word", "surprised"] swaps to a second pose on a word, mid-line (Short only).
+- the character acts the words it says (plan_acts): every word gets a small talking bob, and a word
+  in WORD_ACTS gets an action that means it, on that word: "squat" -> the squat pose for a moment,
+  "nahi" -> a head shake, "sardi" -> a shiver, "dard" -> a wince, "aap" -> pointing at the viewer;
+- "act": [["word", "hop"], ...] names an action on a word by hand: a beat (BEATS) or a pose name
+  (the character takes that pose on the word, then comes back); "act" wins over WORD_ACTS;
+- "pose2": ["word", "surprised"] swaps to a second pose on a word and stays in it;
+- "auto": false on a line turns WORD_ACTS off for it (the talking bob stays).
 
-Layers, outside in: #<id>-en (entrance and exit), #<id>-bt (beats), #<id>-char (idle loop).
-Each layer has its own tweens, so they never fight over one property."""
+Layers, outside in: -en (entrance, exit) > -ac (beats) > -tk (talking bob) > one stack per pose
+(the stacks swap on words; each has its own idle loop). Each layer has its own tweens, so they
+never fight over one property."""
+import re
 
 ENTERS = ["pop", "slide-l", "drop", "spin", "rise", "hop", "slide-r", "zoom", "flip"]
 FIRST = ["settle", "tilt", "bounce", "lean", "squash"]
@@ -19,7 +26,7 @@ IDLE = {"thinking": ["sway", "scratch"], "stand": ["breathe", "sway-x", "proud"]
         "walking": ["walk"], "squat": ["squat"], "pushup": ["pushup"], "plank": ["shake"],
         "explaining": ["wag", "nodding"], "surprised": ["jitter"], "pointing": ["jab", "lean"],
         "waving": ["wave"], "sitting": ["breathe-slow", "nodding"], "running": ["run"], "tired": ["pant"]}
-BEATS = {"hop", "shake", "nod", "zoom", "spin", "squash", "jump"}
+BEATS = {"hop", "shake", "nod", "zoom", "spin", "squash", "jump", "shiver", "wince", "puff", "tilt"}
 
 
 def pick_enter(n, k, prev, line):
@@ -122,12 +129,132 @@ def beat_js(sel, kind, t, amp=1.0):
         "shake": f'tl.fromTo("{sel}",{{x:{A(-14)}}},{{x:0,duration:.5,ease:"elastic.out(1.2,.2)"}},{t:.3f});',
         "nod": f'tl.to("{sel}",{{rotation:{A(4)},duration:.14,ease:"power1.out",yoyo:true,repeat:3}},{t:.3f});',
         "zoom": f'tl.to("{sel}",{{scale:1.12,duration:.16,ease:"power2.out",yoyo:true,repeat:1}},{t:.3f});',
-        "spin": f'tl.fromTo("{sel}",{{rotation:0}},{{rotation:360,duration:.6,ease:"back.inOut(1.4)"}},{t:.3f});',
+        "spin": (f'tl.fromTo("{sel}",{{rotation:0}},{{rotation:360,duration:.6,ease:"back.inOut(1.4)"}},{t:.3f});'
+                 f'tl.set("{sel}",{{rotation:0}},{t + 0.61:.3f});'),
+        # shivering with cold
+        "shiver": (f'tl.fromTo("{sel}",{{x:{A(-7)}}},{{x:{A(7)},duration:.05,ease:"none",yoyo:true,repeat:9,immediateRender:false}},{t:.3f});'
+                   f'tl.to("{sel}",{{x:0,duration:.06}},{t + 0.5:.3f});'),
+        # a flinch of pain
+        "wince": (f'tl.to("{sel}",{{scaleY:.93,scaleX:1.04,rotation:{A(-5)},duration:.12,ease:"power2.out"}},{t:.3f});'
+                  f'tl.to("{sel}",{{scaleY:1,scaleX:1,rotation:0,duration:.4,ease:"back.out(2)"}},{t + 0.2:.3f});'),
+        # a puffed-out belly (tond, wazan)
+        "puff": (f'tl.to("{sel}",{{scaleX:1.12,scaleY:.97,duration:.2,ease:"power2.out"}},{t:.3f});'
+                 f'tl.to("{sel}",{{scaleX:1,scaleY:1,duration:.45,ease:"elastic.out(1,.4)"}},{t + 0.3:.3f});'),
+        # a puzzled head tilt (questions)
+        "tilt": (f'tl.to("{sel}",{{rotation:{A(-6)},duration:.18,ease:"power2.out"}},{t:.3f});'
+                 f'tl.to("{sel}",{{rotation:0,duration:.45,ease:"back.out(2)"}},{t + 0.4:.3f});'),
         "squash": (f'tl.to("{sel}",{{scaleY:.82,scaleX:1.12,duration:.1,ease:"power2.in"}},{t:.3f});'
                    f'tl.to("{sel}",{{scaleY:1,scaleX:1,duration:.5,ease:"elastic.out(1,.3)"}},{t + 0.1:.3f});'),
     }
     if kind not in J: raise SystemExit(f"unknown beat '{kind}' (one of {sorted(J)})")
     return [J[kind]]
+
+
+def talk_js(sel, t, strength=1.0, amp=1.0):
+    """The talking bob: a small lift on one spoken word."""
+    return [f'tl.to("{sel}",{{y:{-6 * strength * amp:.3g},scaleY:{1 + 0.016 * strength:.4f},duration:.08,ease:"sine.out",yoyo:true,repeat:1}},{t:.3f});']
+
+
+# ---------- word-synced acting ----------
+# A caption word (lower case, no punctuation) -> the action that means it. A pose name swaps the
+# character into that pose on the word for a moment; anything else is a beat (beat_js).
+_W = {
+    "squat": "squat squats baitho baith baithiye uthak-baithak",
+    "pushup": "pushup pushups push-up push-ups dand",
+    "plank": "plank planks",
+    "walking": "chalo chalna chalein chaliye chalta chalti paidal walk walking qadam seedhiyan sair",
+    "running": "daud daudna daudo daudte bhaago bhaagna run running jogging treadmill",
+    "flex": "mazboot taqat taqatwar muscle muscles fit strong power pehlwan kasrat",
+    "pointing": "aap aapka aapki aapke aapko tum tumhara tumhari tumhe comment follow subscribe",
+    "thinking": "kyun kyon socho sochiye sawal sawaal shayad kaise raaz",
+    "surprised": "achanak hairan hairat tadaak toot toota tooti wow kamaal sachmuch dhamaka maut khatra khatarnak",
+    "waving": "salaam assalam assalamualaikum hello alvida bye",
+    "tired": "thak thaka thake thaki thakan thakawat haanp haanpna susti sust kamzor",
+    "explaining": "samjho samjhiye dekho dekhiye yaad dhyan matlab yaani suniye suno",
+    "sitting": "aaram baithe office sofa kursi",
+    "shake": "nahi nahin mat ghalat galat ghalti ghaltiyan ruko band mana",
+    "nod": "haan sahi theek bilkul zaroor acha achha ji jee",
+    "jump": "upar oopar uth utho uthna uthen uthiye jump kood koodo chadhna chadho",
+    "squash": "neeche gir gira girna girte bhaari zameen dabao",
+    "zoom": "bada badi bade zyada zyaada bohat bahut kaafi double dugna hazaar lakh zaroori sabse",
+    "hop": "ek teen chaar char paanch pehla pehli doosra doosri teesra teesri khush mazaa maza shabash wah",
+    "shiver": "thand thandi thanda sardi sardiyon sardiyan sard baraf thithur kaanp kaanpna",
+    "wince": "dard dukh dukhte dukhta dukhti chot takleef khinchaav akad akdi akda sujan",
+    "puff": "tond pet mota moti motapa wazan charbi",
+    "spin": "ghoom ghoomo ghumao round chakkar palat",
+}
+WORD_ACTS = {w: act for act, ws in _W.items() for w in ws.split()}
+POSES = set(IDLE)
+# poses with no art yet stand in with one that has art, or with a beat
+FALLBACK = {"running": "walking", "waving": "hop", "sitting": "squash", "tired": "squash"}
+GAP, SWAP_GAP, HOLD = 0.7, 1.1, 1.6
+
+
+def _key(w): return re.sub(r"[^a-z0-9-]", "", w.lower())
+
+
+def word_act(words, i):
+    """The action for word i of a line ([[word, start, end], ...]), or None."""
+    w = words[i][0]; k = _key(w)
+    if k == "do" and i and _key(words[i - 1][0]) == "number": return "hop"
+    if re.fullmatch(r"\d+", k): return "hop"
+    if k in WORD_ACTS: return WORD_ACTS[k]
+    if w.endswith("?"): return "tilt"
+    return None
+
+
+def plan_acts(lines, base, have, lo, hi):
+    """Plans one character's acting over a Short scene or a full-video stage.
+    lines: [(line, words, A, start, end)] in order; base: the pose on screen; have: poses with art;
+    lo, hi: actions fall inside this window (after the entrance, before the exit).
+    Returns {"switches": [(t, pose)], "beats": [(t, kind)], "talk": [(t, strength)]}:
+    a switch shows that pose's stack from t on (a return to the base is a switch too)."""
+    ev = []   # (t, action, explicit, stays)
+    for l, words, A, s0, s1 in lines:
+        for at, kind in l.get("act", []): ev.append((A(at, -0.05), kind, True, False))
+        if l.get("pose2"): ev.append((A(l["pose2"][0], -0.05), l["pose2"][1], True, True))
+        if l.get("auto", True):
+            for i in range(len(words)):
+                a = word_act(words, i)
+                if a: ev.append((round(words[i][1] - 0.05, 3), a, False, False))
+    ex = [e[0] for e in ev if e[2]]
+    ev.sort(key=lambda e: (e[0], not e[2]))
+    kept, last, last_sw = [], -9.0, -9.0
+    for t, a, explicit, stays in ev:
+        if a in FALLBACK and a not in have: a = FALLBACK[a]
+        if a in POSES and a not in have: continue
+        if a not in POSES and a not in BEATS: raise SystemExit(f"unknown action '{a}' (a pose or one of {sorted(BEATS)})")
+        swap = a in POSES
+        if not explicit:
+            if t < lo or t > hi - (0.9 if swap else 0.45): continue
+            if t - last < GAP or (swap and t - last_sw < SWAP_GAP): continue
+            if any(0 < x - t < GAP for x in ex): continue
+        kept.append((t, a, stays)); last = t
+        if swap: last_sw = t
+    starts = [s0 for l, w, A, s0, s1 in lines[1:]]
+    switches, beats = [], []; cur, home = base, base
+    sw = [(t, a, st) for t, a, st in kept if a in POSES]
+    for t, a, st in kept:
+        if a not in POSES: beats.append((t, a)); continue
+        i = sw.index((t, a, st))
+        if switches and switches[-1][0] > t: continue          # a return already passed this word
+        if a == cur:
+            if not any(abs(t - b) < GAP for b, _ in beats): beats.append((t, "zoom"))
+            continue
+        switches.append((t, a)); cur = a
+        if st: home = a; continue
+        nxt = sw[i + 1][0] if i + 1 < len(sw) else hi
+        back = min([t + HOLD] + [x - 0.05 for x in starts if x > t + 0.3])
+        if back < nxt - 0.6 and back < hi - 0.4 and cur != home:
+            switches.append((round(back, 3), home)); cur = home
+    talk, lt = [], -9.0
+    acted = [t for t, _ in switches] + [t for t, _ in beats]
+    for l, words, A, s0, s1 in lines:
+        for i, (w, ws, we) in enumerate(words):
+            t = round(ws - 0.03, 3)
+            if t < lo - 0.6 or t > hi or t - lt < 0.2 or any(abs(t - x) < 0.25 for x in acted): continue
+            talk.append((t, 1.6 if i == 0 else 1.0 + min(0.5, len(_key(w)) / 16))); lt = t
+    return {"switches": switches, "beats": sorted(beats), "talk": talk}
 
 
 def check_variety(ep, prev_ep):

@@ -87,8 +87,21 @@ A **LINE** is `{"id", "pose", "cap", "tts", "show": [ELEMENT, …]}`:
 - Acting, all optional (`motion.py`): `"enter"` names the entrance (pop, slide-l, slide-r, drop,
   rise, spin, hop, zoom, flip; first scene: settle, tilt, bounce, lean, squash), otherwise it
   changes every scene by itself; `"idle"` picks the loop while the line plays; `"act": [["word",
-  "hop"]]` adds a beat on a word (hop, jump, shake, nod, zoom, spin, squash); `"pose2": ["word",
-  "surprised"]` switches to a second pose on a word (Short); `"flip": true` mirrors the pose (Short).
+  "hop"]]` puts an action on a word by hand: a beat (hop, jump, shake, nod, zoom, spin, squash,
+  shiver, wince, puff, tilt) or a pose name (the character takes that pose on the word, then comes
+  back); `"pose2": ["word", "surprised"]` switches to a second pose on a word and stays in it;
+  `"auto": false` turns the automatic word actions off for a line; `"flip": true` mirrors the pose (Short).
+- The character acts the words by itself (`plan_acts` in `motion.py`, Short and full): every
+  spoken word gets a small talking bob, and a word in `WORD_ACTS` gets an action that means it,
+  on that word: squat/baitho -> squat pose, chalo/qadam -> walking, mazboot/taqat -> flex,
+  aap/comment/subscribe -> pointing, kyun/shayad -> thinking, achanak/tadaak -> surprised,
+  nahi/ghalat/ruko -> head shake, haan/sahi -> nod, upar/utho -> jump, neeche/zameen -> squash,
+  sardi/thand -> shiver, dard/akdi -> wince, tond/wazan -> puff, numbers -> hop, a "?" -> tilt.
+  A swapped pose lasts about 1.6 s (or until the next line), then the line's own pose returns;
+  actions keep 0.7 s apart (swaps 1.1 s) and stay clear of the entrance and the exit. The build
+  prints what each scene does ("squat->squat, ruko~shake"); read it, and add words to
+  `WORD_ACTS` or an `"act"` when a key word got nothing. Poses with no art yet (waving,
+  sitting, running, tired) stand in with walking or a beat until they are made.
 - `cap`: the caption in Roman Urdu (what is shown, word by word). `tts`: the same words in
   Devanagari (what the voice reads; write numbers as words: "आठ से नौ").
 - Every element appears on a word of `cap`: `"at": "garam"`, `"garam#2"` (second time),
