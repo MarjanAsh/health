@@ -225,6 +225,7 @@ def plan_acts(lines, base, have, lo, hi):
         if a in POSES and a not in have: continue
         if a not in POSES and a not in BEATS: raise SystemExit(f"unknown action '{a}' (a pose or one of {sorted(BEATS)})")
         swap = a in POSES
+        if explicit and swap and t < lo: t = lo        # not in the middle of the entrance
         if not explicit:
             if t < lo or t > hi - (0.9 if swap else 0.45): continue
             if t - last < GAP or (swap and t - last_sw < SWAP_GAP): continue
@@ -268,6 +269,7 @@ def check_variety(ep, prev_ep):
     if prev_ep and sp[0] == prev_ep["short"]["lines"][0]["pose"]:
         raise SystemExit(f"short: opens on '{sp[0]}' like the previous episode's Short; pick another opening pose")
     if len(set(sp)) < 4: raise SystemExit(f"short: only {len(set(sp))} poses ({sorted(set(sp))}); use at least 4")
+    if "full" not in ep: return       # a Short-only episode (a part 2)
     fp = [l["pose"] for l in ep["full"]["lines"]]
     share = sum(p in ("thinking", "stand") for p in fp) / max(1, len(fp))
     if share > 0.5: raise SystemExit(f"full: thinking + stand on {share:.0%} of lines; act the lines out with other poses")

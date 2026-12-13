@@ -1,0 +1,216 @@
+{
+ "n": 104,
+ "slug": "04b-subah-5-minute-part-2",
+ "topic": "Subah 5 minute, Part 2: 3 nayi exercises (sirf Short; Video 4 ka agla hissa)",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "flex",
+    "cap": "Subah ke paanch minute aasaan lagne lage? To ye raha Part 2: teen nayi exercises, saman phir bhi nahi!",
+    "tts": "सुबह के पाँच मिनट आसान लगने लगे? तो ये रहा पार्ट टू: तीन नई एक्सरसाइज़, सामान फिर भी नहीं!",
+    "show": [
+     {
+      "h3": "SUBAH 5 MINUTE",
+      "at": "@"
+     },
+     {
+      "h1": "[PART 2]",
+      "xl": true,
+      "at": "part"
+     },
+     {
+      "chip": "3 NAYI EXERCISES",
+      "c": "dark",
+      "at": "teen"
+     },
+     {
+      "sticker": "🔥",
+      "at": "nayi"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "stand",
+    "cap": "Pehli: jumping jacks. Haath upar, pair khule, phir wapas. Ghutne dukhte hain to koodo mat, ek ek pair bahar nikaalo.",
+    "tts": "पहली: जंपिंग जैक्स। हाथ ऊपर, पैर खुले, फिर वापस। घुटने दुखते हैं तो कूदो मत, एक एक पैर बाहर निकालो।",
+    "show": [
+     {
+      "num": 1,
+      "title": "JUMPING JACKS",
+      "at": "pehli"
+     },
+     {
+      "chip": "HAATH UPAR, PAIR KHULE",
+      "c": "green",
+      "at": "haath"
+     },
+     {
+      "chip": "GHUTNE DUKHTE? KOODO MAT",
+      "c": "red",
+      "at": "ghutne"
+     }
+    ],
+    "act": [
+     [
+      "jumping",
+      "jump"
+     ],
+     [
+      "mat",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "walking",
+    "cap": "Doosri: lunges. Ek pair peeche le jao, aur dono ghutne mod kar neeche jao. Phir doosra pair.",
+    "tts": "दूसरी: लंजेस। एक पैर पीछे ले जाओ, और दोनों घुटने मोड़ कर नीचे जाओ। फिर दूसरा पैर।",
+    "show": [
+     {
+      "num": 2,
+      "title": "LUNGES",
+      "at": "doosri"
+     },
+     {
+      "chip": "EK PAIR PEECHE",
+      "c": "green",
+      "at": "peeche"
+     },
+     {
+      "chip": "PHIR DOOSRA PAIR",
+      "c": "dark",
+      "at": "phir"
+     }
+    ],
+    "act": [
+     [
+      "lunges",
+      "squat"
+     ]
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "squat",
+    "flip": true,
+    "cap": "Teesri: wall sit. Deewar se kamar laga kar aise baitho jaise kursi par baithe ho. Bees second tak aise hi rehna.",
+    "tts": "तीसरी: वॉल सिट। दीवार से कमर लगा कर ऐसे बैठो जैसे कुर्सी पर बैठे हो। बीस सेकंड तक ऐसे ही रहना।",
+    "show": [
+     {
+      "num": 3,
+      "title": "WALL SIT",
+      "at": "teesri"
+     },
+     {
+      "sticker": "🧱",
+      "at": "deewar"
+     },
+     {
+      "h1": "[20] SECOND",
+      "at": "bees"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "explaining",
+    "cap": "Pehle wale paanch minute ke baad ye teen bhi karo: har ek chaalees second, phir bees second aaram.",
+    "tts": "पहले वाले पाँच मिनट के बाद ये तीन भी करो: हर एक चालीस सेकंड, फिर बीस सेकंड आराम।",
+    "show": [
+     {
+      "h3": "5 MINUTE KE BAAD:",
+      "at": "@"
+     },
+     {
+      "h1": "[40] SEC KAAM",
+      "at": "chaalees"
+     },
+     {
+      "h2": "20 SEC AARAM",
+      "at": "bees"
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "thinking",
+    "cap": "Ghutnon, kamar ya BP ka masla ho, to pehle doctor se poocho. Dard ho to wahin ruk jao.",
+    "tts": "घुटनों, कमर या बीपी का मसला हो, तो पहले डॉक्टर से पूछो। दर्द हो तो वहीं रुक जाओ।",
+    "show": [
+     {
+      "plus": true,
+      "at": "@"
+     },
+     {
+      "chip": "PEHLE DOCTOR SE POOCHO",
+      "c": "dark",
+      "at": "doctor"
+     },
+     {
+      "chip": "DARD HO TO RUK JAO",
+      "c": "red",
+      "at": "dard"
+     }
+    ]
+   },
+   {
+    "id": "s7",
+    "pose": "pointing",
+    "cap": "Saat din ka challenge chal raha hai? Comment mein likho aaj kaunsa din hai! Part 1 ki poori video bhi dekho. Kasrat Lab follow karo!",
+    "tts": "सात दिन का चैलेंज चल रहा है? कमेंट में लिखो आज कौनसा दिन है! पार्ट वन की पूरी वीडियो भी देखो। कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "7 DIN KA [CHALLENGE]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT: AAJ KAUNSA DIN?",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "next": "part"
+     },
+     {
+      "chip": "PART 1: POORI VIDEO",
+      "c": "green",
+      "at": "part"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ],
+  "cuts": {
+   "s3": [
+    null,
+    21.14
+   ],
+   "s4": [
+    21.83,
+    null
+   ],
+   "s6": [
+    null,
+    39.41
+   ],
+   "s7": [
+    39.94,
+    null
+   ]
+  }
+ }
+}
