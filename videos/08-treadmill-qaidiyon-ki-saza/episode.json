@@ -134,6 +134,16 @@
       "h1": "PAISE DE KAR [KHUD!]",
       "at": "paise"
      }
+    ],
+    "act": [
+     [
+      "twist",
+      "spin"
+     ],
+     [
+      "paise",
+      "pointing"
+     ]
     ]
    },
    {
@@ -199,7 +209,17 @@
      "flex"
     ]
    }
-  ]
+  ],
+  "cuts": {
+   "s6": [
+    null,
+    37.45
+   ],
+   "s7": [
+    37.66,
+    null
+   ]
+  }
  },
  "full": {
   "chapters": [
@@ -402,7 +422,7 @@
      },
      {
       "count": 24,
-      "fmt": "[{n}] QAIDI EK SAATH",
+      "fmt": "{n} QAIDI EK SAATH",
       "at": "24"
      }
     ]
@@ -523,7 +543,7 @@
      },
      {
       "count": 109,
-      "fmt": "[{n}] / 200 JAILON MEIN",
+      "fmt": "{n} / 200 JAILON MEIN",
       "at": "109"
      }
     ]
@@ -793,7 +813,7 @@
      },
      {
       "count": 150,
-      "fmt": "[{n}] MINUTE HAFTE MEIN",
+      "fmt": "{n} MINUTE HAFTE MEIN",
       "at": "150"
      }
     ]
@@ -988,7 +1008,7 @@
     "id": "l34",
     "ch": 5,
     "pose": "pointing",
-    "cap": "Aap treadmill par chalte ho ya bahar walk karte ho? Comment mein batao!",
+    "cap": "Aap treadmill par chalte ho ya bahar walk karte ho?",
     "tts": "आप ट्रेडमिल पर चलते हो या बाहर वॉक करते हो? कमेंट में बताओ!",
     "show": [
      {
@@ -998,7 +1018,7 @@
      {
       "chip": "COMMENT MEIN BATAO",
       "c": "dark",
-      "at": "comment"
+      "at": "bahar"
      }
     ]
    },
@@ -1020,7 +1040,41 @@
      }
     ]
    }
-  ]
+  ],
+  "cuts": {
+   "l11": [
+    null,
+    62.32
+   ],
+   "l12": [
+    62.9,
+    66.2
+   ],
+   "l18": [
+    null,
+    20.95
+   ],
+   "l19": [
+    21.45,
+    null
+   ],
+   "l21": [
+    null,
+    40.0
+   ],
+   "l22": [
+    40.5,
+    45.35
+   ],
+   "l29": [
+    null,
+    79.6
+   ],
+   "l30": [
+    80.1,
+    83.8
+   ]
+  }
  },
  "thumbs": {
   "A": {
