@@ -38,7 +38,7 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 | 5 | ✅ Sachi kahani: London ki bus ne bataya dil ka raaz (1949, driver vs conductor) | "1949, London. Ek doctor ki team bus mein seedhiyan ginti thi. Kyun?" |
 | 6 | ✅ Squat sahi kaise karein (3 aam ghaltiyan) | "Squat se ghutne dukhte hain? Tareeqa ghalat hai!" |
 | 7 | ✅ Kahani: Rafiq chacha ki sardi wali tond (sardi mein wazan kyun badhta hai + ghar par 10 minute ki warzish) | "Rafiq chacha ki jacket ka button... tadaak se toot gaya!" |
-| 8 | Sachi kahani: treadmill pehle qaidiyon ki saza thi (1818) | "Jis machine par aap daudte ho, woh qaidiyon ki saza thi!" |
+| 8 | ✅ Sachi kahani: treadmill pehle qaidiyon ki saza thi (1818) + roz kitni der chalna chahiye | "Jis machine par aap daudte ho, woh qaidiyon ki saza thi!" |
 | 9 | Thand mein warm-up kyun zaroori (3 minute ka warm-up) | "Thand mein seedha exercise? Pehle ye 3 minute!" |
 | 10 | Kahani: Office wale Asif ki akdi kamar (kursi par baith kar 3 exercises) | "8 ghante kursi... aur ek din Asif uth hi na saka!" |
 | 11 | Push-up ki 3 aam ghaltiyan | "Push-up karte ho? Ye ghalti to nahi kar rahe?" |

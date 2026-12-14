@@ -1,0 +1,162 @@
+[
+ {
+  "t": 0.998,
+  "kind": "pop",
+  "label": "s1 pointing"
+ },
+ {
+  "t": 1.426,
+  "kind": "pop",
+  "label": "#s1-e2"
+ },
+ {
+  "t": 2.944,
+  "kind": "pop",
+  "label": "#s1-e3"
+ },
+ {
+  "t": 3.644,
+  "kind": "pop",
+  "label": "s1 surprised"
+ },
+ {
+  "t": 4.669,
+  "kind": "pop",
+  "label": "#s1-e4"
+ },
+ {
+  "t": 5.27,
+  "kind": "whoosh",
+  "label": "s2 in"
+ },
+ {
+  "t": 5.95,
+  "kind": "pop",
+  "label": "#s2-e1"
+ },
+ {
+  "t": 8.827,
+  "kind": "pop",
+  "label": "#s2-e2"
+ },
+ {
+  "t": 9.813,
+  "kind": "pop",
+  "label": "#s2-e3"
+ },
+ {
+  "t": 10.838,
+  "kind": "whoosh",
+  "label": "s3 in"
+ },
+ {
+  "t": 11.478,
+  "kind": "pop",
+  "label": "#s3-e1"
+ },
+ {
+  "t": 12.148,
+  "kind": "pop",
+  "label": "#s3-e2"
+ },
+ {
+  "t": 14.94,
+  "kind": "pop",
+  "label": "#s3-e3"
+ },
+ {
+  "t": 15.794,
+  "kind": "pop",
+  "label": "#s3-e4"
+ },
+ {
+  "t": 17.346,
+  "kind": "pop",
+  "label": "s3 walking"
+ },
+ {
+  "t": 17.719,
+  "kind": "whoosh",
+  "label": "s4 in"
+ },
+ {
+  "t": 19.405,
+  "kind": "pop",
+  "label": "#s4-e1"
+ },
+ {
+  "t": 23.587,
+  "kind": "pop",
+  "label": "#s4-e3"
+ },
+ {
+  "t": 23.606,
+  "kind": "whoosh",
+  "label": "s5 in"
+ },
+ {
+  "t": 24.286,
+  "kind": "pop",
+  "label": "#s5-e1"
+ },
+ {
+  "t": 25.276,
+  "kind": "pop",
+  "label": "#s5-e2"
+ },
+ {
+  "t": 27.657,
+  "kind": "pop",
+  "label": "#s5-e3"
+ },
+ {
+  "t": 30.518,
+  "kind": "whoosh",
+  "label": "s6 in"
+ },
+ {
+  "t": 31.397,
+  "kind": "pop",
+  "label": "#s6-e1"
+ },
+ {
+  "t": 32.235,
+  "kind": "pop",
+  "label": "#s6-e2"
+ },
+ {
+  "t": 34.729,
+  "kind": "pop",
+  "label": "s6 pointing"
+ },
+ {
+  "t": 36.003,
+  "kind": "pop",
+  "label": "#s6-e3"
+ },
+ {
+  "t": 37.333,
+  "kind": "pop",
+  "label": "#s6-e4"
+ },
+ {
+  "t": 37.688,
+  "kind": "whoosh",
+  "label": "s7 in"
+ },
+ {
+  "t": 40.648,
+  "kind": "pop",
+  "label": "#s7-e2"
+ },
+ {
+  "t": 41.621,
+  "kind": "pop",
+  "label": "#s7-e3"
+ },
+ {
+  "t": 43.351,
+  "kind": "pop",
+  "label": "#s7-e4"
+ }
+]
