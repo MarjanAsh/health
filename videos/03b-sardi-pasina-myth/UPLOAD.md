@@ -1,6 +1,6 @@
 # Short upload: "Sardi mein pasina nahi aaya, to warzish bekaar?" (copy-paste ke liye)
 
-Ye **sirf ek Short** hai (lambi video nahi). Video 3 (sardiyon mein exercise) ka saathi.
+Ye **sirf ek Short** hai: akela upload hoga. Is mein kisi lambi video ka zikr nahi (na awaaz mein, na screen par, na description mein).
 
 | | File | Lambai |
 |---|---|---|
@@ -39,7 +39,7 @@ sardi mein exercise, sardiyon mein exercise, pasina aur charbi, pasine se wazan 
 | | Kya karein |
 |---|---|
 | Audience | "No, it's not made for kids" |
-| **Related video** | **"Sardiyon Mein Exercise Kaise Karein? 4 Bahane + 10 Minute Ghar Ka Routine" (Video 3 ki lambi video)** |
+| Related video (chahein to) | "Sardiyon Mein Exercise Kaise Karein? 4 Bahane + 10 Minute Ghar Ka Routine" (Video 3 ki lambi video). Na lagayein to bhi theek |
 | Cover (thumbnail frame) | 1-3 second ke darmiyan wala frame (bada **"PASINA NAHI AAYA?"**) |
 | Waqt | Dopahar 1-2 baje, ya raat 7-9 baje (us din ke doosre Short se alag waqt par) |
 

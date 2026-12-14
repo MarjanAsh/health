@@ -1,6 +1,6 @@
 # Short upload: "Roz 10,000 kadam ka sach" (copy-paste ke liye)
 
-Ye **sirf ek Short** hai (lambi video nahi). Video 8 (treadmill, roz kitni der chalna chahiye) ka saathi.
+Ye **sirf ek Short** hai: akela upload hoga. Is mein kisi lambi video ka zikr nahi (na awaaz mein, na screen par, na description mein).
 
 | | File | Lambai |
 |---|---|---|
@@ -39,7 +39,7 @@ roz kitna paidal chalna chahiye, roz kitne kadam chalna chahiye, 10000 steps, 10
 | | Kya karein |
 |---|---|
 | Audience | "No, it's not made for kids" |
-| **Related video** | **"Treadmill Pehle Qaidiyon Ki Saza Thi! Sachi Kahani..." (Video 8 ki lambi video)**. Agar woh abhi upload nahi hui, to "Seedhi Chadhne Ke Fayde..." (Video 5 ki lambi video) |
+| Related video (chahein to) | "Treadmill Pehle Qaidiyon Ki Saza Thi! Sachi Kahani..." (Video 8 ki lambi video). Agar woh abhi upload nahi hui, to "Seedhi Chadhne Ke Fayde..." (Video 5 ki lambi video). Na lagayein to bhi theek |
 | Cover (thumbnail frame) | 1-3 second ke darmiyan wala frame (bada **"ROZ 10,000 KADAM?"**) |
 | Waqt | Dopahar 1-2 baje, ya raat 7-9 baje (us din ke doosre Short se alag waqt par) |
 
