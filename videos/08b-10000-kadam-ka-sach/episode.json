@@ -1,0 +1,155 @@
+{
+ "n": 108,
+ "slug": "08b-10000-kadam-ka-sach",
+ "topic": "Sirf Short: roz 10,000 kadam ka number kahan se aaya (1965 Japan ki machine) aur research kya kehti hai; Video 8 ka saathi",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "pointing",
+    "cap": "Roz 10,000 kadam zaroori? Ye number doctor ne nahi, ek machine ki advertisement ne diya tha!",
+    "tts": "रोज़ दस हज़ार क़दम ज़रूरी? ये नंबर डॉक्टर ने नहीं, एक मशीन की एडवर्टाइज़मेंट ने दिया था!",
+    "show": [
+     {
+      "h1": "ROZ [10,000] KADAM?",
+      "xl": true,
+      "at": "roz"
+     },
+     {
+      "sticker": "👣",
+      "at": "kadam"
+     },
+     {
+      "chip": "DOCTOR NAHI, ADVERTISEMENT!",
+      "c": "red",
+      "at": "doctor"
+     }
+    ],
+    "pose2": [
+     "advertisement",
+     "surprised"
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "explaining",
+    "cap": "1965, Japan. Ek company ne kadam ginne wali machine banayi, naam rakha: das hazaar kadam meter!",
+    "tts": "उन्नीस सौ पैंसठ, जापान। एक कंपनी ने क़दम गिनने वाली मशीन बनाई, नाम रखा: दस हज़ार क़दम मीटर!",
+    "show": [
+     {
+      "h1": "[1965], JAPAN",
+      "at": "1965"
+     },
+     {
+      "sticker": "⏱️",
+      "at": "machine"
+     },
+     {
+      "chip": "NAAM: 10,000 KADAM METER",
+      "c": "dark",
+      "at": "naam"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "thinking",
+    "cap": "Harvard ki ek researcher kehti hain: us waqt is number par koi research hui hi nahi thi.",
+    "tts": "हार्वर्ड की एक रिसर्चर कहती हैं: उस वक़्त इस नंबर पर कोई रिसर्च हुई ही नहीं थी।",
+    "show": [
+     {
+      "sticker": "🔬",
+      "at": "harvard"
+     },
+     {
+      "h2": "HARVARD KI RESEARCHER:",
+      "at": "harvard"
+     },
+     {
+      "chip": "TAB KOI RESEARCH NAHI HUI THI",
+      "c": "red",
+      "at": "koi"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "surprised",
+    "cap": "Phir 15 studies ka nateeja aaya: 60 se upar walon ka faida 6 se 8 hazaar kadam tak, aur kam umar walon ka 8 se 10 hazaar tak.",
+    "tts": "फिर पंद्रह स्टडीज़ का नतीजा आया: साठ से ऊपर वालों का फ़ायदा छह से आठ हज़ार क़दम तक, और कम उम्र वालों का आठ से दस हज़ार तक।",
+    "show": [
+     {
+      "h3": "15 STUDIES KA NATEEJA:",
+      "at": "nateeja"
+     },
+     {
+      "vs": [
+       {
+        "e": "👴",
+        "label": "60+ UMAR",
+        "val": "6-8 HAZAAR",
+        "c": "green",
+        "at": "60"
+       },
+       {
+        "e": "🧑",
+        "label": "60 SE KAM",
+        "val": "8-10 HAZAAR",
+        "c": "green",
+        "at": "kam"
+       }
+      ],
+      "mid": "VS",
+      "mid_at": "kam"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "walking",
+    "cap": "Kam chalte ho? Koi baat nahi. Aaj se roz thoda zyada. Har kadam ginta hai!",
+    "tts": "कम चलते हो? कोई बात नहीं। आज से रोज़ थोड़ा ज़्यादा। हर क़दम गिनता है!",
+    "show": [
+     {
+      "chip": "AAJ SE ROZ THODA ZYADA",
+      "c": "green",
+      "at": "aaj"
+     },
+     {
+      "h1": "HAR KADAM [GINTA HAI!]",
+      "at": "har"
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "pointing",
+    "cap": "Aap roz kitne kadam chalte ho? Comment karo! Kasrat Lab follow karo!",
+    "tts": "आप रोज़ कितने क़दम चलते हो? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP ROZ [KITNE KADAM?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ]
+ }
+}

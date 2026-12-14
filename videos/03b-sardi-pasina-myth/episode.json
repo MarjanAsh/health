@@ -1,0 +1,158 @@
+{
+ "n": 103,
+ "slug": "03b-sardi-pasina-myth",
+ "topic": "Sirf Short: sardi mein pasina nahi aaya to warzish bekaar? (myth); Video 3 ka saathi",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "squat",
+    "cap": "Sardi mein warzish ki, aur pasina aaya hi nahi. To kya sab bekaar gaya?",
+    "tts": "सर्दी में वर्ज़िश की, और पसीना आया ही नहीं। तो क्या सब बेकार गया?",
+    "show": [
+     {
+      "sticker": "🥶",
+      "at": "sardi"
+     },
+     {
+      "h1": "PASINA [NAHI] AAYA?",
+      "xl": true,
+      "at": "pasina"
+     },
+     {
+      "chip": "SAB BEKAAR?",
+      "c": "red",
+      "at": "bekaar"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "pointing",
+    "cap": "Bilkul nahi! Pasina jism ko thanda karta hai. Charbi pasine se nahi, mehnat se jalti hai.",
+    "tts": "बिल्कुल नहीं! पसीना जिस्म को ठंडा करता है। चर्बी पसीने से नहीं, मेहनत से जलती है।",
+    "show": [
+     {
+      "h1": "BILKUL [NAHI!]",
+      "at": "bilkul"
+     },
+     {
+      "sticker": "💧",
+      "at": "pasina"
+     },
+     {
+      "chip": "PASINA = JISM KO THANDA KARNA",
+      "c": "dark",
+      "at": "thanda"
+     },
+     {
+      "chip": "CHARBI MEHNAT SE JALTI HAI",
+      "c": "green",
+      "at": "mehnat"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "explaining",
+    "cap": "Thand mein jism khud thanda rehta hai, to pasina kam aata hai. Magar calories phir bhi jalti hain.",
+    "tts": "ठंड में जिस्म ख़ुद ठंडा रहता है, तो पसीना कम आता है। मगर कैलोरीज़ फिर भी जलती हैं।",
+    "show": [
+     {
+      "sticker": "❄️",
+      "at": "thand"
+     },
+     {
+      "pills": [
+       [
+        "PASINA KAM",
+        "pasina"
+       ],
+       [
+        "CALORIES PHIR BHI JALI",
+        "calories"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "surprised",
+    "cap": "Aur jo wazan pasine se ghatta hai, wo paani hai. Paani piyo, wapas aa jaata hai!",
+    "tts": "और जो वज़न पसीने से घटता है, वो पानी है। पानी पियो, वापस आ जाता है!",
+    "show": [
+     {
+      "h2": "PASINE WALA WAZAN = [PAANI]",
+      "at": "wazan"
+     },
+     {
+      "chip": "PAANI PIYO, WAPAS!",
+      "c": "red",
+      "at": "wapas"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "walking",
+    "cap": "Asal naap: saans thodi tez, baat kar sako, gaana nahi. Aur sardi mein bhi paani piyo.",
+    "tts": "असल नाप: साँस थोड़ी तेज़, बात कर सको, गाना नहीं। और सर्दी में भी पानी पियो।",
+    "show": [
+     {
+      "h3": "ASAL NAAP:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "SAANS THODI TEZ",
+        "saans",
+        "ok"
+       ],
+       [
+        "BAAT HAAN, GAANA NAHI",
+        "baat",
+        "ok"
+       ],
+       [
+        "SARDI MEIN BHI PAANI",
+        "paani",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "stand",
+    "cap": "Sardi mein aap kaunsi warzish karte ho? Comment karo! Kasrat Lab follow karo!",
+    "tts": "सर्दी में आप कौन सी वर्ज़िश करते हो? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP KI [SARDI WALI WARZISH?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ]
+ }
+}
