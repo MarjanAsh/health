@@ -4,7 +4,7 @@ Ye **sirf ek Short** hai: akela upload hoga. Is mein kisi lambi video ka zikr na
 
 | | File | Lambai |
 |---|---|---|
-| Short (9:16) | `videos/08b-10000-kadam-ka-sach/short/renders/kasrat-lab-08b-10000-kadam-ka-sach-short.mp4` | LAMBAI second |
+| Short (9:16) | `videos/08b-10000-kadam-ka-sach/short/renders/kasrat-lab-08b-10000-kadam-ka-sach-short.mp4` | 34 second |
 
 ## Title
 

@@ -4,7 +4,7 @@ Ye **sirf ek Short** hai: akela upload hoga. Is mein kisi lambi video ka zikr na
 
 | | File | Lambai |
 |---|---|---|
-| Short (9:16) | `videos/03b-sardi-pasina-myth/short/renders/kasrat-lab-03b-sardi-pasina-myth-short.mp4` | LAMBAI second |
+| Short (9:16) | `videos/03b-sardi-pasina-myth/short/renders/kasrat-lab-03b-sardi-pasina-myth-short.mp4` | 29 second |
 
 ## Title
 
