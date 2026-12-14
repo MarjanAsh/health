@@ -1,0 +1,1124 @@
+{
+ "n": 8,
+ "slug": "08-treadmill-qaidiyon-ki-saza",
+ "topic": "Sachi kahani: treadmill pehle qaidiyon ki saza thi (England, 1818). Saza se sehat ki machine tak, aur roz kitni der chalna chahiye",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "walking",
+    "cap": "Jis machine par aap roz chalte ho, wo kabhi qaidiyon ki saza thi! Ye sachi kahani hai.",
+    "tts": "जिस मशीन पर आप रोज़ चलते हो, वो कभी क़ैदियों की सज़ा थी! ये सच्ची कहानी है।",
+    "show": [
+     {
+      "h3": "TREADMILL",
+      "at": "@"
+     },
+     {
+      "sticker": "🏃",
+      "at": "chalte"
+     },
+     {
+      "h1": "[QAIDIYON] KI SAZA!",
+      "xl": true,
+      "at": "qaidiyon"
+     },
+     {
+      "chip": "SACHI KAHANI",
+      "c": "green",
+      "at": "sachi"
+     }
+    ],
+    "pose2": [
+     "saza",
+     "surprised"
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "stand",
+    "cap": "1818, England. Jail mein qaidi saara din bekaar baithe rehte the.",
+    "tts": "अठारह सौ अठारह, इंग्लैंड। जेल में क़ैदी सारा दिन बेकार बैठे रहते थे।",
+    "show": [
+     {
+      "h1": "[1818], ENGLAND",
+      "at": "1818"
+     },
+     {
+      "sticker": "⛓️",
+      "at": "qaidi"
+     },
+     {
+      "chip": "QAIDI BEKAAR",
+      "c": "red",
+      "at": "bekaar"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "explaining",
+    "cap": "Engineer William Cubitt ne ek bada pahiya banaya, jis par seedhiyan thin. Qaidi ghanton us par chadhte rehte!",
+    "tts": "इंजीनियर विलियम क्यूबिट ने एक बड़ा पहिया बनाया, जिस पर सीढ़ियाँ थीं। क़ैदी घंटों उस पर चढ़ते रहते!",
+    "show": [
+     {
+      "sticker": "👷",
+      "at": "engineer"
+     },
+     {
+      "h2": "WILLIAM [CUBITT]",
+      "at": "william"
+     },
+     {
+      "sticker": "🪜",
+      "at": "seedhiyan"
+     },
+     {
+      "chip": "KHATAM NA HONE WALI SEEDHI",
+      "c": "dark",
+      "at": "qaidi"
+     }
+    ],
+    "act": [
+     [
+      "chadhte",
+      "walking"
+     ]
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "squat",
+    "cap": "Garmiyon mein 10 ghante roz! Aur kai jagah ye pahiya kuch nahi peesta tha, bas hawa!",
+    "tts": "गर्मियों में दस घंटे रोज़! और कई जगह ये पहिया कुछ नहीं पीसता था, बस हवा!",
+    "show": [
+     {
+      "h1": "ROZ [10] GHANTE",
+      "at": "10"
+     },
+     {
+      "h1": "[HAWA] PEESNA!",
+      "at": "hawa"
+     },
+     {
+      "sticker": "💨",
+      "at": "hawa"
+     }
+    ],
+    "act": [
+     [
+      "hawa",
+      "puff"
+     ]
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "surprised",
+    "cap": "1902 tak ye saza band ho gayi. Magar twist ye hai: aaj log paise de kar khud is par chalte hain!",
+    "tts": "उन्नीस सौ दो तक ये सज़ा बंद हो गई। मगर ट्विस्ट ये है: आज लोग पैसे दे कर ख़ुद इस पर चलते हैं!",
+    "show": [
+     {
+      "chip": "1902: SAZA BAND",
+      "c": "green",
+      "at": "1902"
+     },
+     {
+      "h3": "TWIST:",
+      "at": "twist"
+     },
+     {
+      "h1": "PAISE DE KAR [KHUD!]",
+      "at": "paise"
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "flex",
+    "cap": "Aaj hospital mein dil ka test bhi isi par hota hai. Aur aap ko bas chahiye: hafte mein 150 minute tez walk!",
+    "tts": "आज हॉस्पिटल में दिल का टेस्ट भी इसी पर होता है। और आप को बस चाहिए: हफ़्ते में एक सौ पचास मिनट तेज़ वॉक!",
+    "show": [
+     {
+      "sticker": "🏥",
+      "at": "hospital"
+     },
+     {
+      "chip": "TREADMILL TEST: DIL KI JAANCH",
+      "c": "dark",
+      "at": "dil"
+     },
+     {
+      "next": "aur"
+     },
+     {
+      "h1": "HAFTE MEIN [150] MINUTE",
+      "at": "hafte"
+     },
+     {
+      "chip": "TEZ WALK",
+      "c": "green",
+      "at": "tez"
+     }
+    ]
+   },
+   {
+    "id": "s7",
+    "pose": "pointing",
+    "cap": "Aap treadmill par chalte ho ya bahar? Comment karo! Poori kahani lambi video mein. Kasrat Lab follow karo!",
+    "tts": "आप ट्रेडमिल पर चलते हो या बाहर? कमेंट करो! पूरी कहानी लंबी वीडियो में। कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "TREADMILL YA [BAHAR?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "next": "poori"
+     },
+     {
+      "chip": "POORI KAHANI: LAMBI VIDEO",
+      "c": "green",
+      "at": "poori"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ]
+ },
+ "full": {
+  "chapters": [
+   {
+    "n": 0,
+    "pill": "KASRAT LAB",
+    "yt": "Shuruaat: saza wali machine"
+   },
+   {
+    "n": 1,
+    "title": "JAIL KA PAHIYA",
+    "label": "HISSA 1",
+    "yt": "1818: jail ka pahiya"
+   },
+   {
+    "n": 2,
+    "title": "HAWA PEESNA",
+    "label": "HISSA 2",
+    "yt": "Roz ghanton ki chadhai, aur hawa peesna"
+   },
+   {
+    "n": 3,
+    "title": "SAZA SE SEHAT",
+    "label": "HISSA 3",
+    "yt": "Twist: saza se sehat ki machine"
+   },
+   {
+    "n": 4,
+    "title": "KITNA CHALEIN?",
+    "label": "HISSA 4",
+    "yt": "Roz kitni der chalna chahiye"
+   },
+   {
+    "n": 5,
+    "title": "DHYAN RAKHO",
+    "label": "AAKHIR MEIN",
+    "yt": "Dhyan rakho"
+   }
+  ],
+  "lines": [
+   {
+    "id": "l01",
+    "ch": 0,
+    "pose": "walking",
+    "cap": "Jis machine par aap gym mein chalte ho, wo kabhi qaidiyon ki saza thi!",
+    "tts": "जिस मशीन पर आप जिम में चलते हो, वो कभी क़ैदियों की सज़ा थी!",
+    "show": [
+     {
+      "h3": "TREADMILL",
+      "at": "@"
+     },
+     {
+      "sticker": "🏃",
+      "at": "chalte"
+     },
+     {
+      "h1": "[QAIDIYON] KI SAZA!",
+      "xl": true,
+      "at": "qaidiyon"
+     }
+    ],
+    "pose2": [
+     "saza",
+     "surprised"
+    ]
+   },
+   {
+    "id": "l02",
+    "ch": 0,
+    "pose": "explaining",
+    "cap": "Ye sachi kahani hai: 1818 ke England ki, ek engineer ki, aur ek bade pahiye ki.",
+    "tts": "ये सच्ची कहानी है: अठारह सौ अठारह के इंग्लैंड की, एक इंजीनियर की, और एक बड़े पहिये की।",
+    "show": [
+     {
+      "chip": "SACHI KAHANI",
+      "c": "green",
+      "at": "sachi"
+     },
+     {
+      "h2": "[1818], ENGLAND",
+      "at": "1818"
+     },
+     {
+      "sticker": "👷",
+      "at": "engineer"
+     }
+    ]
+   },
+   {
+    "id": "l03",
+    "ch": 0,
+    "pose": "flex",
+    "cap": "Aur aakhir mein ye bhi bataunga ke treadmill ho ya walk, roz kitni der chalna chahiye.",
+    "tts": "और आख़िर में ये भी बताऊँगा कि ट्रेडमिल हो या वॉक, रोज़ कितनी देर चलना चाहिए।",
+    "show": [
+     {
+      "h3": "AAKHIR MEIN:",
+      "at": "aakhir"
+     },
+     {
+      "h2": "ROZ KITNI DER [CHALEIN?]",
+      "at": "kitni"
+     }
+    ]
+   },
+   {
+    "id": "l04",
+    "ch": 1,
+    "pose": "thinking",
+    "cap": "Us zamane mein England ki jailon mein qaidi saara din bekaar baithe rehte the.",
+    "tts": "उस ज़माने में इंग्लैंड की जेलों में क़ैदी सारा दिन बेकार बैठे रहते थे।",
+    "show": [
+     {
+      "sticker": "⛓️",
+      "at": "qaidi"
+     },
+     {
+      "chip": "QAIDI SAARA DIN BEKAAR",
+      "c": "red",
+      "at": "bekaar"
+     }
+    ]
+   },
+   {
+    "id": "l05",
+    "ch": 1,
+    "pose": "explaining",
+    "cap": "Ek engineer, William Cubitt, ne ye dekha. Wo ek chakki wale ka beta tha.",
+    "tts": "एक इंजीनियर, विलियम क्यूबिट, ने ये देखा। वो एक चक्की वाले का बेटा था।",
+    "show": [
+     {
+      "sticker": "👷",
+      "at": "engineer"
+     },
+     {
+      "h2": "WILLIAM [CUBITT]",
+      "at": "william"
+     },
+     {
+      "chip": "CHAKKI WALE KA BETA",
+      "c": "dark",
+      "at": "chakki"
+     }
+    ]
+   },
+   {
+    "id": "l06",
+    "ch": 1,
+    "pose": "pointing",
+    "cap": "Us ne socha: qaidiyon ki taaqat se chakki kyun na chalayi jaye?",
+    "tts": "उस ने सोचा: क़ैदियों की ताक़त से चक्की क्यों न चलाई जाए?",
+    "show": [
+     {
+      "h2": "QAIDIYON KI TAAQAT",
+      "at": "qaidiyon"
+     },
+     {
+      "sticker": "🌾",
+      "at": "chakki"
+     },
+     {
+      "chip": "= CHAKKI CHALE!",
+      "c": "green",
+      "at": "chakki"
+     }
+    ]
+   },
+   {
+    "id": "l07",
+    "ch": 1,
+    "pose": "walking",
+    "cap": "Aur bana ek bada sa pahiya, jis par seedhiyan lagi thin. Qaidi chadhte jaate, aur pahiya ghoomta jaata.",
+    "tts": "और बना एक बड़ा सा पहिया, जिस पर सीढ़ियाँ लगी थीं। क़ैदी चढ़ते जाते, और पहिया घूमता जाता।",
+    "show": [
+     {
+      "sticker": "🪜",
+      "at": "seedhiyan"
+     },
+     {
+      "h2": "KHATAM NA HONE WALI [SEEDHI]",
+      "at": "qaidi"
+     },
+     {
+      "chip": "PAHIYA GHOOMTA JAATA",
+      "c": "dark",
+      "at": "ghoomta"
+     }
+    ]
+   },
+   {
+    "id": "l08",
+    "ch": 1,
+    "pose": "stand",
+    "cap": "London ki Brixton jail mein aisa pahiya 1821 mein laga. Ek saath 24 qaidi tak us par chadhte the.",
+    "tts": "लंदन की ब्रिक्सटन जेल में ऐसा पहिया अठारह सौ इक्कीस में लगा। एक साथ चौबीस क़ैदी तक उस पर चढ़ते थे।",
+    "show": [
+     {
+      "h2": "BRIXTON JAIL, [1821]",
+      "at": "brixton"
+     },
+     {
+      "count": 24,
+      "fmt": "[{n}] QAIDI EK SAATH",
+      "at": "24"
+     }
+    ]
+   },
+   {
+    "id": "l09",
+    "ch": 2,
+    "pose": "squat",
+    "cap": "Garmiyon mein 10 ghante roz, sardiyon mein 7 ghante.",
+    "tts": "गर्मियों में दस घंटे रोज़, सर्दियों में सात घंटे।",
+    "show": [
+     {
+      "vs": [
+       {
+        "e": "☀️",
+        "label": "GARMI",
+        "val": "10 GHANTE",
+        "c": "red",
+        "at": "garmiyon"
+       },
+       {
+        "e": "❄️",
+        "label": "SARDI",
+        "val": "7 GHANTE",
+        "c": "dark",
+        "at": "sardiyon"
+       }
+      ],
+      "mid": "ROZ",
+      "mid_at": "roz"
+     }
+    ]
+   },
+   {
+    "id": "l10",
+    "ch": 2,
+    "pose": "surprised",
+    "cap": "Ye roz 1500 se 4000 meter ki chadhai ke barabar tha. Yaani kabhi taqreeban aadha Everest, roz!",
+    "tts": "ये रोज़ पंद्रह सौ से चार हज़ार मीटर की चढ़ाई के बराबर था। यानी कभी तक़रीबन आधा एवरेस्ट, रोज़!",
+    "show": [
+     {
+      "h2": "ROZ [1500-4000] METER",
+      "at": "1500"
+     },
+     {
+      "sticker": "🏔️",
+      "at": "everest"
+     },
+     {
+      "h1": "AADHA [EVEREST!]",
+      "at": "aadha"
+     }
+    ]
+   },
+   {
+    "id": "l11",
+    "ch": 2,
+    "pose": "explaining",
+    "cap": "Shuru mein is se anaaj peesa jaata ya paani nikala jaata. Magar baad mein kai jagah ye bas hawa peesta tha!",
+    "tts": "शुरू में इस से अनाज पीसा जाता या पानी निकाला जाता। मगर बाद में कई जगह ये बस हवा पीसता था!",
+    "show": [
+     {
+      "pills": [
+       [
+        "ANAAJ PEESNA",
+        "anaaj"
+       ],
+       [
+        "PAANI NIKALNA",
+        "paani"
+       ]
+      ]
+     },
+     {
+      "h1": "[HAWA] PEESNA!",
+      "at": "hawa"
+     },
+     {
+      "sticker": "💨",
+      "at": "hawa"
+     }
+    ],
+    "act": [
+     [
+      "hawa",
+      "puff"
+     ]
+    ]
+   },
+   {
+    "id": "l12",
+    "ch": 2,
+    "pose": "pointing",
+    "cap": "Qaidiyon ke beech deewarein laga di gayin, taake wo baat bhi na kar saken.",
+    "tts": "क़ैदियों के बीच दीवारें लगा दी गईं, ताकि वो बात भी न कर सकें।",
+    "show": [
+     {
+      "sticker": "🧱",
+      "at": "deewarein"
+     },
+     {
+      "chip": "BAAT KARNA BHI MANA",
+      "c": "red",
+      "at": "baat"
+     }
+    ]
+   },
+   {
+    "id": "l13",
+    "ch": 2,
+    "pose": "stand",
+    "cap": "1842 tak England, Wales aur Scotland ki 200 mein se 109 jailon mein ye pahiya tha.",
+    "tts": "अठारह सौ बयालीस तक इंग्लैंड, वेल्स और स्कॉटलैंड की दो सौ में से एक सौ नौ जेलों में ये पहिया था।",
+    "show": [
+     {
+      "h2": "[1842] TAK",
+      "at": "1842"
+     },
+     {
+      "count": 109,
+      "fmt": "[{n}] / 200 JAILON MEIN",
+      "at": "109"
+     }
+    ]
+   },
+   {
+    "id": "l14",
+    "ch": 2,
+    "pose": "thinking",
+    "cap": "Phir sawaal uthe: is se faida kya? Doctoron ke ek risale ne likha: ye mill faidemand nahi, kabhi nuksaan deh bhi hai.",
+    "tts": "फिर सवाल उठे: इस से फ़ायदा क्या? डॉक्टरों के एक रिसाले ने लिखा: ये मिल फ़ायदेमंद नहीं, कभी नुक़सानदेह भी है।",
+    "show": [
+     {
+      "h2": "FAIDA [KYA?]",
+      "at": "faida"
+     },
+     {
+      "chip": "DOCTORON KA RISALA, 1885",
+      "c": "dark",
+      "at": "risale"
+     },
+     {
+      "chip": "FAIDEMAND NAHI, KABHI NUKSAAN DEH",
+      "c": "red",
+      "at": "faidemand"
+     }
+    ]
+   },
+   {
+    "id": "l15",
+    "ch": 2,
+    "pose": "explaining",
+    "cap": "1898 ke qanoon ke baad, 1902 tak England ki jailon se ye saza khatam ho gayi.",
+    "tts": "अठारह सौ अट्ठानवे के क़ानून के बाद, उन्नीस सौ दो तक इंग्लैंड की जेलों से ये सज़ा ख़त्म हो गई।",
+    "show": [
+     {
+      "strike": [
+       "SAZA KA PAHIYA"
+      ],
+      "at": "@",
+      "x": "khatam",
+      "stamp": "BAND",
+      "stamp_at": "khatam"
+     },
+     {
+      "chip": "1902 TAK KHATAM",
+      "c": "green",
+      "at": "1902"
+     }
+    ]
+   },
+   {
+    "id": "l16",
+    "ch": 3,
+    "pose": "surprised",
+    "cap": "Magar kahani yahan khatam nahi hui. Twist ye hai: saza wali machine waapas aayi, sehat ki machine ban kar!",
+    "tts": "मगर कहानी यहाँ ख़त्म नहीं हुई। ट्विस्ट ये है: सज़ा वाली मशीन वापस आई, सेहत की मशीन बन कर!",
+    "show": [
+     {
+      "h3": "TWIST:",
+      "at": "twist"
+     },
+     {
+      "h1": "SAZA SE [SEHAT] TAK",
+      "at": "sehat"
+     }
+    ],
+    "pose2": [
+     "sehat",
+     "flex"
+    ]
+   },
+   {
+    "id": "l17",
+    "ch": 3,
+    "pose": "explaining",
+    "cap": "1913 mein America mein treadmill jaisi ek training machine ka patent hua.",
+    "tts": "उन्नीस सौ तेरह में अमरीका में ट्रेडमिल जैसी एक ट्रेनिंग मशीन का पेटेंट हुआ।",
+    "show": [
+     {
+      "h2": "[1913], AMERICA",
+      "at": "1913"
+     },
+     {
+      "sticker": "📜",
+      "at": "patent"
+     },
+     {
+      "chip": "TRAINING MACHINE KA PATENT",
+      "c": "dark",
+      "at": "training"
+     }
+    ]
+   },
+   {
+    "id": "l18",
+    "ch": 3,
+    "pose": "pointing",
+    "cap": "Phir 1950 aur 60 ki dahai mein, America ke doctor Robert Bruce ne treadmill par dil ka test banaya.",
+    "tts": "फिर उन्नीस सौ पचास और साठ की दहाई में, अमरीका के डॉक्टर रॉबर्ट ब्रूस ने ट्रेडमिल पर दिल का टेस्ट बनाया।",
+    "show": [
+     {
+      "sticker": "🩺",
+      "at": "doctor"
+     },
+     {
+      "h2": "DR. ROBERT [BRUCE]",
+      "at": "robert"
+     },
+     {
+      "chip": "TREADMILL PAR DIL KA TEST",
+      "c": "green",
+      "at": "dil"
+     }
+    ]
+   },
+   {
+    "id": "l19",
+    "ch": 3,
+    "pose": "walking",
+    "cap": "Chalte chalte raftaar aur chadhai badhti hai, aur doctor dekhta hai ke dil kaise kaam kar raha hai.",
+    "tts": "चलते चलते रफ़्तार और चढ़ाई बढ़ती है, और डॉक्टर देखता है कि दिल कैसे काम कर रहा है।",
+    "show": [
+     {
+      "items": [
+       [
+        "RAFTAAR BADHTI",
+        "raftaar",
+        "ok"
+       ],
+       [
+        "CHADHAI BADHTI",
+        "chadhai",
+        "ok"
+       ],
+       [
+        "DIL KI JAANCH",
+        "dil",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l20",
+    "ch": 3,
+    "pose": "explaining",
+    "cap": "Aaj bhi hospitalon mein ye treadmill test hota hai, aur us ka mashhoor tareeqa unhi ke naam par hai: Bruce protocol.",
+    "tts": "आज भी हॉस्पिटलों में ये ट्रेडमिल टेस्ट होता है, और उस का मशहूर तरीक़ा उन्हीं के नाम पर है: ब्रूस प्रोटोकॉल।",
+    "show": [
+     {
+      "sticker": "🏥",
+      "at": "hospitalon"
+     },
+     {
+      "h2": "AAJ BHI: [TREADMILL TEST]",
+      "at": "treadmill"
+     },
+     {
+      "chip": "BRUCE PROTOCOL",
+      "c": "dark",
+      "at": "bruce"
+     }
+    ]
+   },
+   {
+    "id": "l21",
+    "ch": 3,
+    "pose": "flex",
+    "cap": "Aur 1968 mein ek kitaab, Aerobics, ne logon ko daudne aur chalne ka shauq dilaya.",
+    "tts": "और उन्नीस सौ अड़सठ में एक किताब, एरोबिक्स, ने लोगों को दौड़ने और चलने का शौक़ दिलाया।",
+    "show": [
+     {
+      "sticker": "📖",
+      "at": "kitaab"
+     },
+     {
+      "h2": "[1968]: AEROBICS",
+      "at": "1968"
+     },
+     {
+      "chip": "DAUDNE AUR CHALNE KA SHAUQ",
+      "c": "green",
+      "at": "daudne"
+     }
+    ]
+   },
+   {
+    "id": "l22",
+    "ch": 3,
+    "pose": "stand",
+    "cap": "Usi ko padh kar ek engineer, William Staub, ne ghar ke liye sasta treadmill banaya.",
+    "tts": "उसी को पढ़ कर एक इंजीनियर, विलियम स्टॉब, ने घर के लिए सस्ता ट्रेडमिल बनाया।",
+    "show": [
+     {
+      "sticker": "🏠",
+      "at": "ghar"
+     },
+     {
+      "h2": "WILLIAM [STAUB]",
+      "at": "william"
+     },
+     {
+      "chip": "GHAR KA TREADMILL",
+      "c": "green",
+      "at": "ghar"
+     }
+    ]
+   },
+   {
+    "id": "l23",
+    "ch": 3,
+    "pose": "surprised",
+    "cap": "Yaani jo pahiya kabhi saza tha, aaj log paise de kar khud us par chalte hain!",
+    "tts": "यानी जो पहिया कभी सज़ा था, आज लोग पैसे दे कर ख़ुद उस पर चलते हैं!",
+    "show": [
+     {
+      "vs": [
+       {
+        "e": "⛓️",
+        "label": "PEHLE",
+        "val": "SAZA",
+        "c": "red",
+        "at": "saza"
+       },
+       {
+        "e": "🏃",
+        "label": "AAJ",
+        "val": "SHAUQ",
+        "c": "green",
+        "at": "aaj"
+       }
+      ],
+      "mid": "VS",
+      "mid_at": "aaj"
+     }
+    ]
+   },
+   {
+    "id": "l24",
+    "ch": 4,
+    "pose": "pointing",
+    "cap": "Ab aap ka sawaal: treadmill ho ya walk, kitni der chalna chahiye?",
+    "tts": "अब आप का सवाल: ट्रेडमिल हो या वॉक, कितनी देर चलना चाहिए?",
+    "show": [
+     {
+      "h3": "AAP KA SAWAAL:",
+      "at": "sawaal"
+     },
+     {
+      "h2": "KITNI DER [CHALEIN?]",
+      "at": "kitni"
+     }
+    ]
+   },
+   {
+    "id": "l25",
+    "ch": 4,
+    "pose": "explaining",
+    "cap": "World Health Organization kehta hai: bade log hafte mein kam se kam 150 minute darmiyani warzish karein.",
+    "tts": "वर्ल्ड हेल्थ ऑर्गनाइज़ेशन कहता है: बड़े लोग हफ़्ते में कम से कम एक सौ पचास मिनट दरमियानी वर्ज़िश करें।",
+    "show": [
+     {
+      "chip": "WHO",
+      "c": "dark",
+      "at": "world"
+     },
+     {
+      "count": 150,
+      "fmt": "[{n}] MINUTE HAFTE MEIN",
+      "at": "150"
+     }
+    ]
+   },
+   {
+    "id": "l26",
+    "ch": 4,
+    "pose": "walking",
+    "cap": "Yaani roz 30 minute tez walk, hafte mein 5 din.",
+    "tts": "यानी रोज़ तीस मिनट तेज़ वॉक, हफ़्ते में पाँच दिन।",
+    "show": [
+     {
+      "h1": "ROZ [30] MINUTE",
+      "at": "30"
+     },
+     {
+      "chip": "HAFTE MEIN 5 DIN",
+      "c": "dark",
+      "at": "hafte"
+     }
+    ]
+   },
+   {
+    "id": "l27",
+    "ch": 4,
+    "pose": "thinking",
+    "cap": "Raftaar kitni? Itni tez ke baat kar sako, magar gaana na ga sako.",
+    "tts": "रफ़्तार कितनी? इतनी तेज़ कि बात कर सको, मगर गाना न गा सको।",
+    "show": [
+     {
+      "h3": "RAFTAAR KITNI?",
+      "at": "@"
+     },
+     {
+      "pills": [
+       [
+        "BAAT: HAAN",
+        "baat"
+       ],
+       [
+        "GAANA: NAHI",
+        "gaana",
+        "no"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l28",
+    "ch": 4,
+    "pose": "stand",
+    "cap": "Abhi shuru kar rahe ho? Roz 10 minute se shuru karo, phir aahista aahista badhao.",
+    "tts": "अभी शुरू कर रहे हो? रोज़ दस मिनट से शुरू करो, फिर आहिस्ता आहिस्ता बढ़ाओ।",
+    "show": [
+     {
+      "h1": "[10] MINUTE SE SHURU",
+      "at": "10"
+     },
+     {
+      "chip": "AAHISTA AAHISTA BADHAO",
+      "c": "green",
+      "at": "aahista"
+     }
+    ]
+   },
+   {
+    "id": "l29",
+    "ch": 4,
+    "pose": "walking",
+    "cap": "Treadmill par ho to pehle 5 minute aahista chalo, aur aakhir mein bhi aahista.",
+    "tts": "ट्रेडमिल पर हो तो पहले पाँच मिनट आहिस्ता चलो, और आख़िर में भी आहिस्ता।",
+    "show": [
+     {
+      "h3": "TREADMILL PAR:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "PEHLE 5 MINUTE AAHISTA",
+        "pehle",
+        "ok"
+       ],
+       [
+        "AAKHIR MEIN BHI AAHISTA",
+        "aakhir",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l30",
+    "ch": 4,
+    "pose": "pointing",
+    "cap": "Aur safety clip kapdon se laga lo. Phislo to machine khud ruk jaati hai.",
+    "tts": "और सेफ़्टी क्लिप कपड़ों से लगा लो। फिसलो तो मशीन ख़ुद रुक जाती है।",
+    "show": [
+     {
+      "sticker": "📎",
+      "at": "clip"
+     },
+     {
+      "chip": "SAFETY CLIP LAGAO",
+      "c": "green",
+      "at": "safety"
+     },
+     {
+      "chip": "PHISLO TO MACHINE RUK JAATI",
+      "c": "dark",
+      "at": "phislo"
+     }
+    ]
+   },
+   {
+    "id": "l31",
+    "ch": 4,
+    "pose": "walking",
+    "cap": "Treadmill nahi? Koi baat nahi! Dhoop mein walk karo, ya sardi zyada ho to ghar mein jagah par march.",
+    "tts": "ट्रेडमिल नहीं? कोई बात नहीं! धूप में वॉक करो, या सर्दी ज़्यादा हो तो घर में जगह पर मार्च।",
+    "show": [
+     {
+      "h2": "TREADMILL [NAHI?]",
+      "at": "@"
+     },
+     {
+      "sticker": "☀️",
+      "at": "dhoop"
+     },
+     {
+      "items": [
+       [
+        "DHOOP MEIN WALK",
+        "dhoop",
+        "ok"
+       ],
+       [
+        "GHAR MEIN JAGAH PAR MARCH",
+        "ghar",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l32",
+    "ch": 5,
+    "pose": "thinking",
+    "cap": "Dil, BP, ya ghutnon ka masla ho, to tez walk ya treadmill se pehle doctor se poocho.",
+    "tts": "दिल, बीपी, या घुटनों का मसला हो, तो तेज़ वॉक या ट्रेडमिल से पहले डॉक्टर से पूछो।",
+    "show": [
+     {
+      "plus": true,
+      "at": "@"
+     },
+     {
+      "chip": "PEHLE DOCTOR SE POOCHO",
+      "c": "dark",
+      "at": "doctor"
+     }
+    ]
+   },
+   {
+    "id": "l33",
+    "ch": 5,
+    "pose": "explaining",
+    "cap": "Sabaq ye hai: jo kabhi saza thi, wo aaj hamari marzi ki sehat hai. Bas roz chalna hai!",
+    "tts": "सबक़ ये है: जो कभी सज़ा थी, वो आज हमारी मर्ज़ी की सेहत है। बस रोज़ चलना है!",
+    "show": [
+     {
+      "h3": "SABAQ:",
+      "at": "@"
+     },
+     {
+      "h2": "SAZA NAHI, [SEHAT]",
+      "at": "sehat"
+     },
+     {
+      "h1": "BAS ROZ [CHALO!]",
+      "at": "bas"
+     }
+    ],
+    "pose2": [
+     "chalna",
+     "walking"
+    ]
+   },
+   {
+    "id": "l34",
+    "ch": 5,
+    "pose": "pointing",
+    "cap": "Aap treadmill par chalte ho ya bahar walk karte ho? Comment mein batao!",
+    "tts": "आप ट्रेडमिल पर चलते हो या बाहर वॉक करते हो? कमेंट में बताओ!",
+    "show": [
+     {
+      "h2": "TREADMILL YA [BAHAR?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT MEIN BATAO",
+      "c": "dark",
+      "at": "comment"
+     }
+    ]
+   },
+   {
+    "id": "l35",
+    "ch": 5,
+    "pose": "flex",
+    "cap": "Kasrat Lab ko subscribe karo. Hilte raho, fit raho!",
+    "tts": "कसरत लैब को सब्सक्राइब करो। हिलते रहो, फ़िट रहो!",
+    "show": [
+     {
+      "cta": "subscribe",
+      "at": "kasrat",
+      "bump": "subscribe"
+     },
+     {
+      "h2": "HILTE RAHO, [FIT RAHO!]",
+      "at": "hilte"
+     }
+    ]
+   }
+  ]
+ },
+ "thumbs": {
+  "A": {
+   "name": "A-treadmill-qaidiyon-ki-saza",
+   "l1": "TREADMILL PEHLE",
+   "l2": "QAIDIYON KI SAZA THI!",
+   "stamp": "SACHI KAHANI",
+   "sub": "ENGLAND, 1818",
+   "pose": "surprised",
+   "prop": "⛓️"
+  },
+  "B": {
+   "name": "B-saza-vs-sehat",
+   "left": "1818: QAIDI KI SAZA",
+   "left_tag": "ROZ 10 GHANTE",
+   "left_pose": "squat",
+   "left_prop": "⛓️",
+   "right": "AAJ: SEHAT KI MACHINE",
+   "right_tag": "ROZ 30 MINUTE",
+   "right_pose": "walking"
+  },
+  "C": {
+   "name": "C-150-minute",
+   "num": "150",
+   "top": "HAFTE MEIN",
+   "word": "MINUTE",
+   "chip": "SACHI KAHANI, 1818",
+   "sub": "KITNA CHALNA CHAHIYE?",
+   "pose": "pointing"
+  }
+ },
+ "upload": {
+  "short": {
+   "title": "Treadmill Pehle Qaidiyon Ki Saza Thi! 😮 Sachi Kahani, 1818 #shorts",
+   "description": "Sachi kahani: 1818 mein England ke engineer William Cubitt ne jail ke qaidiyon ke liye seedhiyon wala ek bada pahiya banaya. Qaidi garmiyon mein roz 10 ghante tak us par chadhte, aur kai jagah wo pahiya bas \"hawa peesta\" tha. 1902 tak ye saza khatam ho gayi.\n\nTwist: aaj wahi treadmill sehat aur dil ke test ki machine hai. WHO ke mutabiq bade logon ko hafte mein kam se kam 150 minute darmiyani warzish chahiye, jaise tez walk. Poori kahani lambi video mein.\n\nYe aam maloomat hai, ilaaj nahi. Dil, BP ya ghutnon ka masla ho to tez walk ya treadmill se pehle doctor se mashwara karein.",
+   "hashtags": [
+    "#shorts",
+    "#treadmill",
+    "#sachikahani",
+    "#kasratlab"
+   ],
+   "tags": [
+    "treadmill",
+    "treadmill history",
+    "treadmill kya hai",
+    "treadmill test for heart",
+    "treadmill par kitni der chalna chahiye",
+    "roz kitna paidal chalna chahiye",
+    "walk karne ke fayde",
+    "sachi kahani",
+    "kasrat lab"
+   ],
+   "pinned": "Aap treadmill par chalte ho ya bahar walk? Roz kitne minute? 👇"
+  },
+  "full": {
+   "title": "Treadmill Pehle Qaidiyon Ki Saza Thi! Sachi Kahani | Roz Kitni Der Chalna Chahiye? | Kasrat Lab",
+   "intro": "Sachi kahani: jis machine par aaj log gym mein chalte hain, wo 1818 mein England ki jailon mein qaidiyon ki saza thi. Is video mein treadmill ki asli tareekh, saza se sehat ki machine tak ka safar, aur ye ke roz kitni der chalna chahiye.",
+   "points": [
+    "1818: engineer William Cubitt (chakki wale ka beta) ne bekaar qaidiyon ke liye seedhiyon wala pahiya banaya",
+    "Brixton jail (1821): ek saath 24 qaidi tak; garmiyon mein roz 10 ghante, sardiyon mein 7",
+    "Roz 1500 se 4000 meter ki chadhai ke barabar; baad mein kai jagah pahiya bas \"hawa peesta\" tha",
+    "1842 tak 200 mein se 109 jailon mein; 1898 ke qanoon ke baad 1902 tak ye saza khatam",
+    "Twist: 1913 mein training machine ka patent; Dr. Robert Bruce ka treadmill par dil ka test (Bruce protocol); 1968 ki kitaab Aerobics aur William Staub ka ghar wala treadmill",
+    "Kitna chalein: WHO ke mutabiq hafte mein kam se kam 150 minute darmiyani warzish, yaani roz 30 minute tez walk, hafte mein 5 din",
+    "Raftaar: itni tez ke baat kar sako magar gaana na ga sako. Shuru mein roz 10 minute, phir aahista aahista badhao",
+    "Treadmill par: pehle aur aakhir mein 5 minute aahista, safety clip zaroor lagao. Treadmill nahi to dhoop mein walk ya ghar mein jagah par march",
+    "Dil, BP ya ghutnon ka masla ho to pehle doctor se poocho"
+   ],
+   "sources": "Penal treadmill aur Treadmill (Wikipedia). Science Museum Group: Sir William Cubitt (1785-1861). JSTOR Daily: \"Treadmills Were Meant to Be Atonement Machines\" (Henriques 1972, Shayt, BMJ 1885 ke hawale). US patent 1,064,968 (1913). BC Medical Journal: \"Stress testing: A contribution from Dr Robert A. Bruce, father of exercise cardiology\". Cooper KH, Aerobics (1968). WHO Guidelines on Physical Activity and Sedentary Behaviour (2020). CDC: measuring physical activity intensity (talk test).",
+   "hashtags": [
+    "#treadmill",
+    "#sachikahani",
+    "#walking",
+    "#kasratlab"
+   ],
+   "tags": [
+    "treadmill",
+    "treadmill history",
+    "treadmill kya hai",
+    "treadmill kise kahate hain",
+    "treadmill par kitni der chalna chahiye",
+    "treadmill par kitne minute chalna chahie",
+    "treadmill par chalne ke fayde",
+    "treadmill test for heart function",
+    "roz kitna paidal chalna chahiye",
+    "walk karne ke fayde",
+    "sardi mein walk",
+    "sachi kahani",
+    "kasrat lab"
+   ],
+   "pinned": "Aap treadmill par chalte ho ya bahar walk? Roz kitne minute? 👇 Comment mein batao! Pichli video (Rafiq chacha ki kahani) bhi zaroor dekho.",
+   "prev": {
+    "n": 7,
+    "about": "Rafiq chacha ki sardi wali tond (kahani) aur ghar par 10 minute ki warzish"
+   },
+   "ask": "Aap treadmill par chalte ho ya bahar walk karte ho? Aur roz kitne minute? Comment mein batao!",
+   "playlist": "Sehat Ki Sachi Kahaniyan",
+   "playlist_note": " (Video 5 wali playlist)"
+  }
+ }
+}
