@@ -20,7 +20,7 @@
      {
       "h1": "PASINA [NAHI] AAYA?",
       "xl": true,
-      "at": "pasina"
+      "at": "@"
      },
      {
       "chip": "SAB BEKAAR?",
@@ -94,6 +94,16 @@
       "c": "red",
       "at": "wapas"
      }
+    ],
+    "act": [
+     [
+      "paani.",
+      "puff"
+     ],
+     [
+      "wapas",
+      "hop"
+     ]
     ]
    },
    {
@@ -120,7 +130,7 @@
        ],
        [
         "SARDI MEIN BHI PAANI",
-        "paani",
+        "sardi",
         "ok"
        ]
       ]
@@ -153,6 +163,20 @@
      "flex"
     ]
    }
-  ]
+  ],
+  "cuts": {
+   "s3": [
+    null,
+    13.62
+   ],
+   "s4": [
+    14.22,
+    18.18
+   ],
+   "s5": [
+    18.72,
+    null
+   ]
+  }
  }
 }

@@ -71,8 +71,18 @@
      {
       "chip": "TAB KOI RESEARCH NAHI HUI THI",
       "c": "red",
-      "at": "koi"
+      "at": "waqt"
      }
+    ],
+    "act": [
+     [
+      "Harvard",
+      "nod"
+     ],
+     [
+      "nahi",
+      "shake"
+     ]
     ]
    },
    {
@@ -120,7 +130,7 @@
      },
      {
       "h1": "HAR KADAM [GINTA HAI!]",
-      "at": "har"
+      "at": "zyada."
      }
     ]
    },
