@@ -5,132 +5,132 @@
   "label": "#s1-e1-L-n"
  },
  {
-  "t": 3.781,
+  "t": 3.334,
   "kind": "pop",
   "label": "#s1-e1-m"
  },
  {
-  "t": 5.017,
+  "t": 4.721,
   "kind": "whoosh",
   "label": "s2 in"
  },
  {
-  "t": 5.537,
+  "t": 5.241,
   "kind": "pop",
   "label": "#s2-e1-L-c"
  },
  {
-  "t": 7.874,
+  "t": 8.941,
   "kind": "pop",
   "label": "#s2-e1-L-n"
  },
  {
-  "t": 10.028,
+  "t": 11.255,
   "kind": "pop",
   "label": "#s2-e1-m"
  },
  {
-  "t": 11.421,
+  "t": 11.831,
   "kind": "pop",
   "label": "#s2-e1-R-n"
  },
  {
-  "t": 11.758,
+  "t": 12.27,
   "kind": "whoosh",
   "label": "s3 in"
  },
  {
-  "t": 12.746,
+  "t": 13.22,
   "kind": "pop",
   "label": "#s3-e4"
  },
  {
-  "t": 13.248,
+  "t": 13.668,
   "kind": "pop",
   "label": "#s3-e1"
  },
  {
-  "t": 15.009,
+  "t": 15.237,
   "kind": "pop",
   "label": "#s3-e2"
  },
  {
-  "t": 16.546,
+  "t": 16.735,
   "kind": "pop",
   "label": "#s3-e3"
  },
  {
-  "t": 17.853,
+  "t": 18.072,
   "kind": "whoosh",
   "label": "s4 in"
  },
  {
-  "t": 18.373,
+  "t": 18.592,
   "kind": "pop",
   "label": "#s4-e1-L-c"
  },
  {
-  "t": 21.015,
+  "t": 19.713,
   "kind": "pop",
   "label": "#s4-e1-m"
  },
  {
-  "t": 21.868,
+  "t": 20.706,
   "kind": "pop",
   "label": "#s4-e1-L-n"
  },
  {
-  "t": 22.931,
+  "t": 21.851,
   "kind": "pop",
   "label": "#s4-e1-R-n"
  },
  {
-  "t": 22.841,
+  "t": 23.726,
   "kind": "whoosh",
   "label": "s5 in"
  },
  {
-  "t": 23.853,
+  "t": 24.741,
   "kind": "pop",
-  "label": "#s5-e3"
+  "label": "#s5-e1"
  },
  {
-  "t": 24.694,
+  "t": 25.716,
   "kind": "pop",
   "label": "#s5-e4"
  },
  {
-  "t": 26.789,
-  "kind": "pop",
-  "label": "#s5-e6"
- },
- {
-  "t": 28.253,
+  "t": 26.516,
   "kind": "pop",
   "label": "#s5-e5"
  },
  {
-  "t": 29.742,
+  "t": 28.471,
   "kind": "pop",
   "label": "#s5-e7"
  },
  {
-  "t": 30.227,
+  "t": 30.358,
+  "kind": "pop",
+  "label": "#s5-e6"
+ },
+ {
+  "t": 31.414,
   "kind": "whoosh",
   "label": "s6 in"
  },
  {
-  "t": 33.076,
+  "t": 33.999,
   "kind": "pop",
   "label": "#s6-e2"
  },
  {
-  "t": 34.051,
+  "t": 35.074,
   "kind": "pop",
   "label": "#s6-e3"
  },
  {
-  "t": 35.757,
+  "t": 37.499,
   "kind": "pop",
   "label": "#s6-e4"
  }
