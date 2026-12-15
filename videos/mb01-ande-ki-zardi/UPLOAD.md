@@ -4,7 +4,7 @@ Ye **sirf ek Short** hai: akela upload hoga. Is mein kisi lambi video ka zikr na
 
 | | File | Lambai |
 |---|---|---|
-| Short (9:16) | `videos/mb01-ande-ki-zardi/short/renders/kasrat-lab-mb01-ande-ki-zardi-short.mp4` | LAMBAI second |
+| Short (9:16) | `videos/mb01-ande-ki-zardi/short/renders/kasrat-lab-mb01-ande-ki-zardi-short.mp4` | 41 second |
 
 ## Title
 
