@@ -14,9 +14,13 @@
     "tts": "ख़ाली पेट दौड़ने से ज़्यादा चर्बी जलती है? सब यही कहते हैं। मगर रिसर्च कुछ और कहती है!",
     "show": [
      {
-      "h1": "KHALI PET = [ZYADA CHARBI?]",
+      "h1": "[KHALI PET] DAUD?",
       "xl": true,
       "at": "@"
+     },
+     {
+      "h3": "ZYADA CHARBI JALEGI?",
+      "at": "zyada"
      },
      {
       "sticker": "🏃",
@@ -40,7 +44,7 @@
     "tts": "दो हज़ार चौदह में बीस औरतों पर रिसर्च हुई। दस ने ख़ाली पेट वर्ज़िश की, दस ने खाना खा कर।",
     "show": [
      {
-      "h1": "[2014] KI RESEARCH",
+      "h3": "2014 KI RESEARCH:",
       "at": "2014"
      },
      {
@@ -54,7 +58,7 @@
        },
        {
         "e": "🍽️",
-        "label": "KHANA KHA KAR",
+        "label": "KHA KAR",
         "val": "10 AURATEIN",
         "c": "dark",
         "at": "khana"
@@ -190,6 +194,16 @@
      "flex"
     ]
    }
-  ]
+  ],
+  "cuts": {
+   "s3": [
+    null,
+    18.0
+   ],
+   "s4": [
+    18.1,
+    null
+   ]
+  }
  }
 }

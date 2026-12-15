@@ -14,7 +14,7 @@
     "tts": "ठंड में उठे और सीधा पुश-अप्स? रुको! पहले वॉर्म-अप, कम से कम पाँच मिनट।",
     "show": [
      {
-      "h1": "THAND MEIN [SEEDHA PUSH-UPS?]",
+      "h1": "SEEDHA [PUSH-UPS?]",
       "xl": true,
       "at": "@"
      },
@@ -23,14 +23,9 @@
       "at": "thand"
      },
      {
-      "chip": "RUKO! PEHLE WARM-UP",
+      "chip": "RUKO! PEHLE 5 MINUTE WARM-UP",
       "c": "red",
       "at": "ruko!"
-     },
-     {
-      "chip": "KAM SE KAM 5 MINUTE",
-      "c": "green",
-      "at": "kam"
      }
     ],
     "pose2": [
@@ -147,7 +142,7 @@
      {
       "chip": "STRETCH: WARZISH KE BAAD",
       "c": "dark",
-      "at": "stretch?"
+      "at": "aur"
      }
     ]
    },
@@ -177,6 +172,16 @@
      "flex"
     ]
    }
-  ]
+  ],
+  "cuts": {
+   "s3": [
+    null,
+    17.35
+   ],
+   "s4": [
+    17.5,
+    null
+   ]
+  }
  }
 }
