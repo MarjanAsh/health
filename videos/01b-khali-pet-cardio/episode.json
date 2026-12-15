@@ -1,0 +1,195 @@
+{
+ "n": 101,
+ "slug": "01b-khali-pet-cardio",
+ "topic": "Sirf Short: khali pet warzish se zyada charbi jalti hai? (myth, research 2014); Video 1 ka saathi",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "surprised",
+    "cap": "Khali pet daudne se zyada charbi jalti hai? Sab yahi kehte hain. Magar research kuch aur kehti hai!",
+    "tts": "ख़ाली पेट दौड़ने से ज़्यादा चर्बी जलती है? सब यही कहते हैं। मगर रिसर्च कुछ और कहती है!",
+    "show": [
+     {
+      "h1": "KHALI PET = [ZYADA CHARBI?]",
+      "xl": true,
+      "at": "@"
+     },
+     {
+      "sticker": "🏃",
+      "at": "daudne"
+     },
+     {
+      "chip": "RESEARCH: KUCH AUR!",
+      "c": "red",
+      "at": "research"
+     }
+    ],
+    "pose2": [
+     "research",
+     "pointing"
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "explaining",
+    "cap": "2014 mein 20 auraton par research hui. 10 ne khali pet warzish ki, 10 ne khana kha kar.",
+    "tts": "दो हज़ार चौदह में बीस औरतों पर रिसर्च हुई। दस ने ख़ाली पेट वर्ज़िश की, दस ने खाना खा कर।",
+    "show": [
+     {
+      "h1": "[2014] KI RESEARCH",
+      "at": "2014"
+     },
+     {
+      "vs": [
+       {
+        "e": "🫙",
+        "label": "KHALI PET",
+        "val": "10 AURATEIN",
+        "c": "dark",
+        "at": "khali"
+       },
+       {
+        "e": "🍽️",
+        "label": "KHANA KHA KAR",
+        "val": "10 AURATEIN",
+        "c": "dark",
+        "at": "khana"
+       }
+      ],
+      "mid": "VS",
+      "mid_at": "khana"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "walking",
+    "cap": "4 hafte, hafte mein 3 din, 1 ghanta cardio. Aur dono ka khana thoda kam.",
+    "tts": "चार हफ़्ते, हफ़्ते में तीन दिन, एक घंटा कार्डियो। और दोनों का खाना थोड़ा कम।",
+    "show": [
+     {
+      "h2": "[4 HAFTE] · 3 DIN · 1 GHANTA",
+      "at": "@"
+     },
+     {
+      "sticker": "⏱️",
+      "at": "ghanta"
+     },
+     {
+      "chip": "DONO KA KHANA THODA KAM",
+      "c": "dark",
+      "at": "dono"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "pointing",
+    "cap": "Nateeja? Dono ka wazan aur charbi ghati. Aur dono mein farq? Koi nahi!",
+    "tts": "नतीजा? दोनों का वज़न और चर्बी घटी। और दोनों में फ़र्क़? कोई नहीं!",
+    "show": [
+     {
+      "h3": "NATEEJA:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "DONO KA WAZAN GHATA",
+        "wazan",
+        "ok"
+       ],
+       [
+        "DONO KI CHARBI GHATI",
+        "charbi",
+        "ok"
+       ]
+      ]
+     },
+     {
+      "chip": "FARQ? KOI NAHI!",
+      "c": "red",
+      "at": "farq?"
+     }
+    ],
+    "act": [
+     [
+      "Nateeja?",
+      "tilt"
+     ]
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "flex",
+    "cap": "Asli raaz: roz warzish aur khane ka hisaab. Jo waqt aap se nibhe, wahi best! Chakkar aaye to pehle kuch halka kha lo.",
+    "tts": "असली राज़: रोज़ वर्ज़िश और खाने का हिसाब। जो वक़्त आप से निभे, वही बेस्ट! चक्कर आए तो पहले कुछ हल्का खा लो।",
+    "show": [
+     {
+      "h3": "ASLI RAAZ:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "ROZ WARZISH",
+        "warzish",
+        "ok"
+       ],
+       [
+        "KHANE KA HISAAB",
+        "hisaab",
+        "ok"
+       ],
+       [
+        "CHAKKAR? PEHLE HALKA KHAO",
+        "chakkar",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "act": [
+     [
+      "best!",
+      "nod"
+     ],
+     [
+      "chakkar",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "thinking",
+    "cap": "Aap khali pet warzish karte ho ya kha kar? Comment karo! Kasrat Lab follow karo!",
+    "tts": "आप ख़ाली पेट वर्ज़िश करते हो या खा कर? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP: [KHALI PET YA KHA KAR?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ]
+ }
+}

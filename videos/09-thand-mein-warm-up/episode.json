@@ -1,0 +1,182 @@
+{
+ "n": 9,
+ "slug": "09-thand-mein-warm-up",
+ "topic": "Thand mein warm-up kyun zaroori + 4 harkaton ka warm-up (sirf Short, akela; Mangal, lambi video nahi)",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "pushup",
+    "cap": "Thand mein uthe aur seedha push-ups? Ruko! Pehle warm-up, kam se kam 5 minute.",
+    "tts": "ठंड में उठे और सीधा पुश-अप्स? रुको! पहले वॉर्म-अप, कम से कम पाँच मिनट।",
+    "show": [
+     {
+      "h1": "THAND MEIN [SEEDHA PUSH-UPS?]",
+      "xl": true,
+      "at": "@"
+     },
+     {
+      "sticker": "🥶",
+      "at": "thand"
+     },
+     {
+      "chip": "RUKO! PEHLE WARM-UP",
+      "c": "red",
+      "at": "ruko!"
+     },
+     {
+      "chip": "KAM SE KAM 5 MINUTE",
+      "c": "green",
+      "at": "kam"
+     }
+    ],
+    "pose2": [
+     "Ruko!",
+     "explaining"
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "surprised",
+    "cap": "Thand mein muscles akad jaate hain, aur un tak khoon bhi kam pahunchta hai. Aise mein chot ka khatra badhta hai.",
+    "tts": "ठंड में मसल्स अकड़ जाते हैं, और उन तक ख़ून भी कम पहुँचता है। ऐसे में चोट का ख़तरा बढ़ता है।",
+    "show": [
+     {
+      "h3": "THAND MEIN MUSCLES:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "AKAD JAATE HAIN",
+        "akad",
+        "no"
+       ],
+       [
+        "KHOON KAM PAHUNCHTA",
+        "khoon",
+        "no"
+       ],
+       [
+        "CHOT KA KHATRA BADHTA",
+        "chot",
+        "no"
+       ]
+      ]
+     }
+    ],
+    "act": [
+     [
+      "akad",
+      "shiver"
+     ],
+     [
+      "chot",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "walking",
+    "cap": "Pehli harkat: jagah par march, ghutne upar. Doosri: baazu ghumao, aage aur peeche.",
+    "tts": "पहली हरकत: जगह पर मार्च, घुटने ऊपर। दूसरी: बाज़ू घुमाओ, आगे और पीछे।",
+    "show": [
+     {
+      "h2": "PEHLI: [JAGAH PAR MARCH]",
+      "at": "pehli"
+     },
+     {
+      "sticker": "🦵",
+      "at": "ghutne"
+     },
+     {
+      "chip": "DOOSRI: BAAZU GHUMAO",
+      "c": "dark",
+      "at": "doosri:"
+     }
+    ],
+    "act": [
+     [
+      "ghumao,",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "squat",
+    "cap": "Teesri: halki squats, dheere dheere. Chauthi: kamar ko daayen baayen ghumao.",
+    "tts": "तीसरी: हल्की स्क्वॉट्स, धीरे धीरे। चौथी: कमर को दाएँ बाएँ घुमाओ।",
+    "show": [
+     {
+      "h2": "TEESRI: [HALKI SQUATS]",
+      "at": "teesri:"
+     },
+     {
+      "chip": "CHAUTHI: KAMAR DAAYEN-BAAYEN",
+      "c": "dark",
+      "at": "chauthi:"
+     }
+    ],
+    "act": [
+     [
+      "ghumao.",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Har harkat ek do minute. Thand zyada ho to thoda lamba. Aur stretch? Warzish ke baad!",
+    "tts": "हर हरकत एक दो मिनट। ठंड ज़्यादा हो तो थोड़ा लंबा। और स्ट्रेच? वर्ज़िश के बाद!",
+    "show": [
+     {
+      "h2": "HAR HARKAT: [EK-DO MINUTE]",
+      "at": "@"
+     },
+     {
+      "chip": "THAND ZYADA? THODA LAMBA",
+      "c": "green",
+      "at": "thand"
+     },
+     {
+      "chip": "STRETCH: WARZISH KE BAAD",
+      "c": "dark",
+      "at": "stretch?"
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "stand",
+    "cap": "Aap warm-up karte ho ya seedha shuru? Comment karo! Kasrat Lab follow karo!",
+    "tts": "आप वॉर्म-अप करते हो या सीधा शुरू? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP: [WARM-UP YA SEEDHA?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ]
+ }
+}

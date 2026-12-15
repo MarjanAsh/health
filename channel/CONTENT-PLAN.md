@@ -1,6 +1,6 @@
 # Kasrat Lab: 30 videos ka plan 📅
 
-**Roz 1 Short, shaam 7 se 9 baje (Pakistan time). Hafte mein 2 lambi videos.**
+**Roz 2 Shorts (30-35 second): dopahar 1-2 baje aur raat 7-9 baje (Pakistan time). Lambi video sirf Peer, Budh aur Juma ko.** (14 December ki analytics ke baad: Shorts ko 700-1,200 views, lambi videos ko taqreeban 0.) Kuch Shorts akele upload hote hain: un mein lambi video ka zikr nahi hota.
 Koi bhi video banwani ho to mujhe bas likhein, misaal: **"Video 2 banao"**.
 Kaunsi video chali, ye [ANALYTICS.md](ANALYTICS.md) mein likha hai; agla topic aur title chunne se pehle wahan dekhein.
 Har topic ka **Short** (khara, 40 second) aur **lambi video** (16:9, 3-4 minute, chapters ke saath) dono banenge:
@@ -41,7 +41,8 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 | 8 | ✅ Sachi kahani: treadmill pehle qaidiyon ki saza thi (1818) + roz kitni der chalna chahiye | "Jis machine par aap daudte ho, woh qaidiyon ki saza thi!" |
 | 8b | ✅ Sirf Short: roz 10,000 kadam ka sach (1965 Japan ki machine ka number; research: 6-8 / 8-10 hazaar). Video 8 ka saathi | "Roz 10,000 kadam? Ye number ek advertisement ne diya tha!" |
 | 3b | ✅ Sirf Short: sardi mein pasina nahi aaya to warzish bekaar? (myth). Video 3 ka saathi | "Sardi mein pasina nahi aaya... to sab bekaar?" |
-| 9 | Thand mein warm-up kyun zaroori (3 minute ka warm-up) | "Thand mein seedha exercise? Pehle ye 3 minute!" |
+| 9 | ✅ Sirf Short (Mangal, lambi video nahi): thand mein warm-up kyun zaroori + 4 harkatein (kam se kam 5 minute; Mayo Clinic 5-10, Harvard thand mein 10-15) | "Thand mein seedha push-ups? Ruko! Pehle warm-up!" |
+| 1b | ✅ Sirf Short: khali pet warzish se zyada charbi jalti hai? (myth; research 2014 aur 2017: farq nahi). Video 1 ka saathi | "Khali pet daudne se zyada charbi? Research kuch aur kehti hai!" |
 | 10 | Kahani: Office wale Asif ki akdi kamar (kursi par baith kar 3 exercises) | "8 ghante kursi... aur ek din Asif uth hi na saka!" |
 | 11 | Push-up ki 3 aam ghaltiyan | "Push-up karte ho? Ye ghalti to nahi kar rahe?" |
 | 12 | Sachi kahani: Roger Bannister, 4 minute mein ek meel (1954) | "Sab kehte the namumkin hai... phir ek student ne kar dikhaya" |
