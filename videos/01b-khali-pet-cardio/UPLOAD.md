@@ -4,7 +4,7 @@ Ye **sirf ek Short** hai: akela upload hoga. Is mein kisi lambi video ka zikr na
 
 | | File | Lambai |
 |---|---|---|
-| Short (9:16) | `videos/01b-khali-pet-cardio/short/renders/kasrat-lab-01b-khali-pet-cardio-short.mp4` | LAMBAI second |
+| Short (9:16) | `videos/01b-khali-pet-cardio/short/renders/kasrat-lab-01b-khali-pet-cardio-short.mp4` | 38 second |
 
 ## Title
 
