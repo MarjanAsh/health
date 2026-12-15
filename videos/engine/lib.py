@@ -286,7 +286,7 @@ def split_html(L, sp):
         if c.get("unit"): L.pop(f"#{sid}-u", t + 0.12, "{y:20}", snd=False)
         if val != "?":
             d = len(val.split(".")[1]) if "." in val else 0
-            L.JS.append(f'(function(){{const o={{v:0}},el=q("#{sid}-v");tl.fromTo(o,{{v:0}},{{v:{val},duration:1.0,ease:"power2.out",'
+            L.JS.append(f'(function(){{const o={{v:0}},el=q("#{sid}-v");tl.fromTo(o,{{v:0}},{{v:{val},duration:.7,ease:"power2.out",'
                         f'onUpdate:()=>{{el.textContent=o.v.toFixed({d})}}}},{t + 0.04:.3f});}})();')
         zero = "?" if val == "?" else (f"{0:.{len(val.split('.')[1])}f}" if "." in val else "0")
         unit = f'<div id="{sid}-u" class="chip dark spl-u">{mk(c["unit"])}</div>' if c.get("unit") else ""

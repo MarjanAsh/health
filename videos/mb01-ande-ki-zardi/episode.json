@@ -37,8 +37,8 @@
    {
     "id": "s2",
     "pose": "explaining",
-    "cap": "Ek bade ande ki safedi mein 3.6 gram protein hota hai. Aur zardi mein? 2.7 gram!",
-    "tts": "एक बड़े अंडे की सफ़ेदी में तीन पॉइंट छह ग्राम प्रोटीन होता है। और ज़र्दी में? दो पॉइंट सात ग्राम!",
+    "cap": "Ek bade ande mein protein dekho: safedi mein 3.6 gram, aur zardi mein 2.7 gram. Farq bahut kam!",
+    "tts": "एक बड़े अंडे में प्रोटीन देखो: सफ़ेदी में तीन पॉइंट छह ग्राम, और ज़र्दी में दो पॉइंट सात ग्राम। फ़र्क़ बहुत कम!",
     "show": [],
     "split": {
      "L": {
@@ -57,7 +57,13 @@
      },
      "mid": "VS",
      "mid_at": "aur"
-    }
+    },
+    "act": [
+     [
+      "kam!",
+      "nod"
+     ]
+    ]
    },
    {
     "id": "s3",
@@ -94,8 +100,8 @@
    {
     "id": "s4",
     "pose": "stand",
-    "cap": "Haan, calories zardi mein zyada hain. Safedi mein sirf 17, zardi mein 55.",
-    "tts": "हाँ, कैलोरीज़ ज़र्दी में ज़्यादा हैं। सफ़ेदी में सिर्फ़ सत्रह, ज़र्दी में पचपन।",
+    "cap": "Aur calories? Safedi mein sirf 17, zardi mein 55. Haan, ye zardi mein zyada hain.",
+    "tts": "और कैलोरीज़? सफ़ेदी में सिर्फ़ सत्रह, ज़र्दी में पचपन। हाँ, ये ज़र्दी में ज़्यादा हैं।",
     "show": [],
     "split": {
      "L": {
@@ -125,12 +131,17 @@
    {
     "id": "s5",
     "pose": "flex",
-    "cap": "Magar vitamin D aur B12 zyada tar zardi mein hain. Sehatmand insaan ke liye roz ek anda theek. Myth busted!",
-    "tts": "मगर विटामिन डी और बी ट्वेल्व ज़्यादा तर ज़र्दी में हैं। सेहतमंद इंसान के लिए रोज़ एक अंडा ठीक। मिथ बस्टेड!",
+    "cap": "Magar myth busted! Vitamin D aur B12 bhi zyada tar zardi mein hain. Sehatmand insaan ke liye roz ek anda theek.",
+    "tts": "मगर मिथ बस्टेड! विटामिन डी और बी ट्वेल्व भी ज़्यादा तर ज़र्दी में हैं। सेहतमंद इंसान के लिए रोज़ एक अंडा ठीक।",
     "show": [
      {
+      "chip": "MYTH BUSTED!",
+      "c": "green",
+      "at": "myth"
+     },
+     {
       "h3": "ZYADA TAR ZARDI MEIN:",
-      "at": "@"
+      "at": "vitamin"
      },
      {
       "items": [
@@ -157,11 +168,6 @@
       "chip": "SEHATMAND INSAAN KE LIYE",
       "c": "dark",
       "at": "sehatmand"
-     },
-     {
-      "chip": "MYTH BUSTED!",
-      "c": "green",
-      "at": "myth"
      }
     ],
     "act": [
