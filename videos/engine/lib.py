@@ -263,6 +263,46 @@ def element(L, e):
     raise SystemExit(f"{L.id}: unknown element {e}")
 
 
+SPLIT_C = ("#FF6B2C", "#2B9BF0")   # a split scene's halves: left, right
+
+
+def split_html(L, sp):
+    """A split-screen comparison (Shorts): two halves, each with a label, an icon in a circle, a
+    number that counts up on its word and a unit; a badge between the numbers; an optional stamp.
+    sp: {"L": {"label", "icon" (emoji or css:white / css:yolk / css:egg), "val" (said in the line, or "?"),
+    "unit", "at", "c"}, "R": {...}, "mid": "VS", "mid_at": word, "stamp": text, "stamp_at": word}"""
+    i = L.nid(); cap = L.l["cap"]; out = []
+    for k, side in enumerate(("L", "R")):
+        c = sp[side]; val = str(c.get("val", "?")); sid = f"{i}-{side}"
+        if val != "?" and not re.search(rf"(?<![\d.]){re.escape(val)}(?![\d])", cap):
+            raise SystemExit(f"{L.id}: split number {val} is not said in the line: {cap}")
+        icon = c.get("icon", "")
+        ic = (f'<div class="spi {icon[4:]}"></div>' if icon.startswith("css:") else
+              f'<img class="spe" src="{emoji_png(icon, L.assets)}" alt="">' if icon else "")
+        t0 = max(0.0, L.v - 0.3) + 0.18 * k
+        L.pop(f"#{sid}-h", t0, "{y:-30}", snd=False); L.pop(f"#{sid}-c", t0 + 0.06, "{scale:.4}", snd=k == 0)
+        t = L.A(c.get("at", "@"), -0.08)
+        L.pop(f"#{sid}-n", t, "{scale:.5}")
+        if c.get("unit"): L.pop(f"#{sid}-u", t + 0.12, "{y:20}", snd=False)
+        if val != "?":
+            d = len(val.split(".")[1]) if "." in val else 0
+            L.JS.append(f'(function(){{const o={{v:0}},el=q("#{sid}-v");tl.fromTo(o,{{v:0}},{{v:{val},duration:1.0,ease:"power2.out",'
+                        f'onUpdate:()=>{{el.textContent=o.v.toFixed({d})}}}},{t + 0.04:.3f});}})();')
+        zero = "?" if val == "?" else (f"{0:.{len(val.split('.')[1])}f}" if "." in val else "0")
+        unit = f'<div id="{sid}-u" class="chip dark spl-u">{mk(c["unit"])}</div>' if c.get("unit") else ""
+        out.append(f'<div id="{sid}" class="spl" style="left:{40 + 540 * k}px"><div id="{sid}-h" class="spl-l">{mk(c["label"])}</div>'
+                   f'<div id="{sid}-c" class="spl-c">{ic}</div><div id="{sid}-n" class="spl-n"><span id="{sid}-v">{zero}</span></div>{unit}</div>')
+    if sp.get("mid"):
+        out.append(f'<div id="{i}-m" class="spm">{esc(sp["mid"])}</div>')
+        L.pop(f"#{i}-m", L.A(sp.get("mid_at", "@"), -0.08), "{scale:.2,rotation:-40}")
+    if sp.get("stamp"):
+        ts = L.A(sp["stamp_at"], -0.05)
+        out.append(f'<div class="spsw" data-layout-allow-overlap><div id="{i}-st" class="stamp spst">{mk(sp["stamp"])}</div></div>')
+        L.JS.append(f'tl.fromTo("#{i}-st",{{scale:2.4,rotation:-4,opacity:0}},{{scale:1,rotation:-10,opacity:1,duration:.2,ease:"power4.in"}},{ts:.3f});')
+        L.CUES.append((round(ts + 0.196, 3), "thud", f"#{i} stamp"))
+    return "".join(out)
+
+
 STICKER = {"short": {"x": 795, "y": 870, "size": 200}, "full": {"x": 690, "y": 300, "size": 170}}
 
 

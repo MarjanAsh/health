@@ -43,6 +43,8 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 | 3b | ✅ Sirf Short: sardi mein pasina nahi aaya to warzish bekaar? (myth). Video 3 ka saathi | "Sardi mein pasina nahi aaya... to sab bekaar?" |
 | 9 | ✅ Sirf Short (Mangal, lambi video nahi): thand mein warm-up kyun zaroori + 4 harkatein (kam se kam 5 minute; Mayo Clinic 5-10, Harvard thand mein 10-15) | "Thand mein seedha push-ups? Ruko! Pehle warm-up!" |
 | 1b | ✅ Sirf Short: khali pet warzish se zyada charbi jalti hai? (myth; research 2014 aur 2017: farq nahi). Video 1 ka saathi | "Khali pet daudne se zyada charbi? Research kuch aur kehti hai!" |
+| MB1 | ✅ Sirf Short, nayi split-screen "Myth Busted" series ([REFERENCE-split-screen-myth.md](REFERENCE-split-screen-myth.md)): ande ki zardi phenk do? safedi vs zardi | "Zardi phenk dete ho? Protein to safedi mein hai? Ruko!" |
+| MB2 | Myth Busted 2: desi ghee ya oil? (MB1 ke aakhir mein wada hai, is liye agla Myth Busted yahi) | "Ghee chhod ke oil? Pehle number dekho!" |
 | 10 | Kahani: Office wale Asif ki akdi kamar (kursi par baith kar 3 exercises) | "8 ghante kursi... aur ek din Asif uth hi na saka!" |
 | 11 | Push-up ki 3 aam ghaltiyan | "Push-up karte ho? Ye ghalti to nahi kar rahe?" |
 | 12 | Sachi kahani: Roger Bannister, 4 minute mein ek meel (1954) | "Sab kehte the namumkin hai... phir ek student ne kar dikhaya" |

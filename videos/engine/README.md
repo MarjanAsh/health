@@ -138,6 +138,27 @@ Elements stack in one column (above the character in the Short, right of it in t
 video). Text wider than the column shrinks; a column taller than its box scales down. Keep
 it to 3-4 elements per line, the Short to about 3.
 
+### Split-screen line (Shorts: the "Myth Busted" series)
+
+A Short line can be a split screen instead of a `show` column: two coloured halves with a
+white divider, each half a label, an icon in a circle, a number that counts up on its word,
+and a unit chip; a badge between the numbers, an optional stamp; the character stands smaller
+on the divider. A split line has no `show` list (put `[]`).
+
+```json
+"split": {"L": {"label": "SAFEDI", "icon": "css:white", "val": "3.6", "unit": "GRAM PROTEIN", "at": "3.6", "c": "#FF6B2C"},
+          "R": {"label": "ZARDI", "icon": "css:yolk", "val": "2.7", "unit": "GRAM PROTEIN", "at": "2.7", "c": "#2B9BF0"},
+          "mid": "VS", "mid_at": "aur", "stamp": "MYTH", "stamp_at": "busted!"}
+```
+
+- `icon`: any emoji, or a drawn icon `css:white`, `css:yolk`, `css:egg` (add more in short.css `.spi`).
+- `val`: the number as said in the caption (the build stops if the line does not say it); `"?"` for a hook.
+  Decimals count up with the same decimals ("3.6").
+- Halves default to orange (left) and blue (right); `c` changes one.
+- The series: hook question on a split ("?" on both sides), 1-2 split lines with the numbers,
+  a normal line with the meaning, "Myth busted!", and an end on a comment question plus
+  "Agla sawaal: …? Kasrat Lab follow karo!" (the next Short of the series answers it).
+
 ## Files
 
 | File | Does |

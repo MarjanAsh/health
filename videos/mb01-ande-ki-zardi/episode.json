@@ -1,0 +1,207 @@
+{
+ "n": 301,
+ "slug": "mb01-ande-ki-zardi",
+ "topic": "Myth Busted (split-screen) 1, sirf Short: ande ki zardi phenk do? Safedi vs zardi: protein aur calories (USDA)",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "surprised",
+    "cap": "Ande ki zardi phenk dete ho, kyunki protein to sirf safedi mein hai? Ruko! Pehle number dekho.",
+    "tts": "अंडे की ज़र्दी फेंक देते हो, क्योंकि प्रोटीन तो सिर्फ़ सफ़ेदी में है? रुको! पहले नंबर देखो।",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "SAFEDI",
+      "icon": "css:white",
+      "val": "?",
+      "at": "@"
+     },
+     "R": {
+      "label": "ZARDI",
+      "icon": "css:yolk",
+      "val": "?",
+      "at": "@"
+     },
+     "mid": "VS",
+     "mid_at": "ruko!"
+    },
+    "pose2": [
+     "Ruko!",
+     "pointing"
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "explaining",
+    "cap": "Ek bade ande ki safedi mein 3.6 gram protein hota hai. Aur zardi mein? 2.7 gram!",
+    "tts": "एक बड़े अंडे की सफ़ेदी में तीन पॉइंट छह ग्राम प्रोटीन होता है। और ज़र्दी में? दो पॉइंट सात ग्राम!",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "SAFEDI",
+      "icon": "css:white",
+      "val": "3.6",
+      "unit": "GRAM PROTEIN",
+      "at": "3.6"
+     },
+     "R": {
+      "label": "ZARDI",
+      "icon": "css:yolk",
+      "val": "2.7",
+      "unit": "GRAM PROTEIN",
+      "at": "2.7"
+     },
+     "mid": "VS",
+     "mid_at": "aur"
+    }
+   },
+   {
+    "id": "s3",
+    "pose": "pointing",
+    "cap": "Yaani ande ka 40 percent se zyada protein zardi mein hai! Zardi phenki, to protein bhi phenka.",
+    "tts": "यानी अंडे का चालीस परसेंट से ज़्यादा प्रोटीन ज़र्दी में है! ज़र्दी फेंकी, तो प्रोटीन भी फेंका।",
+    "show": [
+     {
+      "count": 40,
+      "fmt": "{n}% SE ZYADA",
+      "at": "40"
+     },
+     {
+      "h3": "PROTEIN ZARDI MEIN!",
+      "at": "zardi"
+     },
+     {
+      "chip": "ZARDI PHENKI = PROTEIN PHENKA",
+      "c": "red",
+      "at": "phenki,"
+     },
+     {
+      "sticker": "🥚",
+      "at": "ande"
+     }
+    ],
+    "act": [
+     [
+      "phenki,",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "stand",
+    "cap": "Haan, calories zardi mein zyada hain. Safedi mein sirf 17, zardi mein 55.",
+    "tts": "हाँ, कैलोरीज़ ज़र्दी में ज़्यादा हैं। सफ़ेदी में सिर्फ़ सत्रह, ज़र्दी में पचपन।",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "SAFEDI",
+      "icon": "css:white",
+      "val": "17",
+      "unit": "CALORIES",
+      "at": "17"
+     },
+     "R": {
+      "label": "ZARDI",
+      "icon": "css:yolk",
+      "val": "55",
+      "unit": "CALORIES",
+      "at": "55"
+     },
+     "mid": "VS",
+     "mid_at": "safedi"
+    },
+    "act": [
+     [
+      "Haan,",
+      "nod"
+     ]
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "flex",
+    "cap": "Magar vitamin D aur B12 zyada tar zardi mein hain. Sehatmand insaan ke liye roz ek anda theek. Myth busted!",
+    "tts": "मगर विटामिन डी और बी ट्वेल्व ज़्यादा तर ज़र्दी में हैं। सेहतमंद इंसान के लिए रोज़ एक अंडा ठीक। मिथ बस्टेड!",
+    "show": [
+     {
+      "h3": "ZYADA TAR ZARDI MEIN:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "VITAMIN D",
+        "vitamin",
+        "ok"
+       ],
+       [
+        "VITAMIN B12",
+        "b12",
+        "ok"
+       ]
+      ]
+     },
+     {
+      "next": "sehatmand"
+     },
+     {
+      "h2": "ROZ [1 ANDA] THEEK",
+      "at": "roz"
+     },
+     {
+      "chip": "SEHATMAND INSAAN KE LIYE",
+      "c": "dark",
+      "at": "sehatmand"
+     },
+     {
+      "chip": "MYTH BUSTED!",
+      "c": "green",
+      "at": "myth"
+     }
+    ],
+    "act": [
+     [
+      "busted!",
+      "hop"
+     ]
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "thinking",
+    "cap": "Aap zardi khate ho ya phenkte ho? Comment karo! Agla sawaal: ghee ya oil? Kasrat Lab follow karo!",
+    "tts": "आप ज़र्दी खाते हो या फेंकते हो? कमेंट करो! अगला सवाल: घी या ऑयल? कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP: [KHATE YA PHENKTE?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "chip": "AGLA SAWAAL: GHEE YA OIL?",
+      "c": "red",
+      "at": "agla"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ]
+ }
+}

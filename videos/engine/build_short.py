@@ -7,7 +7,7 @@ Writes short/index.html and short/sfx-cues-plan.json (for sfx.py)."""
 import json, os, shutil, sys, wave
 from PIL import Image, ImageOps
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from lib import ENGINE, Line, JS_HEAD, caption_groups, caption_html, project_files, show, word_times
+from lib import ENGINE, Line, JS_HEAD, SPLIT_C, caption_groups, caption_html, project_files, show, split_html, word_times
 from motion import beat_js, check_variety, enter_js, idle_js, pick_enter, pick_idle, plan_acts, talk_js
 
 EP = os.path.abspath(sys.argv[1]); P = f"{EP}/short"
@@ -36,7 +36,7 @@ GROUNDS = ["#FFC531", "#2B9BF0", "#FF6B2C"]
 scenes = []
 for k, l in enumerate(lines):
     s = 0.0 if k == 0 else v[l["id"]] - 0.12 - TR
-    scenes.append({"id": l["id"], "pose": l["pose"], "g": l.get("ground", GROUNDS[k % 3]), "start": round(s, 3)})
+    scenes.append({"id": l["id"], "pose": l["pose"], "g": l.get("ground", GROUNDS[k % 3]), "start": round(s, 3), "split": l.get("split")})
 for k, s in enumerate(scenes):
     s["end"] = round(scenes[k + 1]["start"] + TR, 3) if k + 1 < len(scenes) else TOTAL
 
@@ -47,16 +47,24 @@ BOX = {"thinking": ("h", 930, 700), "stand": ("h", 880, 735), "squat": ("h", 720
        "plank": ("w", 860, 790), "walking": ("h", 850, 760), "flex": ("h", 860, 770), "explaining": ("h", 880, 735),
        "surprised": ("h", 880, 735), "pointing": ("h", 880, 735), "waving": ("h", 880, 735), "sitting": ("h", 760, 800),
        "running": ("h", 820, 770), "tired": ("h", 800, 790)}
+SPLIT_SCALE, SPLIT_CX = 0.78, 540
+def bx(pose, scl=1.0):
+    """(kind, size, top) of a pose, scaled about its feet (a split scene shows the character smaller)."""
+    kind, size, top = BOX[pose]
+    if scl == 1.0: return kind, size, top
+    nw, nh = Image.open(f"{ENGINE}/assets/short/{pose}.png").size
+    h = size if kind == "h" else size * nh / nw
+    return kind, size * scl, round(top + h - h * scl)
 def asset(pose, flip):
     """Copies the pose into the project (mirrored when flip) and returns its file name and size."""
     name = f"{pose}{'-flip' if flip else ''}.png"; im = Image.open(f"{ENGINE}/assets/short/{pose}.png")
     if flip: ImageOps.mirror(im).save(f"{P}/assets/{name}")
     else: shutil.copy(f"{ENGINE}/assets/short/{pose}.png", f"{P}/assets/{name}")
     return name, im.size
-def char_html(sid, pose, flip=False, hidden=False, feet=None):
+def char_html(sid, pose, flip=False, hidden=False, feet=None, scl=1.0, CX=CX):
     """feet: stand on this line (a swapped-in pose stands where the scene's own pose stands)."""
     if pose not in BOX: raise SystemExit(f"{sid}: pose '{pose}' has no size in BOX (poses: {sorted(BOX)})")
-    name, (nw, nh) = asset(pose, flip); kind, size, top = BOX[pose]
+    name, (nw, nh) = asset(pose, flip); kind, size, top = bx(pose, scl)
     w, h = (size, size * nh / nw) if kind == "w" else (size * nw / nh, size)
     if feet is not None:
         if feet - h < top - 150: w, h = w * (feet - top + 150) / h, feet - top + 150   # not up into the text band
@@ -81,21 +89,25 @@ for k, sc in enumerate(scenes):
         if pose not in sc["stacks"]: sc["stacks"][pose] = sid + "bcdefgh"[len(sc["stacks"]) - 1]
 
 def actor_html(sc, flip):
-    kind, size, top = BOX[sc["pose"]]; nw, nh = Image.open(f"{ENGINE}/assets/short/{sc['pose']}.png").size
+    scl, cx = (SPLIT_SCALE, SPLIT_CX) if sc.get("split") else (1.0, CX)
+    kind, size, top = bx(sc["pose"], scl); nw, nh = Image.open(f"{ENGINE}/assets/short/{sc['pose']}.png").size
     feet = top + (size if kind == "h" else size * nh / nw)
-    o = f"transform-origin:{CX}px {feet:.0f}px"
-    stacks = "".join(char_html(st, pose, flip, st != sc["id"], None if st == sc["id"] else feet) for pose, st in sc["stacks"].items())
+    o = f"transform-origin:{cx}px {feet:.0f}px"
+    stacks = "".join(char_html(st, pose, flip, st != sc["id"], None if st == sc["id"] else feet, scl, cx) for pose, st in sc["stacks"].items())
     return (f'<div id="{sc["id"]}-ac" class="actor" style="{o}"><div id="{sc["id"]}-tk" class="actor" style="{o}">'
             f'{stacks}</div></div>')
 
 scene_html = []
 for k, (l, sc) in enumerate(zip(lines, scenes)):
     L = Line(l, WORDS[l["id"]], v[l["id"]], sc["end"] - (TR if k + 1 < len(scenes) else 0), "short", f"{P}/assets", JS, CUES)
-    body = show(L, l.get("show", []))
+    sp = l.get("split")
+    if sp and l.get("show"): raise SystemExit(f"{l['id']}: a split line shows its two panels only (no 'show' list)")
+    body = split_html(L, sp) if sp else show(L, l.get("show", []))
+    ground = f"--g:linear-gradient(90deg,{sp['L'].get('c', SPLIT_C[0])} 0 50%,{sp['R'].get('c', SPLIT_C[1])} 50% 100%)" if sp else f"--g:{sc['g']}"
     scene_html.append(f'''
       <div id="sc-{sc['id']}" class="clip scene" data-start="{sc['start']}" data-duration="{round(sc['end'] - sc['start'], 3)}" data-track-index="{1 + k % 2}" data-track-kind="graphics" style="z-index:{k + 1}">
-        <div id="{sc['id']}-in" class="inner" style="--g:{sc['g']}">
-          <div id="{sc['id']}-rays" class="rays" data-layout-ignore></div><div class="dots" data-layout-ignore></div>
+        <div id="{sc['id']}-in" class="inner" style="{ground}">
+          <div id="{sc['id']}-rays" class="rays" data-layout-ignore{' style="opacity:.4"' if sp else ''}></div><div class="dots" data-layout-ignore></div>{'<div class="spdiv" data-layout-ignore></div>' if sp else ''}
           {actor_html(sc, l.get("flip", False))}
           {body}
         </div>
