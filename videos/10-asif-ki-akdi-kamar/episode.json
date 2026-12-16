@@ -21,7 +21,7 @@
      {
       "chip": "UTH HI NA SAKA!",
       "c": "red",
-      "at": "uth"
+      "at": "ek"
      }
     ],
     "act": [
@@ -155,9 +155,9 @@
       "at": "dard"
      },
      {
-      "chip": "TAANGEIN SUN = FORAN DOCTOR",
+      "chip": "TAANGEIN SUN = FORAN!",
       "c": "red",
-      "at": "taangein"
+      "at": "ya"
      }
     ],
     "act": [
@@ -201,7 +201,17 @@
      "flex"
     ]
    }
-  ]
+  ],
+  "cuts": {
+   "s5": [
+    null,
+    27.43
+   ],
+   "s6": [
+    27.7,
+    null
+   ]
+  }
  },
  "full": {
   "chapters": [
@@ -900,7 +910,7 @@
        ],
        [
         "2 MINUTE CHALO",
-        "chal",
+        "ya",
         "ok"
        ]
       ]
@@ -1139,7 +1149,7 @@
      {
       "chip": "COMMENT MEIN BATAO",
       "c": "dark",
-      "at": "comment"
+      "at": "baithte"
      }
     ]
    },
@@ -1161,7 +1171,41 @@
      }
     ]
    }
-  ]
+  ],
+  "cuts": {
+   "l06": [
+    null,
+    38.98
+   ],
+   "l07": [
+    39.7,
+    null
+   ],
+   "l10": [
+    null,
+    63.3
+   ],
+   "l11": [
+    64.05,
+    null
+   ],
+   "l15": [
+    null,
+    17.76
+   ],
+   "l16": [
+    18.05,
+    null
+   ],
+   "l30": [
+    null,
+    55.93
+   ],
+   "l31": [
+    56.7,
+    null
+   ]
+  }
  },
  "thumbs": {
   "A": {
@@ -1179,7 +1223,7 @@
    "left_tag": "GHALTI",
    "left_pose": "surprised",
    "left_prop": "🛏️",
-   "right": "KURSI PAR 3 EXERCISES + 30 MIN BREAK",
+   "right": "KURSI PAR 3 EXERCISES",
    "right_tag": "SAHI",
    "right_pose": "flex"
   },
