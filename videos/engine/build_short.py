@@ -55,13 +55,36 @@ def bx(pose, scl=1.0):
     nw, nh = Image.open(f"{ENGINE}/assets/short/{pose}.png").size
     h = size if kind == "h" else size * nh / nw
     return kind, size * scl, round(top + h - h * scl)
+# Body-shape effects on a line ("fx"): a muscle that pumps up with a red ring round it (grow), a
+# close-up on it (zoom), and a body that starts thin and grey and pops to full size (thin).
+# A region is one or more ellipses on the pose image, as fractions of its size: (cx, cy, rx, ry).
+REGIONS = {"stand": {"arms": [(0.115, 0.435, 0.105, 0.062), (0.885, 0.435, 0.105, 0.062)]},
+           "flex": {"arms": [(0.105, 0.165, 0.085, 0.055)], "biceps": [(0.15, 0.225, 0.1, 0.06)]}}
+def region(pose, name, sid):
+    r = REGIONS.get(pose, {}).get(name)
+    if not r: raise SystemExit(f"{sid}: fx region '{name}' is not drawn on pose '{pose}' (REGIONS: { {k: sorted(v) for k, v in REGIONS.items()} })")
+    return r
+def grow_layers(sid, pose, img, fx, bw, bh):
+    """Copies of the pose over itself, each masked to a soft ellipse round a muscle (they scale up on the word)."""
+    out = []
+    for j, f in enumerate(e for e in fx if "grow" in e):
+        for m, (cx, cy, rx, ry) in enumerate(region(pose, f["grow"], sid)):
+            gid = f"{sid}-g{j}{m}"; X, Y = cx * 100, cy * 100
+            mask = f"radial-gradient(ellipse {rx * 100:.1f}% {ry * 100:.1f}% at {X:.1f}% {Y:.1f}%,#000 72%,transparent 100%)"
+            out.append(f'<div id="{gid}" class="cfill" style="-webkit-mask-image:{mask};mask-image:{mask};transform-origin:{X:.1f}% {Y:.1f}%">'
+                       f'<img class="cfill" src="assets/{img}" alt=""></div>')
+            if f.get("ring", True):    # drawn in the box's own pixels, so the stroke is even all round
+                k = f.get("to", 1.3) * 1.12
+                out.append(f'<svg id="{gid}-r" class="cfill ring" viewBox="0 0 {bw:.0f} {bh:.0f}">'
+                           f'<ellipse cx="{cx * bw:.1f}" cy="{cy * bh:.1f}" rx="{rx * bw * k:.1f}" ry="{ry * bh * k:.1f}" pathLength="100"/></svg>')
+    return "".join(out)
 def asset(pose, flip):
     """Copies the pose into the project (mirrored when flip) and returns its file name and size."""
     name = f"{pose}{'-flip' if flip else ''}.png"; im = Image.open(f"{ENGINE}/assets/short/{pose}.png")
     if flip: ImageOps.mirror(im).save(f"{P}/assets/{name}")
     else: shutil.copy(f"{ENGINE}/assets/short/{pose}.png", f"{P}/assets/{name}")
     return name, im.size
-def char_html(sid, pose, flip=False, hidden=False, feet=None, scl=1.0, CX=CX):
+def char_html(sid, pose, flip=False, hidden=False, feet=None, scl=1.0, CX=CX, fx=()):
     """feet: stand on this line (a swapped-in pose stands where the scene's own pose stands)."""
     if pose not in BOX: raise SystemExit(f"{sid}: pose '{pose}' has no size in BOX (poses: {sorted(BOX)})")
     name, (nw, nh) = asset(pose, flip); kind, size, top = bx(pose, scl)
@@ -72,7 +95,9 @@ def char_html(sid, pose, flip=False, hidden=False, feet=None, scl=1.0, CX=CX):
     sw = w * (0.92 if kind == "w" else 0.85)
     floor = "" if hidden else f'<div id="{sid}-fl" class="floor" data-layout-ignore style="left:{CX - sw / 2:.0f}px;width:{sw:.0f}px;top:{top + h - 48:.0f}px"></div>'
     return (floor + f'<div id="{sid}-en" class="cbox" style="left:{CX - w / 2:.0f}px;top:{top}px;width:{w:.0f}px;height:{h:.0f}px{";opacity:0" if hidden else ""}">'
-            f'<div id="{sid}-bt" class="cfill"><img id="{sid}-char" class="cfill" src="assets/{name}" alt=""></div></div>')
+            + (f'<div id="{sid}-bt" class="cfill"><div id="{sid}-char" class="cfill"><img class="cfill" src="assets/{name}" alt="">{grow_layers(sid, pose, name, fx, w, h)}</div></div></div>'
+               if any("grow" in e for e in fx) else
+               f'<div id="{sid}-bt" class="cfill"><img id="{sid}-char" class="cfill" src="assets/{name}" alt=""></div></div>'))
 
 JS, CUES = [], []
 LN = {l["id"]: l for l in lines}; HAVE = {f[:-4] for f in os.listdir(f"{ENGINE}/assets/short") if f.endswith(".png")}
@@ -93,9 +118,22 @@ def actor_html(sc, flip):
     kind, size, top = bx(sc["pose"], scl); nw, nh = Image.open(f"{ENGINE}/assets/short/{sc['pose']}.png").size
     feet = top + (size if kind == "h" else size * nh / nw)
     o = f"transform-origin:{cx}px {feet:.0f}px"
-    stacks = "".join(char_html(st, pose, flip, st != sc["id"], None if st == sc["id"] else feet, scl, cx) for pose, st in sc["stacks"].items())
-    return (f'<div id="{sc["id"]}-ac" class="actor" style="{o}"><div id="{sc["id"]}-tk" class="actor" style="{o}">'
-            f'{stacks}</div></div>')
+    fx = LN[sc["id"]].get("fx", [])
+    stacks = "".join(char_html(st, pose, flip, st != sc["id"], None if st == sc["id"] else feet, scl, cx, fx if st == sc["id"] else ())
+                     for pose, st in sc["stacks"].items())
+    inner = (f'<div id="{sc["id"]}-ac" class="actor" style="{o}"><div id="{sc["id"]}-tk" class="actor" style="{o}">'
+             f'{stacks}</div></div>')
+    if not fx: return inner
+    w = size if kind == "w" else size * nw / nh; h = feet - top; left = cx - w / 2
+    zx, zy = cx, top + h * 0.4
+    for e in fx:
+        if "zoom" in e:
+            r = region(sc["pose"], e["zoom"], sc["id"])
+            zx = left + w * sum(c[0] for c in r) / len(r); zy = top + h * sum(c[1] for c in r) / len(r)
+    sc["fxo"] = (zx, zy, cx, feet, top + h * 0.45)
+    poof = f'<div id="{sc["id"]}-pf" class="poof" data-layout-ignore style="left:{cx - 380:.0f}px;top:{top + h * 0.42 - 310:.0f}px"></div>'
+    return (f'<div id="{sc["id"]}-zm" class="actor" style="transform-origin:{zx:.0f}px {zy:.0f}px">{poof}'
+            f'<div id="{sc["id"]}-sh" class="actor" style="transform-origin:{cx}px {feet:.0f}px">{inner}</div></div>')
 
 scene_html = []
 for k, (l, sc) in enumerate(zip(lines, scenes)):
@@ -146,6 +184,30 @@ for k, sc in enumerate(scenes):
         cur = pose
     for t, kind in pl["beats"]: SJ += beat_js(f"#{sid}-ac", kind, t)
     for t, st in pl["talk"]: SJ += talk_js(f"#{sid}-tk", t, st)
+    LA = Line(l, WORDS[sid], v[sid], sc["end"], "short", f"{P}/assets", [], [])
+    for j, e in enumerate(x for x in l.get("fx", []) if "grow" in x):
+        t = LA.A(e["at"], -0.05); to = e.get("to", 1.3)
+        if any(ts > t for ts, _ in pl["switches"]): print(f"  warning {sid}: a pose swap after the grow hides it; drop the act/pose2 on this line")
+        for m in range(len(region(sc["pose"], e["grow"], sid))):
+            g = f"#{sid}-g{j}{m}"
+            SJ.append(f'tl.fromTo("{g}",{{scale:1}},{{scale:1.12,duration:.14,ease:"power2.out",immediateRender:false}},{t:.3f});')
+            SJ.append(f'tl.to("{g}",{{scale:1.02,duration:.12,ease:"power2.in"}},{t + 0.14:.3f});')
+            SJ.append(f'tl.to("{g}",{{scale:{to},duration:.6,ease:"elastic.out(1,.45)"}},{t + 0.26:.3f});')
+            if e.get("ring", True):
+                SJ.append(f'tl.fromTo("{g}-r ellipse",{{strokeDashoffset:100}},{{strokeDashoffset:0,duration:.4,ease:"power2.out",immediateRender:false}},{t + 0.3:.3f});')
+        CUES.append((round(t, 3), "pump", f"{sid} grow"))
+    for e in l.get("fx", []):
+        if "zoom" in e:
+            zx, zy = sc["fxo"][:2]; t = LA.A(e["at"], -0.1); hold = e.get("hold", 1.4); S = e.get("scale", 1.8)
+            SJ.append(f'tl.to("#{sid}-zm",{{scale:{S},x:{540 - zx:.0f},y:{e.get("y", 1120) - zy:.0f},duration:.4,ease:"power3.out"}},{t:.3f});')
+            SJ.append(f'tl.to("#{sid}-zm",{{scale:1,x:0,y:0,duration:.45,ease:"power3.inOut"}},{min(t + hold, sc["b"] - 0.5):.3f});')
+            CUES.append((round(t, 3), "whoosh", f"{sid} zoom"))
+        if "thin" in e:
+            t = LA.A(e["thin"], -0.05)
+            SJ.append(f'tl.set("#{sid}-sh",{{scaleX:.68,scaleY:1.03,filter:"saturate(.25) brightness(1.06)"}},{max(0.0, sc["start"] - 0.01):.3f});')
+            SJ.append(f'tl.to("#{sid}-sh",{{scaleX:1,scaleY:1,filter:"saturate(1) brightness(1)",duration:.7,ease:"elastic.out(1,.4)"}},{t:.3f});')
+            SJ.append(f'tl.fromTo("#{sid}-pf",{{scale:.3,opacity:.95}},{{scale:1.5,opacity:0,duration:.55,ease:"power2.out",immediateRender:false}},{t - 0.05:.3f});')
+            CUES.append((round(t - 0.05, 3), "poof", f"{sid} thin->full"))
 print("short acting:", " ".join(f"{sc['id']}:{sc['pose']}/{sc['enter']}" for sc in scenes))
 for sc in scenes:
     pl = sc["plan"]; at = lambda t: min(WORDS[sc["id"]], key=lambda w: abs(w[1] - 0.05 - t))[0]

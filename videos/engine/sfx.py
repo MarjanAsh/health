@@ -1,4 +1,4 @@
-"""Synthesises a video's sound effects (whoosh, pop, thud) and lays them on the cue times the
+"""Synthesises a video's sound effects (whoosh, pop, thud, pump, poof) and lays them on the cue times the
 build wrote to sfx-cues-plan.json. usage: python3 engine/sfx.py <episode dir>/short|full
 Writes assets/sfx.wav and sfx-cues.json in that folder. Seeded: the same file every run."""
 import json, os, re, sys, wave
@@ -63,6 +63,21 @@ def thud(dur=0.42):
     fade = np.minimum(1, (n - np.arange(n)) / (0.02 * SR)); y *= fade
     return norm_peak(y, -8)
 
+def pump(dur=0.5):
+    """A cartoon inflate: a rising, wobbling tone (a muscle pumping up)."""
+    n = int(dur * SR); t = np.arange(n) / SR
+    f = 150 + 420 * (t / dur) ** 1.6
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    y = (np.sin(ph) + 0.35 * np.sin(2 * ph) + 0.15 * np.sin(3 * ph)) * (0.75 + 0.25 * np.sin(2 * np.pi * 16 * t))
+    y *= np.minimum(1, t / 0.02) * np.minimum(1, (n - np.arange(n)) / (0.06 * SR))
+    return norm_peak(y, -13)
+
+def poof(dur=0.4):
+    """A soft burst of air (the body changing shape)."""
+    n = int(dur * SR); t = np.arange(n) / SR
+    y = biquad_bp(rng.standard_normal(n), 1300 - 700 * t / dur, 0.6) * np.minimum(1, t / 0.008) * np.exp(-t / 0.11)
+    return norm_peak(y, -12)
+
 # ---- mix ----
 total = D["total"]
 mix = np.zeros(int((total + 1) * SR))
@@ -76,6 +91,10 @@ for t, kind, label in sorted(plan):
     elif kind == "pop":
         if t - last_pop < 0.12: continue      # two pops this close read as one
         y = pop(f0=pitches[pi % len(pitches)]); pi += 1; start = t; last_pop = t
+    elif kind == "pump":
+        y = pump(); start = t
+    elif kind == "poof":
+        y = poof(); start = t
     else:
         y = thud(); start = t
     i = int(round(start * SR)); mix[i:i + len(y)] += y

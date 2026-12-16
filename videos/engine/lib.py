@@ -95,6 +95,17 @@ def emoji_png(e, dest):
     return f"assets/{name}"
 
 
+DUMBBELL = '''<svg viewBox="0 0 240 150" style="overflow:visible;width:100%;height:100%">
+  <g stroke="#fff" stroke-width="30" stroke-linejoin="round" fill="#fff">
+    <rect x="70" y="62" width="100" height="26" rx="8"/><rect x="18" y="22" width="34" height="106" rx="12"/>
+    <rect x="46" y="38" width="24" height="74" rx="9"/><rect x="188" y="22" width="34" height="106" rx="12"/>
+    <rect x="170" y="38" width="24" height="74" rx="9"/></g>
+  <g stroke="#141414" stroke-width="9" stroke-linejoin="round">
+    <rect x="70" y="62" width="100" height="26" rx="8" fill="#B9C2CC"/>
+    <rect x="18" y="22" width="34" height="106" rx="12" fill="#3A4049"/><rect x="46" y="38" width="24" height="74" rx="9" fill="#5B636E"/>
+    <rect x="188" y="22" width="34" height="106" rx="12" fill="#3A4049"/><rect x="170" y="38" width="24" height="74" rx="9" fill="#5B636E"/></g>
+  <rect x="80" y="66" width="80" height="7" rx="3" fill="#fff" opacity=".7"/>
+</svg>'''
 GLASS = '''<svg viewBox="0 0 230 290" style="overflow:visible;width:100%;height:100%">
   <g fill="none" stroke-linecap="round"><g stroke="#141414" stroke-width="17"><path d="M78,56 C62,40 94,28 78,8"/><path d="M114,50 C98,34 130,22 114,2"/><path d="M150,56 C134,40 166,28 150,8"/></g>
   <g stroke="#fff" stroke-width="8"><path d="M78,56 C62,40 94,28 78,8"/><path d="M114,50 C98,34 130,22 114,2"/><path d="M150,56 C134,40 166,28 150,8"/></g></g>
@@ -310,7 +321,7 @@ def sticker(L, e):
     d = STICKER[L.fmt]; size = e.get("size", d["size"])
     x = e.get("x", d["x"]); y = e.get("y", d["y"] + L.stickers * size * 0.95); L.stickers += 1
     i = L.nid(); s = e["sticker"]
-    inner = GLASS if s == "glass" else f'<img src="{emoji_png(s, L.assets)}" alt="" style="width:100%;height:100%;object-fit:contain">'
+    inner = GLASS if s == "glass" else DUMBBELL if s == "dumbbell" else f'<img src="{emoji_png(s, L.assets)}" alt="" style="width:100%;height:100%;object-fit:contain">'
     t = L.A(e["at"], -0.12)
     L.pop(f"#{i}", t, "{scale:.2,rotation:-25}")
     reps = int((L.end - t - 0.6) / 0.9)

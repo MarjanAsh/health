@@ -46,6 +46,7 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 | MB1 | ✅ Sirf Short, nayi split-screen "Myth Busted" series ([REFERENCE-split-screen-myth.md](REFERENCE-split-screen-myth.md)): ande ki zardi phenk do? safedi vs zardi | "Zardi phenk dete ho? Protein to safedi mein hai? Ruko!" |
 | MB2 | ✅ Sirf Short: desi ghee ya oil? Calories barabar (876 vs 884), saturated fat ka farq (62 vs 7) | "Ghee chhod ke oil? Pehle number dekho!" |
 | 10 | ✅ Kahani: Office wale Asif ki akdi kamar (kursi par baith kar 3 exercises) | "8 ghante kursi... aur ek din Asif uth hi na saka!" |
+| 10b | ✅ Sirf Short (aap ki farmaish, 16 Dec): patli kalaiyan? 2 dumbbell, 3 exercises (reverse curl, wrist curl, farmer walk). Pehlwan ki body badalti hai: patla → taaqatwar, kalaiyan phoolti hain (laal ghere). 17 Dec ka Short B yehi hai | "Patli kalaiyan? Bas do dumbbell, teen exercises!" |
 | MB3 | Myth Busted 3: roti ya chawal? (MB2 ke aakhir mein wada hai, is liye agla Myth Busted yahi) | "Chawal chhod ke roti? Pehle number dekho!" |
 | 11 | Push-up ki 3 aam ghaltiyan | "Push-up karte ho? Ye ghalti to nahi kar rahe?" |
 | 12 | Sachi kahani: Roger Bannister, 4 minute mein ek meel (1954) | "Sab kehte the namumkin hai... phir ek student ne kar dikhaya" |

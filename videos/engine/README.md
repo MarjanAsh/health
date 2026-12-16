@@ -126,7 +126,7 @@ A **LINE** is `{"id", "pose", "cap", "tts", "show": [ELEMENT, …]}`:
 | struck myth | `{"strike": ["DRINK =", "CHARBI GAYAB"], "at": "@", "x": "nahi", "stamp": "MYTH", "stamp_at": "sakti"}` |
 | numbered title | `{"num": 1, "title": "CHEENI KI JAGAH", "at": "number"}` |
 | counter | `{"count": 4200, "fmt": "= {n}", "big": true, "style": "h1 xl lime", "at": "4000"}` |
-| sticker | `{"sticker": "glass" or "🍋", "at": "nimbu"}` (beside the character; any emoji) |
+| sticker | `{"sticker": "glass", "dumbbell" or "🍋", "at": "nimbu"}` (beside the character; any emoji; glass and dumbbell are drawn) |
 | versus | `{"vs": [{"e": "🔥", "label": "GARAM", "val": "…", "c": "red", "at": "garam"}, {…}], "mid": "VS", "mid_at": "dono"}` |
 | energy bars | `{"bars": true, "in": "khane", "out": "kharch"}` |
 | meter | `{"meter": "FARQ", "fill": 0.07, "at": "farq"}` |
@@ -159,6 +159,28 @@ on the divider. A split line has no `show` list (put `[]`).
   a normal line with the meaning, "Myth busted!", and an end on a comment question plus
   "Agla sawaal: …? Kasrat Lab follow karo!" (the next Short of the series answers it).
 
+### Body-shape effects (`fx`, Shorts)
+
+A Short line can change the character's body on a word, the way fitness Shorts show a
+muscle working. `fx` is a list on the line, next to `show`:
+
+```json
+"fx": [{"thin": "teen"},
+       {"grow": "arms", "at": "kalaiyan#2", "to": 1.32, "ring": true},
+       {"zoom": "arms", "at": "teen", "hold": 1.5, "scale": 1.7, "y": 1120}]
+```
+
+- `thin`: the character starts the scene thin and grey, then pops to full size on the word,
+  with a cloud behind it and a "poof" sound.
+- `grow`: that part of the body pumps up (masked copies of the pose, 1 → 1.12 → `to`) and a
+  red ring draws round it; "pump" sound. `ring: false` drops the ring. A pose swap later on
+  the same line hides the grow (the build warns), so put the grow after the last act word.
+- `zoom`: the camera punches in on the part for `hold` seconds, then back; whoosh sound.
+- Parts are ellipses on the pose picture, set in `REGIONS` in build_short.py: `stand` arms
+  (both forearms), `flex` arms (the raised forearm) and biceps. Add a part there, then check a
+  snapshot that the ring sits on it.
+- Give the grow time to be seen: at least about a second before the scene ends.
+
 ## Files
 
 | File | Does |
@@ -167,7 +189,7 @@ on the divider. A split line has no `show` list (put `[]`).
 | `build_short.py`, `build_full.py` | write `<fmt>/index.html` (+ `sfx-cues-plan.json`; the full one also `chapters.json`) |
 | `short.css`, `full.css`, `elements.css` | the look; element sizes come from each format's `:root` variables |
 | `tts.py`, `voice.py` | voice: record + cut, then lay on one track (`timing.json`, `assets/voice.wav`) |
-| `sfx.py` | whoosh / pop / thud synthesised on the cue times (`assets/sfx.wav`) |
+| `sfx.py` | whoosh / pop / thud / pump / poof synthesised on the cue times (`assets/sfx.wav`) |
 | `finish.py` | check → render → encode → QA |
 | `thumbs.py`, `upload.py` | thumbnails and UPLOAD.md |
 | `motion.py` | the character's acting: entrances, idle loops, beats, pose swaps, and the variety check |

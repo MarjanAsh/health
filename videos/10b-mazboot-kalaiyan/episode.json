@@ -1,0 +1,204 @@
+{
+ "n": 110,
+ "slug": "10b-mazboot-kalaiyan",
+ "topic": "Sirf Short: patli kalaiyan? 2 dumbbell se 3 exercises (reverse curl, wrist curl, farmer walk); pakad aur sehat (Lancet PURE)",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "stand",
+    "cap": "Patli kalaiyan? Bas do dumbbell, teen exercises, aur kalaiyan aisi!",
+    "tts": "पतली कलाइयां? बस दो डंबल, तीन एक्सरसाइज़ेस, और कलाइयां ऐसी!",
+    "show": [
+     {
+      "h1": "PATLI [KALAIYAN?]",
+      "xl": true,
+      "at": "@"
+     },
+     {
+      "sticker": "dumbbell",
+      "at": "dumbbell,",
+      "x": 840,
+      "y": 1120
+     }
+    ],
+    "fx": [
+     {
+      "thin": "teen"
+     },
+     {
+      "grow": "arms",
+      "at": "kalaiyan#2",
+      "to": 1.32
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "thinking",
+    "cap": "Pakad kyun zaroori? Lancet ki research, Pakistan samet 17 mulkon mein:",
+    "tts": "पकड़ क्यों ज़रूरी? लैंसेट की रिसर्च, पाकिस्तान समेत सत्रह मुल्कों में:",
+    "show": [
+     {
+      "h2": "PAKAD (GRIP) [KYUN ZAROORI?]",
+      "at": "@"
+     },
+     {
+      "chip": "LANCET RESEARCH",
+      "c": "dark",
+      "at": "lancet"
+     },
+     {
+      "count": 17,
+      "fmt": "{n} MULK",
+      "at": "17"
+     },
+     {
+      "chip": "PAKISTAN BHI SHAMIL",
+      "c": "green",
+      "at": "pakistan"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "pointing",
+    "cap": "Har 5 kilo kam pakad par, maut ka khatra 16 percent zyada!",
+    "tts": "हर पांच किलो कम पकड़ पर, मौत का ख़तरा सोलह परसेंट ज़्यादा!",
+    "show": [
+     {
+      "h3": "HAR 5 KILO KAM PAKAD:",
+      "at": "@"
+     },
+     {
+      "count": 16,
+      "fmt": "{n}% ZYADA KHATRA",
+      "at": "16"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "flex",
+    "cap": "Number ek: reverse curl. Ulti pakad, kohni jism se lagi, dumbbell upar.",
+    "tts": "नंबर एक: रिवर्स कर्ल। उल्टी पकड़, कोहनी जिस्म से लगी, डंबल ऊपर।",
+    "show": [
+     {
+      "h3": "#1",
+      "at": "@"
+     },
+     {
+      "h1": "REVERSE [CURL]",
+      "at": "reverse"
+     },
+     {
+      "chip": "ULTI PAKAD, KOHNI JISM SE LAGI",
+      "c": "dark",
+      "at": "ulti"
+     },
+     {
+      "sticker": "dumbbell",
+      "at": "dumbbell"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "arms",
+      "at": "kohni",
+      "to": 1.28
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "explaining",
+    "cap": "Number do: wrist curl. Kalaai ghutne par tikao, sirf kalaai upar neeche.",
+    "tts": "नंबर दो: रिस्ट कर्ल। कलाई घुटने पर टिकाओ, सिर्फ़ कलाई ऊपर नीचे।",
+    "show": [
+     {
+      "h3": "#2",
+      "at": "@"
+     },
+     {
+      "h1": "WRIST [CURL]",
+      "at": "wrist"
+     },
+     {
+      "chip": "SIRF KALAAI UPAR NEECHE",
+      "c": "dark",
+      "at": "sirf"
+     }
+    ],
+    "act": [
+     [
+      "upar",
+      "nod"
+     ]
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "walking",
+    "cap": "Number teen: farmer walk. Dono dumbbell utha kar, tees second chalo.",
+    "tts": "नंबर तीन: फ़ार्मर वॉक। दोनों डंबल उठा कर, तीस सेकंड चलो।",
+    "show": [
+     {
+      "h3": "#3",
+      "at": "@"
+     },
+     {
+      "h1": "FARMER [WALK]",
+      "at": "farmer"
+     },
+     {
+      "count": 30,
+      "fmt": "{n} SECOND",
+      "at": "tees"
+     },
+     {
+      "sticker": "dumbbell",
+      "at": "dono"
+     }
+    ]
+   },
+   {
+    "id": "s7",
+    "pose": "stand",
+    "cap": "Das baarah dafa, teen set. Dard ho to ruk jao. Kasrat Lab follow karo!",
+    "tts": "दस बारह दफ़ा, तीन सेट। दर्द हो तो रुक जाओ। कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "10-12 DAFA × [3 SET]",
+      "at": "@"
+     },
+     {
+      "chip": "DARD HO TO RUK JAO",
+      "c": "red",
+      "at": "dard"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "fx": [
+     {
+      "zoom": "arms",
+      "at": "teen",
+      "hold": 1.5,
+      "scale": 1.7
+     },
+     {
+      "grow": "arms",
+      "at": "set.",
+      "to": 1.3
+     }
+    ]
+   }
+  ]
+ }
+}
