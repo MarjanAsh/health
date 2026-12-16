@@ -45,14 +45,14 @@
       "label": "GHEE",
       "icon": "css:ghee",
       "val": "876",
-      "unit": "CAL / 100 GRAM",
+      "unit": "CAL / 100 G",
       "at": "876"
      },
      "R": {
       "label": "OIL",
       "icon": "css:oil",
       "val": "884",
-      "unit": "CAL / 100 GRAM",
+      "unit": "CAL / 100 G",
       "at": "884!"
      },
      "mid": "=",

@@ -4,7 +4,7 @@ Ye **sirf ek Short** hai: akela upload hoga. Is mein kisi lambi video ka zikr na
 
 | | File | Lambai |
 |---|---|---|
-| Short (9:16) | `videos/mb02-ghee-ya-oil/short/renders/kasrat-lab-mb02-ghee-ya-oil-short.mp4` | LAMBAI second |
+| Short (9:16) | `videos/mb02-ghee-ya-oil/short/renders/kasrat-lab-mb02-ghee-ya-oil-short.mp4` | 37 second |
 
 ## Title
 
