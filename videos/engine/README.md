@@ -88,7 +88,8 @@ by hand, with the earlier video as its Related video.
 ```
 
 A **LINE** is `{"id", "pose", "cap", "tts", "show": [ELEMENT, …]}`:
-- `pose`: thinking, stand, flex, walking, squat, pushup, plank, explaining, surprised, pointing, plus any pose added with
+- `pose`: thinking, stand, flex, walking, squat, pushup, plank, explaining, surprised, pointing, the body shapes
+  patla (skinny), mota (round belly), murgi (big arms, thin legs) (see character/shapes), plus any pose added with
   `add_pose.py` (see `BOX` in the builders and `IDLE` in `motion.py` for the list).
 - Acting, all optional (`motion.py`): `"enter"` names the entrance (pop, slide-l, slide-r, drop,
   rise, spin, hop, zoom, flip; first scene: settle, tilt, bounce, lean, squash), otherwise it
@@ -176,8 +177,10 @@ muscle working. `fx` is a list on the line, next to `show`:
   red ring draws round it; "pump" sound. `ring: false` drops the ring. A pose swap later on
   the same line hides the grow (the build warns), so put the grow after the last act word.
 - `zoom`: the camera punches in on the part for `hold` seconds, then back; whoosh sound.
+- `poof`: `{"poof": "word"}` puffs the cloud with a "poof" on that word; put it on the word where an
+  `act` or `pose2` swaps the body shape (patla → mota → murgi, murgi → stand).
 - Parts are ellipses on the pose picture, set in `REGIONS` in build_short.py: `stand` arms
-  (both forearms), `flex` arms (the raised forearm) and biceps. Add a part there, then check a
+  (both forearms) and legs, `flex` arms (the raised forearm) and biceps, `murgi` legs, `mota` belly. Add a part there, then check a
   snapshot that the ring sits on it.
 - Give the grow time to be seen: at least about a second before the scene ends.
 

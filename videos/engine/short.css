@@ -47,7 +47,7 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#FFC531; }
 .spi.oil:after { content:""; position:absolute; left:20px; top:-70px; width:46px; height:16px; background:#2E9E4F; border:7px solid var(--ink); border-radius:8px; }
 /* body-shape effects ("fx" on a Short line): a red ring drawn round a muscle, a poof cloud */
 .ring { overflow:visible; pointer-events:none; }
-.ring ellipse { fill:none; stroke:#E8262A; stroke-width:11; stroke-dasharray:100; stroke-dashoffset:100; stroke-linecap:round; }
+.ring ellipse { fill:none; stroke:#E8262A; stroke-width:11; stroke-dasharray:100; stroke-dashoffset:100; stroke-linecap:round; opacity:0; }
 .poof { position:absolute; width:760px; height:620px; opacity:0; pointer-events:none;
   background:radial-gradient(circle at 24% 40%,#fff 0 19%,transparent 19.5%),radial-gradient(circle at 60% 26%,#fff 0 22%,transparent 22.5%),
     radial-gradient(circle at 50% 60%,#fff 0 28%,transparent 28.5%),radial-gradient(circle at 16% 70%,#fff 0 15%,transparent 15.5%),

@@ -59,7 +59,8 @@ for k, s in enumerate(stages):
 FLOOR = 868
 BOX = {"thinking": ("h", 760), "stand": ("h", 760), "flex": ("h", 700), "walking": ("h", 720), "squat": ("h", 600),
        "pushup": ("w", 700), "plank": ("w", 700), "explaining": ("h", 760), "surprised": ("h", 760), "pointing": ("h", 760),
-       "waving": ("h", 760), "sitting": ("h", 640), "running": ("h", 700), "tired": ("h", 660)}
+       "waving": ("h", 760), "sitting": ("h", 640), "running": ("h", 700), "tired": ("h", 660),
+       "patla": ("h", 760), "mota": ("h", 760), "murgi": ("h", 760)}
 def place(pose):
     if pose not in BOX or pose not in POSES: raise SystemExit(f"pose '{pose}' is not in BOX / assets/full/poses.json")
     Pz = POSES[pose]; kind, size = BOX[pose]

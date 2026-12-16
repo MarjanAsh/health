@@ -1,0 +1,192 @@
+{
+ "n": 111,
+ "slug": "10c-patla-mota-murgi",
+ "topic": "Sirf Short: patla, mota ya upar Pehlwan neeche murgi? Teen tarah ke log aur un ki ghalti (WHO: hafte mein 2 din poori body)",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "patla",
+    "cap": "Patla, mota, ya upar Pehlwan neeche murgi? Aap kaun ho?",
+    "tts": "पतला, मोटा, या ऊपर पहलवान नीचे मुर्गी? आप कौन हो?",
+    "show": [
+     {
+      "h1": "PATLA, MOTA YA [MURGI?]",
+      "xl": true,
+      "at": "@"
+     }
+    ],
+    "act": [
+     [
+      "mota",
+      "mota"
+     ],
+     [
+      "upar",
+      "murgi"
+     ],
+     [
+      "aap",
+      "pointing"
+     ]
+    ],
+    "fx": [
+     {
+      "poof": "mota"
+     },
+     {
+      "poof": "upar"
+     },
+     {
+      "poof": "aap"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "patla",
+    "cap": "Patla: sirf daudta hai, wazan kabhi nahi uthata. Hafte mein do din wazan uthao!",
+    "tts": "पतला: सिर्फ़ दौड़ता है, वज़न कभी नहीं उठाता। हफ़्ते में दो दिन वज़न उठाओ!",
+    "show": [
+     {
+      "h1": "#1 [PATLA]",
+      "at": "@"
+     },
+     {
+      "chip": "SIRF DAUD, WAZAN ZERO",
+      "c": "dark",
+      "at": "sirf"
+     },
+     {
+      "chip": "WHO: HAFTE MEIN 2 DIN",
+      "c": "green",
+      "at": "hafte"
+     }
+    ],
+    "pose2": [
+     "uthao",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "uthao"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "mota",
+    "cap": "Mota: ghanta bhar warzish, phir double paratha! Khana bhi dekho.",
+    "tts": "मोटा: घंटा भर वर्ज़िश, फिर डबल पराठा! खाना भी देखो।",
+    "show": [
+     {
+      "h1": "#2 [MOTA]",
+      "at": "@"
+     },
+     {
+      "sticker": "🫓",
+      "at": "paratha"
+     },
+     {
+      "chip": "KHANA BHI DEKHO",
+      "c": "green",
+      "at": "khana"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "belly",
+      "at": "paratha",
+      "to": 1.12
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "murgi",
+    "cap": "Aur ye janab: taangein bhool gaye! Roz sirf chest aur bazu.",
+    "tts": "और ये जनाब: टांगें भूल गए! रोज़ सिर्फ़ चेस्ट और बाज़ू।",
+    "show": [
+     {
+      "h3": "#3 UPAR PEHLWAN,",
+      "at": "@"
+     },
+     {
+      "h1": "NEECHE [MURGI]",
+      "at": "@"
+     },
+     {
+      "chip": "LEG DAY GAYAB!",
+      "c": "red",
+      "at": "taangein"
+     }
+    ],
+    "fx": [
+     {
+      "zoom": "legs",
+      "at": "taangein",
+      "hold": 1.8,
+      "scale": 1.5,
+      "y": 1260
+     },
+     {
+      "grow": "legs",
+      "at": "taangein",
+      "to": 1.0
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "murgi",
+    "cap": "Jism ki sab se badi muscles taangon aur kooley mein hain. Squat aur lunges karo!",
+    "tts": "जिस्म की सब से बड़ी मसल्स टांगों और कूल्हे में हैं। स्क्वाट और लंजेज़ करो!",
+    "show": [
+     {
+      "h2": "SAB SE BADI MUSCLES: [TAANGEIN]",
+      "at": "@"
+     },
+     {
+      "chip": "SQUAT + LUNGES",
+      "c": "green",
+      "at": "kooley"
+     }
+    ],
+    "pose2": [
+     "squat",
+     "stand"
+    ],
+    "fx": [
+     {
+      "grow": "legs",
+      "at": "taangon",
+      "to": 1.0
+     },
+     {
+      "poof": "squat"
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "pointing",
+    "cap": "Aap in teeno mein se kaun ho? Comment karo, aur Kasrat Lab follow karo!",
+    "tts": "आप इन तीनों में से कौन हो? कमेंट करो, और कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP KAUN HO? [COMMENT KARO]",
+      "at": "@"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ]
+   }
+  ]
+ }
+}

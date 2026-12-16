@@ -46,7 +46,8 @@ CX = 492
 BOX = {"thinking": ("h", 930, 700), "stand": ("h", 880, 735), "squat": ("h", 720, 690), "pushup": ("w", 860, 720),
        "plank": ("w", 860, 790), "walking": ("h", 850, 760), "flex": ("h", 860, 770), "explaining": ("h", 880, 735),
        "surprised": ("h", 880, 735), "pointing": ("h", 880, 735), "waving": ("h", 880, 735), "sitting": ("h", 760, 800),
-       "running": ("h", 820, 770), "tired": ("h", 800, 790)}
+       "running": ("h", 820, 770), "tired": ("h", 800, 790),
+       "patla": ("h", 880, 735), "mota": ("h", 880, 735), "murgi": ("h", 880, 735)}
 SPLIT_SCALE, SPLIT_CX = 0.78, 540
 def bx(pose, scl=1.0):
     """(kind, size, top) of a pose, scaled about its feet (a split scene shows the character smaller)."""
@@ -56,9 +57,13 @@ def bx(pose, scl=1.0):
     h = size if kind == "h" else size * nh / nw
     return kind, size * scl, round(top + h - h * scl)
 # Body-shape effects on a line ("fx"): a muscle that pumps up with a red ring round it (grow), a
-# close-up on it (zoom), and a body that starts thin and grey and pops to full size (thin).
+# close-up on it (zoom), a body that starts thin and grey and pops to full size (thin), and a puff of
+# cloud with a "poof" on a word (poof: put it on the word where the line swaps to another body shape).
 # A region is one or more ellipses on the pose image, as fractions of its size: (cx, cy, rx, ry).
-REGIONS = {"stand": {"arms": [(0.115, 0.435, 0.105, 0.062), (0.885, 0.435, 0.105, 0.062)]},
+REGIONS = {"stand": {"arms": [(0.115, 0.435, 0.105, 0.062), (0.885, 0.435, 0.105, 0.062)],
+                     "legs": [(0.323, 0.785, 0.105, 0.085), (0.676, 0.785, 0.105, 0.085)]},
+           "murgi": {"legs": [(0.335, 0.785, 0.08, 0.085), (0.665, 0.785, 0.08, 0.085)]},
+           "mota": {"belly": [(0.515, 0.53, 0.30, 0.095)]},
            "flex": {"arms": [(0.105, 0.165, 0.085, 0.055)], "biceps": [(0.15, 0.225, 0.1, 0.06)]}}
 def region(pose, name, sid):
     r = REGIONS.get(pose, {}).get(name)
@@ -194,7 +199,7 @@ for k, sc in enumerate(scenes):
             SJ.append(f'tl.to("{g}",{{scale:1.02,duration:.12,ease:"power2.in"}},{t + 0.14:.3f});')
             SJ.append(f'tl.to("{g}",{{scale:{to},duration:.6,ease:"elastic.out(1,.45)"}},{t + 0.26:.3f});')
             if e.get("ring", True):
-                SJ.append(f'tl.fromTo("{g}-r ellipse",{{strokeDashoffset:100}},{{strokeDashoffset:0,duration:.4,ease:"power2.out",immediateRender:false}},{t + 0.3:.3f});')
+                SJ.append(f'tl.fromTo("{g}-r ellipse",{{strokeDashoffset:100,opacity:1}},{{strokeDashoffset:0,opacity:1,duration:.4,ease:"power2.out",immediateRender:false}},{t + 0.3:.3f});')
         CUES.append((round(t, 3), "pump", f"{sid} grow"))
     for e in l.get("fx", []):
         if "zoom" in e:
@@ -202,6 +207,10 @@ for k, sc in enumerate(scenes):
             SJ.append(f'tl.to("#{sid}-zm",{{scale:{S},x:{540 - zx:.0f},y:{e.get("y", 1120) - zy:.0f},duration:.4,ease:"power3.out"}},{t:.3f});')
             SJ.append(f'tl.to("#{sid}-zm",{{scale:1,x:0,y:0,duration:.45,ease:"power3.inOut"}},{min(t + hold, sc["b"] - 0.5):.3f});')
             CUES.append((round(t, 3), "whoosh", f"{sid} zoom"))
+        if "poof" in e:
+            t = LA.A(e["poof"], -0.05)
+            SJ.append(f'tl.fromTo("#{sid}-pf",{{scale:.3,opacity:.95}},{{scale:1.5,opacity:0,duration:.55,ease:"power2.out",immediateRender:false}},{t - 0.05:.3f});')
+            CUES.append((round(t - 0.05, 3), "poof", f"{sid} poof"))
         if "thin" in e:
             t = LA.A(e["thin"], -0.05)
             SJ.append(f'tl.set("#{sid}-sh",{{scaleX:.68,scaleY:1.03,filter:"saturate(.25) brightness(1.06)"}},{max(0.0, sc["start"] - 0.01):.3f});')

@@ -47,6 +47,7 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 | MB2 | ✅ Sirf Short: desi ghee ya oil? Calories barabar (876 vs 884), saturated fat ka farq (62 vs 7) | "Ghee chhod ke oil? Pehle number dekho!" |
 | 10 | ✅ Kahani: Office wale Asif ki akdi kamar (kursi par baith kar 3 exercises) | "8 ghante kursi... aur ek din Asif uth hi na saka!" |
 | 10b | ✅ Sirf Short (aap ki farmaish, 16 Dec): patli kalaiyan? 2 dumbbell, 3 exercises (reverse curl, wrist curl, farmer walk). Pehlwan ki body badalti hai: patla → taaqatwar, kalaiyan phoolti hain (laal ghere). 17 Dec ka Short B yehi hai | "Patli kalaiyan? Bas do dumbbell, teen exercises!" |
+| 10c | ✅ Sirf Short (aap ki farmaish, 16 Dec): patla, mota ya upar Pehlwan neeche murgi? Teen tarah ke log aur un ki ghalti (WHO: hafte mein 2 din poori body). Pehlwan ki body har lafz par badalti hai. 18 Dec ko upload | "Patla, mota, ya upar Pehlwan neeche murgi? Aap kaun ho?" |
 | MB3 | Myth Busted 3: roti ya chawal? (MB2 ke aakhir mein wada hai, is liye agla Myth Busted yahi) | "Chawal chhod ke roti? Pehle number dekho!" |
 | 11 | Push-up ki 3 aam ghaltiyan | "Push-up karte ho? Ye ghalti to nahi kar rahe?" |
 | 12 | Sachi kahani: Roger Bannister, 4 minute mein ek meel (1954) | "Sab kehte the namumkin hai... phir ek student ne kar dikhaya" |
@@ -87,6 +88,7 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 - **Aakhir mein:** "Kasrat Lab ko follow karo!"
 - **Sirf sahi maloomat:** koi jhoota daawa nahi, aur har description mein doctor wali line.
 - **Naye poses:** jahan zaroorat ho (jumping jacks, stretch, paani peena) main Pehlwan ke naye poses bana loonga.
+- **Body badalne wala effect (aap ki farmaish, 16 Dec):** jahan topic ijazat de, Pehlwan ki body badle: patla / mota / murgi (patli taangein) poses, patle se taaqatwar "poof", jis hisse ki baat ho us par laal ghera aur woh phoole, aur us par camera zoom (engine README: `fx`).
 - **Pehlwan ki harkat har reel mein alag:** har scene mein aane ka tareeqa badalta hai (ghoom kar, gir kar, uchhal kar, saath se), lafz par uchhalna ya pose badalna. "Sochta hua → kamar par haath" wali purani shuruaat ab nahi (engine khud rok deta hai).
 - **Sachi kahani:** sirf woh baatein jo web par tasdeeq ho jayein; source description mein. Jo pakka na ho, woh kahani mein nahi.
 - **Khayali kahani ("Kahani: ..."):** kirdar aur waqia hum khud banate hain, magar video kabhi use "sachi" nahi kehti. Shuru mein "Ek kahani suniye", aur description mein: "Ye kahani aur kirdar khayali hain; sehat ki baatein sach hain." Kisi asli insaan ka naam nahi. Kahani mein jo sehat ki baat ho, woh tasdeeq shuda.

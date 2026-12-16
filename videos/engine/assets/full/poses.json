@@ -110,6 +110,27 @@
    "pad": 50,
    "real": true,
    "pts": {}
+  },
+  "patla": {
+   "w": 977,
+   "h": 2029,
+   "pad": 50,
+   "real": true,
+   "pts": {}
+  },
+  "mota": {
+   "w": 1283,
+   "h": 2347,
+   "pad": 50,
+   "real": true,
+   "pts": {}
+  },
+  "murgi": {
+   "w": 1311,
+   "h": 2029,
+   "pad": 50,
+   "real": true,
+   "pts": {}
   }
  }
 }
