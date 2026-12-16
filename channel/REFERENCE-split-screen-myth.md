@@ -40,7 +40,7 @@ video nahi khulti, is liye ye analysis us ke caption aur cover frame se hai, poo
 | # | Topic | Haal |
 |---|---|---|
 | MB1 | Ande ki zardi phenk do? Safedi vs zardi (protein, calories) | ✅ 15 Dec |
-| MB2 | Desi ghee ya oil? (calories, fat ki qisam) | Agla (MB1 mein wada hai) |
-| MB3 | 1 roti vs 1 plate chawal? | Idea |
+| MB2 | Desi ghee ya oil? (calories, fat ki qisam) | ✅ 16 Dec |
+| MB3 | 1 roti vs 1 plate chawal? | Agla (MB2 mein wada hai) |
 | MB4 | Daudna vs paidal: 1 km par calories | Idea |
 | MB5 | Garam paani vs thanda paani: charbi? | Idea |

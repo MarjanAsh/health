@@ -38,3 +38,10 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#FFC531; }
 .spi.yolk { width:184px; height:184px; border-radius:50%; border:7px solid var(--ink); background:radial-gradient(circle at 36% 34%, #FFF1A8 0 13%, #FFC21C 30%, #F59300 100%); box-shadow:0 8px 0 rgba(20,20,20,.35); }
 .spi.egg { width:210px; height:160px; background:#fff; border:7px solid var(--ink); border-radius:52% 48% 45% 55% / 58% 52% 48% 42%; box-shadow:0 8px 0 rgba(20,20,20,.35); }
 .spi.egg:after { content:""; position:absolute; left:58px; top:32px; width:84px; height:84px; border-radius:50%; border:6px solid var(--ink); background:radial-gradient(circle at 36% 34%, #FFF1A8 0 13%, #FFC21C 30%, #F59300 100%); }
+/* MB2 icons: a jar of desi ghee and a bottle of cooking oil (drawn, no emoji) */
+.spi.ghee { width:176px; height:140px; margin-top:42px; background:linear-gradient(180deg,#FFF8DC 0 20%,#F6C443 20% 100%); border:7px solid var(--ink); border-radius:16px 16px 40px 40px; box-shadow:0 8px 0 rgba(20,20,20,.35); }
+.spi.ghee:before { content:""; position:absolute; left:-14px; top:-49px; width:190px; height:34px; border:7px solid var(--ink); border-radius:12px; background:#D7462B; }
+.spi.ghee:after { content:""; position:absolute; left:20px; top:40px; width:20px; height:64px; border-radius:10px; background:rgba(255,255,255,.6); }
+.spi.oil { width:100px; height:120px; margin-top:72px; background:linear-gradient(180deg,#FFFFFF 0 14%,#F4E36A 14% 100%); border:7px solid var(--ink); border-radius:30px 30px 20px 20px; box-shadow:0 8px 0 rgba(20,20,20,.35); }
+.spi.oil:before { content:""; position:absolute; left:26px; top:-41px; width:34px; height:34px; background:#fff; border:7px solid var(--ink); border-bottom:none; }
+.spi.oil:after { content:""; position:absolute; left:20px; top:-70px; width:46px; height:16px; background:#2E9E4F; border:7px solid var(--ink); border-radius:8px; }

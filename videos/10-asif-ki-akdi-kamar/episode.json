@@ -1,0 +1,1267 @@
+{
+ "n": 10,
+ "slug": "10-asif-ki-akdi-kamar",
+ "topic": "Kahani (khayali): office wale Asif ki akdi kamar. Lamba baithna, bistar wali ghalti, kursi par 3 NHS exercises, har 30 minute break (Mayo), aur doctor kab",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "surprised",
+    "cap": "Aath ghante kursi par... aur ek din Asif kursi se uth hi na saka!",
+    "tts": "आठ घंटे कुर्सी पर... और एक दिन आसिफ़ कुर्सी से उठ ही न सका!",
+    "show": [
+     {
+      "h1": "[8 GHANTE] KURSI",
+      "xl": true,
+      "at": "@"
+     },
+     {
+      "chip": "UTH HI NA SAKA!",
+      "c": "red",
+      "at": "uth"
+     }
+    ],
+    "act": [
+     [
+      "uth",
+      "wince"
+     ]
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "explaining",
+    "cap": "Kahani khayali, masla asli: ghanton lagataar baithne se jism akad jaata hai.",
+    "tts": "कहानी ख़याली, मसला असली: घंटों लगातार बैठने से जिस्म अकड़ जाता है।",
+    "show": [
+     {
+      "chip": "KAHANI: KHAYALI",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "chip": "MASLA: ASLI",
+      "c": "red",
+      "at": "masla"
+     },
+     {
+      "h2": "LAGATAAR BAITHNA = [AKDAN]",
+      "at": "ghanton"
+     }
+    ],
+    "act": [
+     [
+      "akad",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "pointing",
+    "cap": "Pehla hal: har tees minute baad utho, paani piyo, do minute chalo.",
+    "tts": "पहला हल: हर तीस मिनट बाद उठो, पानी पियो, दो मिनट चलो।",
+    "show": [
+     {
+      "h3": "PEHLA HAL:",
+      "at": "@"
+     },
+     {
+      "count": 30,
+      "fmt": "HAR {n} MINUTE",
+      "at": "tees"
+     },
+     {
+      "sticker": "⏰",
+      "at": "utho,"
+     },
+     {
+      "chip": "UTHO, PAANI, 2 MINUTE WALK",
+      "c": "green",
+      "at": "paani"
+     }
+    ],
+    "act": [
+     [
+      "utho,",
+      "hop"
+     ]
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "stand",
+    "cap": "Doosra: kursi par teen exercises. Upar ka jism ghumao, seena aage, aur baithe baithe ghutne upar.",
+    "tts": "दूसरा: कुर्सी पर तीन एक्सरसाइज़ेस। ऊपर का जिस्म घुमाओ, सीना आगे, और बैठे बैठे घुटने ऊपर।",
+    "show": [
+     {
+      "h3": "KURSI PAR 3 EXERCISES:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "UPPER BODY TWIST",
+        "ghumao,",
+        "ok"
+       ],
+       [
+        "CHEST STRETCH",
+        "seena",
+        "ok"
+       ],
+       [
+        "HIP MARCHING",
+        "ghutne",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "act": [
+     [
+      "ghumao,",
+      "spin"
+     ],
+     [
+      "seena",
+      "flex"
+     ],
+     [
+      "ghutne",
+      "walking"
+     ]
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "walking",
+    "cap": "Do hafte mein Asif ki kamar khul gayi. Dard badhe ya taangein sun hon, to doctor!",
+    "tts": "दो हफ़्ते में आसिफ़ की कमर खुल गई। दर्द बढ़े या टांगें सुन हों, तो डॉक्टर!",
+    "show": [
+     {
+      "h2": "2 HAFTE: [KAMAR KHULI]",
+      "at": "@"
+     },
+     {
+      "next": "dard"
+     },
+     {
+      "chip": "DARD BADHE = DOCTOR",
+      "c": "red",
+      "at": "dard"
+     },
+     {
+      "chip": "TAANGEIN SUN = FORAN DOCTOR",
+      "c": "red",
+      "at": "taangein"
+     }
+    ],
+    "act": [
+     [
+      "khul",
+      "hop"
+     ]
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "thinking",
+    "cap": "Aap din mein kitne ghante baithte ho? Comment karo! Poori kahani lambi video mein. Kasrat Lab follow karo!",
+    "tts": "आप दिन में कितने घंटे बैठते हो? कमेंट करो! पूरी कहानी लंबी वीडियो में। कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP KITNE [GHANTE] BAITHTE HO?",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "next": "poori"
+     },
+     {
+      "chip": "POORI KAHANI: LAMBI VIDEO",
+      "c": "green",
+      "at": "poori"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ]
+ },
+ "full": {
+  "chapters": [
+   {
+    "n": 0,
+    "pill": "KASRAT LAB",
+    "yt": "Shuruaat: kamar ne kaha nahi!"
+   },
+   {
+    "n": 1,
+    "title": "8 GHANTE KURSI",
+    "label": "HISSA 1",
+    "yt": "Asif ka din: 8 ghante kursi"
+   },
+   {
+    "n": 2,
+    "title": "ASIF KI GHALTI",
+    "label": "HISSA 2",
+    "yt": "Ghalti: hafta bhar bistar"
+   },
+   {
+    "n": 3,
+    "title": "3 EXERCISES",
+    "label": "HISSA 3",
+    "yt": "Kursi par 3 exercises (NHS)"
+   },
+   {
+    "n": 4,
+    "title": "30 MINUTE RULE",
+    "label": "HISSA 4",
+    "yt": "Har 30 minute baad utho"
+   },
+   {
+    "n": 5,
+    "title": "NATEEJA",
+    "label": "HISSA 5",
+    "yt": "Do hafte baad"
+   },
+   {
+    "n": 6,
+    "title": "DOCTOR KAB?",
+    "label": "AAKHIR MEIN",
+    "yt": "Doctor ke paas kab jaayein"
+   }
+  ],
+  "lines": [
+   {
+    "id": "l01",
+    "ch": 0,
+    "pose": "explaining",
+    "cap": "Ek kahani suniye. Asif ek office mein kaam karta hai. Ek din meeting khatam hui, Asif kursi se utha, aur kamar ne kaha: nahi!",
+    "tts": "एक कहानी सुनिए। आसिफ़ एक ऑफ़िस में काम करता है। एक दिन मीटिंग ख़त्म हुई, आसिफ़ कुर्सी से उठा, और कमर ने कहा: नहीं!",
+    "show": [
+     {
+      "h3": "EK KAHANI",
+      "at": "@"
+     },
+     {
+      "sticker": "💻",
+      "at": "office"
+     },
+     {
+      "h1": "KAMAR NE KAHA: [NAHI!]",
+      "xl": true,
+      "at": "kamar"
+     }
+    ],
+    "pose2": [
+     "nahi!",
+     "surprised"
+    ],
+    "act": [
+     [
+      "utha,",
+      "wince"
+     ]
+    ]
+   },
+   {
+    "id": "l02",
+    "ch": 0,
+    "pose": "stand",
+    "cap": "Ye kahani aur is ke kirdar khayali hain. Magar is mein sehat ki har baat sach hai.",
+    "tts": "ये कहानी और इस के किरदार ख़याली हैं। मगर इस में सेहत की हर बात सच है।",
+    "show": [
+     {
+      "chip": "KAHANI AUR KIRDAR: KHAYALI",
+      "c": "dark",
+      "at": "khayali"
+     },
+     {
+      "chip": "SEHAT KI BAATEIN: SACH",
+      "c": "green",
+      "at": "sehat"
+     }
+    ]
+   },
+   {
+    "id": "l03",
+    "ch": 0,
+    "pose": "pointing",
+    "cap": "Is video mein: lamba baithna kamar ko kyun akdata hai, Asif ki ghalti, kursi par teen exercises, aur doctor ke paas kab jaana hai.",
+    "tts": "इस वीडियो में: लंबा बैठना कमर को क्यों अकड़ाता है, आसिफ़ की ग़लती, कुर्सी पर तीन एक्सरसाइज़ेस, और डॉक्टर के पास कब जाना है।",
+    "show": [
+     {
+      "h3": "IS VIDEO MEIN",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "KAMAR KYUN AKADTI HAI",
+        "akdata",
+        "ok"
+       ],
+       [
+        "ASIF KI GHALTI",
+        "ghalti,",
+        "ok"
+       ],
+       [
+        "KURSI PAR 3 EXERCISES",
+        "teen",
+        "ok"
+       ],
+       [
+        "DOCTOR KAB?",
+        "doctor",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l04",
+    "ch": 1,
+    "pose": "explaining",
+    "cap": "Asif ka din dekhiye. Subah bus mein baith kar office, phir aath ghante kursi aur computer.",
+    "tts": "आसिफ़ का दिन देखिए। सुबह बस में बैठ कर ऑफ़िस, फिर आठ घंटे कुर्सी और कंप्यूटर।",
+    "show": [
+     {
+      "h3": "ASIF KA DIN:",
+      "at": "@"
+     },
+     {
+      "sticker": "🚌",
+      "at": "bus"
+     },
+     {
+      "h1": "[8 GHANTE] KURSI",
+      "at": "aath"
+     }
+    ]
+   },
+   {
+    "id": "l05",
+    "ch": 1,
+    "pose": "stand",
+    "cap": "Gardan aage jhuki hui, kandhe gol, aur kamar kursi mein dhansi hui.",
+    "tts": "गर्दन आगे झुकी हुई, कंधे गोल, और कमर कुर्सी में धंसी हुई।",
+    "show": [
+     {
+      "h3": "ASIF KA ANDAAZ:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "GARDAN AAGE JHUKI",
+        "gardan",
+        "no"
+       ],
+       [
+        "KANDHE GOL",
+        "kandhe",
+        "no"
+       ],
+       [
+        "KAMAR DHANSI HUI",
+        "dhansi",
+        "no"
+       ]
+      ]
+     }
+    ],
+    "act": [
+     [
+      "jhuki",
+      "tilt"
+     ],
+     [
+      "dhansi",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "id": "l06",
+    "ch": 1,
+    "pose": "squat",
+    "cap": "Shaam ko ghar aa kar phir sofa aur mobile. Yaani din mein das ghante se zyada baith kar!",
+    "tts": "शाम को घर आ कर फिर सोफ़ा और मोबाइल। यानी दिन में दस घंटे से ज़्यादा बैठ कर!",
+    "show": [
+     {
+      "sticker": "🛋️",
+      "at": "sofa"
+     },
+     {
+      "sticker": "📱",
+      "at": "mobile."
+     },
+     {
+      "h1": "[10+ GHANTE] BAITH KAR",
+      "at": "das"
+     }
+    ]
+   },
+   {
+    "id": "l07",
+    "ch": 1,
+    "pose": "explaining",
+    "cap": "Ghanton ek hi tarah baithe raho, to jism akadne lagta hai. Aur Mayo Clinic ke mutabiq, bahut zyada baithna kai sehat ke masail se juda hai.",
+    "tts": "घंटों एक ही तरह बैठे रहो, तो जिस्म अकड़ने लगता है। और मेयो क्लिनिक के मुताबिक़, बहुत ज़्यादा बैठना कई सेहत के मसाइल से जुड़ा है।",
+    "show": [
+     {
+      "h3": "GHANTON EK HI TARAH:",
+      "at": "@"
+     },
+     {
+      "chip": "JISM AKADTA HAI",
+      "c": "red",
+      "at": "akadne"
+     },
+     {
+      "next": "mayo"
+     },
+     {
+      "chip": "MAYO CLINIC:",
+      "c": "dark",
+      "at": "mayo"
+     },
+     {
+      "h2": "ZYADA BAITHNA = [KAI MASAIL]",
+      "at": "bahut"
+     }
+    ],
+    "act": [
+     [
+      "akadne",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "id": "l08",
+    "ch": 2,
+    "pose": "surprised",
+    "cap": "Us din Asif ne socha: bas, ab poora hafta bistar par aaram karunga!",
+    "tts": "उस दिन आसिफ़ ने सोचा: बस, अब पूरा हफ़्ता बिस्तर पर आराम करूंगा!",
+    "show": [
+     {
+      "h3": "ASIF NE SOCHA:",
+      "at": "@"
+     },
+     {
+      "sticker": "🛏️",
+      "at": "bistar"
+     },
+     {
+      "h2": "POORA HAFTA [BISTAR!]",
+      "at": "poora"
+     }
+    ]
+   },
+   {
+    "id": "l09",
+    "ch": 2,
+    "pose": "thinking",
+    "cap": "Do din lete rahe, to kamar aur bhi akad gayi.",
+    "tts": "दो दिन लेटे रहे, तो कमर और भी अकड़ गई।",
+    "show": [
+     {
+      "chip": "2 DIN BISTAR PAR",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "h1": "KAMAR AUR [AKAD GAYI]",
+      "at": "kamar"
+     }
+    ],
+    "act": [
+     [
+      "akad",
+      "wince"
+     ]
+    ]
+   },
+   {
+    "id": "l10",
+    "ch": 2,
+    "pose": "pointing",
+    "cap": "NHS kehta hai: kamar dard mein lambe waqt tak bistar par mat raho. Jitna ho sake active raho, aur roz ke kaam karte raho.",
+    "tts": "एन एच एस कहता है: कमर दर्द में लंबे वक़्त तक बिस्तर पर मत रहो। जितना हो सके एक्टिव रहो, और रोज़ के काम करते रहो।",
+    "show": [
+     {
+      "chip": "NHS KEHTA HAI:",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "LAMBA BISTAR NAHI",
+        "bistar",
+        "no"
+       ],
+       [
+        "ACTIVE RAHO",
+        "active",
+        "ok"
+       ],
+       [
+        "ROZ KE KAAM JAARI",
+        "roz",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "act": [
+     [
+      "mat",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "l11",
+    "ch": 2,
+    "pose": "walking",
+    "cap": "Walk, tairaki aur yoga jaisi cheezein bhi kamar dard mein madad kar sakti hain.",
+    "tts": "वॉक, तैराकी और योगा जैसी चीज़ें भी कमर दर्द में मदद कर सकती हैं।",
+    "show": [
+     {
+      "h3": "MADAD KAR SAKTI HAIN:",
+      "at": "@"
+     },
+     {
+      "pills": [
+       [
+        "WALK",
+        "walk,"
+       ],
+       [
+        "TAIRAKI",
+        "tairaki"
+       ],
+       [
+        "YOGA",
+        "yoga"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l12",
+    "ch": 2,
+    "pose": "stand",
+    "cap": "Aur ek baat: agar koi exercise dard badha de, to wahin ruk jao aur doctor se poocho.",
+    "tts": "और एक बात: अगर कोई एक्सरसाइज़ दर्द बढ़ा दे, तो वहीं रुक जाओ और डॉक्टर से पूछो।",
+    "show": [
+     {
+      "h3": "EK BAAT:",
+      "at": "@"
+     },
+     {
+      "chip": "DARD BADHE = RUK JAO",
+      "c": "red",
+      "at": "dard"
+     },
+     {
+      "sticker": "🩺",
+      "at": "doctor"
+     }
+    ],
+    "act": [
+     [
+      "ruk",
+      "nod"
+     ]
+    ]
+   },
+   {
+    "id": "l13",
+    "ch": 3,
+    "pose": "explaining",
+    "cap": "To Asif ne office ki kursi par hi teen asaan exercises seekheen. Ye NHS ki sitting exercises hain.",
+    "tts": "तो आसिफ़ ने ऑफ़िस की कुर्सी पर ही तीन आसान एक्सरसाइज़ेस सीखीं। ये एन एच एस की सिटिंग एक्सरसाइज़ेस हैं।",
+    "show": [
+     {
+      "h2": "KURSI PAR [3 EXERCISES]",
+      "at": "teen"
+     },
+     {
+      "chip": "NHS SITTING EXERCISES",
+      "c": "dark",
+      "at": "nhs"
+     }
+    ]
+   },
+   {
+    "id": "l14",
+    "ch": 3,
+    "pose": "pointing",
+    "cap": "Pehle kursi dekho: mazboot ho, pahiyon wali na ho, aur pair zameen par seedhe hon.",
+    "tts": "पहले कुर्सी देखो: मज़बूत हो, पहियों वाली न हो, और पैर ज़मीन पर सीधे हों।",
+    "show": [
+     {
+      "h3": "PEHLE KURSI:",
+      "at": "@"
+     },
+     {
+      "sticker": "🪑",
+      "at": "kursi"
+     },
+     {
+      "items": [
+       [
+        "MAZBOOT KURSI",
+        "mazboot",
+        "ok"
+       ],
+       [
+        "PAHIYE NAHI",
+        "pahiyon",
+        "no"
+       ],
+       [
+        "PAIR ZAMEEN PAR",
+        "pair",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l15",
+    "ch": 3,
+    "pose": "stand",
+    "cap": "Pehli exercise: upper body twist. Seedhe baitho, aur baazu cross kar ke apne kandhe pakdo.",
+    "tts": "पहली एक्सरसाइज़: अपर बॉडी ट्विस्ट। सीधे बैठो, और बाज़ू क्रॉस कर के अपने कंधे पकड़ो।",
+    "show": [
+     {
+      "h3": "PEHLI:",
+      "at": "@"
+     },
+     {
+      "h1": "UPPER BODY [TWIST]",
+      "at": "upper"
+     },
+     {
+      "chip": "BAAZU CROSS, KANDHE PAKDO",
+      "c": "dark",
+      "at": "baazu"
+     }
+    ]
+   },
+   {
+    "id": "l16",
+    "ch": 3,
+    "pose": "explaining",
+    "cap": "Ab koolhe hilaye baghair, upar ka jism baayein taraf ghumao, jitna aaram se ho sake. Paanch second roko. Phir daayein. Har taraf paanch dafa.",
+    "tts": "अब कूल्हे हिलाए बग़ैर, ऊपर का जिस्म बाएं तरफ़ घुमाओ, जितना आराम से हो सके। पांच सेकंड रोको। फिर दाएं। हर तरफ़ पांच दफ़ा।",
+    "show": [
+     {
+      "items": [
+       [
+        "KOOLHE NA HILEIN",
+        "koolhe",
+        "ok"
+       ],
+       [
+        "5 SECOND ROKO",
+        "paanch",
+        "ok"
+       ],
+       [
+        "HAR TARAF 5 DAFA",
+        "har",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "act": [
+     [
+      "ghumao,",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "id": "l17",
+    "ch": 3,
+    "pose": "flex",
+    "cap": "Doosri: chest stretch. Kursi ki pusht se hat kar baitho, kandhe peeche aur neeche, aur baazu side mein phailao.",
+    "tts": "दूसरी: चेस्ट स्ट्रेच। कुर्सी की पुश्त से हट कर बैठो, कंधे पीछे और नीचे, और बाज़ू साइड में फैलाओ।",
+    "show": [
+     {
+      "h3": "DOOSRI:",
+      "at": "@"
+     },
+     {
+      "h1": "CHEST [STRETCH]",
+      "at": "chest"
+     },
+     {
+      "chip": "KANDHE PEECHE, BAAZU PHAILAO",
+      "c": "dark",
+      "at": "kandhe"
+     }
+    ]
+   },
+   {
+    "id": "l18",
+    "ch": 3,
+    "pose": "stand",
+    "cap": "Ab seene ko aaram se aage aur upar dhakelo, jab tak seene mein khinchav lage. Paanch se das second roko, paanch dafa.",
+    "tts": "अब सीने को आराम से आगे और ऊपर धकेलो, जब तक सीने में खिंचाव लगे। पांच से दस सेकंड रोको, पांच दफ़ा।",
+    "show": [
+     {
+      "items": [
+       [
+        "SEENA AAGE AUR UPAR",
+        "seene",
+        "ok"
+       ],
+       [
+        "5-10 SECOND ROKO",
+        "paanch",
+        "ok"
+       ],
+       [
+        "5 DAFA",
+        "dafa.",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "act": [
+     [
+      "dhakelo,",
+      "flex"
+     ]
+    ]
+   },
+   {
+    "id": "l19",
+    "ch": 3,
+    "pose": "walking",
+    "cap": "Teesri: hip marching. Seedhe baitho, kursi ke kinaare pakdo, aur baayan ghutna mod kar upar uthao, phir aaram se neeche.",
+    "tts": "तीसरी: हिप मार्चिंग। सीधे बैठो, कुर्सी के किनारे पकड़ो, और बायां घुटना मोड़ कर ऊपर उठाओ, फिर आराम से नीचे।",
+    "show": [
+     {
+      "h3": "TEESRI:",
+      "at": "@"
+     },
+     {
+      "h1": "HIP [MARCHING]",
+      "at": "hip"
+     },
+     {
+      "chip": "KURSI KE KINAARE PAKDO",
+      "c": "dark",
+      "at": "kinaare"
+     }
+    ]
+   },
+   {
+    "id": "l20",
+    "ch": 3,
+    "pose": "squat",
+    "cap": "Phir daayan pair. Har taang se paanch dafa. Ye koolhon aur raanon ko mazboot karti hai.",
+    "tts": "फिर दायां पैर। हर टांग से पांच दफ़ा। ये कूल्हों और रानों को मज़बूत करती है।",
+    "show": [
+     {
+      "items": [
+       [
+        "HAR TAANG 5 DAFA",
+        "har",
+        "ok"
+       ],
+       [
+        "KOOLHE + RAANEIN MAZBOOT",
+        "koolhon",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l21",
+    "ch": 3,
+    "pose": "pointing",
+    "cap": "NHS kehta hai: ye exercises hafte mein kam se kam do dafa karo. Asif ne inhein roz ki aadat bana liya.",
+    "tts": "एन एच एस कहता है: ये एक्सरसाइज़ेस हफ़्ते में कम से कम दो दफ़ा करो। आसिफ़ ने इन्हें रोज़ की आदत बना लिया।",
+    "show": [
+     {
+      "h3": "HAFTE MEIN KAM SE KAM",
+      "at": "hafte"
+     },
+     {
+      "count": 2,
+      "fmt": "{n} DAFA",
+      "at": "do"
+     },
+     {
+      "chip": "ASIF: ROZ!",
+      "c": "green",
+      "at": "asif"
+     }
+    ]
+   },
+   {
+    "id": "l22",
+    "ch": 4,
+    "pose": "thinking",
+    "cap": "Magar asal jaadu exercises mein nahi tha. Asal masla tha: ghanton lagataar baithna.",
+    "tts": "मगर असल जादू एक्सरसाइज़ेस में नहीं था। असल मसला था: घंटों लगातार बैठना।",
+    "show": [
+     {
+      "h3": "ASAL MASLA:",
+      "at": "masla"
+     },
+     {
+      "h1": "GHANTON [LAGATAAR] BAITHNA",
+      "at": "ghanton"
+     }
+    ]
+   },
+   {
+    "id": "l23",
+    "ch": 4,
+    "pose": "pointing",
+    "cap": "Mayo Clinic ka mashwara: har tees minute baad baithne se break lo.",
+    "tts": "मेयो क्लिनिक का मश्वरा: हर तीस मिनट बाद बैठने से ब्रेक लो।",
+    "show": [
+     {
+      "chip": "MAYO CLINIC KA MASHWARA",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "count": 30,
+      "fmt": "HAR {n} MINUTE",
+      "at": "tees"
+     },
+     {
+      "sticker": "⏰",
+      "at": "break"
+     }
+    ]
+   },
+   {
+    "id": "l24",
+    "ch": 4,
+    "pose": "walking",
+    "cap": "Asif ne phone par alarm lagaya. Har aadhe ghante: utho, paani pi lo, ya do minute chal lo.",
+    "tts": "आसिफ़ ने फ़ोन पर अलार्म लगाया। हर आधे घंटे: उठो, पानी पी लो, या दो मिनट चल लो।",
+    "show": [
+     {
+      "sticker": "⏰",
+      "at": "alarm"
+     },
+     {
+      "h3": "HAR AADHE GHANTE:",
+      "at": "har"
+     },
+     {
+      "items": [
+       [
+        "UTHO",
+        "utho,",
+        "ok"
+       ],
+       [
+        "PAANI PI LO",
+        "paani",
+        "ok"
+       ],
+       [
+        "2 MINUTE CHALO",
+        "chal",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "act": [
+     [
+      "utho,",
+      "hop"
+     ]
+    ]
+   },
+   {
+    "id": "l25",
+    "ch": 4,
+    "pose": "stand",
+    "cap": "Phone par baat karni ho, to khade ho kar. Aur chai lene khud jao, peon ko mat bulao!",
+    "tts": "फ़ोन पर बात करनी हो, तो खड़े हो कर। और चाय लेने ख़ुद जाओ, प्यून को मत बुलाओ!",
+    "show": [
+     {
+      "chip": "PHONE: KHADE HO KAR",
+      "c": "green",
+      "at": "phone"
+     },
+     {
+      "sticker": "☕",
+      "at": "chai"
+     },
+     {
+      "chip": "CHAI: KHUD JAO!",
+      "c": "green",
+      "at": "khud"
+     }
+    ],
+    "act": [
+     [
+      "bulao!",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "l26",
+    "ch": 5,
+    "pose": "flex",
+    "cap": "Do hafte baad Asif meeting se utha, aur is baar kamar ne kaha: chalo!",
+    "tts": "दो हफ़्ते बाद आसिफ़ मीटिंग से उठा, और इस बार कमर ने कहा: चलो!",
+    "show": [
+     {
+      "h3": "DO HAFTE BAAD:",
+      "at": "@"
+     },
+     {
+      "h1": "KAMAR NE KAHA: [CHALO!]",
+      "at": "kamar"
+     }
+    ],
+    "act": [
+     [
+      "chalo!",
+      "hop"
+     ]
+    ]
+   },
+   {
+    "id": "l27",
+    "ch": 5,
+    "pose": "explaining",
+    "cap": "Yaad rakho, ye kahani hai, aur har kisi ka dard alag hota hai. Magar NHS ke mutabiq kamar dard aksar kuch hafton mein khud behtar ho jaata hai.",
+    "tts": "याद रखो, ये कहानी है, और हर किसी का दर्द अलग होता है। मगर एन एच एस के मुताबिक़ कमर दर्द अक्सर कुछ हफ़्तों में ख़ुद बेहतर हो जाता है।",
+    "show": [
+     {
+      "chip": "HAR KISI KA DARD ALAG",
+      "c": "dark",
+      "at": "har"
+     },
+     {
+      "next": "magar"
+     },
+     {
+      "h2": "AKSAR [KUCH HAFTON] MEIN BEHTAR",
+      "at": "aksar"
+     }
+    ]
+   },
+   {
+    "id": "l28",
+    "ch": 5,
+    "pose": "pointing",
+    "cap": "Asif ka sabaq: kursi dushman nahi. Lagataar baithna dushman hai.",
+    "tts": "आसिफ़ का सबक़: कुर्सी दुश्मन नहीं। लगातार बैठना दुश्मन है।",
+    "show": [
+     {
+      "h3": "ASIF KA SABAQ:",
+      "at": "@"
+     },
+     {
+      "h2": "KURSI [DUSHMAN NAHI]",
+      "at": "kursi"
+     },
+     {
+      "chip": "LAGATAAR BAITHNA = DUSHMAN",
+      "c": "red",
+      "at": "lagataar"
+     }
+    ],
+    "act": [
+     [
+      "nahi.",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "l29",
+    "ch": 6,
+    "pose": "stand",
+    "cap": "Ab zaroori baat. Kuch hafton mein dard theek na ho, ya roz ke kaam ruk jaayein, to doctor ko dikhao.",
+    "tts": "अब ज़रूरी बात। कुछ हफ़्तों में दर्द ठीक न हो, या रोज़ के काम रुक जाएं, तो डॉक्टर को दिखाओ।",
+    "show": [
+     {
+      "h3": "ZAROORI BAAT:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "HAFTON MEIN THEEK NA HO",
+        "theek",
+        ""
+       ],
+       [
+        "ROZ KE KAAM RUK JAAYEIN",
+        "roz",
+        ""
+       ]
+      ]
+     },
+     {
+      "chip": "DOCTOR KO DIKHAO",
+      "c": "green",
+      "at": "doctor"
+     }
+    ]
+   },
+   {
+    "id": "l30",
+    "ch": 6,
+    "pose": "surprised",
+    "cap": "Bukhar ke saath dard ho, ya achanak bahut tez dard, to jaldi doctor ke paas jao.",
+    "tts": "बुख़ार के साथ दर्द हो, या अचानक बहुत तेज़ दर्द, तो जल्दी डॉक्टर के पास जाओ।",
+    "show": [
+     {
+      "items": [
+       [
+        "BUKHAR KE SAATH DARD",
+        "bukhar",
+        "no"
+       ],
+       [
+        "ACHANAK TEZ DARD",
+        "achanak",
+        "no"
+       ]
+      ]
+     },
+     {
+      "chip": "JALDI DOCTOR!",
+      "c": "red",
+      "at": "jaldi"
+     }
+    ]
+   },
+   {
+    "id": "l31",
+    "ch": 6,
+    "pose": "pointing",
+    "cap": "Aur agar dono taangon mein sunnapan ya kamzori ho, ya peshab aur pakhane par qaboo na rahe, to foran emergency jao!",
+    "tts": "और अगर दोनों टांगों में सुन्नपन या कमज़ोरी हो, या पेशाब और पाख़ाने पर क़ाबू न रहे, तो फ़ौरन इमरजेंसी जाओ!",
+    "show": [
+     {
+      "items": [
+       [
+        "DONO TAANGON MEIN SUNNAPAN",
+        "dono",
+        "no"
+       ],
+       [
+        "PESHAB PAR QABOO NAHI",
+        "peshab",
+        "no"
+       ]
+      ]
+     },
+     {
+      "sticker": "🚑",
+      "at": "foran"
+     },
+     {
+      "chip": "FORAN EMERGENCY!",
+      "c": "red",
+      "at": "emergency"
+     }
+    ]
+   },
+   {
+    "id": "l32",
+    "ch": 6,
+    "pose": "explaining",
+    "cap": "Ye aam maloomat hai, ilaaj nahi. Kamar ka purana masla ho, to exercise se pehle doctor se poocho.",
+    "tts": "ये आम मालूमात है, इलाज नहीं। कमर का पुराना मसला हो, तो एक्सरसाइज़ से पहले डॉक्टर से पूछो।",
+    "show": [
+     {
+      "chip": "AAM MALOOMAT, ILAAJ NAHI",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "chip": "PEHLE DOCTOR SE POOCHO",
+      "c": "green",
+      "at": "kamar"
+     }
+    ]
+   },
+   {
+    "id": "l33",
+    "ch": 6,
+    "pose": "thinking",
+    "cap": "Aap din mein kitne ghante baithte ho? Comment mein batao!",
+    "tts": "आप दिन में कितने घंटे बैठते हो? कमेंट में बताओ!",
+    "show": [
+     {
+      "h2": "AAP KITNE [GHANTE] BAITHTE HO?",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT MEIN BATAO",
+      "c": "dark",
+      "at": "comment"
+     }
+    ]
+   },
+   {
+    "id": "l34",
+    "ch": 6,
+    "pose": "flex",
+    "cap": "Kasrat Lab ko subscribe karo. Hilte raho, fit raho!",
+    "tts": "कसरत लैब को सब्सक्राइब करो। हिलते रहो, फ़िट रहो!",
+    "show": [
+     {
+      "cta": "subscribe",
+      "at": "kasrat",
+      "bump": "subscribe"
+     },
+     {
+      "h2": "HILTE RAHO, [FIT RAHO!]",
+      "at": "hilte"
+     }
+    ]
+   }
+  ]
+ },
+ "thumbs": {
+  "A": {
+   "name": "A-asif-ki-akdi-kamar",
+   "l1": "ASIF KI AKDI KAMAR",
+   "l2": "8 GHANTE KURSI!",
+   "stamp": "KAHANI",
+   "sub": "+ KURSI PAR 3 EXERCISES",
+   "pose": "surprised",
+   "prop": "🪑"
+  },
+  "B": {
+   "name": "B-bistar-vs-kursi-exercise",
+   "left": "HAFTA BHAR BISTAR",
+   "left_tag": "GHALTI",
+   "left_pose": "surprised",
+   "left_prop": "🛏️",
+   "right": "KURSI PAR 3 EXERCISES + 30 MIN BREAK",
+   "right_tag": "SAHI",
+   "right_pose": "flex"
+  },
+  "C": {
+   "name": "C-30-minute-kamar",
+   "num": "30",
+   "top": "KAMAR KE LIYE",
+   "word": "MINUTE",
+   "chip": "OFFICE KI KAHANI",
+   "sub": "HAR 30 MINUTE UTHO",
+   "pose": "pointing"
+  }
+ },
+ "upload": {
+  "short": {
+   "title": "8 Ghante Kursi... Aur Kamar Akad Gayi! 😣 Office Walon Ke Liye 3 Exercises #shorts",
+   "description": "Ek kahani: office wala Asif 8 ghante kursi par baitha, aur ek din kursi se uth hi na saka. Hal: har 30 minute baad utho (Mayo Clinic), aur kursi par 3 exercises: upper body twist, chest stretch, hip marching (NHS). Poori kahani lambi video mein.\n\nYe kahani aur kirdar khayali hain; sehat ki baatein sach hain.\n\nYe aam maloomat hai, ilaaj nahi. Kamar ka purana masla ho to exercise se pehle doctor se poocho. Dono taangon mein sunnapan ya kamzori, ya peshab/pakhane par qaboo na rahe to foran emergency jayein.",
+   "hashtags": [
+    "#shorts",
+    "#kamardard",
+    "#officeexercise",
+    "#kasratlab"
+   ],
+   "tags": [
+    "kamar dard ki exercise",
+    "kamar dard ka ilaj exercise",
+    "office exercise",
+    "office exercise chair",
+    "office exercise for back pain",
+    "office exercise while sitting",
+    "kursi par baith kar exercise",
+    "kursi par baith kar exercise kaise karen",
+    "back pain exercise",
+    "kahani",
+    "kasrat lab"
+   ],
+   "pinned": "Aap din mein kitne ghante baithte ho? 🪑 Neeche likho 👇 (Kahani khayali hai, sehat ki baatein sach.)"
+  },
+  "full": {
+   "title": "Kamar Dard Ki Exercise: Office Wale Asif Ki Kahani | Kursi Par Baith Kar 3 Exercises | Kasrat Lab",
+   "intro": "Ek kahani suniye: office wala Asif meeting ke baad kursi se utha, aur kamar ne kaha: nahi! Is kahani mein lamba baithna kamar ko kyun akdata hai, Asif ki bistar wali ghalti, kursi par baith kar 3 asaan exercises (NHS), har 30 minute ka break (Mayo Clinic), aur doctor ke paas kab jaana zaroori hai.\n\nYe kahani aur kirdar khayali hain; sehat ki baatein sach hain.",
+   "points": [
+    "Asif ka din: bus, 8 ghante kursi, phir sofa aur mobile. Din mein 10 ghante se zyada baith kar",
+    "Ghanton ek hi tarah baithne se jism akadta hai; Mayo Clinic: bahut zyada baithna kai sehat ke masail se juda hai",
+    "Ghalti: hafta bhar bistar. NHS: lambe waqt tak bistar par mat raho, jitna ho sake active raho",
+    "Kursi par 3 exercises (NHS): upper body twist (5 second, har taraf 5), chest stretch (5-10 second, 5 dafa), hip marching (har taang 5)",
+    "Mazboot kursi lo, pahiyon wali nahi; hafte mein kam se kam 2 dafa",
+    "Mayo Clinic: har 30 minute baad baithne se break; phone par khade ho kar baat",
+    "Doctor kab: kuch hafton mein theek na ho; bukhar ke saath dard ya achanak tez dard ho to jaldi; dono taangon mein sunnapan ya peshab par qaboo na rahe to foran emergency"
+   ],
+   "sources": "NHS, Sitting exercises (nhs.uk/live-well/exercise/sitting-exercises). NHS, Back pain (nhs.uk/conditions/back-pain). Mayo Clinic, What are the risks of sitting too much? (mayoclinic.org).",
+   "hashtags": [
+    "#kamardard",
+    "#backpain",
+    "#officeexercise",
+    "#kasratlab"
+   ],
+   "tags": [
+    "kamar dard ki exercise",
+    "kamar dard ka ilaj",
+    "kamar dard ka ilaj exercise",
+    "kamar dard ki exercise men",
+    "kamar dard ki exercise kaise karen",
+    "office exercise",
+    "office exercise chair",
+    "office exercise for lower back pain",
+    "office exercises at your desk",
+    "office exercise while sitting",
+    "kursi par baith kar exercise",
+    "kursi par baith kar karne wali exercise",
+    "back pain exercise urdu",
+    "kahani",
+    "kasrat lab"
+   ],
+   "pinned": "Aap din mein kitne ghante baithte ho? 🪑 Comment mein batao! (Kahani khayali hai, sehat ki baatein sach.)",
+   "prev": {
+    "n": 8,
+    "about": "Treadmill pehle qaidiyon ki saza thi (sachi kahani) aur roz kitni der chalna chahiye"
+   },
+   "ask": "Aap din mein kitne ghante baithte ho? Aur aap ka break ka bahana kya hai: chai, paani ya phone? Comment mein batao!",
+   "playlist": "Ghar Par Workout",
+   "playlist_note": " (Video 3, 4, 6 aur 7 wali playlist)"
+  }
+ }
+}

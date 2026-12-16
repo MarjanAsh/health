@@ -1,0 +1,201 @@
+{
+ "n": 302,
+ "slug": "mb02-ghee-ya-oil",
+ "topic": "Myth Busted (split-screen) 2, sirf Short: ghee chhod ke oil se calories kam? Ghee vs oil: calories aur saturated fat (USDA, AHA)",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "pointing",
+    "cap": "Ghee chhod ke oil? Socha calories kam hongi? Ruko, pehle number dekho!",
+    "tts": "घी छोड़ के ऑयल? सोचा कैलोरीज़ कम होंगी? रुको, पहले नंबर देखो!",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "GHEE",
+      "icon": "css:ghee",
+      "val": "?",
+      "at": "@"
+     },
+     "R": {
+      "label": "OIL",
+      "icon": "css:oil",
+      "val": "?",
+      "at": "@"
+     },
+     "mid": "VS",
+     "mid_at": "ruko,"
+    },
+    "pose2": [
+     "Ruko,",
+     "surprised"
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "explaining",
+    "cap": "Sau gram ghee mein lagbhag 876 calories. Aur oil mein? 884! Yaani barabar.",
+    "tts": "सौ ग्राम घी में लगभग आठ सौ छिहत्तर कैलोरीज़। और ऑयल में? आठ सौ चौरासी! यानी बराबर।",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "GHEE",
+      "icon": "css:ghee",
+      "val": "876",
+      "unit": "CAL / 100 GRAM",
+      "at": "876"
+     },
+     "R": {
+      "label": "OIL",
+      "icon": "css:oil",
+      "val": "884",
+      "unit": "CAL / 100 GRAM",
+      "at": "884!"
+     },
+     "mid": "=",
+     "mid_at": "yaani"
+    },
+    "act": [
+     [
+      "barabar.",
+      "nod"
+     ]
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "surprised",
+    "cap": "Myth busted! Ek chamach ghee ho ya oil, sau se zyada calories.",
+    "tts": "मिथ बस्टेड! एक चम्मच घी हो या ऑयल, सौ से ज़्यादा कैलोरीज़।",
+    "show": [
+     {
+      "chip": "MYTH BUSTED!",
+      "c": "green",
+      "at": "@"
+     },
+     {
+      "h3": "EK CHAMACH MEIN:",
+      "at": "ek"
+     },
+     {
+      "sticker": "🥄",
+      "at": "chamach"
+     },
+     {
+      "count": 100,
+      "fmt": "{n}+ CALORIES",
+      "at": "sau"
+     }
+    ],
+    "act": [
+     [
+      "busted!",
+      "hop"
+     ]
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "stand",
+    "cap": "Asal farq saturated fat: ghee mein lagbhag 62 gram, canola mein sirf 7 gram. Bada farq!",
+    "tts": "असल फ़र्क़ सैचुरेटेड फ़ैट: घी में लगभग बासठ ग्राम, कनोला में सिर्फ़ सात ग्राम। बड़ा फ़र्क़!",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "GHEE",
+      "icon": "css:ghee",
+      "val": "62",
+      "unit": "G SAT. FAT",
+      "at": "62"
+     },
+     "R": {
+      "label": "CANOLA",
+      "icon": "css:oil",
+      "val": "7",
+      "unit": "G SAT. FAT",
+      "at": "7"
+     },
+     "mid": "VS",
+     "mid_at": "ghee"
+    },
+    "act": [
+     [
+      "bada",
+      "nod"
+     ]
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "flex",
+    "cap": "Dil ke liye American Heart Association kehti hai: saturated fat kam. Aur ghee ho ya oil, thoda dalo!",
+    "tts": "दिल के लिए अमेरिकन हार्ट एसोसिएशन कहती है: सैचुरेटेड फ़ैट कम। और घी हो या ऑयल, थोड़ा डालो!",
+    "show": [
+     {
+      "chip": "DIL KE LIYE:",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "h3": "AMERICAN HEART ASSOCIATION",
+      "at": "american"
+     },
+     {
+      "items": [
+       [
+        "SATURATED FAT KAM",
+        "saturated",
+        "ok"
+       ],
+       [
+        "GHEE YA OIL: THODA",
+        "ghee",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "act": [
+     [
+      "thoda",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "thinking",
+    "cap": "Ghar mein ghee ya oil? Comment karo! Agla sawaal: roti ya chawal? Kasrat Lab follow karo!",
+    "tts": "घर में घी या ऑयल? कमेंट करो! अगला सवाल: रोटी या चावल? कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "GHAR MEIN: [GHEE YA OIL?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "chip": "AGLA SAWAAL: ROTI YA CHAWAL?",
+      "c": "red",
+      "at": "agla"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ]
+ }
+}
