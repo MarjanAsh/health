@@ -161,6 +161,12 @@ on the divider. A split line has no `show` list (put `[]`).
   a normal line with the meaning, "Myth busted!", and an end on a comment question plus
   "Agla sawaal: …? Kasrat Lab follow karo!" (the next Short of the series answers it).
 
+### Loop reel (one line that replays)
+
+`"loop": true` in episode.json makes a reel of one short line (e.g. only "Gym jao!"): the four-pose rule is
+off, the end hold is 1.6 s, and with no `cta` nothing is added at the end, so the reel replays. A heading can be
+made bigger with `"px"`: `{"h1": "GYM", "xl": true, "px": 230, "at": "gym"}`.
+
 ### Body-shape effects (`fx`, Shorts)
 
 A Short line can change the character's body on a word, the way fitness Shorts show a

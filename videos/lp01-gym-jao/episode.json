@@ -1,0 +1,51 @@
+{
+ "n": 401,
+ "slug": "lp01-gym-jao",
+ "loop": true,
+ "topic": "Loop reel: sirf 'Gym jao!' (warning), aakhir mein follow nahi, taake baar baar chale",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "pointing",
+    "cap": "Gym jao!",
+    "tts": "जिम जाओ!",
+    "ground": "#E8262A",
+    "show": [
+     {
+      "h1": "GYM",
+      "xl": true,
+      "px": 230,
+      "at": "gym"
+     },
+     {
+      "h1": "[JAO!]",
+      "xl": true,
+      "px": 230,
+      "at": "jao"
+     },
+     {
+      "sticker": "⚠️",
+      "at": "gym",
+      "x": 860,
+      "y": 1120
+     }
+    ],
+    "enter": "settle",
+    "act": [
+     [
+      "gym",
+      "zoom"
+     ],
+     [
+      "jao",
+      "shake"
+     ]
+    ]
+   }
+  ]
+ }
+}

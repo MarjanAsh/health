@@ -196,7 +196,8 @@ def element(L, e):
     for h in ("h1", "h2", "h3"):
         if h in e:
             cls = f"{h} fit" + (" xl" if e.get("xl") else "") + (" lime" if e.get("lime") else "")
-            L.enter(f"#{i}", e["at"]); return f'<div id="{i}" class="{cls}">{mk(e[h])}</div>'
+            st = f' style="--{h}{"xl" if e.get("xl") else ""}:{e["px"]}px"' if e.get("px") else ""   # "px": a bigger heading (a loop reel's one line)
+            L.enter(f"#{i}", e["at"]); return f'<div id="{i}" class="{cls}"{st}>{mk(e[h])}</div>'
     if "chip" in e:
         L.enter(f"#{i}", e["at"]); return f'<div id="{i}" class="chip {e.get("c", "dark")} fit">{mk(e["chip"])}</div>'
     if "pills" in e:

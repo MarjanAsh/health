@@ -273,7 +273,7 @@ def check_variety(ep, prev_ep):
         raise SystemExit("short: opens thinking -> stand again (the routine every reel had); open on another pose")
     if prev_ep and sp[0] == prev_ep["short"]["lines"][0]["pose"]:
         raise SystemExit(f"short: opens on '{sp[0]}' like the previous episode's Short; pick another opening pose")
-    if len(set(sp)) < 4: raise SystemExit(f"short: only {len(set(sp))} poses ({sorted(set(sp))}); use at least 4")
+    if len(set(sp)) < 4 and not ep.get("loop"): raise SystemExit(f"short: only {len(set(sp))} poses ({sorted(set(sp))}); use at least 4")
     if "full" not in ep: return       # a Short-only episode (a part 2)
     fp = [l["pose"] for l in ep["full"]["lines"]]
     share = sum(p in ("thinking", "stand") for p in fp) / max(1, len(fp))

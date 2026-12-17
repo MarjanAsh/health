@@ -48,6 +48,7 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 | 10 | ✅ Kahani: Office wale Asif ki akdi kamar (kursi par baith kar 3 exercises) | "8 ghante kursi... aur ek din Asif uth hi na saka!" |
 | 10b | ✅ Sirf Short (aap ki farmaish, 16 Dec): patli kalaiyan? 2 dumbbell, 3 exercises (reverse curl, wrist curl, farmer walk). Pehlwan ki body badalti hai: patla → taaqatwar, kalaiyan phoolti hain (laal ghere). 17 Dec ka Short B yehi hai | "Patli kalaiyan? Bas do dumbbell, teen exercises!" |
 | 10c | ✅ Sirf Short (aap ki farmaish, 16 Dec): patla, mota ya upar Pehlwan neeche murgi? Teen tarah ke log aur un ki ghalti (WHO: hafte mein 2 din poori body). Pehlwan ki body har lafz par badalti hai. 18 Dec ko upload | "Patla, mota, ya upar Pehlwan neeche murgi? Aap kaun ho?" |
+| LP1 | ✅ Loop reel (aap ki farmaish, 17 Dec): sirf "Gym jao!" (2.5 s), aakhir mein follow nahi, taake baar baar chale. Engine: episode mein `"loop": true` (ek line, 4 poses ki shart nahi, aakhri hold 1.6 s) | "GYM JAO!" |
 | MB3 | Myth Busted 3: roti ya chawal? (MB2 ke aakhir mein wada hai, is liye agla Myth Busted yahi) | "Chawal chhod ke roti? Pehle number dekho!" |
 | 11 | ✅ Sirf Short (Jumeraat, lambi video nahi): Push-up ki 3 aam ghaltiyan (kamar neeche, kohniyan bahar, jhatke se aadha; NASM, Cleveland Clinic). Nayi "latki" pose: kamar latki hui | "Push-up karte ho? Ye ghalti to nahi kar rahe?" |
 | 12 | Sachi kahani: Roger Bannister, 4 minute mein ek meel (1954) | "Sab kehte the namumkin hai... phir ek student ne kar dikhaya" |

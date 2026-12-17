@@ -16,6 +16,7 @@ _prev = [d for d in os.listdir(os.path.dirname(EP)) if d.startswith(f"{ep.get('n
 check_variety(ep, json.load(open(f"{os.path.dirname(EP)}/{_prev[0]}/episode.json")) if _prev else None)
 project_files(P, f"{ep['slug']}-short")
 W, H, END_HOLD, TR = 1080, 1920, 2.0, 0.38
+if ep.get("loop"): END_HOLD = 1.6     # a loop reel: one short line, no CTA, ends soon so it replays
 
 if "--fake" in sys.argv:
     t = 0.12; timing = []
