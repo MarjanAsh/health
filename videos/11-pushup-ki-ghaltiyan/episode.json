@@ -1,0 +1,153 @@
+{
+ "n": 11,
+ "slug": "11-pushup-ki-ghaltiyan",
+ "topic": "Sirf Short: push-up ki 3 aam ghaltiyan (kamar neeche, kohniyan bahar, jhatke se aadha) aur aasaan shuruaat",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "latki",
+    "cap": "Push-up mein kamar aisi latakti hai? Ruko! Teen ghaltiyan, abhi theek karo.",
+    "tts": "पुश-अप में कमर ऐसी लटकती है? रुको! तीन ग़लतियां, अभी ठीक करो।",
+    "show": [
+     {
+      "h1": "PUSH-UP [GHALAT?]",
+      "xl": true,
+      "at": "@"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "kamar",
+      "at": "latakti",
+      "to": 1.0
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "latki",
+    "cap": "Ghalti ek: kamar neeche. Sir se aedi tak jism seedha, pet aur kooley tight!",
+    "tts": "ग़लती एक: कमर नीचे। सिर से एड़ी तक जिस्म सीधा, पेट और कूल्हे टाइट!",
+    "show": [
+     {
+      "h3": "GHALTI #1",
+      "at": "@"
+     },
+     {
+      "h1": "KAMAR [NEECHE]",
+      "at": "kamar"
+     },
+     {
+      "chip": "SIR SE AEDI TAK SEEDHA",
+      "c": "green",
+      "at": "sir"
+     }
+    ],
+    "pose2": [
+     "seedha",
+     "pushup"
+    ],
+    "fx": [
+     {
+      "poof": "seedha"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "pushup",
+    "cap": "Ghalti do: kohniyan bahar. Kandhon par zor! Kohni jism se 45 degree par rakho.",
+    "tts": "ग़लती दो: कोहनियां बाहर। कंधों पर ज़ोर! कोहनी जिस्म से पैंतालीस डिग्री पर रखो।",
+    "show": [
+     {
+      "h3": "GHALTI #2",
+      "at": "@"
+     },
+     {
+      "h1": "KOHNIYAN [BAHAR]",
+      "at": "kohniyan"
+     },
+     {
+      "count": 45,
+      "fmt": "KOHNI {n}° PAR",
+      "at": "45"
+     }
+    ],
+    "fx": [
+     {
+      "zoom": "kohni",
+      "at": "kohniyan",
+      "hold": 1.6,
+      "scale": 1.6,
+      "y": 1250
+     },
+     {
+      "grow": "kohni",
+      "at": "45",
+      "to": 1.0
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "pushup",
+    "cap": "Ghalti teen: jhatke se aadha push-up. Aahista neeche jao, seena zameen ke qareeb, phir upar.",
+    "tts": "ग़लती तीन: झटके से आधा पुश-अप। आहिस्ता नीचे जाओ, सीना ज़मीन के क़रीब, फिर ऊपर।",
+    "show": [
+     {
+      "h3": "GHALTI #3",
+      "at": "@"
+     },
+     {
+      "h1": "JHATKA, [AADHA]",
+      "at": "jhatke"
+     },
+     {
+      "chip": "SEENA ZAMEEN KE QAREEB",
+      "c": "green",
+      "at": "seena"
+     }
+    ],
+    "idle": "pushup"
+   },
+   {
+    "id": "s5",
+    "pose": "explaining",
+    "cap": "Mushkil lage? Ghutnon par, ya deewar par push-up se shuru karo.",
+    "tts": "मुश्किल लगे? घुटनों पर, या दीवार पर पुश-अप से शुरू करो।",
+    "show": [
+     {
+      "h2": "MUSHKIL? [AASAAN SHURU]",
+      "at": "@"
+     },
+     {
+      "chip": "GHUTNE YA DEEWAR",
+      "c": "dark",
+      "at": "ghutnon"
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "pointing",
+    "cap": "Aap ek baar mein kitne push-up kar lete ho? Comment karo, Kasrat Lab follow karo!",
+    "tts": "आप एक बार में कितने पुश-अप कर लेते हो? कमेंट करो, कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "KITNE PUSH-UP? [COMMENT KARO]",
+      "at": "@"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,102 @@
+[
+ {
+  "t": 1.107,
+  "kind": "pump",
+  "label": "s1 grow"
+ },
+ {
+  "t": 4.045,
+  "kind": "whoosh",
+  "label": "s2 in"
+ },
+ {
+  "t": 5.3,
+  "kind": "pop",
+  "label": "#s2-e2"
+ },
+ {
+  "t": 6.852,
+  "kind": "pop",
+  "label": "#s2-e3"
+ },
+ {
+  "t": 8.04,
+  "kind": "poof",
+  "label": "s2 poof"
+ },
+ {
+  "t": 8.09,
+  "kind": "pop",
+  "label": "s2 pushup"
+ },
+ {
+  "t": 9.773,
+  "kind": "whoosh",
+  "label": "s3 in"
+ },
+ {
+  "t": 11.069,
+  "kind": "whoosh",
+  "label": "s3 zoom"
+ },
+ {
+  "t": 11.349,
+  "kind": "pop",
+  "label": "#s3-e2"
+ },
+ {
+  "t": 14.604,
+  "kind": "pop",
+  "label": "#s3-e3"
+ },
+ {
+  "t": 14.634,
+  "kind": "pump",
+  "label": "s3 grow"
+ },
+ {
+  "t": 15.528,
+  "kind": "whoosh",
+  "label": "s4 in"
+ },
+ {
+  "t": 16.742,
+  "kind": "pop",
+  "label": "#s4-e2"
+ },
+ {
+  "t": 19.381,
+  "kind": "pop",
+  "label": "#s4-e3"
+ },
+ {
+  "t": 20.767,
+  "kind": "whoosh",
+  "label": "s5 in"
+ },
+ {
+  "t": 22.505,
+  "kind": "pop",
+  "label": "#s5-e2"
+ },
+ {
+  "t": 24.201,
+  "kind": "pop",
+  "label": "s5 pushup"
+ },
+ {
+  "t": 24.982,
+  "kind": "whoosh",
+  "label": "s6 in"
+ },
+ {
+  "t": 26.633,
+  "kind": "pop",
+  "label": "s6 pushup"
+ },
+ {
+  "t": 28.598,
+  "kind": "pop",
+  "label": "#s6-e2"
+ }
+]

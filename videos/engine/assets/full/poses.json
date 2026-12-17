@@ -131,6 +131,13 @@
    "pad": 50,
    "real": true,
    "pts": {}
+  },
+  "latki": {
+   "w": 1948,
+   "h": 1025,
+   "pad": 50,
+   "real": true,
+   "pts": {}
   }
  }
 }

@@ -47,7 +47,7 @@ BOX = {"thinking": ("h", 930, 700), "stand": ("h", 880, 735), "squat": ("h", 720
        "plank": ("w", 860, 790), "walking": ("h", 850, 760), "flex": ("h", 860, 770), "explaining": ("h", 880, 735),
        "surprised": ("h", 880, 735), "pointing": ("h", 880, 735), "waving": ("h", 880, 735), "sitting": ("h", 760, 800),
        "running": ("h", 820, 770), "tired": ("h", 800, 790),
-       "patla": ("h", 880, 735), "mota": ("h", 880, 735), "murgi": ("h", 880, 735)}
+       "patla": ("h", 880, 735), "mota": ("h", 880, 735), "murgi": ("h", 880, 735), "latki": ("w", 860, 700)}
 SPLIT_SCALE, SPLIT_CX = 0.78, 540
 def bx(pose, scl=1.0):
     """(kind, size, top) of a pose, scaled about its feet (a split scene shows the character smaller)."""
@@ -64,6 +64,7 @@ REGIONS = {"stand": {"arms": [(0.115, 0.435, 0.105, 0.062), (0.885, 0.435, 0.105
                      "legs": [(0.323, 0.785, 0.105, 0.085), (0.676, 0.785, 0.105, 0.085)]},
            "murgi": {"legs": [(0.335, 0.785, 0.08, 0.085), (0.665, 0.785, 0.08, 0.085)]},
            "mota": {"belly": [(0.515, 0.53, 0.30, 0.095)]},
+           "latki": {"kamar": [(0.45, 0.70, 0.16, 0.2)]}, "pushup": {"kohni": [(0.735, 0.60, 0.075, 0.13)]},
            "flex": {"arms": [(0.105, 0.165, 0.085, 0.055)], "biceps": [(0.15, 0.225, 0.1, 0.06)]}}
 def region(pose, name, sid):
     r = REGIONS.get(pose, {}).get(name)
