@@ -1,0 +1,1273 @@
+{
+ "n": 12,
+ "slug": "12-bannister-4-minute-mile",
+ "topic": "Sachi kahani: Roger Bannister, 4 minute se kam mein pehla meel (6 May 1954, 3:59.4), 46 din baad Landy; daudna kaise shuru karein (NHS Couch to 5K)",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "walking",
+    "cap": "4 minute mein ek meel? Kehte the namumkin! Phir ek medical student ne kar dikhaya.",
+    "tts": "चार मिनट में एक मील? कहते थे नामुमकिन! फिर एक मेडिकल स्टूडेंट ने कर दिखाया।",
+    "show": [
+     {
+      "h1": "[4 MINUTE]",
+      "xl": true,
+      "px": 200,
+      "at": "@"
+     },
+     {
+      "h1": "MEIN 1 MEEL?",
+      "xl": true,
+      "px": 120,
+      "at": "@"
+     },
+     {
+      "chip": "NAMUMKIN!",
+      "c": "red",
+      "at": "namumkin"
+     },
+     {
+      "sticker": "🏃",
+      "at": "student"
+     }
+    ],
+    "fx": [
+     {
+      "thin": "dikhaya."
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "patla",
+    "cap": "Roger Bannister. Hospital mein padhai, aur training ka waqt? Roz sirf ek ghanta!",
+    "tts": "रॉजर बैनिस्टर। हॉस्पिटल में पढ़ाई, और ट्रेनिंग का वक़्त? रोज़ सिर्फ़ एक घंटा!",
+    "show": [
+     {
+      "h2": "ROGER [BANNISTER]",
+      "at": "@"
+     },
+     {
+      "sticker": "🏥",
+      "at": "hospital"
+     },
+     {
+      "count": 1,
+      "fmt": "ROZ SIRF {n} GHANTA",
+      "at": "ek"
+     }
+    ],
+    "act": [
+     [
+      "sirf",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "pointing",
+    "cap": "6 May 1954: tez hawa, baarish. Socha, aaj nahi! Phir hawa thami.",
+    "tts": "छह मई उन्नीस सौ चौवन: तेज़ हवा, बारिश। सोचा, आज नहीं! फिर हवा थमी।",
+    "show": [
+     {
+      "h2": "[6 MAY] 1954",
+      "at": "@"
+     },
+     {
+      "sticker": "🌬️",
+      "at": "hawa,"
+     },
+     {
+      "chip": "AAJ NAHI!",
+      "c": "red",
+      "at": "aaj"
+     },
+     {
+      "chip": "HAWA THAMI",
+      "c": "green",
+      "at": "thami."
+     }
+    ],
+    "act": [
+     [
+      "nahi!",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "surprised",
+    "cap": "Daud shuru! Time: 3 minute 59.4 second! Namumkin, mumkin ho gaya.",
+    "tts": "दौड़ शुरू! टाइम: तीन मिनट उनसठ पॉइंट चार सेकंड! नामुमकिन, मुमकिन हो गया।",
+    "show": [
+     {
+      "h3": "TIME:",
+      "at": "time:"
+     },
+     {
+      "h1": "[3:59.4]",
+      "xl": true,
+      "px": 210,
+      "at": "minute"
+     },
+     {
+      "chip": "DUNIYA MEIN PEHLI BAAR",
+      "c": "green",
+      "at": "mumkin"
+     }
+    ],
+    "pose2": [
+     "mumkin",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "mumkin"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "explaining",
+    "cap": "Twist: sirf 46 din baad ek aur runner ne bhi kar dikhaya! Deewar dimagh mein thi.",
+    "tts": "ट्विस्ट: सिर्फ़ छियालीस दिन बाद एक और रनर ने भी कर दिखाया! दीवार दिमाग़ में थी।",
+    "show": [
+     {
+      "h3": "TWIST:",
+      "at": "twist:"
+     },
+     {
+      "count": 46,
+      "fmt": "{n} DIN BAAD",
+      "at": "46"
+     },
+     {
+      "h2": "DEEWAR: [DIMAGH MEIN]",
+      "at": "dikhaya!"
+     }
+    ],
+    "act": [
+     [
+      "dimagh",
+      "nod"
+     ]
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "stand",
+    "cap": "Aap ke liye kya namumkin hai? Comment karo! Poori kahani lambi video mein. Kasrat Lab follow karo!",
+    "tts": "आप के लिए क्या नामुमकिन है? कमेंट करो! पूरी कहानी लंबी वीडियो में। कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP KE LIYE [NAMUMKIN?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "next": "poori"
+     },
+     {
+      "chip": "POORI KAHANI: LAMBI VIDEO",
+      "c": "green",
+      "at": "poori"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ],
+  "cuts": {
+   "s3": [
+    null,
+    16.72
+   ],
+   "s4": [
+    17.08,
+    null
+   ],
+   "s5": [
+    null,
+    28.2
+   ],
+   "s6": [
+    28.45,
+    null
+   ]
+  }
+ },
+ "full": {
+  "chapters": [
+   {
+    "n": 0,
+    "pill": "KASRAT LAB",
+    "yt": "Shuruaat: 4 minute mein 1 meel?"
+   },
+   {
+    "n": 1,
+    "title": "4 MINUTE KI DEEWAR",
+    "label": "HISSA 1",
+    "yt": "9 saal ka record, aur 'namumkin'"
+   },
+   {
+    "n": 2,
+    "title": "1952 KI HAAR",
+    "label": "HISSA 2",
+    "yt": "1952 ki haar aur roz ek ghanta"
+   },
+   {
+    "n": 3,
+    "title": "6 MAY 1954",
+    "label": "HISSA 3",
+    "yt": "6 May 1954: hawa, baarish aur daud"
+   },
+   {
+    "n": 4,
+    "title": "46 DIN BAAD",
+    "label": "HISSA 4",
+    "yt": "Twist: 46 din baad"
+   },
+   {
+    "n": 5,
+    "title": "DAUDNA SHURU KARO",
+    "label": "HISSA 5",
+    "yt": "Daudna kaise shuru karein (NHS Couch to 5K)"
+   },
+   {
+    "n": 6,
+    "title": "DHYAN RAKHO",
+    "label": "AAKHIR MEIN",
+    "yt": "Dhyan rakho, aur sabaq"
+   }
+  ],
+  "lines": [
+   {
+    "id": "l01",
+    "ch": 0,
+    "pose": "walking",
+    "cap": "Ek meel, yaani 1.6 kilometer, 4 minute se kam mein? Saalon tak koi insaan ye nahi kar saka!",
+    "tts": "एक मील, यानी एक पॉइंट छह किलोमीटर, चार मिनट से कम में? सालों तक कोई इंसान ये नहीं कर सका!",
+    "show": [
+     {
+      "h3": "1 MEEL = 1.6 KM",
+      "at": "@"
+     },
+     {
+      "h1": "[4 MINUTE] SE KAM?",
+      "xl": true,
+      "at": "minute"
+     },
+     {
+      "sticker": "🏃",
+      "at": "insaan"
+     }
+    ],
+    "pose2": [
+     "saalon",
+     "surprised"
+    ]
+   },
+   {
+    "id": "l02",
+    "ch": 0,
+    "pose": "explaining",
+    "cap": "Ye sachi kahani hai: 1954 ke England ki, aur ek medical student ki, jis ke paas roz sirf ek ghanta tha.",
+    "tts": "ये सच्ची कहानी है: उन्नीस सौ चौवन के इंग्लैंड की, और एक मेडिकल स्टूडेंट की, जिस के पास रोज़ सिर्फ़ एक घंटा था।",
+    "show": [
+     {
+      "chip": "SACHI KAHANI",
+      "c": "green",
+      "at": "sachi"
+     },
+     {
+      "h2": "[1954], ENGLAND",
+      "at": "1954"
+     },
+     {
+      "sticker": "🩺",
+      "at": "medical"
+     }
+    ]
+   },
+   {
+    "id": "l03",
+    "ch": 0,
+    "pose": "flex",
+    "cap": "Aur aakhir mein bataunga ke aap daudna kaise shuru karein, bilkul zero se.",
+    "tts": "और आख़िर में बताऊँगा कि आप दौड़ना कैसे शुरू करें, बिल्कुल ज़ीरो से।",
+    "show": [
+     {
+      "h3": "AAKHIR MEIN:",
+      "at": "aakhir"
+     },
+     {
+      "h2": "DAUDNA KAISE [SHURU KAREIN?]",
+      "at": "daudna"
+     }
+    ]
+   },
+   {
+    "id": "l04",
+    "ch": 1,
+    "pose": "stand",
+    "cap": "1945 mein Sweden ke runner Gunder Hagg ne record banaya: ek meel, 4 minute aur 1.4 second.",
+    "tts": "उन्नीस सौ पैंतालीस में स्वीडन के रनर गुंडर हैग ने रिकॉर्ड बनाया: एक मील, चार मिनट और एक पॉइंट चार सेकंड।",
+    "show": [
+     {
+      "h2": "[1945] KA RECORD",
+      "at": "1945"
+     },
+     {
+      "chip": "GUNDER HAGG, SWEDEN",
+      "c": "dark",
+      "at": "gunder"
+     },
+     {
+      "h1": "[4:01.4]",
+      "xl": true,
+      "at": "minute"
+     }
+    ]
+   },
+   {
+    "id": "l05",
+    "ch": 1,
+    "pose": "thinking",
+    "cap": "Phir saal guzarte gaye, magar ye record koi nahi tod saka. Poore 9 saal!",
+    "tts": "फिर साल गुज़रते गए, मगर ये रिकॉर्ड कोई नहीं तोड़ सका। पूरे नौ साल!",
+    "show": [
+     {
+      "sticker": "⏳",
+      "at": "saal"
+     },
+     {
+      "chip": "KOI NAHI TOD SAKA",
+      "c": "red",
+      "at": "koi"
+     },
+     {
+      "count": 9,
+      "fmt": "POORE {n} SAAL",
+      "big": true,
+      "style": "h1 xl lime",
+      "at": "9"
+     }
+    ]
+   },
+   {
+    "id": "l06",
+    "ch": 1,
+    "pose": "surprised",
+    "cap": "Bannister ne baad mein bataya: doctor aur scientist kehte the ke ye namumkin hai, koshish karne wala mar jayega!",
+    "tts": "बैनिस्टर ने बाद में बताया: डॉक्टर और साइंटिस्ट कहते थे कि ये नामुमकिन है, कोशिश करने वाला मर जाएगा!",
+    "show": [
+     {
+      "chip": "BANNISTER KE MUTABIQ",
+      "c": "dark",
+      "at": "bannister"
+     },
+     {
+      "h1": "[NAMUMKIN!]",
+      "xl": true,
+      "at": "namumkin"
+     },
+     {
+      "sticker": "⚠️",
+      "at": "mar"
+     }
+    ],
+    "act": [
+     [
+      "mar",
+      "shiver"
+     ]
+    ]
+   },
+   {
+    "id": "l07",
+    "ch": 1,
+    "pose": "explaining",
+    "cap": "Yaani 4 minute ek deewar ban gaye the. Aur us deewar ke saamne khada tha ek dubla patla student.",
+    "tts": "यानी चार मिनट एक दीवार बन गए थे। और उस दीवार के सामने खड़ा था एक दुबला पतला स्टूडेंट।",
+    "show": [
+     {
+      "h2": "[4 MINUTE] KI DEEWAR",
+      "at": "deewar"
+     },
+     {
+      "chip": "EK DUBLA PATLA STUDENT",
+      "c": "green",
+      "at": "dubla"
+     }
+    ],
+    "pose2": [
+     "dubla",
+     "patla"
+    ]
+   },
+   {
+    "id": "l08",
+    "ch": 2,
+    "pose": "pointing",
+    "cap": "Naam: Roger Bannister. London ke St Mary's Hospital mein medical ka student.",
+    "tts": "नाम: रॉजर बैनिस्टर। लंदन के सेंट मेरीज़ हॉस्पिटल में मेडिकल का स्टूडेंट।",
+    "show": [
+     {
+      "h2": "ROGER [BANNISTER]",
+      "at": "roger"
+     },
+     {
+      "sticker": "🏥",
+      "at": "hospital"
+     },
+     {
+      "chip": "MEDICAL STUDENT, LONDON",
+      "c": "dark",
+      "at": "medical"
+     }
+    ]
+   },
+   {
+    "id": "l09",
+    "ch": 2,
+    "pose": "thinking",
+    "cap": "1952 ke Olympics, Helsinki. 1500 meter ki daud. Bannister se bahut ummeed thi, magar wo chauthe number par aaye.",
+    "tts": "उन्नीस सौ बावन के ओलंपिक्स, हेलसिंकी। पंद्रह सौ मीटर की दौड़। बैनिस्टर से बहुत उम्मीद थी, मगर वो चौथे नंबर पर आए।",
+    "show": [
+     {
+      "chip": "1952 OLYMPICS, HELSINKI",
+      "c": "dark",
+      "at": "olympics"
+     },
+     {
+      "h3": "1500 METER",
+      "at": "1500"
+     },
+     {
+      "h1": "[4TH] NUMBER",
+      "xl": true,
+      "at": "chauthe"
+     }
+    ],
+    "act": [
+     [
+      "chauthe",
+      "wince"
+     ]
+    ]
+   },
+   {
+    "id": "l10",
+    "ch": 2,
+    "pose": "explaining",
+    "cap": "Koi medal nahi. Magar is haar ne unhe zid dila di: ab pehla 4 minute se kam wala meel mera hoga!",
+    "tts": "कोई मेडल नहीं। मगर इस हार ने उन्हें ज़िद दिला दी: अब पहला चार मिनट से कम वाला मील मेरा होगा!",
+    "show": [
+     {
+      "strike": [
+       "OLYMPIC",
+       "MEDAL"
+      ],
+      "at": "koi",
+      "x": "nahi."
+     },
+     {
+      "h2": "HAAR = [ZID]",
+      "at": "zid"
+     }
+    ],
+    "act": [
+     [
+      "zid",
+      "hop"
+     ]
+    ]
+   },
+   {
+    "id": "l11",
+    "ch": 2,
+    "pose": "walking",
+    "cap": "Mushkil ye thi: padhai aur hospital ke saath, training ke liye roz sirf 1 ghanta milta tha.",
+    "tts": "मुश्किल ये थी: पढ़ाई और हॉस्पिटल के साथ, ट्रेनिंग के लिए रोज़ सिर्फ़ एक घंटा मिलता था।",
+    "show": [
+     {
+      "pills": [
+       [
+        "PADHAI",
+        "padhai"
+       ],
+       [
+        "HOSPITAL",
+        "hospital"
+       ]
+      ]
+     },
+     {
+      "sticker": "⏰",
+      "at": "training"
+     },
+     {
+      "count": 1,
+      "fmt": "ROZ SIRF {n} GHANTA",
+      "at": "1"
+     }
+    ]
+   },
+   {
+    "id": "l12",
+    "ch": 2,
+    "pose": "pointing",
+    "cap": "Lunch break mein track par jaate. 400 meter tez daudte, 2 minute aaram, phir dobara. Das baar!",
+    "tts": "लंच ब्रेक में ट्रैक पर जाते। चार सौ मीटर तेज़ दौड़ते, दो मिनट आराम, फिर दोबारा। दस बार!",
+    "show": [
+     {
+      "h3": "LUNCH BREAK MEIN:",
+      "at": "lunch"
+     },
+     {
+      "items": [
+       [
+        "400 METER TEZ",
+        "400",
+        "ok"
+       ],
+       [
+        "2 MINUTE AARAM",
+        "aaram,",
+        "ok"
+       ],
+       [
+        "10 BAAR!",
+        "das",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "act": [
+     [
+      "tez",
+      "walking"
+     ]
+    ]
+   },
+   {
+    "id": "l13",
+    "ch": 2,
+    "pose": "flex",
+    "cap": "Kam waqt, magar poori mehnat. Is tareeqe ko aaj interval training kehte hain.",
+    "tts": "कम वक़्त, मगर पूरी मेहनत। इस तरीक़े को आज इंटरवल ट्रेनिंग कहते हैं।",
+    "show": [
+     {
+      "chip": "KAM WAQT, POORI MEHNAT",
+      "c": "green",
+      "at": "kam"
+     },
+     {
+      "h2": "INTERVAL [TRAINING]",
+      "at": "interval"
+     }
+    ]
+   },
+   {
+    "id": "l14",
+    "ch": 3,
+    "pose": "explaining",
+    "cap": "6 May 1954. Subah Bannister hospital mein duty karte hain, phir train pakad kar Oxford pahunchte hain.",
+    "tts": "छह मई उन्नीस सौ चौवन। सुबह बैनिस्टर हॉस्पिटल में ड्यूटी करते हैं, फिर ट्रेन पकड़ कर ऑक्सफ़र्ड पहुँचते हैं।",
+    "show": [
+     {
+      "h2": "[6 MAY] 1954",
+      "at": "@"
+     },
+     {
+      "sticker": "🏥",
+      "at": "hospital"
+     },
+     {
+      "sticker": "🚂",
+      "at": "train"
+     },
+     {
+      "chip": "OXFORD",
+      "c": "dark",
+      "at": "oxford"
+     }
+    ]
+   },
+   {
+    "id": "l15",
+    "ch": 3,
+    "pose": "surprised",
+    "cap": "Magar mausam kharab: tez hawa aur baarish. Bannister do baar kehte hain: aaj nahi!",
+    "tts": "मगर मौसम ख़राब: तेज़ हवा और बारिश। बैनिस्टर दो बार कहते हैं: आज नहीं!",
+    "show": [
+     {
+      "sticker": "🌬️",
+      "at": "hawa"
+     },
+     {
+      "sticker": "🌧️",
+      "at": "baarish."
+     },
+     {
+      "h1": "[AAJ NAHI!]",
+      "xl": true,
+      "at": "aaj"
+     }
+    ],
+    "act": [
+     [
+      "nahi!",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "l16",
+    "ch": 3,
+    "pose": "pointing",
+    "cap": "Phir paas ke church par laga jhanda hawa mein phadphadana band karta hai. Hawa tham gayi!",
+    "tts": "फिर पास के चर्च पर लगा झंडा हवा में फड़फड़ाना बंद करता है। हवा थम गई!",
+    "show": [
+     {
+      "sticker": "🚩",
+      "at": "jhanda"
+     },
+     {
+      "h2": "JHANDA [RUK GAYA]",
+      "at": "phadphadana"
+     },
+     {
+      "chip": "HAWA THAM GAYI",
+      "c": "green",
+      "at": "band"
+     }
+    ]
+   },
+   {
+    "id": "l17",
+    "ch": 3,
+    "pose": "walking",
+    "cap": "Daud shuru! Do dost aage aage daud kar raftaar banate hain: Chris Brasher aur Chris Chataway.",
+    "tts": "दौड़ शुरू! दो दोस्त आगे आगे दौड़ कर रफ़्तार बनाते हैं: क्रिस ब्रैशर और क्रिस चैटवे।",
+    "show": [
+     {
+      "h3": "RAFTAAR BANANE WALE:",
+      "at": "raftaar"
+     },
+     {
+      "pills": [
+       [
+        "CHRIS BRASHER",
+        "brasher"
+       ],
+       [
+        "CHRIS CHATAWAY",
+        "chataway."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l18",
+    "ch": 3,
+    "pose": "stand",
+    "cap": "Aakhri lap mein Bannister aage nikalte hain, aur poori jaan laga dete hain.",
+    "tts": "आख़िरी लैप में बैनिस्टर आगे निकलते हैं, और पूरी जान लगा देते हैं।",
+    "show": [
+     {
+      "h2": "AAKHRI [LAP]",
+      "at": "aakhri"
+     },
+     {
+      "sticker": "🏃",
+      "at": "aage"
+     },
+     {
+      "chip": "POORI JAAN!",
+      "c": "red",
+      "at": "jaan"
+     }
+    ],
+    "act": [
+     [
+      "jaan",
+      "flex"
+     ]
+    ]
+   },
+   {
+    "id": "l19",
+    "ch": 3,
+    "pose": "surprised",
+    "cap": "Announcer bolta hai: time tha, teen... aur aage ki awaaz logon ke shor mein doob jaati hai!",
+    "tts": "अनाउंसर बोलता है: टाइम था, तीन... और आगे की आवाज़ लोगों के शोर में डूब जाती है!",
+    "show": [
+     {
+      "sticker": "📢",
+      "at": "announcer"
+     },
+     {
+      "h2": "TIME THA... [TEEN...]",
+      "at": "teen..."
+     },
+     {
+      "chip": "LOGON KA SHOR!",
+      "c": "red",
+      "at": "shor"
+     }
+    ],
+    "act": [
+     [
+      "shor",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "id": "l20",
+    "ch": 3,
+    "pose": "flex",
+    "cap": "3 minute 59.4 second! Pehli baar kisi insaan ne 4 minute se kam mein ek meel daud diya.",
+    "tts": "तीन मिनट उनसठ पॉइंट चार सेकंड! पहली बार किसी इंसान ने चार मिनट से कम में एक मील दौड़ दिया।",
+    "show": [
+     {
+      "h1": "[3:59.4]",
+      "xl": true,
+      "at": "@"
+     },
+     {
+      "chip": "DUNIYA MEIN PEHLI BAAR",
+      "c": "green",
+      "at": "pehli"
+     }
+    ]
+   },
+   {
+    "id": "l21",
+    "ch": 4,
+    "pose": "thinking",
+    "cap": "Ab twist suno. Sirf 46 din baad Australia ke John Landy ne bhi 4 minute se kam mein meel daud di!",
+    "tts": "अब ट्विस्ट सुनो। सिर्फ़ छियालीस दिन बाद ऑस्ट्रेलिया के जॉन लैंडी ने भी चार मिनट से कम में मील दौड़ दी!",
+    "show": [
+     {
+      "h3": "TWIST:",
+      "at": "twist"
+     },
+     {
+      "count": 46,
+      "fmt": "{n} DIN BAAD",
+      "big": true,
+      "style": "h1 xl lime",
+      "at": "46"
+     },
+     {
+      "chip": "JOHN LANDY, AUSTRALIA",
+      "c": "dark",
+      "at": "john"
+     }
+    ],
+    "pose2": [
+     "australia",
+     "surprised"
+    ]
+   },
+   {
+    "id": "l22",
+    "ch": 4,
+    "pose": "explaining",
+    "cap": "Agle teen saal mein 15 aur runners ne ye kar dikhaya. Aur aaj tak? 2000 se zyada log!",
+    "tts": "अगले तीन साल में पंद्रह और रनर्स ने ये कर दिखाया। और आज तक? दो हज़ार से ज़्यादा लोग!",
+    "show": [
+     {
+      "chip": "3 SAAL MEIN: 15 AUR",
+      "c": "dark",
+      "at": "15"
+     },
+     {
+      "count": 2000,
+      "fmt": "{n}+ LOG",
+      "big": true,
+      "style": "h1 xl lime",
+      "at": "2000"
+     }
+    ]
+   },
+   {
+    "id": "l23",
+    "ch": 4,
+    "pose": "pointing",
+    "cap": "Isi liye kaha jaata hai: deewar asal mein dimagh mein thi. Ek ne kar dikhaya, to baaqi ko yaqeen aa gaya.",
+    "tts": "इसी लिए कहा जाता है: दीवार असल में दिमाग़ में थी। एक ने कर दिखाया, तो बाक़ी को यक़ीन आ गया।",
+    "show": [
+     {
+      "h2": "DEEWAR: [DIMAGH MEIN]",
+      "at": "deewar"
+     },
+     {
+      "sticker": "🧠",
+      "at": "dimagh"
+     },
+     {
+      "chip": "YAQEEN AA GAYA",
+      "c": "green",
+      "at": "yaqeen"
+     }
+    ]
+   },
+   {
+    "id": "l24",
+    "ch": 4,
+    "pose": "stand",
+    "cap": "Aur Bannister? Wo baad mein dimagh ke doctor bane, yaani neurologist. 2018 mein 88 saal ki umar mein unka inteqaal hua.",
+    "tts": "और बैनिस्टर? वो बाद में दिमाग़ के डॉक्टर बने, यानी न्यूरोलॉजिस्ट। दो हज़ार अठारह में अठासी साल की उम्र में उनका इंतक़ाल हुआ।",
+    "show": [
+     {
+      "chip": "NEUROLOGIST",
+      "c": "dark",
+      "at": "neurologist."
+     },
+     {
+      "sticker": "🩺",
+      "at": "doctor"
+     },
+     {
+      "h3": "1929 - 2018",
+      "at": "2018"
+     }
+    ]
+   },
+   {
+    "id": "l25",
+    "ch": 5,
+    "pose": "pointing",
+    "cap": "Ab aap ki baari. 4 minute wala meel nahi chahiye. Bas daudna shuru karna hai!",
+    "tts": "अब आप की बारी। चार मिनट वाला मील नहीं चाहिए। बस दौड़ना शुरू करना है!",
+    "show": [
+     {
+      "h3": "AAP KI BAARI:",
+      "at": "@"
+     },
+     {
+      "strike": [
+       "4 MINUTE",
+       "KA MEEL"
+      ],
+      "at": "4",
+      "x": "nahi"
+     },
+     {
+      "h2": "BAS [SHURU KARO!]",
+      "at": "daudna"
+     }
+    ],
+    "act": [
+     [
+      "daudna",
+      "walking"
+     ]
+    ]
+   },
+   {
+    "id": "l26",
+    "ch": 5,
+    "pose": "explaining",
+    "cap": "Britain ki sarkari sehat service, NHS, ka ek plan hai: Couch to 5K. Yaani sofe se 5 kilometer tak, 9 hafte mein.",
+    "tts": "ब्रिटेन की सरकारी सेहत सर्विस, एनएचएस, का एक प्लान है: काउच टू फ़ाइव के। यानी सोफ़े से पाँच किलोमीटर तक, नौ हफ़्ते में।",
+    "show": [
+     {
+      "chip": "NHS: COUCH TO 5K",
+      "c": "dark",
+      "at": "nhs,"
+     },
+     {
+      "h2": "SOFE SE [5 KM]",
+      "at": "sofe"
+     },
+     {
+      "count": 9,
+      "fmt": "{n} HAFTE",
+      "at": "9"
+     }
+    ]
+   },
+   {
+    "id": "l27",
+    "ch": 5,
+    "pose": "walking",
+    "cap": "Pehle hafte mein: 1 minute daudo, phir dedh minute chalo. Aur raftaar woh, jo aap ko theek lage.",
+    "tts": "पहले हफ़्ते में: एक मिनट दौड़ो, फिर डेढ़ मिनट चलो। और रफ़्तार वो, जो आप को ठीक लगे।",
+    "show": [
+     {
+      "h3": "PEHLA HAFTA:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "1 MINUTE DAUDO",
+        "daudo,",
+        "ok"
+       ],
+       [
+        "1.5 MINUTE CHALO",
+        "chalo.",
+        "ok"
+       ],
+       [
+        "APNI RAFTAAR",
+        "raftaar",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l28",
+    "ch": 5,
+    "pose": "stand",
+    "cap": "Hafte mein sirf 3 din, aur har daud ke beech ek din aaram.",
+    "tts": "हफ़्ते में सिर्फ़ तीन दिन, और हर दौड़ के बीच एक दिन आराम।",
+    "show": [
+     {
+      "count": 3,
+      "fmt": "HAFTE MEIN {n} DIN",
+      "at": "3"
+     },
+     {
+      "chip": "BEECH MEIN AARAM",
+      "c": "green",
+      "at": "beech"
+     }
+    ]
+   },
+   {
+    "id": "l29",
+    "ch": 5,
+    "pose": "flex",
+    "cap": "Har hafte daud thodi lambi hoti jaati hai, aur 9 hafte baad maqsad: 5 kilometer!",
+    "tts": "हर हफ़्ते दौड़ थोड़ी लंबी होती जाती है, और नौ हफ़्ते बाद मक़सद: पाँच किलोमीटर!",
+    "show": [
+     {
+      "h2": "HAR HAFTE [THODA ZYADA]",
+      "at": "har"
+     },
+     {
+      "h1": "[5 KM]",
+      "xl": true,
+      "at": "kilometer!"
+     }
+    ]
+   },
+   {
+    "id": "l30",
+    "ch": 5,
+    "pose": "explaining",
+    "cap": "NHS ke mutabiq hafte mein 75 minute tez warzish, jaise daudna, kaafi hai. Ya 150 minute darmiyani, jaise tez walk.",
+    "tts": "एनएचएस के मुताबिक़ हफ़्ते में पचहत्तर मिनट तेज़ वर्ज़िश, जैसे दौड़ना, काफ़ी है। या एक सौ पचास मिनट दरमियानी, जैसे तेज़ वॉक।",
+    "show": [
+     {
+      "vs": [
+       {
+        "e": "🏃",
+        "label": "DAUDNA",
+        "val": "75 MINUTE",
+        "c": "red",
+        "at": "75"
+       },
+       {
+        "e": "🚶",
+        "label": "TEZ WALK",
+        "val": "150 MINUTE",
+        "c": "green",
+        "at": "150"
+       }
+      ],
+      "mid": "YA",
+      "mid_at": "ya"
+     }
+    ]
+   },
+   {
+    "id": "l31",
+    "ch": 5,
+    "pose": "pointing",
+    "cap": "Sardi hai? Pehle 5 se 10 minute tez chal kar jism garam karo, phir daudo.",
+    "tts": "सर्दी है? पहले पाँच से दस मिनट तेज़ चल कर जिस्म गरम करो, फिर दौड़ो।",
+    "show": [
+     {
+      "h3": "SARDI HAI?",
+      "at": "@"
+     },
+     {
+      "sticker": "🥶",
+      "at": "sardi"
+     },
+     {
+      "chip": "5-10 MINUTE WARM-UP",
+      "c": "green",
+      "at": "5"
+     }
+    ],
+    "act": [
+     [
+      "chal",
+      "walking"
+     ]
+    ]
+   },
+   {
+    "id": "l32",
+    "ch": 6,
+    "pose": "thinking",
+    "cap": "Kaafi waqt se warzish nahi ki, ya koi beemari hai? To pehle doctor se mashwara karo.",
+    "tts": "काफ़ी वक़्त से वर्ज़िश नहीं की, या कोई बीमारी है? तो पहले डॉक्टर से मशवरा करो।",
+    "show": [
+     {
+      "plus": true,
+      "at": "@"
+     },
+     {
+      "chip": "PEHLE DOCTOR SE MASHWARA",
+      "c": "red",
+      "at": "doctor"
+     }
+    ]
+   },
+   {
+    "id": "l33",
+    "ch": 6,
+    "pose": "explaining",
+    "cap": "Sabaq ye hai: namumkin aksar sirf ek khayal hota hai. Pehla qadam uthao!",
+    "tts": "सबक़ ये है: नामुमकिन अक्सर सिर्फ़ एक ख़याल होता है। पहला क़दम उठाओ!",
+    "show": [
+     {
+      "h3": "SABAQ:",
+      "at": "sabaq"
+     },
+     {
+      "h2": "NAMUMKIN = [EK KHAYAL]",
+      "at": "namumkin"
+     },
+     {
+      "h1": "PEHLA [QADAM!]",
+      "at": "pehla"
+     }
+    ],
+    "pose2": [
+     "qadam",
+     "walking"
+    ]
+   },
+   {
+    "id": "l34",
+    "ch": 6,
+    "pose": "pointing",
+    "cap": "Aap ke liye kya namumkin lagta hai? Aur kya aap 1 minute bina ruke daud sakte ho? Comment mein batao!",
+    "tts": "आप के लिए क्या नामुमकिन लगता है? और क्या आप एक मिनट बिना रुके दौड़ सकते हो? कमेंट में बताओ!",
+    "show": [
+     {
+      "h2": "AAP KE LIYE [NAMUMKIN?]",
+      "at": "@"
+     },
+     {
+      "chip": "1 MINUTE BINA RUKE?",
+      "c": "dark",
+      "at": "1"
+     },
+     {
+      "chip": "COMMENT MEIN BATAO",
+      "c": "green",
+      "at": "comment"
+     }
+    ]
+   },
+   {
+    "id": "l35",
+    "ch": 6,
+    "pose": "flex",
+    "cap": "Kasrat Lab ko subscribe karo. Hilte raho, fit raho!",
+    "tts": "कसरत लैब को सब्सक्राइब करो। हिलते रहो, फ़िट रहो!",
+    "show": [
+     {
+      "cta": "subscribe",
+      "at": "kasrat"
+     },
+     {
+      "h2": "HILTE RAHO, [FIT RAHO!]",
+      "at": "hilte"
+     }
+    ]
+   }
+  ],
+  "cuts": {
+   "l14": [
+    0.0,
+    6.72
+   ],
+   "l15": [
+    6.97,
+    12.25
+   ],
+   "l16": [
+    12.78,
+    17.0
+   ],
+   "l17": [
+    17.55,
+    22.65
+   ],
+   "l18": [
+    23.1,
+    26.63
+   ],
+   "l19": [
+    27.07,
+    32.27
+   ],
+   "l20": [
+    32.8,
+    39.21
+   ],
+   "l21": [
+    39.55,
+    45.8
+   ],
+   "l22": [
+    46.36,
+    51.95
+   ],
+   "l23": [
+    52.21,
+    58.42
+   ],
+   "l24": [
+    58.67,
+    67.3
+   ]
+  }
+ },
+ "thumbs": {
+  "A": {
+   "name": "A-4-minute-namumkin",
+   "l1": "4 MINUTE MEIN 1 MEEL?",
+   "l2": "KEHTE THE NAMUMKIN!",
+   "stamp": "SACHI KAHANI",
+   "sub": "ENGLAND, 1954",
+   "pose": "surprised",
+   "prop": "🏃"
+  },
+  "B": {
+   "name": "B-1952-vs-1954",
+   "left": "1952: 4TH NUMBER",
+   "left_tag": "KOI MEDAL NAHI",
+   "left_pose": "thinking",
+   "right": "1954: 3:59.4!",
+   "right_tag": "DUNIYA MEIN PEHLA",
+   "right_pose": "flex",
+   "left_prop": "😞"
+  },
+  "C": {
+   "name": "C-46-din",
+   "num": "46",
+   "top": "SIRF",
+   "word": "DIN BAAD...",
+   "chip": "SACHI KAHANI, 1954",
+   "sub": "DEEWAR TOOT GAYI!",
+   "pose": "pointing"
+  }
+ },
+ "upload": {
+  "short": {
+   "title": "4 Minute Mein 1 Meel? Kehte The Namumkin! 🏃 Roger Bannister Ki Sachi Kahani #shorts",
+   "description": "Sachi kahani: 1945 se 9 saal tak koi bhi 4 minute se kam mein ek meel (1.6 km) nahi daud saka. Bannister ke mutabiq log kehte the ye namumkin hai. London ke medical student Roger Bannister ke paas training ke liye roz sirf ek ghanta tha. 6 May 1954 ko Oxford mein, tez hawa aur baarish ke baad, unhon ne 3 minute 59.4 second mein meel daud di. Sirf 46 din baad John Landy ne bhi kar dikhaya. Poori kahani lambi video mein.\n\nYe aam maloomat hai, ilaaj nahi. Kaafi waqt se warzish nahi ki ya koi beemari hai to daudna shuru karne se pehle doctor se mashwara karein.",
+   "hashtags": [
+    "#shorts",
+    "#rogerbannister",
+    "#sachikahani",
+    "#kasratlab"
+   ],
+   "tags": [
+    "roger bannister",
+    "roger bannister story",
+    "roger bannister motivation story",
+    "roger bannister 4 minute mile",
+    "4 minute mile",
+    "4 minute mile motivation",
+    "roger bannister effect",
+    "motivational story in hindi",
+    "sachi kahani",
+    "kasrat lab"
+   ],
+   "pinned": "Aap ke liye kya 'namumkin' hai jo aap is saal karna chahte ho? 🏃 Neeche likho 👇"
+  },
+  "full": {
+   "title": "Roger Bannister Ki Sachi Kahani: 4 Minute Mile | Daudna Kaise Shuru Karein? | Kasrat Lab",
+   "intro": "Sachi kahani: 9 saal tak koi bhi 4 minute se kam mein ek meel nahi daud saka, aur Bannister ke mutabiq doctor aur scientist kehte the ye namumkin hai. Phir 1954 mein ek medical student, Roger Bannister, ne roz sirf ek ghante ki training se ye deewar tod di. Is video mein poori kahani, 46 din wala twist, aur ye ke aap daudna kaise shuru karein (NHS Couch to 5K).",
+   "points": [
+    "1945: Gunder Hagg (Sweden) ka record 4:01.4, jo 9 saal tak na toota",
+    "Bannister ke mutabiq doctor aur scientist kehte the ke 4 minute se kam namumkin hai",
+    "1952 Helsinki Olympics: 1500 meter mein chautha number, koi medal nahi; is haar ne zid dila di",
+    "St Mary's Hospital, London ka medical student: training ke liye roz sirf 1 ghanta, lunch break mein 10 x 400 meter, beech mein 2 minute aaram (interval training)",
+    "6 May 1954: subah hospital, phir train se Oxford; tez hawa aur baarish, do baar 'aaj nahi'; church ka jhanda ruka, hawa thami",
+    "Pacers Chris Brasher aur Chris Chataway; announcer ka 'time tha teen...' shor mein doob gaya; time 3:59.4",
+    "Twist: 46 din baad John Landy (Australia) ne bhi kar dikhaya; agle 3 saal mein 15 aur; aaj tak 2000 se zyada log",
+    "Bannister baad mein neurologist bane (1929-2018)",
+    "Shuru kaise karein: NHS Couch to 5K, 9 hafte, hafte mein 3 din, beech mein aaram; pehle hafte 1 minute daudo, dedh minute chalo, apni raftaar se",
+    "NHS: hafte mein 75 minute tez warzish (jaise daudna) ya 150 minute darmiyani (jaise tez walk); sardi mein pehle 5-10 minute warm-up",
+    "Kaafi waqt se warzish nahi ki ya koi beemari hai to pehle doctor se mashwara"
+   ],
+   "sources": "Wikipedia: Roger Bannister; Four-minute mile. Guinness World Records: First sub-four-minute mile (Hall of Fame). World Athletics Heritage: \"Roger Bannister's sub-four-minute mile, 70 years on\" (2024). History.com: \"The First 4-Minute Mile, 60 Years Ago\" (Christopher Klein). NHS: Get running with Couch to 5K. NHS: Physical activity guidelines for adults aged 19 to 64. Mayo Clinic: warm-up before exercise.",
+   "hashtags": [
+    "#rogerbannister",
+    "#sachikahani",
+    "#running",
+    "#kasratlab"
+   ],
+   "tags": [
+    "roger bannister",
+    "roger bannister story",
+    "roger bannister motivation story",
+    "roger bannister motivational story",
+    "roger bannister 4 minute mile",
+    "4 minute mile",
+    "4 minute mile motivation",
+    "roger bannister effect",
+    "daudne ka sahi tarika",
+    "running tips for beginners",
+    "couch to 5k",
+    "motivational story in hindi",
+    "sachi kahani",
+    "kasrat lab"
+   ],
+   "pinned": "Aap ke liye kya 'namumkin' lagta hai? 🏃 Aur kya aap 1 minute bina ruke daud sakte ho? Comment mein batao! Pichli video (Asif ki akdi kamar) bhi zaroor dekho.",
+   "prev": {
+    "n": 10,
+    "about": "Office wale Asif ki akdi kamar (kahani) aur kursi par 3 exercises"
+   },
+   "ask": "Aap ke liye kya namumkin lagta hai? Aur kya aap 1 minute bina ruke daud sakte ho? Comment mein batao!",
+   "playlist": "Sehat Ki Sachi Kahaniyan",
+   "playlist_note": " (Video 5 aur 8 wali playlist)"
+  }
+ }
+}

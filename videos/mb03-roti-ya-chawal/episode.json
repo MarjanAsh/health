@@ -1,0 +1,206 @@
+{
+ "n": 303,
+ "slug": "mb03-roti-ya-chawal",
+ "topic": "Myth Busted (split-screen) 3, sirf Short: chawal chhod ke roti? Roti vs chawal: calories aur fiber (USDA), Harvard plate",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "mota",
+    "cap": "Chawal se mote hue, to roti par aa gaye? Ruko, number dekho!",
+    "tts": "चावल से मोटे हुए, तो रोटी पर आ गए? रुको, नंबर देखो!",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "ROTI",
+      "icon": "🫓",
+      "val": "?",
+      "at": "@"
+     },
+     "R": {
+      "label": "CHAWAL",
+      "icon": "🍚",
+      "val": "?",
+      "at": "@"
+     },
+     "mid": "VS",
+     "mid_at": "ruko,"
+    },
+    "pose2": [
+     "Ruko,",
+     "pointing"
+    ],
+    "fx": [
+     {
+      "poof": "Ruko,"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "explaining",
+    "cap": "Ek badi roti: 202 calories. Ek cup chawal? 205! Taqreeban barabar.",
+    "tts": "एक बड़ी रोटी: दो सौ दो कैलोरीज़। एक कप चावल? दो सौ पाँच! तक़रीबन बराबर।",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "ROTI",
+      "icon": "🫓",
+      "val": "202",
+      "unit": "CAL / 1 ROTI",
+      "at": "202"
+     },
+     "R": {
+      "label": "CHAWAL",
+      "icon": "🍚",
+      "val": "205",
+      "unit": "CAL / 1 CUP",
+      "at": "205!"
+     },
+     "mid": "=",
+     "mid_at": "taqreeban"
+    },
+    "act": [
+     [
+      "barabar.",
+      "nod"
+     ]
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "stand",
+    "cap": "Farq fiber ka: roti mein 3.3 gram, chawal mein sirf 0.6.",
+    "tts": "फ़र्क़ फ़ाइबर का: रोटी में तीन पॉइंट तीन ग्राम, चावल में सिर्फ़ ज़ीरो पॉइंट छह।",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "ROTI",
+      "icon": "🫓",
+      "val": "3.3",
+      "unit": "G FIBER",
+      "at": "3.3"
+     },
+     "R": {
+      "label": "CHAWAL",
+      "icon": "🍚",
+      "val": "0.6",
+      "unit": "G FIBER",
+      "at": "0.6"
+     },
+     "mid": "VS",
+     "mid_at": "roti"
+    },
+    "act": [
+     [
+      "sirf",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "mota",
+    "cap": "Myth busted! Mota chawal nahi, zyada khana karta hai. Fiber pet bhara rakhta hai.",
+    "tts": "मिथ बस्टेड! मोटा चावल नहीं, ज़्यादा खाना करता है। फ़ाइबर पेट भरा रखता है।",
+    "show": [
+     {
+      "chip": "MYTH BUSTED!",
+      "c": "green",
+      "at": "@"
+     },
+     {
+      "h1": "MOTA KAUN?",
+      "at": "mota"
+     },
+     {
+      "h1": "[ZYADA KHANA!]",
+      "at": "zyada"
+     },
+     {
+      "chip": "FIBER = PET BHARA",
+      "c": "dark",
+      "at": "fiber"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "belly",
+      "at": "zyada",
+      "to": 1.25,
+      "ring": true
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "explaining",
+    "cap": "Harvard ki plate: chautha hissa roti ya chawal, aadhi plate sabzi.",
+    "tts": "हार्वर्ड की प्लेट: चौथा हिस्सा रोटी या चावल, आधी प्लेट सब्ज़ी।",
+    "show": [
+     {
+      "h3": "HARVARD KI PLATE:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "1/4: ROTI YA CHAWAL",
+        "chautha",
+        "ok"
+       ],
+       [
+        "1/2: SABZI",
+        "chawal,",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "pose2": [
+     "sabzi.",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "sabzi."
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "pointing",
+    "cap": "Aap roti wale ya chawal wale? Comment karo! Agla sawaal: daudna ya tez chalna? Kasrat Lab follow karo!",
+    "tts": "आप रोटी वाले या चावल वाले? कमेंट करो! अगला सवाल: दौड़ना या तेज़ चलना? कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP: [ROTI YA CHAWAL?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "chip": "AGLA: DAUDNA YA TEZ CHALNA?",
+      "c": "red",
+      "at": "agla"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ]
+ }
+}

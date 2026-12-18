@@ -49,9 +49,10 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 | 10b | ✅ Sirf Short (aap ki farmaish, 16 Dec): patli kalaiyan? 2 dumbbell, 3 exercises (reverse curl, wrist curl, farmer walk). Pehlwan ki body badalti hai: patla → taaqatwar, kalaiyan phoolti hain (laal ghere). 17 Dec ka Short B yehi hai | "Patli kalaiyan? Bas do dumbbell, teen exercises!" |
 | 10c | ✅ Sirf Short (aap ki farmaish, 16 Dec): patla, mota ya upar Pehlwan neeche murgi? Teen tarah ke log aur un ki ghalti (WHO: hafte mein 2 din poori body). Pehlwan ki body har lafz par badalti hai. 18 Dec ko upload | "Patla, mota, ya upar Pehlwan neeche murgi? Aap kaun ho?" |
 | LP1 | ✅ Loop reel (aap ki farmaish, 17 Dec): sirf "Gym jao!" (2.5 s), aakhir mein follow nahi, taake baar baar chale. Engine: episode mein `"loop": true` (ek line, 4 poses ki shart nahi, aakhri hold 1.6 s) | "GYM JAO!" |
-| MB3 | Myth Busted 3: roti ya chawal? (MB2 ke aakhir mein wada hai, is liye agla Myth Busted yahi) | "Chawal chhod ke roti? Pehle number dekho!" |
+| MB3 | ✅ Sirf Short: roti ya chawal? Ek badi roti 202 vs ek cup chawal 205 calories (USDA), fiber 3.3 vs 0.6 gram; Harvard plate: chautha hissa. Pehlwan mota se poof, "zyada khana" par pet par laal ghera | "Chawal chhod ke roti? Pehle number dekho!" |
+| MB4 | Myth Busted 4: daudna ya tez chalna? (MB3 ke aakhir mein wada hai, is liye agla Myth Busted yahi; Harvard Health: 30 minute mein calories) | "Sirf daudne se charbi jalti hai? Pehle number dekho!" |
 | 11 | ✅ Sirf Short (Jumeraat, lambi video nahi): Push-up ki 3 aam ghaltiyan (kamar neeche, kohniyan bahar, jhatke se aadha; NASM, Cleveland Clinic). Nayi "latki" pose: kamar latki hui | "Push-up karte ho? Ye ghalti to nahi kar rahe?" |
-| 12 | Sachi kahani: Roger Bannister, 4 minute mein ek meel (1954) | "Sab kehte the namumkin hai... phir ek student ne kar dikhaya" |
+| 12 | ✅ Sachi kahani (Juma: lambi video + Short): Roger Bannister, 4 minute se kam mein pehla meel (6 May 1954, 3:59.4), 46 din baad Landy; aakhir mein daudna kaise shuru karein (NHS Couch to 5K) | "Sab kehte the namumkin hai... phir ek student ne kar dikhaya" |
 | 13 | Plank ki 3 ghaltiyan | "Plank mein kamar neeche? Ruko!" |
 | 14 | Kahani: Do dost, 7 din ka squat challenge (kaun jeeta?) | "Bilal ne kaha 100 squats, Hamza ne kaha 20... 7 din baad kya hua?" |
 | 15 | Sardi mein akda hua jism: kamar aur gardan ki 3 halki stretches | "Subah uthe to jism akda hua? Ye 3 stretch karo!" |
