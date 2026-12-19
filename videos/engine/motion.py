@@ -23,7 +23,7 @@ import re
 ENTERS = ["pop", "slide-l", "drop", "spin", "rise", "hop", "slide-r", "zoom", "flip"]
 FIRST = ["settle", "tilt", "bounce", "lean", "squash"]
 IDLE = {"thinking": ["sway", "scratch"], "stand": ["breathe", "sway-x", "proud"], "flex": ["pump", "breathe"],
-        "walking": ["walk"], "squat": ["squat"], "pushup": ["pushup"], "plank": ["shake"],
+        "walking": ["walk"], "squat": ["squat"], "pushup": ["pushup"], "plank": ["shake"], "plank-neeche": ["shake"], "plank-upar": ["shake"],
         "explaining": ["wag", "nodding"], "surprised": ["jitter"], "pointing": ["jab", "lean"],
         "waving": ["wave"], "sitting": ["breathe-slow", "nodding"], "running": ["run"], "tired": ["pant"],
         "patla": ["shake", "breathe"], "mota": ["breathe-slow", "jitter"], "murgi": ["proud", "breathe"], "latki": ["shake"]}

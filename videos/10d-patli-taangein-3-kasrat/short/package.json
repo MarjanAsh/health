@@ -1,0 +1,10 @@
+{
+  "name": "10d-patli-taangein-3-kasrat-short",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.10.28 preview",
+    "check": "npx --yes hyperframes@0.10.28 check",
+    "render": "npx --yes hyperframes@0.10.28 render"
+  }
+}

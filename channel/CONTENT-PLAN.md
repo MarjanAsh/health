@@ -53,7 +53,8 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 | MB4 | Myth Busted 4: daudna ya tez chalna? (MB3 ke aakhir mein wada hai, is liye agla Myth Busted yahi; Harvard Health: 30 minute mein calories) | "Sirf daudne se charbi jalti hai? Pehle number dekho!" |
 | 11 | ✅ Sirf Short (Jumeraat, lambi video nahi): Push-up ki 3 aam ghaltiyan (kamar neeche, kohniyan bahar, jhatke se aadha; NASM, Cleveland Clinic). Nayi "latki" pose: kamar latki hui | "Push-up karte ho? Ye ghalti to nahi kar rahe?" |
 | 12 | ✅ Sachi kahani (Juma: lambi video + Short): Roger Bannister, 4 minute se kam mein pehla meel (6 May 1954, 3:59.4), 46 din baad Landy; aakhir mein daudna kaise shuru karein (NHS Couch to 5K) | "Sab kehte the namumkin hai... phir ek student ne kar dikhaya" |
-| 13 | Plank ki 3 ghaltiyan | "Plank mein kamar neeche? Ruko!" |
+| 10d | ✅ Sirf Short (Hafta 19 Dec, 10c ka Part 2, sab se zyada chala): murgi taangein? Ghar par 3 kasrat: squat (kursi se utho-baitho), split squat, ediyan uthana; 8–15 baar, hafte mein 2 din (BHF, NHS) | "Upar se Pehlwan, neeche murgi ki taangein?" |
+| 13 | ✅ Sirf Short (Hafta, lambi video nahi): Plank ki 3 ghaltiyan (kamar neeche, kooley upar, saans rokna; Banner Health, ACE). Nayi poses "plank-neeche" aur "plank-upar" | "Plank mein kamar neeche? Ruko!" |
 | 14 | Kahani: Do dost, 7 din ka squat challenge (kaun jeeta?) | "Bilal ne kaha 100 squats, Hamza ne kaha 20... 7 din baad kya hua?" |
 | 15 | Sardi mein akda hua jism: kamar aur gardan ki 3 halki stretches | "Subah uthe to jism akda hua? Ye 3 stretch karo!" |
 | 16 | Sachi kahani: Joseph Pilates, qaidi camp mein bani exercise | "Ek qaidi ne camp mein jo exercise banayi, aaj duniya karti hai" |

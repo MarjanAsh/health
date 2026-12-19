@@ -1,0 +1,167 @@
+{
+ "n": 112,
+ "slug": "10d-patli-taangein-3-kasrat",
+ "topic": "Sirf Short: patli (murgi) taangein ke liye ghar par 3 kasrat: squat, split squat, ediyan uthana",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "murgi",
+    "cap": "Upar se Pehlwan, neeche murgi ki taangein? Ghar par ye teen kasrat karo!",
+    "tts": "ऊपर से पहलवान, नीचे मुर्ग़ी की टांगें? घर पर ये तीन कसरत करो!",
+    "show": [
+     {
+      "h1": "PATLI",
+      "xl": true,
+      "px": 190,
+      "at": "@"
+     },
+     {
+      "h1": "[TAANGEIN?]",
+      "xl": true,
+      "px": 150,
+      "at": "@"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "legs",
+      "at": "neeche",
+      "to": 1.0
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "murgi",
+    "cap": "Ek: squat. Kursi par baitho aur utho, kamar seedhi, aahista aahista.",
+    "tts": "एक: स्क्वाट। कुर्सी पर बैठो और उठो, कमर सीधी, आहिस्ता आहिस्ता।",
+    "show": [
+     {
+      "h3": "KASRAT #1",
+      "at": "@"
+     },
+     {
+      "h1": "[SQUAT]",
+      "at": "squat."
+     },
+     {
+      "chip": "KURSI SE UTHO, BAITHO",
+      "c": "green",
+      "at": "kursi"
+     }
+    ],
+    "pose2": [
+     "squat.",
+     "squat"
+    ],
+    "fx": [
+     {
+      "poof": "squat."
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "walking",
+    "cap": "Do: split squat. Ek pair aage, ek peeche, seena upar, phir neeche aao.",
+    "tts": "दो: स्प्लिट स्क्वाट। एक पैर आगे, एक पीछे, सीना ऊपर, फिर नीचे आओ।",
+    "show": [
+     {
+      "h3": "KASRAT #2",
+      "at": "@"
+     },
+     {
+      "h1": "SPLIT [SQUAT]",
+      "at": "split"
+     },
+     {
+      "chip": "EK PAIR AAGE, EK PEECHE",
+      "c": "green",
+      "at": "ek"
+     }
+    ],
+    "idle": "shake"
+   },
+   {
+    "id": "s4",
+    "pose": "stand",
+    "cap": "Teen: ediyan uthao. Panjon par upar, phir aahista neeche. Pindliyan mazboot!",
+    "tts": "तीन: एड़ियां उठाओ। पंजों पर ऊपर, फिर आहिस्ता नीचे। पिंडलियां मज़बूत!",
+    "show": [
+     {
+      "h3": "KASRAT #3",
+      "at": "@"
+     },
+     {
+      "h1": "EDIYAN [UTHAO]",
+      "at": "ediyan"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "legs",
+      "at": "pindliyan",
+      "to": 1.0
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "flex",
+    "cap": "Har kasrat 8 se 15 baar. Hafte mein do din, beech mein ek din aaram. Shuru mein kam karo, phir dheere dheere badhao.",
+    "tts": "हर कसरत आठ से पंद्रह बार। हफ़्ते में दो दिन, बीच में एक दिन आराम। शुरू में कम करो, फिर धीरे धीरे बढ़ाओ।",
+    "show": [
+     {
+      "h3": "KITNI BAAR?",
+      "at": "@"
+     },
+     {
+      "count": 15,
+      "fmt": "8–{n} BAAR",
+      "at": "8"
+     },
+     {
+      "chip": "HAFTE MEIN 2 DIN",
+      "c": "dark",
+      "at": "hafte"
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "pointing",
+    "cap": "Murgi taangein kis kis ki hain? Comment karo, Kasrat Lab follow karo!",
+    "tts": "मुर्ग़ी टांगें किस किस की हैं? कमेंट करो, कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "MURGI TAANGEIN? [COMMENT KARO]",
+      "at": "@"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ]
+   }
+  ],
+  "cuts": {
+   "s4": [
+    14.7,
+    19.6
+   ],
+   "s5": [
+    20.05,
+    26.4
+   ],
+   "s6": [
+    27.11,
+    null
+   ]
+  }
+ }
+}

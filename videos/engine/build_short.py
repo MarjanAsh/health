@@ -45,7 +45,7 @@ for k, s in enumerate(scenes):
 # Layers: -ac (beats) > -tk (talking bob) > a stack per pose: -en (entrance, shown/hidden) > -bt (swap pop) > -char (idle)
 CX = 492
 BOX = {"thinking": ("h", 930, 700), "stand": ("h", 880, 735), "squat": ("h", 720, 690), "pushup": ("w", 860, 720),
-       "plank": ("w", 860, 790), "walking": ("h", 850, 760), "flex": ("h", 860, 770), "explaining": ("h", 880, 735),
+       "plank": ("w", 860, 790), "plank-neeche": ("w", 860, 752), "plank-upar": ("w", 860, 760), "walking": ("h", 850, 760), "flex": ("h", 860, 770), "explaining": ("h", 880, 735),
        "surprised": ("h", 880, 735), "pointing": ("h", 880, 735), "waving": ("h", 880, 735), "sitting": ("h", 760, 800),
        "running": ("h", 820, 770), "tired": ("h", 800, 790),
        "patla": ("h", 880, 735), "mota": ("h", 880, 735), "murgi": ("h", 880, 735), "latki": ("w", 860, 700)}
@@ -65,7 +65,8 @@ REGIONS = {"stand": {"arms": [(0.115, 0.435, 0.105, 0.062), (0.885, 0.435, 0.105
                      "legs": [(0.323, 0.785, 0.105, 0.085), (0.676, 0.785, 0.105, 0.085)]},
            "murgi": {"legs": [(0.335, 0.785, 0.08, 0.085), (0.665, 0.785, 0.08, 0.085)]},
            "mota": {"belly": [(0.515, 0.53, 0.30, 0.095)]},
-           "latki": {"kamar": [(0.45, 0.70, 0.16, 0.2)]}, "pushup": {"kohni": [(0.735, 0.60, 0.075, 0.13)]},
+           "latki": {"kamar": [(0.45, 0.70, 0.16, 0.2)]},
+           "plank-neeche": {"kamar": [(0.56, 0.72, 0.13, 0.24)]}, "plank-upar": {"kooley": [(0.56, 0.30, 0.13, 0.25)]}, "pushup": {"kohni": [(0.735, 0.60, 0.075, 0.13)]},
            "flex": {"arms": [(0.105, 0.165, 0.085, 0.055)], "biceps": [(0.15, 0.225, 0.1, 0.06)]}}
 def region(pose, name, sid):
     r = REGIONS.get(pose, {}).get(name)

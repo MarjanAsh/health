@@ -1,0 +1,178 @@
+{
+ "n": 13,
+ "slug": "13-plank-ki-ghaltiyan",
+ "topic": "Sirf Short: plank ki 3 aam ghaltiyan (kamar neeche, kooley upar, saans rokna) aur sahi tareeqa",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "plank-neeche",
+    "cap": "Plank mein kamar aise neeche? Ruko! Plank ki teen aam ghaltiyan dekho.",
+    "tts": "प्लैंक में कमर ऐसे नीचे? रुको! प्लैंक की तीन आम ग़लतियां देखो।",
+    "show": [
+     {
+      "h1": "PLANK MEIN",
+      "xl": true,
+      "px": 150,
+      "at": "@"
+     },
+     {
+      "h1": "[KAMAR NEECHE?]",
+      "xl": true,
+      "px": 120,
+      "at": "@"
+     }
+    ],
+    "fx": [
+     {
+      "zoom": "kamar",
+      "at": "kamar",
+      "hold": 1.5,
+      "scale": 1.5,
+      "y": 1150
+     },
+     {
+      "grow": "kamar",
+      "at": "neeche?",
+      "to": 1.0
+     }
+    ],
+    "auto": false,
+    "act": [
+     [
+      "ghaltiyan",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "plank-neeche",
+    "cap": "Ghalti ek: kamar neeche. Isse kamar par zor padta hai. Sir se aedi tak seedhi lakeer banao!",
+    "tts": "ग़लती एक: कमर नीचे। इससे कमर पर ज़ोर पड़ता है। सिर से एड़ी तक सीधी लकीर बनाओ!",
+    "show": [
+     {
+      "h3": "GHALTI #1",
+      "at": "@"
+     },
+     {
+      "h1": "KAMAR [NEECHE]",
+      "at": "kamar"
+     },
+     {
+      "chip": "SIR SE AEDI: SEEDHI LAKEER",
+      "c": "green",
+      "at": "sir"
+     }
+    ],
+    "pose2": [
+     "seedhi",
+     "plank"
+    ],
+    "fx": [
+     {
+      "zoom": "kamar",
+      "at": "zor",
+      "hold": 1.4,
+      "scale": 1.5,
+      "y": 1150
+     },
+     {
+      "poof": "seedhi"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "plank-upar",
+    "cap": "Ghalti do: kooley upar. Pahaad mat banao, pet ka kaam kam hota hai.",
+    "tts": "ग़लती दो: कूल्हे ऊपर। पहाड़ मत बनाओ, पेट का काम कम होता है।",
+    "show": [
+     {
+      "h3": "GHALTI #2",
+      "at": "@"
+     },
+     {
+      "h1": "KOOLEY [UPAR]",
+      "at": "kooley"
+     },
+     {
+      "chip": "PET KA KAAM KAM",
+      "c": "red",
+      "at": "pet"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "kooley",
+      "at": "upar.",
+      "to": 1.0
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "plank",
+    "cap": "Ghalti teen: saans rokna. Aaram se saans lete raho, aur gardan seedhi rakho.",
+    "tts": "ग़लती तीन: सांस रोकना। आराम से सांस लेते रहो, और गर्दन सीधी रखो।",
+    "show": [
+     {
+      "h3": "GHALTI #3",
+      "at": "@"
+     },
+     {
+      "h1": "SAANS [ROKNA]",
+      "at": "saans"
+     },
+     {
+      "chip": "SAANS LETE RAHO",
+      "c": "green",
+      "at": "aaram"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "explaining",
+    "cap": "Kohniyan kandhon ke neeche. Shuru mein 10 se 30 second kaafi. Mushkil ho to ghutnon par.",
+    "tts": "कोहनियां कंधों के नीचे। शुरू में दस से तीस सेकंड काफ़ी। मुश्किल हो तो घुटनों पर।",
+    "show": [
+     {
+      "h2": "KOHNI [KANDHE KE NEECHE]",
+      "at": "@"
+     },
+     {
+      "count": 30,
+      "fmt": "10–{n} SECOND",
+      "at": "10"
+     },
+     {
+      "chip": "MUSHKIL? GHUTNON PAR",
+      "c": "dark",
+      "at": "kaafi."
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "pointing",
+    "cap": "Aap kitni der plank kar lete ho? Comment karo, Kasrat Lab follow karo!",
+    "tts": "आप कितनी देर प्लैंक कर लेते हो? कमेंट करो, कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "KITNI DER? [COMMENT KARO]",
+      "at": "@"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ]
+   }
+  ]
+ }
+}

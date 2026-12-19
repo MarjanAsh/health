@@ -138,6 +138,20 @@
    "pad": 50,
    "real": true,
    "pts": {}
+  },
+  "plank-neeche": {
+   "w": 1954,
+   "h": 942,
+   "pad": 50,
+   "real": true,
+   "pts": {}
+  },
+  "plank-upar": {
+   "w": 1954,
+   "h": 923,
+   "pad": 50,
+   "real": true,
+   "pts": {}
   }
  }
 }
