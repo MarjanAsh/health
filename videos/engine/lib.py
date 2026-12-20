@@ -381,3 +381,36 @@ def project_files(dirp, pid):
         json.dump({"name": pid, "private": True, "type": "module", "scripts": {
             "dev": "npx --yes hyperframes@0.10.28 preview", "check": "npx --yes hyperframes@0.10.28 check",
             "render": "npx --yes hyperframes@0.10.28 render"}}, open(f"{dirp}/package.json", "w"), indent=2)
+
+
+# ---------- face position on a pose picture (for face zooms) ----------
+FACE_FIX = {}   # pose -> (fx, fy) when the guess below is wrong (side views, lying poses)
+_face_cache = {}
+def face_xy(path, pose=None):
+    """Centre of the head as fractions of the picture: the top of the figure within the body's
+    middle band (raised hands off to the side are skipped), about half a head below it."""
+    if pose in FACE_FIX: return FACE_FIX[pose]
+    if path in _face_cache: return _face_cache[path]
+    import numpy as np
+    iw, ih = Image.open(path).size
+    if iw > ih * 1.1: raise SystemExit(f"face zoom: pose '{pose or path}' lies down; add it to lib.FACE_FIX or zoom another line")
+    rgba = np.asarray(Image.open(path).convert("RGBA")).astype(int); a = rgba[:, :, 3] > 128
+    h, w = a.shape; ys, xs = np.nonzero(a)
+    y0, y1 = ys.min(), ys.max(); fh = y1 - y0
+    R, G, B = rgba[:, :, 0], rgba[:, :, 1], rgba[:, :, 2]
+    red = a & (R > 170) & (G < 70) & (B < 70); red[int(y0 + fh * 0.32):] = False   # the Pehlwan's headband
+    if red.sum() > 300:
+        ry, rx = np.nonzero(red)
+        _face_cache[path] = (round(float(rx.mean() / w), 4), round(float((ry.mean() + fh * 0.05) / h), 4))
+        return _face_cache[path]
+    cx = np.median(xs[ys < y0 + fh * 0.45])            # the upper body's middle
+    band = a[:, max(0, int(cx - w * 0.12)):int(cx + w * 0.12)]
+    rows = np.nonzero(band.any(axis=1))[0]
+    gaps = np.nonzero(np.diff(rows) > 4)[0]              # a gap: floating bits above the head (?, sweat)
+    top = rows[gaps[-1] + 1] if len(gaps) and rows[gaps[-1] + 1] < y0 + fh * 0.3 else rows.min()
+    fh = y1 - top
+    head = a[top:int(top + fh * 0.12)]
+    hx = np.nonzero(head)[1]; hx = hx[np.abs(hx - cx) < w * 0.2]
+    fx = (hx.mean() if len(hx) else cx) / w; fy = (top + fh * 0.105) / h
+    _face_cache[path] = (round(float(fx), 4), round(float(fy), 4))
+    return _face_cache[path]
