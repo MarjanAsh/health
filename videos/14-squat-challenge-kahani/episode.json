@@ -1,0 +1,187 @@
+{
+ "n": 14,
+ "slug": "14-squat-challenge-kahani",
+ "topic": "Sirf Short, kahani (khayali): do dost, 7 din ka squat challenge; Bilal 100 se shuru (dard, chhod diya), Hamza 20 se +5 roz (jeeta). Sabaq: kam se shuru, dheere badhao",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "squat",
+    "cap": "Ek kahani suniye: Bilal bola roz sau squat, Hamza bola sirf bees! Saat din baad kaun jeeta?",
+    "tts": "एक कहानी सुनिए: बिलाल बोला रोज़ सौ स्क्वाट, हमज़ा बोला सिर्फ़ बीस! सात दिन बाद कौन जीता?",
+    "show": [
+     {
+      "h1": "[100] SQUAT",
+      "xl": true,
+      "px": 170,
+      "at": "@"
+     },
+     {
+      "h1": "YA [20?]",
+      "xl": true,
+      "px": 150,
+      "at": "@"
+     },
+     {
+      "chip": "KAUN JEETA?",
+      "c": "red",
+      "at": "saat"
+     }
+    ],
+    "idle": "squat"
+   },
+   {
+    "id": "s2",
+    "pose": "squat",
+    "cap": "Pehle din Bilal ne sau squat maar diye. Agle din? Seedhiyan utarte hue cheekh nikal gayi!",
+    "tts": "पहले दिन बिलाल ने सौ स्क्वाट मार दिए। अगले दिन? सीढ़ियां उतरते हुए चीख़ निकल गई!",
+    "show": [
+     {
+      "h3": "DIN 1: BILAL",
+      "at": "@"
+     },
+     {
+      "count": 100,
+      "fmt": "{n} SQUAT",
+      "at": "sau"
+     },
+     {
+      "h1": "[AAAH!]",
+      "at": "cheekh"
+     }
+    ],
+    "pose2": [
+     "agle",
+     "surprised"
+    ],
+    "fx": [
+     {
+      "poof": "agle"
+     }
+    ],
+    "idle": "squat"
+   },
+   {
+    "id": "s3",
+    "pose": "stand",
+    "cap": "Achanak zyada warzish ka dard, ek se teen din mein sab se tez hota hai. Bilal ne chhod diya!",
+    "tts": "अचानक ज़्यादा वर्ज़िश का दर्द, एक से तीन दिन में सब से तेज़ होता है। बिलाल ने छोड़ दिया!",
+    "show": [
+     {
+      "h2": "ACHANAK ZYADA = [DARD]",
+      "at": "@"
+     },
+     {
+      "chip": "1-3 DIN MEIN SAB SE TEZ",
+      "c": "red",
+      "at": "ek"
+     },
+     {
+      "h1": "BILAL [OUT!]",
+      "at": "bilal"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "legs",
+      "at": "dard,",
+      "to": 1.0
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "squat",
+    "cap": "Hamza ne bees se shuru kiya, har din paanch zyada. Saatwein din? Pachaas squat, aaram se!",
+    "tts": "हमज़ा ने बीस से शुरू किया, हर दिन पाँच ज़्यादा। सातवें दिन? पचास स्क्वाट, आराम से!",
+    "show": [
+     {
+      "h3": "HAMZA:",
+      "at": "@"
+     },
+     {
+      "chip": "ROZ +5",
+      "c": "green",
+      "at": "har"
+     },
+     {
+      "count": 50,
+      "fmt": "DIN 7: {n} SQUAT",
+      "at": "pachaas"
+     }
+    ],
+    "idle": "squat",
+    "pose2": [
+     "aaram",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "aaram"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "explaining",
+    "cap": "Jeeta Hamza! Sabaq: kam se shuru karo, aur roz thoda thoda badhao.",
+    "tts": "जीता हमज़ा! सबक़: कम से शुरू करो, और रोज़ थोड़ा थोड़ा बढ़ाओ।",
+    "show": [
+     {
+      "h1": "JEETA [HAMZA!]",
+      "at": "@"
+     },
+     {
+      "chip": "KAM SE SHURU, ROZ THODA ZYADA",
+      "c": "green",
+      "at": "kam"
+     }
+    ],
+    "act": [
+     [
+      "Jeeta",
+      "flex"
+     ]
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "pointing",
+    "cap": "Aap Bilal ho ya Hamza? Comment karo, Kasrat Lab follow karo!",
+    "tts": "आप बिलाल हो या हमज़ा? कमेंट करो, कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP: [BILAL YA HAMZA?]",
+      "at": "@"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ]
+   }
+  ],
+  "cuts": {
+   "s3": [
+    13.36,
+    17.85
+   ],
+   "s4": [
+    18.15,
+    23.75
+   ],
+   "s5": [
+    24.15,
+    28.35
+   ],
+   "s6": [
+    28.95,
+    null
+   ]
+  }
+ }
+}

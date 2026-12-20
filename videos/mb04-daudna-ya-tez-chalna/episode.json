@@ -1,0 +1,188 @@
+{
+ "n": 304,
+ "slug": "mb04-daudna-ya-tez-chalna",
+ "topic": "Myth Busted (split-screen) 4, sirf Short: sirf daudne se charbi jalti hai? Daudna vs tez chalna: 30 minute ki calories (Harvard), hafte ke minute (NHS)",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "walking",
+    "cap": "Sirf daudne se charbi jalti hai? Tez chalna bekaar? Ruko, number dekho!",
+    "tts": "सिर्फ़ दौड़ने से चर्बी जलती है? तेज़ चलना बेकार? रुको, नंबर देखो!",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "DAUDNA",
+      "icon": "🏃",
+      "val": "?",
+      "at": "@"
+     },
+     "R": {
+      "label": "TEZ WALK",
+      "icon": "🚶",
+      "val": "?",
+      "at": "@"
+     },
+     "mid": "VS",
+     "mid_at": "ruko,"
+    },
+    "pose2": [
+     "Ruko,",
+     "pointing"
+    ],
+    "fx": [
+     {
+      "poof": "Ruko,"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "explaining",
+    "cap": "Sattar kilo ka banda, tees minute daude: 288 calories. Tees minute tez chale: 175.",
+    "tts": "सत्तर किलो का बंदा, तीस मिनट दौड़े: दो सौ अठासी कैलोरीज़। तीस मिनट तेज़ चले: एक सौ पचहत्तर।",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "DAUDNA",
+      "icon": "🏃",
+      "val": "288",
+      "unit": "CAL / 30 MIN",
+      "at": "288"
+     },
+     "R": {
+      "label": "TEZ WALK",
+      "icon": "🚶",
+      "val": "175",
+      "unit": "CAL / 30 MIN",
+      "at": "175."
+     },
+     "mid": "VS",
+     "mid_at": "tees"
+    },
+    "act": [
+     [
+      "daude:",
+      "walking"
+     ]
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "stand",
+    "cap": "Daudna aage hai. Lekin hafte ka hisaab: 75 minute daudna, ya 150 minute tez chalna. Dono kaafi!",
+    "tts": "दौड़ना आगे है। लेकिन हफ़्ते का हिसाब: पचहत्तर मिनट दौड़ना, या एक सौ पचास मिनट तेज़ चलना। दोनों काफ़ी!",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "DAUDNA",
+      "icon": "🏃",
+      "val": "75",
+      "unit": "MIN / HAFTA",
+      "at": "75"
+     },
+     "R": {
+      "label": "TEZ WALK",
+      "icon": "🚶",
+      "val": "150",
+      "unit": "MIN / HAFTA",
+      "at": "150"
+     },
+     "mid": "=",
+     "mid_at": "dono"
+    },
+    "act": [
+     [
+      "Dono",
+      "nod"
+     ]
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "mota",
+    "cap": "Myth busted! Charbi dono se jalti hai. Jo roz kar sako, wahi behtar.",
+    "tts": "मिथ बस्टेड! चर्बी दोनों से जलती है। जो रोज़ कर सको, वही बेहतर।",
+    "show": [
+     {
+      "chip": "MYTH BUSTED!",
+      "c": "green",
+      "at": "@"
+     },
+     {
+      "h1": "CHARBI: [DONO SE]",
+      "at": "charbi"
+     },
+     {
+      "chip": "JO ROZ KAR SAKO!",
+      "c": "dark",
+      "at": "roz"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "belly",
+      "at": "charbi",
+      "to": 1.15,
+      "ring": true
+     },
+     {
+      "poof": "roz"
+     }
+    ],
+    "pose2": [
+     "roz",
+     "flex"
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "pointing",
+    "cap": "Aap daudte ho ya chalte ho? Comment karo! Agla sawaal: moongphali ya badaam? Kasrat Lab follow karo!",
+    "tts": "आप दौड़ते हो या चलते हो? कमेंट करो! अगला सवाल: मूंगफली या बादाम? कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP: [DAUDTE YA CHALTE?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "chip": "AGLA: MOONGPHALI YA BADAAM?",
+      "c": "red",
+      "at": "agla"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ],
+  "cuts": {
+   "s3": [
+    11.85,
+    19.7
+   ],
+   "s4": [
+    20.3,
+    25.5
+   ],
+   "s6": [
+    30.1,
+    null
+   ]
+  }
+ }
+}
