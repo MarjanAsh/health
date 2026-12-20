@@ -46,7 +46,7 @@ squat challenge, squat challenge results, 7 day squat challenge, squat challenge
 | Audience | "No, it's not made for kids" |
 | Related video (chahein to) | "Murgi taangein, 3 kasrat" wala Short (10d) |
 | Cover (thumbnail frame) | 0.3-1 second ke darmiyan wala frame (bade akshar **100 SQUAT YA 20?** aur squat karta Pehlwan) |
-| Waqt | 21 December dopahar 1-2 baje |
+| Waqt | 21 December raat 7-9 baje (subah "Kal se pakka gym" wali lambi video aur us ka Short) |
 
 ## Pinned comment
 

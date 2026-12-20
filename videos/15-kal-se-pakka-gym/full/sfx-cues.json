@@ -1,0 +1,577 @@
+[
+ {
+  "t": 2.337,
+  "kind": "pop",
+  "label": "#l01-e2"
+ },
+ {
+  "t": 4.823,
+  "kind": "pop",
+  "label": "#l01-e3"
+ },
+ {
+  "t": 8.604,
+  "kind": "pop",
+  "label": "#l02-e2"
+ },
+ {
+  "t": 9.748,
+  "kind": "pop",
+  "label": "st2 pointing"
+ },
+ {
+  "t": 11.737,
+  "kind": "pop",
+  "label": "#l02-e3"
+ },
+ {
+  "t": 14.335,
+  "kind": "pop",
+  "label": "#l03-e3"
+ },
+ {
+  "t": 16.744,
+  "kind": "pop",
+  "label": "#l03-e4"
+ },
+ {
+  "t": 18.56,
+  "kind": "whoosh",
+  "label": "card1 in"
+ },
+ {
+  "t": 19.02,
+  "kind": "pop",
+  "label": "card1 number"
+ },
+ {
+  "t": 20.39,
+  "kind": "whoosh",
+  "label": "card1 out"
+ },
+ {
+  "t": 21.584,
+  "kind": "pop",
+  "label": "#l04-e2"
+ },
+ {
+  "t": 27.785,
+  "kind": "pop",
+  "label": "#l04-e3"
+ },
+ {
+  "t": 29.758,
+  "kind": "pop",
+  "label": "#l05-e1"
+ },
+ {
+  "t": 31.133,
+  "kind": "pop",
+  "label": "#l05-e2"
+ },
+ {
+  "t": 33.742,
+  "kind": "pop",
+  "label": "#l05-e3"
+ },
+ {
+  "t": 39.198,
+  "kind": "pop",
+  "label": "#l06-e2"
+ },
+ {
+  "t": 40.292,
+  "kind": "pop",
+  "label": "#l06-e5"
+ },
+ {
+  "t": 42.09,
+  "kind": "pop",
+  "label": "#l06-e6"
+ },
+ {
+  "t": 44.315,
+  "kind": "pop",
+  "label": "#l07-e1"
+ },
+ {
+  "t": 48.025,
+  "kind": "pop",
+  "label": "#l07-e2"
+ },
+ {
+  "t": 48.864,
+  "kind": "whoosh",
+  "label": "card2 in"
+ },
+ {
+  "t": 49.324,
+  "kind": "pop",
+  "label": "card2 number"
+ },
+ {
+  "t": 50.694,
+  "kind": "whoosh",
+  "label": "card2 out"
+ },
+ {
+  "t": 52.455,
+  "kind": "pop",
+  "label": "st8 walking"
+ },
+ {
+  "t": 55.802,
+  "kind": "pop",
+  "label": "#l08-e2"
+ },
+ {
+  "t": 56.867,
+  "kind": "pop",
+  "label": "#l08-e3"
+ },
+ {
+  "t": 62.021,
+  "kind": "pop",
+  "label": "#l09-e2"
+ },
+ {
+  "t": 62.67,
+  "kind": "pop",
+  "label": "#l09-e3"
+ },
+ {
+  "t": 63.222,
+  "kind": "pop",
+  "label": "#l09-e4"
+ },
+ {
+  "t": 64.072,
+  "kind": "pop",
+  "label": "#l09-e5"
+ },
+ {
+  "t": 67.488,
+  "kind": "pop",
+  "label": "#l10-e1"
+ },
+ {
+  "t": 71.395,
+  "kind": "pop",
+  "label": "#l10-e2"
+ },
+ {
+  "t": 71.945,
+  "kind": "pop",
+  "label": "st10 flex"
+ },
+ {
+  "t": 72.726,
+  "kind": "whoosh",
+  "label": "card3 in"
+ },
+ {
+  "t": 73.186,
+  "kind": "pop",
+  "label": "card3 number"
+ },
+ {
+  "t": 74.556,
+  "kind": "whoosh",
+  "label": "card3 out"
+ },
+ {
+  "t": 78.098,
+  "kind": "pop",
+  "label": "#l11-e2"
+ },
+ {
+  "t": 78.357,
+  "kind": "pop",
+  "label": "#l11-e3"
+ },
+ {
+  "t": 83.459,
+  "kind": "pop",
+  "label": "#l12-e2"
+ },
+ {
+  "t": 86.746,
+  "kind": "pop",
+  "label": "#l12-e3"
+ },
+ {
+  "t": 89.561,
+  "kind": "pop",
+  "label": "#l13-e2"
+ },
+ {
+  "t": 92.042,
+  "kind": "pop",
+  "label": "#l13-e3"
+ },
+ {
+  "t": 92.472,
+  "kind": "pop",
+  "label": "#l13-e5"
+ },
+ {
+  "t": 92.942,
+  "kind": "pop",
+  "label": "#l13-e4"
+ },
+ {
+  "t": 94.877,
+  "kind": "pop",
+  "label": "#l14-e2"
+ },
+ {
+  "t": 95.867,
+  "kind": "pop",
+  "label": "#l14-e3"
+ },
+ {
+  "t": 97.184,
+  "kind": "pop",
+  "label": "#l14-e4"
+ },
+ {
+  "t": 99.238,
+  "kind": "pop",
+  "label": "#l14-e5"
+ },
+ {
+  "t": 100.902,
+  "kind": "pop",
+  "label": "#l15-e1"
+ },
+ {
+  "t": 101.962,
+  "kind": "pop",
+  "label": "#l15-e2"
+ },
+ {
+  "t": 104.52,
+  "kind": "pop",
+  "label": "#l15-e3"
+ },
+ {
+  "t": 105.417,
+  "kind": "pop",
+  "label": "#l15-e4"
+ },
+ {
+  "t": 106.456,
+  "kind": "whoosh",
+  "label": "card4 in"
+ },
+ {
+  "t": 106.916,
+  "kind": "pop",
+  "label": "card4 number"
+ },
+ {
+  "t": 108.286,
+  "kind": "whoosh",
+  "label": "card4 out"
+ },
+ {
+  "t": 109.448,
+  "kind": "pop",
+  "label": "#l16-e2"
+ },
+ {
+  "t": 110.704,
+  "kind": "pop",
+  "label": "#l16-e3"
+ },
+ {
+  "t": 115.602,
+  "kind": "pop",
+  "label": "#l17-e1"
+ },
+ {
+  "t": 118.098,
+  "kind": "pop",
+  "label": "#l17-e2"
+ },
+ {
+  "t": 123.269,
+  "kind": "pop",
+  "label": "#l18-e3"
+ },
+ {
+  "t": 123.984,
+  "kind": "pop",
+  "label": "#l18-e2"
+ },
+ {
+  "t": 127.887,
+  "kind": "pop",
+  "label": "#l19-e1"
+ },
+ {
+  "t": 131.942,
+  "kind": "pop",
+  "label": "#l19-e2"
+ },
+ {
+  "t": 133.994,
+  "kind": "pop",
+  "label": "#l20-e1-c0"
+ },
+ {
+  "t": 135.558,
+  "kind": "pop",
+  "label": "#l20-e1-m"
+ },
+ {
+  "t": 137.389,
+  "kind": "pop",
+  "label": "#l20-e1-c1"
+ },
+ {
+  "t": 139.276,
+  "kind": "pop",
+  "label": "#l21-e1"
+ },
+ {
+  "t": 140.385,
+  "kind": "pop",
+  "label": "#l21-e2"
+ },
+ {
+  "t": 141.21,
+  "kind": "pop",
+  "label": "#l21-e3"
+ },
+ {
+  "t": 143.621,
+  "kind": "whoosh",
+  "label": "card5 in"
+ },
+ {
+  "t": 144.081,
+  "kind": "pop",
+  "label": "card5 number"
+ },
+ {
+  "t": 145.451,
+  "kind": "whoosh",
+  "label": "card5 out"
+ },
+ {
+  "t": 146.33,
+  "kind": "pop",
+  "label": "st22 thinking"
+ },
+ {
+  "t": 147.495,
+  "kind": "pop",
+  "label": "#l22-e1"
+ },
+ {
+  "t": 148.645,
+  "kind": "pop",
+  "label": "#l22-e2"
+ },
+ {
+  "t": 150.567,
+  "kind": "pop",
+  "label": "#l22-e3"
+ },
+ {
+  "t": 152.755,
+  "kind": "pop",
+  "label": "#l23-e2"
+ },
+ {
+  "t": 155.801,
+  "kind": "pop",
+  "label": "#l23-e3"
+ },
+ {
+  "t": 159.648,
+  "kind": "pop",
+  "label": "#l24-e2"
+ },
+ {
+  "t": 160.801,
+  "kind": "pop",
+  "label": "#l24-e4"
+ },
+ {
+  "t": 161.761,
+  "kind": "pop",
+  "label": "#l24-e3"
+ },
+ {
+  "t": 163.455,
+  "kind": "pop",
+  "label": "st24 walking"
+ },
+ {
+  "t": 164.673,
+  "kind": "pop",
+  "label": "#l25-e1"
+ },
+ {
+  "t": 169.528,
+  "kind": "pop",
+  "label": "#l25-e2"
+ },
+ {
+  "t": 171.156,
+  "kind": "pop",
+  "label": "#l26-e1"
+ },
+ {
+  "t": 173.21,
+  "kind": "pop",
+  "label": "#l26-e2"
+ },
+ {
+  "t": 173.967,
+  "kind": "pop",
+  "label": "st26 explaining"
+ },
+ {
+  "t": 174.256,
+  "kind": "pop",
+  "label": "#l26-e3"
+ },
+ {
+  "t": 180.958,
+  "kind": "pop",
+  "label": "#l27-e3"
+ },
+ {
+  "t": 183.498,
+  "kind": "pop",
+  "label": "#l27-e2"
+ },
+ {
+  "t": 187.27,
+  "kind": "pop",
+  "label": "#l28-e1"
+ },
+ {
+  "t": 189.675,
+  "kind": "pop",
+  "label": "#l28-e3"
+ },
+ {
+  "t": 191.305,
+  "kind": "pop",
+  "label": "#l28-e4"
+ },
+ {
+  "t": 192.393,
+  "kind": "whoosh",
+  "label": "card6 in"
+ },
+ {
+  "t": 192.853,
+  "kind": "pop",
+  "label": "card6 number"
+ },
+ {
+  "t": 194.223,
+  "kind": "whoosh",
+  "label": "card6 out"
+ },
+ {
+  "t": 195.92,
+  "kind": "pop",
+  "label": "#l29-e1"
+ },
+ {
+  "t": 200.208,
+  "kind": "pop",
+  "label": "#l29-e2"
+ },
+ {
+  "t": 201.336,
+  "kind": "pop",
+  "label": "st29 walking"
+ },
+ {
+  "t": 202.217,
+  "kind": "pop",
+  "label": "#l30-e2"
+ },
+ {
+  "t": 203.53,
+  "kind": "pop",
+  "label": "#l30-e3"
+ },
+ {
+  "t": 204.405,
+  "kind": "pop",
+  "label": "#l30-e4"
+ },
+ {
+  "t": 208.763,
+  "kind": "pop",
+  "label": "#l31-e2"
+ },
+ {
+  "t": 211.473,
+  "kind": "pop",
+  "label": "#l31-e3"
+ },
+ {
+  "t": 213.158,
+  "kind": "pop",
+  "label": "#l32-e1"
+ },
+ {
+  "t": 214.792,
+  "kind": "pop",
+  "label": "#l32-e2"
+ },
+ {
+  "t": 216.503,
+  "kind": "pop",
+  "label": "#l33-e1"
+ },
+ {
+  "t": 220.627,
+  "kind": "pop",
+  "label": "#l33-e2"
+ },
+ {
+  "t": 223.326,
+  "kind": "pop",
+  "label": "#l34-e2"
+ },
+ {
+  "t": 225.221,
+  "kind": "pop",
+  "label": "#l34-e3"
+ },
+ {
+  "t": 226.037,
+  "kind": "pop",
+  "label": "st34 walking"
+ },
+ {
+  "t": 231.249,
+  "kind": "pop",
+  "label": "#l35-e2"
+ },
+ {
+  "t": 232.59,
+  "kind": "pop",
+  "label": "#l36-e1"
+ },
+ {
+  "t": 233.348,
+  "kind": "pop",
+  "label": "st36 pointing"
+ },
+ {
+  "t": 234.585,
+  "kind": "pop",
+  "label": "#l36-e2"
+ }
+]

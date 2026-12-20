@@ -1,0 +1,1341 @@
+{
+ "n": 15,
+ "slug": "15-kal-se-pakka-gym",
+ "topic": "Kahani (khayali, mazahiya): Naveed bhai ki 30,000 ki gym fees aur sirf 3 din; research ka twist (DellaVigna & Malmendier); warzish ki aadat ke 3 hal (WHO, UCL 66 din, NHS)",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "mota",
+    "cap": "Tees hazaar ki gym fees bhari, aur gaye sirf teen din! Ek kahani suniye.",
+    "tts": "तीस हज़ार की जिम फ़ीस भरी, और गए सिर्फ़ तीन दिन! एक कहानी सुनिए।",
+    "show": [
+     {
+      "h1": "RS [30,000] FEES",
+      "xl": true,
+      "px": 150,
+      "at": "@"
+     },
+     {
+      "h1": "SIRF [3 DIN!]",
+      "xl": true,
+      "px": 150,
+      "at": "@"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "belly",
+      "at": "fees",
+      "to": 1.15,
+      "ring": true
+     }
+    ],
+    "auto": false,
+    "act": [
+     [
+      "teen",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "mota",
+    "cap": "1 January: Naveed bhai bole, is saal pakka gym! Pehle din, pandrah minute selfie.",
+    "tts": "एक जनवरी: नवीद भाई बोले, इस साल पक्का जिम! पहले दिन, पंद्रह मिनट सेल्फ़ी।",
+    "show": [
+     {
+      "h2": "1 JANUARY: [PAKKA GYM!]",
+      "at": "@"
+     },
+     {
+      "count": 15,
+      "fmt": "{n} MINUTE SELFIE",
+      "at": "pandrah"
+     },
+     {
+      "sticker": "📸",
+      "at": "selfie."
+     }
+    ],
+    "pose2": [
+     "selfie.",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "selfie."
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "surprised",
+    "cap": "Phir sau situps. Agli subah? Aaah! Teesre din baarish, phir shaadi... kal se pakka!",
+    "tts": "फिर सौ सिटअप्स। अगली सुबह? आआह! तीसरे दिन बारिश, फिर शादी... कल से पक्का!",
+    "show": [
+     {
+      "h1": "[100] SITUPS",
+      "at": "sau"
+     },
+     {
+      "h1": "[AAAH!]",
+      "xl": true,
+      "at": "aaah!"
+     },
+     {
+      "h1": "KAL SE [PAKKA!]",
+      "at": "kal"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "explaining",
+    "cap": "Hisaab: ek din ki gym, das hazaar rupay! Itni mehngi selfie kisi ki nahi hui.",
+    "tts": "हिसाब: एक दिन की जिम, दस हज़ार रुपये! इतनी महंगी सेल्फ़ी किसी की नहीं हुई।",
+    "show": [
+     {
+      "h3": "HISAAB:",
+      "at": "@"
+     },
+     {
+      "h1": "RS [10,000] / DIN",
+      "at": "das"
+     },
+     {
+      "chip": "MEHNGI SELFIE!",
+      "c": "red",
+      "at": "mehngi"
+     }
+    ],
+    "act": [
+     [
+      "hui.",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Hansiye mat! America ki research mein, mahine ki fees dene wale mahine mein sirf 4.3 baar gaye.",
+    "tts": "हंसिए मत! अमेरिका की रिसर्च में, महीने की फ़ीस देने वाले महीने में सिर्फ़ चार पॉइंट तीन बार गए।",
+    "show": [
+     {
+      "h3": "HANSIYE MAT!",
+      "at": "@"
+     },
+     {
+      "chip": "RESEARCH, AMERICA",
+      "c": "dark",
+      "at": "america"
+     },
+     {
+      "h1": "[4.3] BAAR / MAHINA",
+      "at": "fees"
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "stand",
+    "cap": "Kitni baar kaha, kal se pakka? Comment karo! Poori kahani lambi video mein. Kasrat Lab follow karo!",
+    "tts": "कितनी बार कहा, कल से पक्का? कमेंट करो! पूरी कहानी लंबी वीडियो में। कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "KITNI BAAR: [KAL SE PAKKA?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "next": "poori"
+     },
+     {
+      "chip": "POORI KAHANI: LAMBI VIDEO",
+      "c": "green",
+      "at": "poori"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ],
+  "cuts": {
+   "s1": [
+    0.0,
+    4.6
+   ],
+   "s4": [
+    16.58,
+    21.65
+   ],
+   "s5": [
+    22.1,
+    27.7
+   ],
+   "s6": [
+    28.15,
+    null
+   ]
+  }
+ },
+ "full": {
+  "chapters": [
+   {
+    "n": 0,
+    "pill": "KASRAT LAB",
+    "yt": "Shuruaat: 30 hazaar ki fees, sirf 3 din"
+   },
+   {
+    "n": 1,
+    "title": "1 JANUARY",
+    "label": "HISSA 1",
+    "yt": "1 January: is saal pakka gym!"
+   },
+   {
+    "n": 2,
+    "title": "PEHLA DIN",
+    "label": "HISSA 2",
+    "yt": "Pehla din: selfie aur 100 situps"
+   },
+   {
+    "n": 3,
+    "title": "KAL SE PAKKA",
+    "label": "HISSA 3",
+    "yt": "Dard, baarish, shaadi... kal se pakka!"
+   },
+   {
+    "n": 4,
+    "title": "HISAAB",
+    "label": "HISSA 4",
+    "yt": "Hisaab, aur research ka twist (7,752 members)"
+   },
+   {
+    "n": 5,
+    "title": "AADAT KAISE BANE",
+    "label": "HISSA 5",
+    "yt": "Warzish ki aadat kaise daalein (66 din, WHO, NHS)"
+   },
+   {
+    "n": 6,
+    "title": "3 MAHINE BAAD",
+    "label": "AAKHIR MEIN",
+    "yt": "3 mahine baad, aur sabaq"
+   }
+  ],
+  "lines": [
+   {
+    "id": "l01",
+    "ch": 0,
+    "pose": "mota",
+    "cap": "Tees hazaar rupay ki gym fees, poore saal ki. Aur Naveed bhai gaye kitne din? Sirf teen!",
+    "tts": "तीस हज़ार रुपये की जिम फ़ीस, पूरे साल की। और नवीद भाई गए कितने दिन? सिर्फ़ तीन!",
+    "show": [
+     {
+      "h1": "RS [30,000] KI FEES",
+      "xl": true,
+      "at": "@"
+     },
+     {
+      "sticker": "🧾",
+      "at": "saal"
+     },
+     {
+      "h1": "SIRF [3 DIN!]",
+      "xl": true,
+      "at": "kitne"
+     }
+    ],
+    "act": [
+     [
+      "teen!",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "l02",
+    "ch": 0,
+    "pose": "explaining",
+    "cap": "Ek kahani suniye. Kahani khayali hai, magar aap ko apni lagegi. Kyunki ye har saal hota hai!",
+    "tts": "एक कहानी सुनिए। कहानी ख़याली है, मगर आप को अपनी लगेगी। क्योंकि ये हर साल होता है!",
+    "show": [
+     {
+      "h3": "EK KAHANI",
+      "at": "@"
+     },
+     {
+      "chip": "KAHANI: KHAYALI",
+      "c": "dark",
+      "at": "khayali"
+     },
+     {
+      "h2": "HAR SAAL [YAHI!]",
+      "at": "har"
+     }
+    ]
+   },
+   {
+    "id": "l03",
+    "ch": 0,
+    "pose": "flex",
+    "cap": "Aur aakhir mein, ek research ka twist, aur warzish ki aadat daalne ka asaan tareeqa.",
+    "tts": "और आख़िर में, एक रिसर्च का ट्विस्ट, और वर्ज़िश की आदत डालने का आसान तरीक़ा।",
+    "show": [
+     {
+      "h3": "AAKHIR MEIN:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "RESEARCH KA TWIST",
+        "research",
+        "ok"
+       ],
+       [
+        "AADAT KA TAREEQA",
+        "aadat",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l04",
+    "ch": 1,
+    "pose": "mota",
+    "cap": "Raat ke barah baje, naya saal shuru. Naveed bhai pet par haath rakh kar elaan karte hain: is saal, pakka gym!",
+    "tts": "रात के बारह बजे, नया साल शुरू। नवीद भाई पेट पर हाथ रख कर ऐलान करते हैं: इस साल, पक्का जिम!",
+    "show": [
+     {
+      "h2": "[1 JANUARY], 12 BAJE",
+      "at": "@"
+     },
+     {
+      "sticker": "🎆",
+      "at": "naya"
+     },
+     {
+      "h1": "PAKKA [GYM!]",
+      "xl": true,
+      "at": "pakka"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "belly",
+      "at": "pet",
+      "to": 1.12,
+      "ring": true
+     }
+    ],
+    "auto": false,
+    "act": [
+     [
+      "gym!",
+      "hop"
+     ]
+    ]
+   },
+   {
+    "id": "l05",
+    "ch": 1,
+    "pose": "stand",
+    "cap": "Subah hi gym pahunche, aur poore saal ki fees ek saath bhar di. Tees hazaar! Kyunki mahine ki fees mehngi padti hai.",
+    "tts": "सुबह ही जिम पहुँचे, और पूरे साल की फ़ीस एक साथ भर दी। तीस हज़ार! क्योंकि महीने की फ़ीस महंगी पड़ती है।",
+    "show": [
+     {
+      "sticker": "🏋️",
+      "at": "gym"
+     },
+     {
+      "chip": "SAAL KI FEES, EK SAATH",
+      "c": "dark",
+      "at": "poore"
+     },
+     {
+      "h1": "RS [30,000]!",
+      "xl": true,
+      "at": "tees"
+     }
+    ]
+   },
+   {
+    "id": "l06",
+    "ch": 1,
+    "pose": "walking",
+    "cap": "Phir shopping: naye joote, chamakta track suit, gym bag, aur protein ka bada dabba.",
+    "tts": "फिर शॉपिंग: नए जूते, चमकता ट्रैक सूट, जिम बैग, और प्रोटीन का बड़ा डब्बा।",
+    "show": [
+     {
+      "h3": "SHOPPING:",
+      "at": "@"
+     },
+     {
+      "sticker": "👟",
+      "at": "joote,"
+     },
+     {
+      "items": [
+       [
+        "NAYE JOOTE",
+        "joote,",
+        "ok"
+       ],
+       [
+        "TRACK SUIT",
+        "track",
+        "ok"
+       ],
+       [
+        "PROTEIN KA DABBA",
+        "protein",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l07",
+    "ch": 1,
+    "pose": "pointing",
+    "cap": "Ab tak warzish zero minute, aur kharcha poora. Magar josh? Aasmaan par!",
+    "tts": "अब तक वर्ज़िश ज़ीरो मिनट, और ख़र्चा पूरा। मगर जोश? आसमान पर!",
+    "show": [
+     {
+      "h2": "WARZISH: [0 MINUTE]",
+      "at": "warzish"
+     },
+     {
+      "h1": "JOSH: [100%]",
+      "at": "josh?"
+     }
+    ],
+    "act": [
+     [
+      "aasmaan",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "id": "l08",
+    "ch": 2,
+    "pose": "mota",
+    "cap": "Pehla din. Gym mein qadam rakhte hi Naveed bhai ne sab se pehle kya kiya? Selfie! Pandrah minute tak.",
+    "tts": "पहला दिन। जिम में क़दम रखते ही नवीद भाई ने सब से पहले क्या किया? सेल्फ़ी! पंद्रह मिनट तक।",
+    "show": [
+     {
+      "h2": "[DIN 1]",
+      "at": "@"
+     },
+     {
+      "sticker": "📸",
+      "at": "selfie!"
+     },
+     {
+      "count": 15,
+      "fmt": "{n} MINUTE SELFIE",
+      "big": true,
+      "style": "h1 xl lime",
+      "at": "pandrah"
+     }
+    ],
+    "pose2": [
+     "selfie!",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "selfie!"
+     }
+    ]
+   },
+   {
+    "id": "l09",
+    "ch": 2,
+    "pose": "surprised",
+    "cap": "Phir jo machine dikhi, us par toot pade. Treadmill, cycle, wazan, aur sau situps. Sab kuch, pehle hi din!",
+    "tts": "फिर जो मशीन दिखी, उस पर टूट पड़े। ट्रेडमिल, साइकल, वज़न, और सौ सिटअप्स। सब कुछ, पहले ही दिन!",
+    "show": [
+     {
+      "pills": [
+       [
+        "TREADMILL",
+        "treadmill,"
+       ],
+       [
+        "CYCLE",
+        "cycle,"
+       ],
+       [
+        "WAZAN",
+        "wazan,"
+       ]
+      ]
+     },
+     {
+      "h1": "[100] SITUPS",
+      "xl": true,
+      "at": "sau"
+     }
+    ],
+    "act": [
+     [
+      "toot",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "id": "l10",
+    "ch": 2,
+    "pose": "explaining",
+    "cap": "Trainer ne kaha: bhai, aahista! Naveed bhai bole: main ek hi hafte mein Pehlwan ban jaunga.",
+    "tts": "ट्रेनर ने कहा: भाई, आहिस्ता! नवीद भाई बोले: मैं एक ही हफ़्ते में पहलवान बन जाऊँगा।",
+    "show": [
+     {
+      "chip": "TRAINER: BHAI, AAHISTA!",
+      "c": "green",
+      "at": "trainer"
+     },
+     {
+      "h2": "1 HAFTE MEIN [PEHLWAN!]",
+      "at": "hafte"
+     }
+    ],
+    "act": [
+     [
+      "Pehlwan",
+      "flex"
+     ]
+    ]
+   },
+   {
+    "id": "l11",
+    "ch": 3,
+    "pose": "stand",
+    "cap": "Agli subah. Naveed bhai bistar se uthe, aur aaah! Taangein jawab de gayin, baazu hil nahi rahe.",
+    "tts": "अगली सुबह। नवीद भाई बिस्तर से उठे, और आआह! टांगें जवाब दे गईं, बाज़ू हिल नहीं रहे।",
+    "show": [
+     {
+      "h2": "[DIN 2]",
+      "at": "@"
+     },
+     {
+      "h1": "[AAAH!]",
+      "xl": true,
+      "at": "aaah!"
+     },
+     {
+      "chip": "TAANGEIN, BAAZU: JAWAB!",
+      "c": "red",
+      "at": "taangein"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "legs",
+      "at": "taangein",
+      "to": 1.0
+     },
+     {
+      "grow": "arms",
+      "at": "baazu",
+      "to": 1.0
+     }
+    ],
+    "auto": false
+   },
+   {
+    "id": "l12",
+    "ch": 3,
+    "pose": "explaining",
+    "cap": "Ye bilkul aam hai. Achanak bohot zyada warzish ka dard, aksar ek se teen din mein sab se tez hota hai.",
+    "tts": "ये बिल्कुल आम है। अचानक बहुत ज़्यादा वर्ज़िश का दर्द, अक्सर एक से तीन दिन में सब से तेज़ होता है।",
+    "show": [
+     {
+      "chip": "BILKUL AAM HAI",
+      "c": "green",
+      "at": "@"
+     },
+     {
+      "h2": "ACHANAK ZYADA = [DARD]",
+      "at": "achanak"
+     },
+     {
+      "chip": "1-3 DIN MEIN SAB SE TEZ",
+      "c": "red",
+      "at": "dard,"
+     }
+    ]
+   },
+   {
+    "id": "l13",
+    "ch": 3,
+    "pose": "thinking",
+    "cap": "Naveed bhai ne socha: aaj aaram. Teesre din baarish ho gayi. Chauthe din cousin ki shaadi.",
+    "tts": "नवीद भाई ने सोचा: आज आराम। तीसरे दिन बारिश हो गई। चौथे दिन कज़िन की शादी।",
+    "show": [
+     {
+      "items": [
+       [
+        "DIN 2: AARAM",
+        "socha:",
+        "no"
+       ],
+       [
+        "DIN 3: BAARISH",
+        "teesre",
+        "no"
+       ],
+       [
+        "DIN 4: SHAADI",
+        "gayi.",
+        "no"
+       ]
+      ]
+     },
+     {
+      "sticker": "🌧️",
+      "at": "baarish"
+     }
+    ]
+   },
+   {
+    "id": "l14",
+    "ch": 3,
+    "pose": "mota",
+    "cap": "Phir sardi, phir office ka kaam, phir Ramzan... aur har baar ek hi jumla: kal se pakka!",
+    "tts": "फिर सर्दी, फिर ऑफ़िस का काम, फिर रमज़ान... और हर बार एक ही जुमला: कल से पक्का!",
+    "show": [
+     {
+      "pills": [
+       [
+        "SARDI",
+        "sardi,"
+       ],
+       [
+        "OFFICE",
+        "office"
+       ],
+       [
+        "RAMZAN",
+        "ramzan..."
+       ]
+      ]
+     },
+     {
+      "h1": "KAL SE [PAKKA!]",
+      "xl": true,
+      "at": "kal"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "belly",
+      "at": "pakka!",
+      "to": 1.15,
+      "ring": true
+     }
+    ],
+    "auto": false
+   },
+   {
+    "id": "l15",
+    "ch": 3,
+    "pose": "pointing",
+    "cap": "Aur gym card? Ab wo chai ke cup ke neeche rakha jaata hai. Aur naye joote? Shaadi mein pehne gaye!",
+    "tts": "और जिम कार्ड? अब वो चाय के कप के नीचे रखा जाता है। और नए जूते? शादी में पहने गए!",
+    "show": [
+     {
+      "sticker": "💳",
+      "at": "card?"
+     },
+     {
+      "sticker": "☕",
+      "at": "chai"
+     },
+     {
+      "sticker": "👟",
+      "at": "joote?"
+     },
+     {
+      "chip": "SHAADI MEIN PEHNE!",
+      "c": "red",
+      "at": "shaadi"
+     }
+    ],
+    "act": [
+     [
+      "gaye!",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "l16",
+    "ch": 4,
+    "pose": "explaining",
+    "cap": "March mein Naveed bhai ne hisaab lagaya. Tees hazaar ki fees, aur gaye sirf teen din.",
+    "tts": "मार्च में नवीद भाई ने हिसाब लगाया। तीस हज़ार की फ़ीस, और गए सिर्फ़ तीन दिन।",
+    "show": [
+     {
+      "h3": "MARCH: HISAAB",
+      "at": "@"
+     },
+     {
+      "sticker": "🧮",
+      "at": "hisaab"
+     },
+     {
+      "h2": "30,000 ÷ [3 DIN]",
+      "at": "tees"
+     }
+    ]
+   },
+   {
+    "id": "l17",
+    "ch": 4,
+    "pose": "surprised",
+    "cap": "Yaani ek din ki gym: das hazaar rupay! Itni mehngi selfie to kisi ki nahi hui.",
+    "tts": "यानी एक दिन की जिम: दस हज़ार रुपये! इतनी महंगी सेल्फ़ी तो किसी की नहीं हुई।",
+    "show": [
+     {
+      "h1": "RS [10,000] / DIN",
+      "xl": true,
+      "at": "das"
+     },
+     {
+      "sticker": "📸",
+      "at": "selfie"
+     }
+    ]
+   },
+   {
+    "id": "l18",
+    "ch": 4,
+    "pose": "pointing",
+    "cap": "Hansiye mat. America mein researchers ne teen gyms ke 7,752 members ka teen saal ka record dekha.",
+    "tts": "हंसिए मत। अमेरिका में रिसर्चर्स ने तीन जिम्स के सात हज़ार सात सौ बावन मेंबर्स का तीन साल का रिकॉर्ड देखा।",
+    "show": [
+     {
+      "h3": "RESEARCH, AMERICA:",
+      "at": "@"
+     },
+     {
+      "count": 7752,
+      "fmt": "{n} MEMBERS",
+      "big": true,
+      "style": "h1 xl lime",
+      "at": "7,752"
+     },
+     {
+      "chip": "3 GYMS, 3 SAAL",
+      "c": "dark",
+      "at": "teen"
+     }
+    ]
+   },
+   {
+    "id": "l19",
+    "ch": 4,
+    "pose": "explaining",
+    "cap": "Jo log har mahine 70 dollar se zyada fees dete the, wo mahine mein average sirf 4.3 baar gaye.",
+    "tts": "जो लोग हर महीने सत्तर डॉलर से ज़्यादा फ़ीस देते थे, वो महीने में एवरेज सिर्फ़ चार पॉइंट तीन बार गए।",
+    "show": [
+     {
+      "chip": "FEES: $70+ HAR MAHINE",
+      "c": "dark",
+      "at": "70"
+     },
+     {
+      "h1": "[4.3] BAAR / MAHINA",
+      "xl": true,
+      "at": "4.3"
+     }
+    ]
+   },
+   {
+    "id": "l20",
+    "ch": 4,
+    "pose": "surprised",
+    "cap": "Yaani har visit 17 dollar se mehngi padi, jabke pass le kar ek visit sirf 10 dollar ki hoti!",
+    "tts": "यानी हर विज़िट सत्रह डॉलर से महंगी पड़ी, जबकि पास ले कर एक विज़िट सिर्फ़ दस डॉलर की होती!",
+    "show": [
+     {
+      "vs": [
+       {
+        "e": "💳",
+        "label": "FEES",
+        "val": "$17+ / VISIT",
+        "c": "red",
+        "at": "17"
+       },
+       {
+        "e": "🎟️",
+        "label": "PASS",
+        "val": "$10 / VISIT",
+        "c": "green",
+        "at": "10"
+       }
+      ],
+      "mid": "VS",
+      "mid_at": "jabke"
+     }
+    ]
+   },
+   {
+    "id": "l21",
+    "ch": 4,
+    "pose": "mota",
+    "cap": "Matlab fees bharna aasaan hai, roz jaana mushkil. Duniya bhar mein Naveed bhai bhare pade hain!",
+    "tts": "मतलब फ़ीस भरना आसान है, रोज़ जाना मुश्किल। दुनिया भर में नवीद भाई भरे पड़े हैं!",
+    "show": [
+     {
+      "chip": "FEES BHARNA: AASAAN",
+      "c": "green",
+      "at": "fees"
+     },
+     {
+      "chip": "ROZ JAANA: MUSHKIL",
+      "c": "red",
+      "at": "roz"
+     },
+     {
+      "sticker": "🌍",
+      "at": "duniya"
+     }
+    ],
+    "auto": false,
+    "act": [
+     [
+      "pade",
+      "hop"
+     ]
+    ]
+   },
+   {
+    "id": "l22",
+    "ch": 5,
+    "pose": "explaining",
+    "cap": "To phir aadat kaise bane? Pehla hal: chhota shuru karo. Pehle din das minute kaafi hain.",
+    "tts": "तो फिर आदत कैसे बने? पहला हल: छोटा शुरू करो। पहले दिन दस मिनट काफ़ी हैं।",
+    "show": [
+     {
+      "h3": "PEHLA HAL:",
+      "at": "pehla"
+     },
+     {
+      "h1": "CHHOTA [SHURU KARO]",
+      "at": "chhota"
+     },
+     {
+      "count": 10,
+      "fmt": "{n} MINUTE KAAFI",
+      "at": "das"
+     }
+    ]
+   },
+   {
+    "id": "l23",
+    "ch": 5,
+    "pose": "walking",
+    "cap": "WHO kehta hai: thodi si warzish bhi, bilkul na karne se behtar hai. Har qadam ginti mein aata hai.",
+    "tts": "डब्ल्यू एच ओ कहता है: थोड़ी सी वर्ज़िश भी, बिल्कुल न करने से बेहतर है। हर क़दम गिनती में आता है।",
+    "show": [
+     {
+      "chip": "WHO:",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "h2": "THODA BHI > [KUCH NAHI]",
+      "at": "thodi"
+     },
+     {
+      "chip": "HAR QADAM GINTI MEIN",
+      "c": "green",
+      "at": "har"
+     }
+    ]
+   },
+   {
+    "id": "l24",
+    "ch": 5,
+    "pose": "pointing",
+    "cap": "Doosra hal: waqt pakka karo. Jaise roz raat ke khane ke baad, das minute walk.",
+    "tts": "दूसरा हल: वक़्त पक्का करो। जैसे रोज़ रात के खाने के बाद, दस मिनट वॉक।",
+    "show": [
+     {
+      "h3": "DOOSRA HAL:",
+      "at": "@"
+     },
+     {
+      "h2": "WAQT [PAKKA KARO]",
+      "at": "waqt"
+     },
+     {
+      "sticker": "🍽️",
+      "at": "khane"
+     },
+     {
+      "chip": "KHANE KE BAAD: 10 MINUTE WALK",
+      "c": "green",
+      "at": "jaise"
+     }
+    ],
+    "act": [
+     [
+      "walk.",
+      "walking"
+     ]
+    ]
+   },
+   {
+    "id": "l25",
+    "ch": 5,
+    "pose": "explaining",
+    "cap": "London ki UCL university ki ek research mein, naya kaam aadat banne mein aam taur par 66 din lage.",
+    "tts": "लंदन की यू सी एल यूनिवर्सिटी की एक रिसर्च में, नया काम आदत बनने में आम तौर पर छियासठ दिन लगे।",
+    "show": [
+     {
+      "chip": "RESEARCH: UCL, LONDON",
+      "c": "dark",
+      "at": "ucl"
+     },
+     {
+      "count": 66,
+      "fmt": "{n} DIN",
+      "big": true,
+      "style": "h1 xl lime",
+      "at": "66"
+     }
+    ]
+   },
+   {
+    "id": "l26",
+    "ch": 5,
+    "pose": "thinking",
+    "cap": "Kisi ko 18 din lage, kisi ko is se kahin zyada. Yaani 21 din wala formula har kisi par fit nahi hota.",
+    "tts": "किसी को अठारह दिन लगे, किसी को इस से कहीं ज़्यादा। यानी इक्कीस दिन वाला फ़ॉर्मूला हर किसी पर फ़िट नहीं होता।",
+    "show": [
+     {
+      "chip": "KISI KO 18 DIN",
+      "c": "green",
+      "at": "18"
+     },
+     {
+      "chip": "KISI KO KAHIN ZYADA",
+      "c": "dark",
+      "at": "zyada."
+     },
+     {
+      "strike": [
+       "21 DIN",
+       "WALA FORMULA"
+      ],
+      "at": "21",
+      "x": "nahi"
+     }
+    ]
+   },
+   {
+    "id": "l27",
+    "ch": 5,
+    "pose": "stand",
+    "cap": "Teesra hal: hafte ka hisaab rakho. NHS ke mutabiq hafte mein kam se kam 150 minute darmiyani warzish, jaise tez walk.",
+    "tts": "तीसरा हल: हफ़्ते का हिसाब रखो। एनएचएस के मुताबिक़ हफ़्ते में कम से कम एक सौ पचास मिनट दरमियानी वर्ज़िश, जैसे तेज़ वॉक।",
+    "show": [
+     {
+      "h3": "TEESRA HAL:",
+      "at": "@"
+     },
+     {
+      "count": 150,
+      "fmt": "{n} MINUTE / HAFTA",
+      "big": true,
+      "style": "h1 xl lime",
+      "at": "150"
+     },
+     {
+      "chip": "NHS: JAISE TEZ WALK",
+      "c": "green",
+      "at": "nhs"
+     }
+    ]
+   },
+   {
+    "id": "l28",
+    "ch": 5,
+    "pose": "walking",
+    "cap": "Isay chaar paanch din mein baant lo. Roz ke 30 minute, ya shuru mein das das minute, teen baar.",
+    "tts": "इसे चार पाँच दिन में बाँट लो। रोज़ के तीस मिनट, या शुरू में दस दस मिनट, तीन बार।",
+    "show": [
+     {
+      "chip": "4-5 DIN MEIN BAANTO",
+      "c": "dark",
+      "at": "chaar"
+     },
+     {
+      "items": [
+       [
+        "ROZ 30 MINUTE",
+        "30",
+        "ok"
+       ],
+       [
+        "YA 10 + 10 + 10",
+        "das",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l29",
+    "ch": 6,
+    "pose": "mota",
+    "cap": "Aur Naveed bhai? April mein unhon ne gym ki fees nahi, sirf apna irada naya kiya. Roz das minute walk.",
+    "tts": "और नवीद भाई? अप्रैल में उन्होंने जिम की फ़ीस नहीं, सिर्फ़ अपना इरादा नया किया। रोज़ दस मिनट वॉक।",
+    "show": [
+     {
+      "h2": "[APRIL]: NAYA IRADA",
+      "at": "april"
+     },
+     {
+      "chip": "ROZ 10 MINUTE WALK",
+      "c": "green",
+      "at": "roz"
+     }
+    ],
+    "auto": false,
+    "act": [
+     [
+      "walk.",
+      "walking"
+     ]
+    ]
+   },
+   {
+    "id": "l30",
+    "ch": 6,
+    "pose": "walking",
+    "cap": "Phir pandrah minute, phir bees. Kabhi ek din chhoot gaya, to agle din phir shuru.",
+    "tts": "फिर पंद्रह मिनट, फिर बीस। कभी एक दिन छूट गया, तो अगले दिन फिर शुरू।",
+    "show": [
+     {
+      "items": [
+       [
+        "15 MINUTE",
+        "pandrah",
+        "ok"
+       ],
+       [
+        "20 MINUTE",
+        "bees.",
+        "ok"
+       ]
+      ]
+     },
+     {
+      "chip": "DIN CHHOOTA? PHIR SHURU",
+      "c": "green",
+      "at": "kabhi"
+     }
+    ]
+   },
+   {
+    "id": "l31",
+    "ch": 6,
+    "pose": "mota",
+    "cap": "Teen mahine baad? Ab seedhiyan chadh kar saans nahi phoolti, aur warzish ab aadat hai!",
+    "tts": "तीन महीने बाद? अब सीढ़ियाँ चढ़ कर साँस नहीं फूलती, और वर्ज़िश अब आदत है!",
+    "show": [
+     {
+      "h2": "[3 MAHINE] BAAD",
+      "at": "@"
+     },
+     {
+      "chip": "SAANS NAHI PHOOLTI",
+      "c": "green",
+      "at": "seedhiyan"
+     },
+     {
+      "h1": "AB [AADAT!]",
+      "xl": true,
+      "at": "aadat"
+     }
+    ],
+    "pose2": [
+     "aadat",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "aadat"
+     }
+    ]
+   },
+   {
+    "id": "l32",
+    "ch": 6,
+    "pose": "pointing",
+    "cap": "Aur ab wo gym bhi jaate hain. Mahine ki fees de kar!",
+    "tts": "और अब वो जिम भी जाते हैं। महीने की फ़ीस दे कर!",
+    "show": [
+     {
+      "chip": "AB GYM BHI!",
+      "c": "green",
+      "at": "gym"
+     },
+     {
+      "h2": "MAHINE KI [FEES!]",
+      "at": "mahine"
+     }
+    ],
+    "act": [
+     [
+      "kar!",
+      "nod"
+     ]
+    ]
+   },
+   {
+    "id": "l33",
+    "ch": 6,
+    "pose": "thinking",
+    "cap": "Kaafi waqt se warzish nahi ki, ya koi beemari hai? To shuru karne se pehle doctor se mashwara karo.",
+    "tts": "काफ़ी वक़्त से वर्ज़िश नहीं की, या कोई बीमारी है? तो शुरू करने से पहले डॉक्टर से मशवरा करो।",
+    "show": [
+     {
+      "plus": true,
+      "at": "@"
+     },
+     {
+      "chip": "PEHLE DOCTOR SE MASHWARA",
+      "c": "red",
+      "at": "doctor"
+     }
+    ]
+   },
+   {
+    "id": "l34",
+    "ch": 6,
+    "pose": "explaining",
+    "cap": "Sabaq: fees se aadat nahi banti. Roz ke chhote qadam se banti hai.",
+    "tts": "सबक़: फ़ीस से आदत नहीं बनती। रोज़ के छोटे क़दम से बनती है।",
+    "show": [
+     {
+      "h3": "SABAQ:",
+      "at": "@"
+     },
+     {
+      "strike": [
+       "FEES SE",
+       "AADAT"
+      ],
+      "at": "fees",
+      "x": "nahi"
+     },
+     {
+      "h2": "ROZ KE [CHHOTE QADAM]",
+      "at": "roz"
+     }
+    ]
+   },
+   {
+    "id": "l35",
+    "ch": 6,
+    "pose": "pointing",
+    "cap": "Aap ne kitni baar kaha hai: kal se pakka gym? Sach sach comment mein batao!",
+    "tts": "आप ने कितनी बार कहा है: कल से पक्का जिम? सच सच कमेंट में बताओ!",
+    "show": [
+     {
+      "h2": "KITNI BAAR: [KAL SE PAKKA?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT MEIN BATAO",
+      "c": "green",
+      "at": "comment"
+     }
+    ]
+   },
+   {
+    "id": "l36",
+    "ch": 6,
+    "pose": "flex",
+    "cap": "Kasrat Lab ko subscribe karo. Hilte raho, fit raho!",
+    "tts": "कसरत लैब को सब्सक्राइब करो। हिलते रहो, फ़िट रहो!",
+    "show": [
+     {
+      "cta": "subscribe",
+      "at": "kasrat"
+     },
+     {
+      "h2": "HILTE RAHO, [FIT RAHO!]",
+      "at": "hilte"
+     }
+    ]
+   }
+  ],
+  "cuts": {
+   "l03": [
+    13.22,
+    18.8
+   ],
+   "l04": [
+    19.75,
+    28.1
+   ],
+   "l24": [
+    13.19,
+    18.4
+   ],
+   "l25": [
+    18.95,
+    25.15
+   ],
+   "l29": [
+    48.25,
+    55.45
+   ],
+   "l30": [
+    55.75,
+    60.35
+   ],
+   "l31": [
+    61.15,
+    66.1
+   ],
+   "l32": [
+    66.85,
+    70.55
+   ]
+  }
+ },
+ "thumbs": {
+  "A": {
+   "name": "A-30000-fees-3-din",
+   "l1": "30,000 KI GYM FEES",
+   "l2": "GAYE SIRF 3 DIN!",
+   "stamp": "KAHANI",
+   "sub": "KAL SE PAKKA GYM!",
+   "pose": "mota",
+   "prop": "🏋️"
+  },
+  "B": {
+   "name": "B-fees-vs-10-minute",
+   "left": "30,000 KI FEES",
+   "left_tag": "GAYE SIRF 3 DIN",
+   "left_pose": "mota",
+   "right": "ROZ 10 MINUTE",
+   "right_tag": "AB AADAT BANI!",
+   "right_pose": "flex",
+   "left_prop": "💸"
+  },
+  "C": {
+   "name": "C-4-3-baar",
+   "num": "4.3",
+   "top": "MAHINE MEIN SIRF",
+   "word": "BAAR GYM!",
+   "chip": "RESEARCH: 7,752 MEMBERS",
+   "sub": "FEES POORI, GYM ADHOORA",
+   "pose": "surprised"
+  }
+ },
+ "upload": {
+  "short": {
+   "title": "30,000 Ki Gym Fees, Gaye Sirf 3 Din! 😂 Kal Se Pakka Gym #shorts",
+   "description": "Ek kahani suniye: Naveed bhai ne 1 January ko poore saal ki gym fees bhar di, tees hazaar! Pehle din pandrah minute selfie aur sau situps, agli subah 'aaah!', phir baarish, phir shaadi... kal se pakka! Hisaab lagaya to ek din ki gym das hazaar rupay ki padi.\n\nHansiye mat: America ki ek research (3 gyms, 7,752 members) mein 70 dollar se zyada mahine ki fees dene wale mahine mein average sirf 4.3 baar gaye. Hal aur poori kahani lambi video mein.\n\nYe kahani aur kirdar khayali hain; sehat ki baatein sach hain.\n\n📚 Source: DellaVigna & Malmendier, \"Paying Not to Go to the Gym\", American Economic Review, 2006.",
+   "hashtags": [
+    "#shorts",
+    "#gym",
+    "#kalsepakka",
+    "#kasratlab"
+   ],
+   "tags": [
+    "kal se pakka gym",
+    "bhai kal se pakka gym",
+    "kalse gym jaunga",
+    "gym join first day",
+    "gym join karna chahie ya nahin",
+    "gym funny",
+    "new year resolution funny",
+    "gym kaise shuru kare",
+    "kahani",
+    "kasrat lab"
+   ],
+   "pinned": "Sach batao: aap ne kitni baar kaha 'kal se pakka gym'? 😂 Neeche likho 👇"
+  },
+  "full": {
+   "title": "Kal Se Pakka Gym! 😂 30,000 Ki Fees, Sirf 3 Din | Warzish Ki Aadat Kaise Daalein | Kasrat Lab",
+   "intro": "Ek kahani suniye: Naveed bhai ne 1 January ko poore saal ki gym fees bhar di, tees hazaar rupay! Pehle din selfie aur sau situps, agle din dard, phir baarish, shaadi, sardi, Ramzan... aur har baar 'kal se pakka!'. Is video mein poori kahani, America ki ek research ka twist (log fees bhar dete hain, magar jaate kam hain), aur warzish ki aadat daalne ke 3 asaan hal.\n\nYe kahani aur kirdar khayali hain; sehat ki baatein sach hain.",
+   "points": [
+    "1 January ka elaan: poore saal ki fees ek saath (30,000), naye joote, track suit, protein ka dabba",
+    "Pehla din: 15 minute selfie, har machine, 100 situps; trainer ne kaha 'aahista!'",
+    "Agla din: dard. Achanak zyada warzish ka dard aksar 1 se 3 din mein sab se tez hota hai (ACSM)",
+    "Baarish, shaadi, sardi, office, Ramzan... 'kal se pakka!'; gym card chai ke cup ke neeche",
+    "Hisaab: 30,000 / 3 din = 10,000 rupay ek din ki gym",
+    "Research (DellaVigna aur Malmendier, 2006): 3 American gyms, 7,752 members, 3 saal; 70 dollar se zyada mahine ki fees dene wale mahine mein average 4.3 baar gaye; har visit 17 dollar se mehngi padi, jabke 10-visit pass se 10 dollar ki hoti",
+    "Hal 1: chhota shuru karo, pehle din 10 minute; WHO: thodi warzish bhi bilkul na karne se behtar",
+    "Hal 2: waqt pakka karo, jaise raat ke khane ke baad 10 minute walk",
+    "UCL (London) ki research: naya kaam aadat banne mein aam taur par 66 din lage (kisi ko 18 din, kisi ko kahin zyada)",
+    "Hal 3: hafte ka hisaab; NHS: hafte mein kam se kam 150 minute darmiyani warzish (jaise tez walk), 4-5 din mein baant lo",
+    "Kaafi waqt se warzish nahi ki ya koi beemari hai to pehle doctor se mashwara"
+   ],
+   "sources": "DellaVigna, S. & Malmendier, U. (2006), \"Paying Not to Go to the Gym\", American Economic Review 96(3): 694-719. Lally, P. et al. (2010), \"How are habits formed: Modelling habit formation in the real world\", European Journal of Social Psychology (UCL news: \"How long does it take to form a habit?\"). WHO: Physical activity fact sheet. NHS: Physical activity guidelines for adults aged 19 to 64. American College of Sports Medicine: Delayed Onset Muscle Soreness (DOMS).",
+   "hashtags": [
+    "#kalsepakkagym",
+    "#gym",
+    "#kahani",
+    "#kasratlab"
+   ],
+   "tags": [
+    "kal se pakka gym",
+    "bhai kal se pakka gym",
+    "kalse gym jaunga",
+    "gym join first day",
+    "gym join karna chahie ya nahin",
+    "gym kaise shuru kare",
+    "starting me gym kaise shuru kare",
+    "ghar par workout kaise shuru kare",
+    "exercise ki aadat kaise dale",
+    "new year resolution funny",
+    "gym funny video",
+    "habit 66 days",
+    "kahani",
+    "kasrat lab"
+   ],
+   "pinned": "Sach batao: aap ne kitni baar kaha 'kal se pakka gym'? 😂 Aur aaj se 10 minute walk kaun shuru kar raha hai? Neeche likho 👇",
+   "prev": {
+    "n": 12,
+    "about": "Roger Bannister ki sachi kahani, 4 minute mile, aur daudna kaise shuru karein"
+   },
+   "ask": "Aap ne kitni baar kaha hai: kal se pakka gym? Sach sach comment mein batao!",
+   "playlist": "Ghar Par Workout",
+   "playlist_note": " (Video 7 aur 10 wali kahaniyon ki playlist)"
+  }
+ }
+}

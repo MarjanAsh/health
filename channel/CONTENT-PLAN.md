@@ -57,22 +57,23 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 | 10d | ✅ Sirf Short (Hafta 19 Dec, 10c ka Part 2, sab se zyada chala): murgi taangein? Ghar par 3 kasrat: squat (kursi se utho-baitho), split squat, ediyan uthana; 8–15 baar, hafte mein 2 din (BHF, NHS) | "Upar se Pehlwan, neeche murgi ki taangein?" |
 | 13 | ✅ Sirf Short (Hafta, lambi video nahi): Plank ki 3 ghaltiyan (kamar neeche, kooley upar, saans rokna; Banner Health, ACE). Nayi poses "plank-neeche" aur "plank-upar" | "Plank mein kamar neeche? Ruko!" |
 | 14 | ✅ Kahani (Itwaar, sirf Short, khayali): Do dost, 7 din ka squat challenge (kaun jeeta?). Bilal 100 se shuru, dard (ACSM: 1-3 din mein sab se tez), chhod diya; Hamza 20 se +5 roz, 7ve din 50 | "Bilal ne kaha 100 squats, Hamza ne kaha 20... 7 din baad kya hua?" |
-| 15 | Sardi mein akda hua jism: kamar aur gardan ki 3 halki stretches | "Subah uthe to jism akda hua? Ye 3 stretch karo!" |
-| 16 | Sachi kahani: Joseph Pilates, qaidi camp mein bani exercise | "Ek qaidi ne camp mein jo exercise banayi, aaj duniya karti hai" |
-| 17 | Paidal chalne ke 5 faide (sardi ki dhoop mein walk) | "Sirf chalne se itna kuch? Suno!" |
-| 18 | Core mazboot karne ki 3 exercises | "Pet ke muscles mazboot, kamar seedhi!" |
-| 19 | Sirf cardio kaafi nahi | "Sirf daudte ho? Muscles bhi chahiye!" |
-| 20 | 1 minute jumping jacks challenge | "1 minute, kitne jumping jacks? Comment karo!" |
-| 21 | Dumbbell nahi? Paani ki bottle lo | "Ghar mein dumbbell nahi? Fridge kholo!" |
-| 22 | 30 second wall sit challenge | "Deewar ke saath 30 second? Asaan lagta hai!" |
-| 23 | Hafte mein kitni exercise chahiye? | "Roz gym zaroori? Asal jawab suno!" |
-| 24 | Sachi kahani: James Lind aur nimbu, samundar ke beemar mallah (1747) | "Mallah mar rahe the... ilaaj ek nimbu tha?" |
-| 25 | Exercise ke baad kya khayein (anda, daal, dahi, chana) | "Workout ke baad samosa? Nahi bhai!" |
-| 26 | Chai ke saath biscuit: chhupi hui calories | "Ek cup chai, do biscuit... jaante ho kitna meetha hai?" |
-| 27 | Paani kitna peena chahiye? | "Pyaas lagne ka intezaar? Ye ghalti mat karo!" |
-| 28 | Kam neend = zyada bhook | "Raat ko kam soye? Kal zyada khaoge!" |
-| 29 | Protein sirf body builders ke liye? | "Protein? Wo to pehlwanon ke liye hai... ghalat!" |
-| 30 | Aap ke sawalon ke jawab | "Aap ne poocha, Kasrat Lab ne jawab diya!" |
+| 15 | ✅ Kahani (aap ki farmaish, 20 Dec: mazahiya kahani, lambi video + Short): "Kal se pakka gym!" Naveed bhai ki 30,000 ki fees aur sirf 3 din; research ka twist (DellaVigna aur Malmendier 2006: 7,752 members, mahine mein 4.3 baar); aadat ke 3 hal (WHO, UCL 66 din, NHS 150 minute) | "30,000 ki gym fees... aur gaye sirf 3 din!" |
+| 16 | Sardi mein akda hua jism: kamar aur gardan ki 3 halki stretches | "Subah uthe to jism akda hua? Ye 3 stretch karo!" |
+| 17 | Sachi kahani: Joseph Pilates, qaidi camp mein bani exercise | "Ek qaidi ne camp mein jo exercise banayi, aaj duniya karti hai" |
+| 18 | Paidal chalne ke 5 faide (sardi ki dhoop mein walk) | "Sirf chalne se itna kuch? Suno!" |
+| 19 | Core mazboot karne ki 3 exercises | "Pet ke muscles mazboot, kamar seedhi!" |
+| 20 | Sirf cardio kaafi nahi | "Sirf daudte ho? Muscles bhi chahiye!" |
+| 21 | 1 minute jumping jacks challenge | "1 minute, kitne jumping jacks? Comment karo!" |
+| 22 | Dumbbell nahi? Paani ki bottle lo | "Ghar mein dumbbell nahi? Fridge kholo!" |
+| 23 | 30 second wall sit challenge | "Deewar ke saath 30 second? Asaan lagta hai!" |
+| 24 | Hafte mein kitni exercise chahiye? | "Roz gym zaroori? Asal jawab suno!" |
+| 25 | Sachi kahani: James Lind aur nimbu, samundar ke beemar mallah (1747) | "Mallah mar rahe the... ilaaj ek nimbu tha?" |
+| 26 | Exercise ke baad kya khayein (anda, daal, dahi, chana) | "Workout ke baad samosa? Nahi bhai!" |
+| 27 | Chai ke saath biscuit: chhupi hui calories | "Ek cup chai, do biscuit... jaante ho kitna meetha hai?" |
+| 28 | Paani kitna peena chahiye? | "Pyaas lagne ka intezaar? Ye ghalti mat karo!" |
+| 29 | Kam neend = zyada bhook | "Raat ko kam soye? Kal zyada khaoge!" |
+| 30 | Protein sirf body builders ke liye? | "Protein? Wo to pehlwanon ke liye hai... ghalat!" |
+| 31 | Aap ke sawalon ke jawab | "Aap ne poocha, Kasrat Lab ne jawab diya!" |
 
 ## Baad mein (khana aur sehat)
 
