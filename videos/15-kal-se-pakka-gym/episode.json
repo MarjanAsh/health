@@ -32,6 +32,10 @@
       "at": "fees",
       "to": 1.15,
       "ring": true
+     },
+     {
+      "face": "din!",
+      "hold": 1.0
      }
     ],
     "auto": false,
@@ -70,6 +74,12 @@
      {
       "poof": "selfie."
      }
+    ],
+    "broll": [
+     {
+      "img": "v-selfie",
+      "at": "pehle"
+     }
     ]
    },
    {
@@ -90,6 +100,28 @@
      {
       "h1": "KAL SE [PAKKA!]",
       "at": "kal"
+     }
+    ],
+    "broll": [
+     {
+      "img": "v-situps",
+      "at": "@",
+      "to": "situps."
+     },
+     {
+      "img": "v-bed-pain",
+      "at": "agli",
+      "to": "aaah!"
+     },
+     {
+      "img": "v-rain",
+      "at": "teesre",
+      "to": "baarish,"
+     },
+     {
+      "img": "v-wedding",
+      "at": "phir#2",
+      "to": "shaadi..."
      }
     ]
    },
@@ -118,6 +150,17 @@
       "hui.",
       "shake"
      ]
+    ],
+    "broll": [
+     {
+      "img": "v-calculator",
+      "at": "@",
+      "to": "gym,"
+     },
+     {
+      "close": "pehlwan-close-laugh",
+      "at": "itni"
+     }
     ]
    },
    {
@@ -138,6 +181,12 @@
      {
       "h1": "[4.3] BAAR / MAHINA",
       "at": "fees"
+     }
+    ],
+    "fx": [
+     {
+      "face": "fees",
+      "hold": 1.0
      }
     ]
    },
@@ -267,6 +316,12 @@
       "teen!",
       "shake"
      ]
+    ],
+    "fx": [
+     {
+      "face": "kitne",
+      "hold": 1.2
+     }
     ]
    },
    {
@@ -353,6 +408,13 @@
       "gym!",
       "hop"
      ]
+    ],
+    "broll": [
+     {
+      "img": "br-newyear",
+      "at": "@",
+      "to": "hain:"
+     }
     ]
    },
    {
@@ -375,6 +437,13 @@
       "h1": "RS [30,000]!",
       "xl": true,
       "at": "tees"
+     }
+    ],
+    "broll": [
+     {
+      "img": "br-counter",
+      "at": "@",
+      "to": "hazaar!"
      }
     ]
    },
@@ -412,6 +481,12 @@
        ]
       ]
      }
+    ],
+    "broll": [
+     {
+      "img": "br-shopping",
+      "at": "@"
+     }
     ]
    },
    {
@@ -435,6 +510,12 @@
       "aasmaan",
       "jump"
      ]
+    ],
+    "broll": [
+     {
+      "close": "pehlwan-close-laugh",
+      "at": "magar"
+     }
     ]
    },
    {
@@ -467,6 +548,12 @@
     "fx": [
      {
       "poof": "selfie!"
+     }
+    ],
+    "broll": [
+     {
+      "img": "br-selfie",
+      "at": "selfie!"
      }
     ]
    },
@@ -504,6 +591,17 @@
       "toot",
       "jump"
      ]
+    ],
+    "broll": [
+     {
+      "img": "br-treadmill",
+      "at": "@",
+      "to": "wazan,"
+     },
+     {
+      "img": "br-situps",
+      "at": "aur"
+     }
     ]
    },
    {
@@ -528,6 +626,12 @@
       "Pehlwan",
       "flex"
      ]
+    ],
+    "broll": [
+     {
+      "close": "pehlwan-close-facepalm",
+      "at": "main"
+     }
     ]
    },
    {
@@ -564,7 +668,13 @@
       "to": 1.0
      }
     ],
-    "auto": false
+    "auto": false,
+    "broll": [
+     {
+      "img": "br-bed-pain",
+      "at": "naveed"
+     }
+    ]
    },
    {
     "id": "l12",
@@ -619,6 +729,17 @@
       "sticker": "🌧️",
       "at": "baarish"
      }
+    ],
+    "broll": [
+     {
+      "img": "br-rain",
+      "at": "teesre",
+      "to": "gayi."
+     },
+     {
+      "img": "br-wedding",
+      "at": "chauthe"
+     }
     ]
    },
    {
@@ -658,7 +779,14 @@
       "ring": true
      }
     ],
-    "auto": false
+    "auto": false,
+    "broll": [
+     {
+      "img": "br-blanket",
+      "at": "@",
+      "to": "ramzan..."
+     }
+    ]
    },
    {
     "id": "l15",
@@ -690,6 +818,18 @@
       "gaye!",
       "shake"
      ]
+    ],
+    "broll": [
+     {
+      "img": "br-chai-card",
+      "at": "ab",
+      "to": "hai."
+     },
+     {
+      "img": "br-wedding",
+      "at": "shaadi",
+      "move": "out"
+     }
     ]
    },
    {
@@ -711,6 +851,13 @@
       "h2": "30,000 ÷ [3 DIN]",
       "at": "tees"
      }
+    ],
+    "broll": [
+     {
+      "img": "br-calculator",
+      "at": "@",
+      "to": "lagaya."
+     }
     ]
    },
    {
@@ -728,6 +875,12 @@
      {
       "sticker": "📸",
       "at": "selfie"
+     }
+    ],
+    "broll": [
+     {
+      "close": "pehlwan-close-shock",
+      "at": "itni"
      }
     ]
    },
@@ -832,6 +985,12 @@
       "pade",
       "hop"
      ]
+    ],
+    "broll": [
+     {
+      "close": "pehlwan-close-laugh",
+      "at": "duniya"
+     }
     ]
    },
    {
@@ -853,6 +1012,13 @@
       "count": 10,
       "fmt": "{n} MINUTE KAAFI",
       "at": "das"
+     }
+    ],
+    "broll": [
+     {
+      "close": "pehlwan-close-serious",
+      "at": "@",
+      "to": "bane?"
      }
     ]
    },
@@ -909,6 +1075,12 @@
       "walk.",
       "walking"
      ]
+    ],
+    "broll": [
+     {
+      "img": "br-walk-dinner",
+      "at": "jaise"
+     }
     ]
    },
    {
@@ -1035,6 +1207,13 @@
       "walk.",
       "walking"
      ]
+    ],
+    "broll": [
+     {
+      "img": "br-calendar",
+      "at": "april",
+      "to": "kiya."
+     }
     ]
    },
    {
@@ -1095,6 +1274,12 @@
      {
       "poof": "aadat"
      }
+    ],
+    "broll": [
+     {
+      "img": "br-stairs",
+      "at": "ab"
+     }
     ]
    },
    {
@@ -1119,6 +1304,12 @@
       "kar!",
       "nod"
      ]
+    ],
+    "broll": [
+     {
+      "img": "br-gym-again",
+      "at": "@"
+     }
     ]
    },
    {

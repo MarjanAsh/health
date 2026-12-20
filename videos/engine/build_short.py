@@ -7,7 +7,8 @@ Writes short/index.html and short/sfx-cues-plan.json (for sfx.py)."""
 import json, os, shutil, sys, wave
 from PIL import Image, ImageOps
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from lib import ENGINE, Line, JS_HEAD, SPLIT_C, caption_groups, caption_html, project_files, show, split_html, word_times
+from lib import ENGINE, Line, JS_HEAD, SPLIT_C, caption_groups, caption_html, face_xy, project_files, show, split_html, word_times
+import broll
 from motion import beat_js, check_variety, enter_js, idle_js, pick_enter, pick_idle, plan_acts, talk_js
 
 EP = os.path.abspath(sys.argv[1]); P = f"{EP}/short"
@@ -31,6 +32,15 @@ T = {x["id"]: x for x in timing}
 TOTAL = round(timing[-1]["start"] + timing[-1]["speech"][1] + END_HOLD, 2)
 WORDS = {l["id"]: word_times(l["cap"], T[l["id"]]) for l in lines}
 groups = caption_groups(lines, WORDS, 3, TOTAL, 0.45)
+def upright(pose):
+    f = f"{ENGINE}/assets/short/{pose}.png"
+    if not os.path.exists(f): return False
+    w_, h_ = Image.open(f).size; return h_ > w_ * 1.1
+# face zooms: a line's fx {"face": "word"}; and, unless episode.json says "autoface": false, a punch-in on
+# every other plain line (broll.pick_face)
+if ep.get("autoface", True):
+    for lid, word in broll.pick_face(lines, lambda i: WORDS[i], upright).items():
+        next(l for l in lines if l["id"] == lid).setdefault("fx", []).append({"face": word, "scale": 1.7, "hold": 1.1, "auto": True})
 v = {l["id"]: round(T[l["id"]]["start"] + T[l["id"]]["speech"][0], 3) for l in lines}
 
 GROUNDS = ["#FFC531", "#2B9BF0", "#FF6B2C"]
@@ -46,7 +56,7 @@ for k, s in enumerate(scenes):
 CX = 492
 BOX = {"thinking": ("h", 930, 700), "stand": ("h", 880, 735), "squat": ("h", 720, 690), "pushup": ("w", 860, 720),
        "plank": ("w", 860, 790), "plank-neeche": ("w", 860, 752), "plank-upar": ("w", 860, 760), "walking": ("h", 850, 760), "flex": ("h", 860, 770), "explaining": ("h", 880, 735),
-       "surprised": ("h", 880, 735), "pointing": ("h", 880, 735), "waving": ("h", 880, 735), "sitting": ("h", 760, 800),
+       "surprised": ("h", 880, 735), "pointing": ("h", 880, 735), "side-talk": ("h", 880, 735), "waving": ("h", 880, 735), "sitting": ("h", 760, 800),
        "running": ("h", 820, 770), "tired": ("h", 800, 790),
        "patla": ("h", 880, 735), "mota": ("h", 880, 735), "murgi": ("h", 880, 735), "latki": ("w", 860, 700)}
 SPLIT_SCALE, SPLIT_CX = 0.78, 540
@@ -138,6 +148,9 @@ def actor_html(sc, flip):
         if "zoom" in e:
             r = region(sc["pose"], e["zoom"], sc["id"])
             zx = left + w * sum(c[0] for c in r) / len(r); zy = top + h * sum(c[1] for c in r) / len(r)
+        if "face" in e:
+            fxf, fyf = face_xy(f"{ENGINE}/assets/short/{sc['pose']}.png", sc["pose"])
+            zx, zy = left + w * fxf, top + h * fyf
     sc["fxo"] = (zx, zy, cx, feet, top + h * 0.45)
     poof = f'<div id="{sc["id"]}-pf" class="poof" data-layout-ignore style="left:{cx - 380:.0f}px;top:{top + h * 0.42 - 310:.0f}px"></div>'
     return (f'<div id="{sc["id"]}-zm" class="actor" style="transform-origin:{zx:.0f}px {zy:.0f}px">{poof}'
@@ -158,6 +171,14 @@ for k, (l, sc) in enumerate(zip(lines, scenes)):
           {body}
         </div>
       </div>''')
+
+# cutaways (broll.py): story pictures and close-ups over the scenes, under the captions
+def _end_of(lid):
+    k = next(i for i, l in enumerate(lines) if l["id"] == lid)
+    ve = T[lid]["start"] + T[lid]["speech"][1] + 0.3
+    return min(ve, v[lines[k + 1]["id"]] - 0.1) if k + 1 < len(lines) else TOTAL - 0.6
+broll_html, BR_SPANS = broll.build("short", lines, lambda lid: Line(LN[lid], WORDS[lid], v[lid], TOTAL, "short", f"{P}/assets", [], []),
+                                   _end_of, EP, P, JS, CUES, W, H, 45)
 
 # scenes: transitions (iris / slide in turn), rays, then the character acts (motion.py):
 # an entrance that changes scene to scene, an idle loop, and the words acted out (swaps, beats, bobs)
@@ -210,6 +231,13 @@ for k, sc in enumerate(scenes):
             SJ.append(f'tl.to("#{sid}-zm",{{scale:{S},x:{540 - zx:.0f},y:{e.get("y", 1120) - zy:.0f},duration:.4,ease:"power3.out"}},{t:.3f});')
             SJ.append(f'tl.to("#{sid}-zm",{{scale:1,x:0,y:0,duration:.45,ease:"power3.inOut"}},{min(t + hold, sc["b"] - 0.5):.3f});')
             CUES.append((round(t, 3), "whoosh", f"{sid} zoom"))
+        if "face" in e:
+            zx, zy = sc["fxo"][:2]; t = LA.A(e["face"], -0.12); hold = e.get("hold", 1.3); S = e.get("scale", 2.0)
+            if min(t + hold, sc["b"] - 0.45) - t < 0.6:
+                print(f"  warning {sid}: face zoom on '{e['face']}' is too near the scene's end; skipped"); continue
+            SJ.append(f'tl.to("#{sid}-zm",{{scale:{S},x:{540 - zx:.0f},y:{e.get("y", 870) - zy:.0f},duration:.32,ease:"power3.out"}},{t:.3f});')
+            SJ.append(f'tl.to("#{sid}-zm",{{scale:1,x:0,y:0,duration:.4,ease:"power3.inOut"}},{min(t + hold, sc["b"] - 0.45):.3f});')
+            if not e.get("auto"): CUES.append((round(t, 3), "whoosh", f"{sid} face"))
         if "poof" in e:
             t = LA.A(e["poof"], -0.05)
             SJ.append(f'tl.fromTo("#{sid}-pf",{{scale:.3,opacity:.95}},{{scale:1.5,opacity:0,duration:.55,ease:"power2.out",immediateRender:false}},{t - 0.05:.3f});')
@@ -226,7 +254,7 @@ for sc in scenes:
     print(f"  {sc['id']}:", ", ".join([f"{at(t)}->{p}" for t, p in pl["switches"]] + [f"{at(t)}~{b}" for t, b in pl["beats"]]),
           f"| {len(pl['talk'])} bobs")
 
-css = open(f"{ENGINE}/short.css").read() + open(f"{ENGINE}/elements.css").read()
+css = open(f"{ENGINE}/short.css").read() + open(f"{ENGINE}/elements.css").read() + broll.CSS
 data = json.dumps({"groups": groups, "total": TOTAL})
 page = f'''<!doctype html>
 <html lang="en" data-composition-variables='[{{"id":"color-accent","type":"color","label":"Accent","default":"#E8262A"}},{{"id":"color-word","type":"color","label":"Active caption word","default":"#B8F23A"}}]'>
@@ -241,6 +269,7 @@ page = f'''<!doctype html>
       <audio id="vo" src="assets/voice.wav" data-start="0" data-duration="{min(TOTAL, VO_LEN)}" data-volume="1" data-track-index="0"></audio>
       <audio id="sfx" src="assets/sfx.wav" data-start="0" data-duration="{TOTAL}" data-volume="0.8" data-track-index="5"></audio>
       {''.join(scene_html)}
+      {broll_html}
       <div id="captions" class="clip" data-start="0" data-duration="{TOTAL}" data-track-index="4" data-track-kind="captions" style="z-index:50">
         {caption_html(groups)}
       </div>
@@ -282,4 +311,5 @@ page = f'''<!doctype html>
 </html>'''
 open(f"{P}/index.html", "w").write(page)
 json.dump(sorted(CUES), open(f"{P}/sfx-cues-plan.json", "w"), indent=0)
-print("short: total", TOTAL, "scenes", len(scenes), "groups", len(groups), "cues", len(CUES))
+print("short: total", TOTAL, "scenes", len(scenes), "groups", len(groups), "cues", len(CUES), "cutaways", len(BR_SPANS),
+      "face zooms", sum(1 for l in lines for e in l.get("fx", []) if "face" in e))

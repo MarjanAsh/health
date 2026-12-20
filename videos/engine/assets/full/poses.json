@@ -152,6 +152,20 @@
    "pad": 50,
    "real": true,
    "pts": {}
+  },
+  "side-talk": {
+   "w": 851,
+   "h": 1468,
+   "pad": 50,
+   "real": true,
+   "pts": {}
+  },
+  "sitting": {
+   "w": 901,
+   "h": 1260,
+   "pad": 50,
+   "real": true,
+   "pts": {}
   }
  }
 }

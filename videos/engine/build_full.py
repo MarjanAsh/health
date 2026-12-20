@@ -7,7 +7,9 @@ that has a title, a pill names the chapter, captions run along the bottom.
 Writes full/index.html, full/chapters.json (YouTube chapters) and full/sfx-cues-plan.json."""
 import json, os, shutil, sys, wave
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from lib import ENGINE, Line, JS_HEAD, caption_groups, caption_html, esc, flask, project_files, show, word_times
+from lib import ENGINE, Line, JS_HEAD, caption_groups, caption_html, esc, face_xy, flask, project_files, show, word_times
+import broll
+from PIL import Image
 from motion import beat_js, enter_js, idle_js, pick_enter, pick_idle, plan_acts, talk_js
 
 EP = os.path.abspath(sys.argv[1]); P = f"{EP}/full"
@@ -33,6 +35,13 @@ T = {x["id"]: x for x in timing}
 TOTAL = round(timing[-1]["start"] + timing[-1]["speech"][1] + END_HOLD, 2)
 WORDS = {l["id"]: word_times(l["cap"], T[l["id"]]) for l in script}
 groups = caption_groups(script, WORDS, 4, TOTAL, 0.5)
+def upright(pose):
+    f = f"{ENGINE}/assets/full/{pose}.png"
+    if not os.path.exists(f): return False
+    w_, h_ = Image.open(f).size; return h_ > w_ * 1.1
+if ep.get("autoface", True):
+    for lid, word in broll.pick_face(script, lambda i: WORDS[i], upright).items():
+        next(l for l in script if l["id"] == lid).setdefault("fx", []).append({"face": word, "scale": 1.8, "hold": 1.2, "auto": True})
 
 GROUND = ["#FFC531", "#2B9BF0", "#FF6B2C"]
 # a line "starts" when its voice starts and "ends" when its voice ends (files carry silent edges)
@@ -58,7 +67,7 @@ for k, s in enumerate(stages):
 # ---------- character placement ----------
 FLOOR = 868
 BOX = {"thinking": ("h", 760), "stand": ("h", 760), "flex": ("h", 700), "walking": ("h", 720), "squat": ("h", 600),
-       "pushup": ("w", 700), "plank": ("w", 700), "plank-neeche": ("w", 700), "plank-upar": ("w", 700), "explaining": ("h", 760), "surprised": ("h", 760), "pointing": ("h", 760),
+       "pushup": ("w", 700), "plank": ("w", 700), "plank-neeche": ("w", 700), "plank-upar": ("w", 700), "explaining": ("h", 760), "surprised": ("h", 760), "pointing": ("h", 760), "side-talk": ("h", 760),
        "waving": ("h", 760), "sitting": ("h", 640), "running": ("h", 700), "tired": ("h", 660),
        "patla": ("h", 760), "mota": ("h", 760), "murgi": ("h", 760), "latki": ("w", 700)}
 def place(pose):
@@ -84,9 +93,9 @@ def stage_html(k, s):
     stacks = "".join(stack(pose, st) for pose, st in s["stacks"].items())
     return f'''
       <div id="{s['id']}" class="clip stage" data-start="{s['start']}" data-duration="{round(s['end'] - s['start'], 3)}" data-track-index="1" data-track-kind="graphics" style="z-index:{10 + k}">
-        <div id="{s['id']}-en" class="cw" style="{o}"><div id="{s['id']}-ac" class="cw" style="{o}"><div id="{s['id']}-tk" class="cw" style="{o}">
+        <div id="{s['id']}-zm" class="cw" style="transform-origin:0px 0px"><div id="{s['id']}-en" class="cw" style="{o}"><div id="{s['id']}-ac" class="cw" style="{o}"><div id="{s['id']}-tk" class="cw" style="{o}">
           {stacks}
-        </div></div></div>
+        </div></div></div></div>
       </div>'''
 
 # the character acts (motion.py): layers -en (entrance, exit) > -ac (beats) > -tk (talking bob) >
@@ -119,6 +128,20 @@ def stage_js(k, s):
         cur = pose
     for t, kind in pl["beats"]: out += beat_js(f"#{sid}-ac", kind, t, amp=0.75)
     for t, st in pl["talk"]: out += talk_js(f"#{sid}-tk", t, st, amp=0.8)
+    # face zooms ({"face": "word"} in a line's fx, or automatic): the stage scales about its face
+    b = place(s["pose"])
+    for lid in s["lines"]:
+        for e in LN[lid].get("fx", []):
+            if "face" not in e: continue
+            fxf, fyf = face_xy(f"{ENGINE}/assets/full/{s['pose']}.png", s["pose"])
+            px, py = b["left"] + b["w"] * fxf, b["top"] + b["h"] * fyf
+            S = e.get("scale", 1.9); TX, TY = e.get("x", 470), e.get("y", 400)
+            t = Line(LN[lid], WORDS[lid], slot[lid], ends[lid], "full", f"{P}/assets", [], []).A(e["face"], -0.12)
+            t_back = min(t + e.get("hold", 1.3), s["end"] - 0.6)
+            if t_back - t < 0.6: continue
+            out.append(f'tl.to("#{sid}-zm",{{scale:{S},x:{TX - S * px:.0f},y:{TY - S * py:.0f},duration:.32,ease:"power3.out"}},{t:.3f});')
+            out.append(f'tl.to("#{sid}-zm",{{scale:1,x:0,y:0,duration:.4,ease:"power3.inOut"}},{t_back:.3f});')
+            if not e.get("auto"): CUES.append((round(t, 3), "whoosh", f"{sid} face"))
     s["plan"] = pl
     if k + 1 < len(stages) and not stages[k + 1]["card"]:
         out.append(f'tl.to("#{sid}-en",{{opacity:0,duration:.3,ease:"power2.in"}},{s["end"] - 0.45:.3f});')
@@ -175,6 +198,16 @@ for c in cards:
     CUES.append((round(s, 3), "whoosh", f"{c['id']} in")); CUES.append((round(s + 0.22, 3), "pop", f"{c['id']} number"))
     CUES.append((round(e - 0.32, 3), "whoosh", f"{c['id']} out"))
 
+# cutaways (broll.py): story pictures and close-ups over stage and text column, under chapter cards and captions
+def _end_of(lid):
+    k = next(i for i, l in enumerate(script) if l["id"] == lid)
+    if k + 1 < len(script):
+        nx = script[k + 1]["id"]
+        return min(ends[lid] + 0.3, (card_at[nx]["start"] if nx in card_at else slot[nx]) - 0.1)
+    return TOTAL - 0.8
+broll_html, BR_SPANS = broll.build("full", script, lambda lid: Line(LN[lid], WORDS[lid], slot[lid], ends[lid], "full", f"{P}/assets", [], []),
+                                   _end_of, EP, P, JS, CUES, W, H, 250)
+
 HAVE = set(POSES)
 def plan_stacks(s):
     """Which poses a stage swaps into (a dry run of the plan; stage_js makes the real one)."""
@@ -186,7 +219,7 @@ def plan_stacks(s):
         if pose not in s["stacks"]: s["stacks"][pose] = f"{s['id']}-x{len(s['stacks'])}"
 for s in stages: plan_stacks(s)
 stage_js_all = [j for k, s in enumerate(stages) for j in stage_js(k, s)] + kick_js
-css = open(f"{ENGINE}/full.css").read() + open(f"{ENGINE}/elements.css").read()
+css = open(f"{ENGINE}/full.css").read() + open(f"{ENGINE}/elements.css").read() + broll.CSS
 data = json.dumps({"groups": groups, "total": TOTAL})
 page = f'''<!doctype html>
 <html lang="en" data-composition-variables='[{{"id":"color-accent","type":"color","label":"Accent","default":"#E8262A"}},{{"id":"color-word","type":"color","label":"Active caption word","default":"#B8F23A"}}]'>
@@ -210,6 +243,7 @@ page = f'''<!doctype html>
       {''.join(stage_html(k, s) for k, s in enumerate(stages))}
       {kick_html}
       {''.join(panels_html)}
+      {broll_html}
       {''.join(cards_html)}
       <div id="captions" class="clip" data-start="0" data-duration="{TOTAL}" data-track-index="5" data-track-kind="captions" style="z-index:400">
         {caption_html(groups)}
@@ -265,4 +299,5 @@ for x in stages:
     pl = x["plan"]
     print(f"  {x['id']}:", ", ".join([f"{at(t)}->{p}" for t, p in pl["switches"]] + [f"{at(t)}~{b}" for t, b in pl["beats"]]),
           f"| {len(pl['talk'])} bobs")
-print("full: total", TOTAL, "stages", len(stages), "cards", len(cards), "groups", len(groups), "cues", len(CUES))
+print("full: total", TOTAL, "stages", len(stages), "cards", len(cards), "groups", len(groups), "cues", len(CUES), "cutaways", len(BR_SPANS),
+      "face zooms", sum(1 for l in script for e in l.get("fx", []) if "face" in e))

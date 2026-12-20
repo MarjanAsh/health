@@ -193,6 +193,41 @@ muscle working. `fx` is a list on the line, next to `show`:
   snapshot that the ring sits on it.
 - Give the grow time to be seen: at least about a second before the scene ends.
 
+- `face` (Shorts and long videos): `{"face": "word", "hold": 1.2, "scale": 2.0}` punches the camera in
+  on the character's face on that word, then back. The face is found from the red headband
+  (`lib.face_xy`); lying poses need an entry in `lib.FACE_FIX`. Unless episode.json has
+  `"autoface": false`, every other plain line (no fx, no broll, not a split) gets a gentle face
+  zoom by itself (`broll.pick_face`); `"face": false` on a line keeps it off that line.
+
+### Cutaways (`broll`, Shorts and long videos)
+
+The user asked (20 Dec) for B-rolls of the characters, close-ups and more characters, so the
+videos are not one stage all the way through. A line's `broll` list cuts away from the stage
+for part of the line; captions stay on top:
+
+```json
+"broll": [{"img": "br-selfie", "at": "selfie!"},
+          {"img": "br-treadmill", "at": "@", "to": "wazan,", "move": "left"},
+          {"close": "pehlwan-close-shock", "at": "itni"}]
+```
+
+- `img`: a story picture from the episode's `broll/` folder (or `engine/assets/broll/`), cover-cropped
+  to the frame. It drifts slowly (`move`: in, out, left, right, up; by default they take turns).
+  Make Short pictures 9:16 (action in the middle, captions sit at about 60% of the height) and
+  long-video pictures 16:9.
+- `close`: a close-up of the Pehlwan over a coloured ground with rays, punching in
+  (`engine/assets/close/`: pehlwan-close-laugh, -shock, -serious, -facepalm; add more with
+  `add_close.py <name> <white-background png>`).
+- `at` / `to`: first and last word on screen (default end: the next cutaway, else the line's end);
+  `enter`: punch, slide, flash or iris (they take turns; back-to-back cutaways cut with a flash).
+- A cutaway must stay at least 0.6 s; it covers the stage and its text, so keep the line's key number
+  or heading outside it (anchor the text before `at` or after `to`).
+- Pictures: made on the owner's Google Ultra route (Muse VPS `google_ultra`, mode create) with the
+  character pictures as references by their raw GitHub links: `character/canva-export/stand_2.png`
+  (Pehlwan) and `character/naveed/naveed-sheet.png` (Naveed bhai, the everyman of the stories:
+  chubby, blue track suit). Ask for "no text anywhere"; check every picture before use.
+- New poses from the same route: `side-talk` (three-quarter view, explaining), `sitting` (on a bench).
+
 ## Files
 
 | File | Does |
@@ -206,6 +241,7 @@ muscle working. `fx` is a list on the line, next to `show`:
 | `thumbs.py`, `upload.py` | thumbnails and UPLOAD.md |
 | `motion.py` | the character's acting: entrances, idle loops, beats, pose swaps, and the variety check |
 | `add_pose.py` | adds a pose from a white-background picture (cut out, outlined, padded for both formats) |
+| `broll.py`, `add_close.py` | cutaways (story pictures, close-ups) and automatic face zooms; adds a close-up picture |
 | `assets/short`, `assets/full` | the character: raw poses (Short, thumbnails) and padded, shadowed poses (full; push-up mirrored) |
 
 Big generated audio (`voice.wav`, `sfx.wav`, the raw blocks) is not committed; the line

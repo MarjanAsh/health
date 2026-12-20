@@ -81,9 +81,12 @@ def build(fmt, lines, L_of, end_of, EP, P, JS, CUES, W, H, z, start_k=0):
                 left = W / 2 - w / 2 if fmt == "short" else W * 0.5 - w / 2
                 name = f"cl-{e['close']}.png"
                 if not os.path.exists(f"{P}/assets/{name}"): im.save(f"{P}/assets/{name}")
+                al = im.split()[3]; cut = max(al.crop((0, 0, 3, im.height)).getextrema()[1], al.crop((im.width - 3, 0, im.width, im.height)).getextrema()[1]) > 200
+                mask = (";-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 9%,#000 91%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 9%,#000 91%,transparent 100%)"
+                        if cut and w < W * 1.02 else "")
                 body = (f'<div id="{bid}-r" class="rays" data-layout-ignore></div><div class="dots" data-layout-ignore></div>'
                         f'<img id="{bid}-i" class="brc" src="assets/{name}" alt="" data-layout-allow-overflow '
-                        f'style="left:{left:.0f}px;top:{top:.0f}px;width:{w:.0f}px;height:{h:.0f}px">')
+                        f'style="left:{left:.0f}px;top:{top:.0f}px;width:{w:.0f}px;height:{h:.0f}px{mask}">')
                 cls, style = "brw close", f' style="--g:{e.get("g", CLOSE_G[k % len(CLOSE_G)])}"'
                 JS.append(f'tl.fromTo("#{bid}-r",{{rotation:0}},{{rotation:{(t1 - t0) * 5:.1f},duration:{t1 - t0 + 0.4:.2f},ease:"none"}},{t0:.3f});')
                 JS.append(f'tl.fromTo("#{bid}-i",{{scale:1.3,y:60}},{{scale:1,y:0,duration:.35,ease:"back.out(1.6)"}},{t0:.3f});')
