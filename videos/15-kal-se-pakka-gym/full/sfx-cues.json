@@ -5,6 +5,11 @@
   "label": "#l01-e2"
  },
  {
+  "t": 4.523,
+  "kind": "whoosh",
+  "label": "st1 face"
+ },
+ {
   "t": 4.823,
   "kind": "pop",
   "label": "#l01-e3"
@@ -50,6 +55,11 @@
   "label": "card1 out"
  },
  {
+  "t": 20.26,
+  "kind": "whoosh",
+  "label": "br0 slide"
+ },
+ {
   "t": 21.584,
   "kind": "pop",
   "label": "#l04-e2"
@@ -58,6 +68,11 @@
   "t": 27.785,
   "kind": "pop",
   "label": "#l04-e3"
+ },
+ {
+  "t": 29.03,
+  "kind": "whoosh",
+  "label": "br1 flash"
  },
  {
   "t": 29.758,
@@ -73,6 +88,11 @@
   "t": 33.742,
   "kind": "pop",
   "label": "#l05-e3"
+ },
+ {
+  "t": 36.947,
+  "kind": "whoosh",
+  "label": "br2 iris"
  },
  {
   "t": 39.198,
@@ -93,6 +113,11 @@
   "t": 44.315,
   "kind": "pop",
   "label": "#l07-e1"
+ },
+ {
+  "t": 47.35,
+  "kind": "pop",
+  "label": "br3 punch"
  },
  {
   "t": 48.025,
@@ -120,6 +145,11 @@
   "label": "st8 walking"
  },
  {
+  "t": 55.542,
+  "kind": "whoosh",
+  "label": "br4 slide"
+ },
+ {
   "t": 55.802,
   "kind": "pop",
   "label": "#l08-e2"
@@ -128,6 +158,11 @@
   "t": 56.867,
   "kind": "pop",
   "label": "#l08-e3"
+ },
+ {
+  "t": 58.321,
+  "kind": "whoosh",
+  "label": "br5 flash"
  },
  {
   "t": 62.021,
@@ -145,6 +180,11 @@
   "label": "#l09-e4"
  },
  {
+  "t": 63.323,
+  "kind": "whoosh",
+  "label": "br6 flash"
+ },
+ {
   "t": 64.072,
   "kind": "pop",
   "label": "#l09-e5"
@@ -153,6 +193,11 @@
   "t": 67.488,
   "kind": "pop",
   "label": "#l10-e1"
+ },
+ {
+  "t": 70.613,
+  "kind": "pop",
+  "label": "br7 punch"
  },
  {
   "t": 71.395,
@@ -180,6 +225,11 @@
   "label": "card3 out"
  },
  {
+  "t": 75.559,
+  "kind": "whoosh",
+  "label": "br8 slide"
+ },
+ {
   "t": 78.098,
   "kind": "pop",
   "label": "#l11-e2"
@@ -205,6 +255,16 @@
   "label": "#l13-e2"
  },
  {
+  "t": 90.95,
+  "kind": "pop",
+  "label": "st13 sitting"
+ },
+ {
+  "t": 91.762,
+  "kind": "whoosh",
+  "label": "br9 flash"
+ },
+ {
   "t": 92.042,
   "kind": "pop",
   "label": "#l13-e3"
@@ -218,6 +278,16 @@
   "t": 92.942,
   "kind": "pop",
   "label": "#l13-e4"
+ },
+ {
+  "t": 93.28,
+  "kind": "whoosh",
+  "label": "br10 flash"
+ },
+ {
+  "t": 94.463,
+  "kind": "pop",
+  "label": "br11 punch"
  },
  {
   "t": 94.877,
@@ -245,6 +315,11 @@
   "label": "#l15-e1"
  },
  {
+  "t": 101.441,
+  "kind": "whoosh",
+  "label": "br12 slide"
+ },
+ {
   "t": 101.962,
   "kind": "pop",
   "label": "#l15-e2"
@@ -253,6 +328,11 @@
   "t": 104.52,
   "kind": "pop",
   "label": "#l15-e3"
+ },
+ {
+  "t": 105.117,
+  "kind": "whoosh",
+  "label": "br13 flash"
  },
  {
   "t": 105.417,
@@ -275,6 +355,11 @@
   "label": "card4 out"
  },
  {
+  "t": 108.156,
+  "kind": "whoosh",
+  "label": "br14 iris"
+ },
+ {
   "t": 109.448,
   "kind": "pop",
   "label": "#l16-e2"
@@ -288,6 +373,11 @@
   "t": 115.602,
   "kind": "pop",
   "label": "#l17-e1"
+ },
+ {
+  "t": 117.303,
+  "kind": "pop",
+  "label": "br15 punch"
  },
  {
   "t": 118.098,
@@ -340,9 +430,9 @@
   "label": "#l21-e2"
  },
  {
-  "t": 141.21,
+  "t": 141.19,
   "kind": "pop",
-  "label": "#l21-e3"
+  "label": "br16 punch"
  },
  {
   "t": 143.621,
@@ -358,6 +448,11 @@
   "t": 145.451,
   "kind": "whoosh",
   "label": "card5 out"
+ },
+ {
+  "t": 145.561,
+  "kind": "pop",
+  "label": "br17 punch"
  },
  {
   "t": 146.33,
@@ -393,6 +488,11 @@
   "t": 159.648,
   "kind": "pop",
   "label": "#l24-e2"
+ },
+ {
+  "t": 160.501,
+  "kind": "whoosh",
+  "label": "br18 iris"
  },
  {
   "t": 160.801,
@@ -480,9 +580,9 @@
   "label": "card6 out"
  },
  {
-  "t": 195.92,
+  "t": 195.86,
   "kind": "pop",
-  "label": "#l29-e1"
+  "label": "br19 punch"
  },
  {
   "t": 200.208,
@@ -510,6 +610,11 @@
   "label": "#l30-e4"
  },
  {
+  "t": 207.59,
+  "kind": "whoosh",
+  "label": "br20 slide"
+ },
+ {
   "t": 208.763,
   "kind": "pop",
   "label": "#l31-e2"
@@ -518,6 +623,11 @@
   "t": 211.473,
   "kind": "pop",
   "label": "#l31-e3"
+ },
+ {
+  "t": 212.103,
+  "kind": "whoosh",
+  "label": "br21 flash"
  },
  {
   "t": 213.158,

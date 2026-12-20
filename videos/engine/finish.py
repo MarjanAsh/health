@@ -41,9 +41,12 @@ def gain(path):
 
 def encode(src, video_copy=False):
     g = gain(src); tmp = OUT + ".tmp.mp4"
-    v = ["-c:v", "copy"] if video_copy else ["-c:v", "libx264", "-crf", "20", "-preset", "slow", "-pix_fmt", "yuv420p"]
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, *v, "-af", f"volume={g:.2f}dB", "-c:a", "aac", "-b:a", "192k",
-                    "-movflags", "+faststart", tmp], check=True)
+    for crf in (20, 22, 24, 26):   # GitHub refuses files over 100 MB: step the quality down until it fits under 95 MB
+        v = ["-c:v", "copy"] if video_copy else ["-c:v", "libx264", "-crf", str(crf), "-preset", "slow", "-pix_fmt", "yuv420p"]
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, *v, "-af", f"volume={g:.2f}dB", "-c:a", "aac", "-b:a", "192k",
+                        "-movflags", "+faststart", tmp], check=True)
+        if video_copy or os.path.getsize(tmp) < 95e6: break
+        print(f"  {os.path.getsize(tmp) / 1e6:.0f} MB at crf {crf}: too big for GitHub, again with crf {crf + 2}")
     os.replace(tmp, OUT); print(f"audio gain: +{g:.2f} dB")
 
 if ONLY:   # fix the level of a finished file without rendering again
