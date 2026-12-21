@@ -1,0 +1,112 @@
+[
+ {
+  "t": 3.305,
+  "kind": "whoosh",
+  "label": "s1 face"
+ },
+ {
+  "t": 3.615,
+  "kind": "pop",
+  "label": "s1 pointing"
+ },
+ {
+  "t": 4.372,
+  "kind": "pop",
+  "label": "#s1-e3"
+ },
+ {
+  "t": 5.15,
+  "kind": "whoosh",
+  "label": "s2 in"
+ },
+ {
+  "t": 8.766,
+  "kind": "pop",
+  "label": "#s2-e2"
+ },
+ {
+  "t": 9.651,
+  "kind": "pop",
+  "label": "#s2-e3"
+ },
+ {
+  "t": 10.639,
+  "kind": "whoosh",
+  "label": "s3 in"
+ },
+ {
+  "t": 11.319,
+  "kind": "pop",
+  "label": "#s3-e1"
+ },
+ {
+  "t": 11.966,
+  "kind": "whoosh",
+  "label": "br0 slide"
+ },
+ {
+  "t": 14.325,
+  "kind": "pop",
+  "label": "#s3-e2"
+ },
+ {
+  "t": 15.919,
+  "kind": "whoosh",
+  "label": "s4 in"
+ },
+ {
+  "t": 16.931,
+  "kind": "whoosh",
+  "label": "br1 flash"
+ },
+ {
+  "t": 19.877,
+  "kind": "poof",
+  "label": "s4 poof"
+ },
+ {
+  "t": 19.917,
+  "kind": "pop",
+  "label": "#s4-e2"
+ },
+ {
+  "t": 20.479,
+  "kind": "whoosh",
+  "label": "s5 in"
+ },
+ {
+  "t": 20.859,
+  "kind": "whoosh",
+  "label": "br2 iris"
+ },
+ {
+  "t": 21.989,
+  "kind": "pop",
+  "label": "#s5-e1"
+ },
+ {
+  "t": 27.194,
+  "kind": "pop",
+  "label": "br3 punch"
+ },
+ {
+  "t": 27.656,
+  "kind": "whoosh",
+  "label": "s6 in"
+ },
+ {
+  "t": 30.394,
+  "kind": "pop",
+  "label": "s6 walking"
+ },
+ {
+  "t": 30.985,
+  "kind": "pop",
+  "label": "#s6-e2"
+ },
+ {
+  "t": 31.814,
+  "kind": "pop",
+  "label": "#s6-e3"
+ }
+]

@@ -1,0 +1,1113 @@
+{
+ "n": 16,
+ "slug": "16-sardi-mein-akda-jism",
+ "topic": "Sardi mein akda hua jism: gardan aur kamar ki 3 halki stretch (NHS neck stretch, upper body twist, bottom to heels); Harvard Health: thand mein muscles kaste hain; kab doctor",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "akda",
+    "cap": "Subah uthe, aur gardan ghoom hi nahi rahi? Kamar bhi akdi hui? Ye teen stretch karo!",
+    "tts": "सुबह उठे, और गर्दन घूम ही नहीं रही? कमर भी अकड़ी हुई? ये तीन स्ट्रेच करो!",
+    "show": [
+     {
+      "h1": "JISM [AKDA HUA?]",
+      "xl": true,
+      "px": 150,
+      "at": "@"
+     },
+     {
+      "h1": "[3] STRETCH KARO!",
+      "xl": true,
+      "at": "teen"
+     }
+    ],
+    "fx": [
+     {
+      "face": "ghoom",
+      "hold": 1.0
+     }
+    ],
+    "act": [
+     [
+      "ghoom",
+      "wince"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "v-alarm-stiff",
+      "at": "kamar",
+      "to": "hui?"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "gardan",
+    "cap": "Ek: ek haath se kandha neeche, aur sar doosri taraf jhukao. Paanch se das second.",
+    "tts": "एक: एक हाथ से कंधा नीचे, और सर दूसरी तरफ़ झुकाओ। पाँच से दस सेकंड।",
+    "show": [
+     {
+      "h2": "1. [GARDAN]",
+      "at": "@"
+     },
+     {
+      "h1": "[5-10] SECOND",
+      "at": "paanch"
+     }
+    ],
+    "broll": [
+     {
+      "img": "v-neck-stretch",
+      "at": "sar",
+      "to": "jhukao."
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "twist",
+    "cap": "Do: haath kandhon par, kooley apni jagah, aur oopar ka jism aahista ghumao. Dono taraf.",
+    "tts": "दो: हाथ कंधों पर, कूल्हे अपनी जगह, और ऊपर का जिस्म आहिस्ता घुमाओ। दोनों तरफ़।",
+    "show": [
+     {
+      "h2": "2. [GHUMAO]",
+      "at": "@"
+     },
+     {
+      "chip": "KOOLEY APNI JAGAH",
+      "c": "dark",
+      "at": "kooley"
+     },
+     {
+      "chip": "DONO TARAF",
+      "c": "green",
+      "at": "dono"
+     }
+    ],
+    "act": [
+     [
+      "ghumao.",
+      "tilt"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "v-twist",
+      "at": "oopar",
+      "to": "ghumao."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "char-paaye",
+    "cap": "Teen: ghutnon ke bal aao, phir kooley ediyon par, haath aage. Kamar khulti mehsoos hogi.",
+    "tts": "तीन: घुटनों के बल आओ, फिर कूल्हे एड़ियों पर, हाथ आगे। कमर खुलती महसूस होगी।",
+    "show": [
+     {
+      "h2": "3. [KAMAR]",
+      "at": "@"
+     },
+     {
+      "chip": "KOOLEY EDIYON PAR",
+      "c": "dark",
+      "at": "kooley"
+     }
+    ],
+    "pose2": [
+     "kooley",
+     "edi"
+    ],
+    "broll": [
+     {
+      "close": "pehlwan-close-relief",
+      "at": "kamar"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Sab kuch aahista, jhatka nahi. Halka khinchao theek hai, dard barhe to foran ruk jao!",
+    "tts": "सब कुछ आहिस्ता, झटका नहीं। हल्का खिंचाव ठीक है, दर्द बढ़े तो फ़ौरन रुक जाओ!",
+    "show": [
+     {
+      "chip": "JHATKA NAHI",
+      "c": "red",
+      "at": "jhatka"
+     },
+     {
+      "h2": "DARD BARHE? [RUK JAO!]",
+      "at": "theek"
+     }
+    ],
+    "fx": [
+     {
+      "face": "dard",
+      "hold": 1.0
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "stand",
+    "cap": "Aap ki gardan akadti hai ya kamar? Comment karo! Poora subah ka plan lambi video mein. Kasrat Lab follow karo!",
+    "tts": "आप की गर्दन अकड़ती है या कमर? कमेंट करो! पूरा सुबह का प्लान लंबी वीडियो में। कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "GARDAN YA [KAMAR?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "next": "poora"
+     },
+     {
+      "chip": "POORA PLAN: LAMBI VIDEO",
+      "c": "green",
+      "at": "poora"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ],
+  "cuts": {
+   "s2": [
+    5.61,
+    10.55
+   ],
+   "s3": [
+    10.95,
+    16.42
+   ]
+  }
+ },
+ "full": {
+  "chapters": [
+   {
+    "n": 0,
+    "pill": "KASRAT LAB",
+    "yt": "Shuruaat: subah jism akda hua?"
+   },
+   {
+    "n": 1,
+    "title": "AKADTA KYUN HAI?",
+    "label": "HISSA 1",
+    "yt": "Sardi mein jism kyun akadta hai (4 wajah)"
+   },
+   {
+    "n": 2,
+    "title": "STRETCH 1: GARDAN",
+    "label": "HISSA 2",
+    "yt": "Stretch 1: gardan ki side stretch"
+   },
+   {
+    "n": 3,
+    "title": "STRETCH 2: GHUMAO",
+    "label": "HISSA 3",
+    "yt": "Stretch 2: baith kar oopar ka jism ghumana"
+   },
+   {
+    "n": 4,
+    "title": "STRETCH 3: KAMAR",
+    "label": "HISSA 4",
+    "yt": "Stretch 3: kamar ke liye, kooley ediyon par"
+   },
+   {
+    "n": 5,
+    "title": "3 NIYAM",
+    "label": "HISSA 5",
+    "yt": "3 niyam, aur doctor ko kab dikhayein"
+   },
+   {
+    "n": 6,
+    "title": "KAL SUBAH KA PLAN",
+    "label": "AAKHIR MEIN",
+    "yt": "Kal subah ka 5 minute plan"
+   }
+  ],
+  "lines": [
+   {
+    "id": "l01",
+    "pose": "akda",
+    "cap": "Subah alarm baja, aap uthe... aur gardan wahin atak gayi! Kamar bhi lakdi jaisi akdi hui.",
+    "tts": "सुबह अलार्म बजा, आप उठे... और गर्दन वहीं अटक गई! कमर भी लकड़ी जैसी अकड़ी हुई।",
+    "show": [
+     {
+      "h1": "JISM [AKDA HUA?]",
+      "xl": true,
+      "at": "@"
+     },
+     {
+      "sticker": "⏰",
+      "at": "alarm"
+     },
+     {
+      "h2": "GARDAN [ATAK GAYI!]",
+      "at": "gardan"
+     }
+    ],
+    "ch": 0,
+    "fx": [
+     {
+      "face": "atak",
+      "hold": 1.0
+     }
+    ],
+    "broll": [
+     {
+      "img": "br-alarm-stiff",
+      "at": "kamar"
+     }
+    ]
+   },
+   {
+    "id": "l02",
+    "pose": "surprised",
+    "cap": "Sardiyon mein ye bohat aam hai. Achhi khabar? Is ke liye na machine chahiye, na gym.",
+    "tts": "सर्दियों में ये बहुत आम है। अच्छी ख़बर? इस के लिए न मशीन चाहिए, न जिम।",
+    "show": [
+     {
+      "h2": "NA MACHINE, [NA GYM]",
+      "at": "achhi"
+     }
+    ],
+    "ch": 0,
+    "broll": [
+     {
+      "close": "pehlwan-close-ouch",
+      "at": "@",
+      "to": "hai."
+     }
+    ]
+   },
+   {
+    "id": "l03",
+    "pose": "explaining",
+    "cap": "Aaj teen halki stretch, jo bistar se uth kar paanch minute mein ho jaati hain. Aur aakhir mein: doctor ko kab dikhana hai.",
+    "tts": "आज तीन हल्की स्ट्रेच, जो बिस्तर से उठ कर पाँच मिनट में हो जाती हैं। और आख़िर में: डॉक्टर को कब दिखाना है।",
+    "show": [
+     {
+      "h3": "AAJ:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "3 HALKI STRETCH",
+        "teen",
+        "ok"
+       ],
+       [
+        "SIRF 5 MINUTE",
+        "paanch",
+        "ok"
+       ],
+       [
+        "DOCTOR KAB?",
+        "doctor",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "ch": 0
+   },
+   {
+    "id": "l04",
+    "pose": "thinking",
+    "cap": "Pehle ye samjho: sardi mein jism akadta kyun hai? Pehli wajah, thand khud.",
+    "tts": "पहले ये समझो: सर्दी में जिस्म अकड़ता क्यों है? पहली वजह, ठंड ख़ुद।",
+    "show": [
+     {
+      "h2": "AKADTA [KYUN HAI?]",
+      "at": "@"
+     }
+    ],
+    "ch": 1,
+    "broll": [
+     {
+      "close": "pehlwan-close-cold",
+      "at": "pehli"
+     }
+    ]
+   },
+   {
+    "id": "l05",
+    "pose": "explaining",
+    "cap": "Harvard Health ke mutabiq, thand mein haath paon ke muscles ko khoon aur oxygen kam milti hai, aur wo kas jaate hain.",
+    "tts": "हार्वर्ड हेल्थ के मुताबिक़, ठंड में हाथ पाँव के मसल्स को ख़ून और ऑक्सीजन कम मिलती है, और वो कस जाते हैं।",
+    "show": [
+     {
+      "chip": "HARVARD HEALTH",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "h2": "KHOON KAM, [MUSCLE KASE]",
+      "at": "khoon"
+     }
+    ],
+    "ch": 1,
+    "broll": [
+     {
+      "img": "br-cold-shiver",
+      "at": "thand",
+      "to": "muscles"
+     }
+    ]
+   },
+   {
+    "id": "l06",
+    "pose": "sitting",
+    "cap": "Doosri wajah: hum sikud kar baithte hain. Rajai mein, heater ke saamne, ghanton ek hi jagah.",
+    "tts": "दूसरी वजह: हम सिकुड़ कर बैठते हैं। रज़ाई में, हीटर के सामने, घंटों एक ही जगह।",
+    "show": [
+     {
+      "chip": "WAJAH 2: SIKUD KAR BAITHNA",
+      "c": "dark",
+      "at": "@"
+     }
+    ],
+    "ch": 1,
+    "broll": [
+     {
+      "img": "br-rajai-hunch",
+      "at": "rajai"
+     }
+    ]
+   },
+   {
+    "id": "l07",
+    "pose": "side-talk",
+    "cap": "Teesri wajah: mobile. Gardan ghanton neeche jhuki rehti hai, aur kandhe aage gir jaate hain.",
+    "tts": "तीसरी वजह: मोबाइल। गर्दन घंटों नीचे झुकी रहती है, और कंधे आगे गिर जाते हैं।",
+    "show": [
+     {
+      "chip": "WAJAH 3: MOBILE",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "sticker": "📱",
+      "at": "mobile."
+     }
+    ],
+    "ch": 1,
+    "broll": [
+     {
+      "img": "br-phone-neck",
+      "at": "gardan"
+     }
+    ]
+   },
+   {
+    "id": "l08",
+    "pose": "pointing",
+    "cap": "Aur chauthi: raat bhar ek hi karwat. Subah tak sab jam jaata hai, jaise fridge mein rakha ghee!",
+    "tts": "और चौथी: रात भर एक ही करवट। सुबह तक सब जम जाता है, जैसे फ़्रिज में रखा घी!",
+    "show": [
+     {
+      "chip": "WAJAH 4: EK HI KARWAT",
+      "c": "dark",
+      "at": "chauthi:"
+     },
+     {
+      "h2": "SUBAH TAK: [JAM GAYA!]",
+      "at": "subah"
+     }
+    ],
+    "ch": 1,
+    "broll": [
+     {
+      "img": "br-sleep-twist",
+      "at": "raat",
+      "to": "karwat."
+     },
+     {
+      "img": "br-ghee-fridge",
+      "at": "jaise"
+     }
+    ]
+   },
+   {
+    "id": "l09",
+    "pose": "akda",
+    "cap": "To hal kya hai? Halki si harkat. Thodi stretch, aur jism phir se khulne lagta hai.",
+    "tts": "तो हल क्या है? हल्की सी हरकत। थोड़ी स्ट्रेच, और जिस्म फिर से खुलने लगता है।",
+    "show": [
+     {
+      "h3": "HAL:",
+      "at": "@"
+     },
+     {
+      "h1": "HALKI [HARKAT]",
+      "at": "halki"
+     },
+     {
+      "chip": "JISM KHULTA HAI",
+      "c": "green",
+      "at": "khulne"
+     }
+    ],
+    "ch": 1,
+    "pose2": [
+     "khulne",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "khulne"
+     }
+    ]
+   },
+   {
+    "id": "l10",
+    "pose": "sitting",
+    "cap": "Pehli stretch: gardan. Kursi ya bistar ke kinare par seedha baitho, aur saamne dekho.",
+    "tts": "पहली स्ट्रेच: गर्दन। कुर्सी या बिस्तर के किनारे पर सीधा बैठो, और सामने देखो।",
+    "show": [
+     {
+      "h2": "STRETCH 1: [GARDAN]",
+      "at": "@"
+     },
+     {
+      "chip": "SEEDHA BAITHO",
+      "c": "green",
+      "at": "seedha"
+     }
+    ],
+    "ch": 2,
+    "act": [
+     [
+      "baitho,",
+      "nod"
+     ]
+    ]
+   },
+   {
+    "id": "l11",
+    "pose": "gardan",
+    "cap": "Ek haath se doosra kandha pakad kar neeche rakho. Phir sar aahista doosri taraf jhukao, kaan kandhe ki taraf.",
+    "tts": "एक हाथ से दूसरा कंधा पकड़ कर नीचे रखो। फिर सर आहिस्ता दूसरी तरफ़ झुकाओ, कान कंधे की तरफ़।",
+    "show": [
+     {
+      "items": [
+       [
+        "KANDHA NEECHE",
+        "kandha",
+        "ok"
+       ],
+       [
+        "SAR DOOSRI TARAF",
+        "sar",
+        "ok"
+       ],
+       [
+        "KAAN KANDHE KI TARAF",
+        "kaan",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "ch": 2
+   },
+   {
+    "id": "l12",
+    "pose": "gardan",
+    "cap": "Gardan ki side mein halka sa khinchao mehsoos hoga. Paanch se das second roko, phir doosri taraf.",
+    "tts": "गर्दन की साइड में हल्का सा खिंचाव महसूस होगा। पाँच से दस सेकंड रोको, फिर दूसरी तरफ़।",
+    "show": [
+     {
+      "h1": "[5-10] SECOND",
+      "xl": true,
+      "at": "paanch"
+     },
+     {
+      "chip": "PHIR DOOSRI TARAF",
+      "c": "green",
+      "at": "phir"
+     }
+    ],
+    "ch": 2,
+    "broll": [
+     {
+      "img": "br-neck-stretch",
+      "at": "@",
+      "to": "hoga."
+     }
+    ]
+   },
+   {
+    "id": "l13",
+    "pose": "pointing",
+    "cap": "Har taraf paanch baar. Dhyan rahe: kandha kaan tak mat uthao, aur sar ko haath se zor se mat kheencho.",
+    "tts": "हर तरफ़ पाँच बार। ध्यान रहे: कंधा कान तक मत उठाओ, और सर को हाथ से ज़ोर से मत खींचो।",
+    "show": [
+     {
+      "count": 5,
+      "fmt": "{n} BAAR HAR TARAF",
+      "at": "paanch"
+     },
+     {
+      "chip": "KANDHA MAT UTHAO",
+      "c": "red",
+      "at": "kandha"
+     },
+     {
+      "chip": "ZOR SE MAT KHEENCHO",
+      "c": "red",
+      "at": "zor"
+     }
+    ],
+    "ch": 2
+   },
+   {
+    "id": "l14",
+    "pose": "explaining",
+    "cap": "Doosri stretch: oopar ke jism ko ghumana. Isi tarah seedha baitho, dono pair zameen par.",
+    "tts": "दूसरी स्ट्रेच: ऊपर के जिस्म को घुमाना। इसी तरह सीधा बैठो, दोनों पैर ज़मीन पर।",
+    "show": [
+     {
+      "h2": "STRETCH 2: [GHUMAO]",
+      "at": "@"
+     },
+     {
+      "chip": "PAIR ZAMEEN PAR",
+      "c": "green",
+      "at": "pair"
+     }
+    ],
+    "ch": 3,
+    "pose2": [
+     "isi",
+     "sitting"
+    ]
+   },
+   {
+    "id": "l15",
+    "pose": "twist",
+    "cap": "Baazu cross kar ke haath kandhon par rakho. Ab kooley hilaaye baghair, oopar ka jism ek taraf ghumao.",
+    "tts": "बाज़ू क्रॉस कर के हाथ कंधों पर रखो। अब कूल्हे हिलाए बग़ैर, ऊपर का जिस्म एक तरफ़ घुमाओ।",
+    "show": [
+     {
+      "items": [
+       [
+        "HAATH KANDHON PAR",
+        "haath",
+        "ok"
+       ],
+       [
+        "KOOLEY APNI JAGAH",
+        "kooley",
+        "ok"
+       ],
+       [
+        "OOPAR KA JISM GHUMAO",
+        "oopar",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "ch": 3
+   },
+   {
+    "id": "l16",
+    "pose": "twist",
+    "cap": "Jitna aaraam se ho sake, utna hi. Paanch second roko, phir doosri taraf. Har taraf paanch baar.",
+    "tts": "जितना आराम से हो सके, उतना ही। पाँच सेकंड रोको, फिर दूसरी तरफ़। हर तरफ़ पाँच बार।",
+    "show": [
+     {
+      "h1": "[5] SECOND",
+      "xl": true,
+      "at": "paanch"
+     },
+     {
+      "chip": "HAR TARAF 5 BAAR",
+      "c": "dark",
+      "at": "har"
+     }
+    ],
+    "ch": 3,
+    "broll": [
+     {
+      "img": "br-twist",
+      "at": "@",
+      "to": "hi."
+     }
+    ]
+   },
+   {
+    "id": "l17",
+    "pose": "explaining",
+    "cap": "Is se kamar ka oopar wala hissa aur kandhe khulte hain, jo rajai aur mobile mein jhuk kar akad jaate hain.",
+    "tts": "इस से कमर का ऊपर वाला हिस्सा और कंधे खुलते हैं, जो रज़ाई और मोबाइल में झुक कर अकड़ जाते हैं।",
+    "show": [
+     {
+      "chip": "OOPAR KI KAMAR + KANDHE",
+      "c": "green",
+      "at": "kamar"
+     }
+    ],
+    "ch": 3,
+    "broll": [
+     {
+      "close": "pehlwan-close-relief",
+      "at": "jo"
+     }
+    ]
+   },
+   {
+    "id": "l18",
+    "pose": "explaining",
+    "cap": "Teesri stretch, neeche ki kamar ke liye. Pehle haathon aur ghutnon ke bal aa jao.",
+    "tts": "तीसरी स्ट्रेच, नीचे की कमर के लिए। पहले हाथों और घुटनों के बल आ जाओ।",
+    "show": [
+     {
+      "h2": "STRETCH 3: [KAMAR]",
+      "at": "@"
+     }
+    ],
+    "ch": 4,
+    "pose2": [
+     "haathon",
+     "char-paaye"
+    ],
+    "broll": [
+     {
+      "img": "br-hands-knees",
+      "at": "pehle"
+     }
+    ]
+   },
+   {
+    "id": "l19",
+    "pose": "char-paaye",
+    "cap": "Haath kandhon ke neeche, ghutne koolhon ke neeche, aur kamar seedhi, jaise ek mez.",
+    "tts": "हाथ कंधों के नीचे, घुटने कूल्हों के नीचे, और कमर सीधी, जैसे एक मेज़।",
+    "show": [
+     {
+      "items": [
+       [
+        "HAATH: KANDHON KE NEECHE",
+        "haath",
+        "ok"
+       ],
+       [
+        "GHUTNE: KOOLHON KE NEECHE",
+        "ghutne",
+        "ok"
+       ],
+       [
+        "KAMAR: SEEDHI, JAISE MEZ",
+        "kamar",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "ch": 4
+   },
+   {
+    "id": "l20",
+    "pose": "edi",
+    "cap": "Ab aahista peeche ho kar kooley ediyon par le aao. Haath aage hi phaile rahein.",
+    "tts": "अब आहिस्ता पीछे हो कर कूल्हे एड़ियों पर ले आओ। हाथ आगे ही फैले रहें।",
+    "show": [
+     {
+      "h2": "KOOLEY [EDIYON PAR]",
+      "at": "kooley"
+     },
+     {
+      "chip": "HAATH AAGE",
+      "c": "green",
+      "at": "haath"
+     }
+    ],
+    "ch": 4
+   },
+   {
+    "id": "l21",
+    "pose": "edi",
+    "cap": "Kamar mein halka khinchao mehsoos hoga. Paanch se das second roko, phir aahista wapas aao.",
+    "tts": "कमर में हल्का खिंचाव महसूस होगा। पाँच से दस सेकंड रोको, फिर आहिस्ता वापस आओ।",
+    "show": [
+     {
+      "h1": "[5-10] SECOND",
+      "xl": true,
+      "at": "paanch"
+     },
+     {
+      "chip": "AAHISTA WAPAS",
+      "c": "green",
+      "at": "phir"
+     }
+    ],
+    "ch": 4
+   },
+   {
+    "id": "l22",
+    "pose": "pointing",
+    "cap": "Utna hi neeche jao jitna aaraam se ho. Ghutne ya koolhe mein dard ho, to ye stretch chhod do.",
+    "tts": "उतना ही नीचे जाओ जितना आराम से हो। घुटने या कूल्हे में दर्द हो, तो ये स्ट्रेच छोड़ दो।",
+    "show": [
+     {
+      "chip": "SIRF AARAAM TAK",
+      "c": "green",
+      "at": "@"
+     },
+     {
+      "chip": "GHUTNE MEIN DARD? CHHOD DO",
+      "c": "red",
+      "at": "ghutne"
+     }
+    ],
+    "ch": 4
+   },
+   {
+    "id": "l23",
+    "pose": "explaining",
+    "cap": "Ab teen zaroori niyam. Pehla: sab kuch aahista. Jhatka bilkul nahi.",
+    "tts": "अब तीन ज़रूरी नियम। पहला: सब कुछ आहिस्ता। झटका बिल्कुल नहीं।",
+    "show": [
+     {
+      "h2": "[3] ZAROORI NIYAM",
+      "at": "@"
+     },
+     {
+      "chip": "1. SAB KUCH AAHISTA",
+      "c": "green",
+      "at": "pehla:"
+     }
+    ],
+    "ch": 5,
+    "broll": [
+     {
+      "img": "br-slow-careful",
+      "at": "jhatka"
+     }
+    ]
+   },
+   {
+    "id": "l24",
+    "pose": "stand",
+    "cap": "Doosra: saans mat roko. Stretch ke dauraan aaraam se saans lete raho.",
+    "tts": "दूसरा: साँस मत रोको। स्ट्रेच के दौरान आराम से साँस लेते रहो।",
+    "show": [
+     {
+      "chip": "2. SAANS LETE RAHO",
+      "c": "green",
+      "at": "@"
+     },
+     {
+      "sticker": "🌬️",
+      "at": "saans#2"
+     }
+    ],
+    "ch": 5
+   },
+   {
+    "id": "l25",
+    "pose": "pointing",
+    "cap": "Teesra: halka khinchao theek hai, dard nahi. Dard barhe, to foran ruk jao.",
+    "tts": "तीसरा: हल्का खिंचाव ठीक है, दर्द नहीं। दर्द बढ़े, तो फ़ौरन रुक जाओ।",
+    "show": [
+     {
+      "chip": "3. KHINCHAO HAAN, DARD NAHI",
+      "c": "green",
+      "at": "@"
+     },
+     {
+      "h2": "DARD BARHE? [RUK JAO!]",
+      "at": "dard#2"
+     }
+    ],
+    "ch": 5,
+    "fx": [
+     {
+      "face": "ruk",
+      "hold": 1.0
+     }
+    ]
+   },
+   {
+    "id": "l26",
+    "pose": "surprised",
+    "cap": "Aur doctor ko kab dikhana hai? Agar akdan kuch hafton mein theek na ho, ya baazu mein sunn-pan, jhunjhunahat ya kamzori ho.",
+    "tts": "और डॉक्टर को कब दिखाना है? अगर अकड़न कुछ हफ़्तों में ठीक न हो, या बाज़ू में सुन्नपन, झुनझुनाहट या कमज़ोरी हो।",
+    "show": [
+     {
+      "plus": true,
+      "at": "agar"
+     },
+     {
+      "chip": "HAFTON MEIN THEEK NA HO",
+      "c": "red",
+      "at": "hafton"
+     },
+     {
+      "chip": "BAAZU SUNN YA KAMZOR",
+      "c": "red",
+      "at": "baazu"
+     }
+    ],
+    "ch": 5,
+    "broll": [
+     {
+      "img": "br-doctor",
+      "at": "@",
+      "to": "hai?"
+     }
+    ]
+   },
+   {
+    "id": "l27",
+    "pose": "pointing",
+    "cap": "Kamar dard ke saath bukhar ho, ya chot ke baad dard shuru hua ho, to stretch nahi: pehle doctor.",
+    "tts": "कमर दर्द के साथ बुख़ार हो, या चोट के बाद दर्द शुरू हुआ हो, तो स्ट्रेच नहीं: पहले डॉक्टर।",
+    "show": [
+     {
+      "chip": "BUKHAR?",
+      "c": "red",
+      "at": "bukhar"
+     },
+     {
+      "chip": "CHOT KE BAAD?",
+      "c": "red",
+      "at": "chot"
+     },
+     {
+      "h2": "PEHLE [DOCTOR]",
+      "at": "pehle"
+     }
+    ],
+    "ch": 5
+   },
+   {
+    "id": "l28",
+    "pose": "walking",
+    "cap": "To kal subah ka plan: bistar se utho, paani piyo, aur ye teen stretch. Bas paanch minute.",
+    "tts": "तो कल सुबह का प्लान: बिस्तर से उठो, पानी पियो, और ये तीन स्ट्रेच। बस पाँच मिनट।",
+    "show": [
+     {
+      "h2": "KAL SUBAH KA [PLAN]",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "UTHO, PAANI PIYO",
+        "paani",
+        "ok"
+       ],
+       [
+        "3 STRETCH",
+        "teen",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "ch": 6,
+    "broll": [
+     {
+      "img": "br-morning-routine",
+      "at": "bas"
+     }
+    ]
+   },
+   {
+    "id": "l29",
+    "pose": "stand",
+    "cap": "Aur din mein bhi, lambi der baithne ke beech, uth kar thoda hilo. Akda jism harkat se hi khulta hai.",
+    "tts": "और दिन में भी, लंबी देर बैठने के बीच, उठ कर थोड़ा हिलो। अकड़ा जिस्म हरकत से ही खुलता है।",
+    "show": [
+     {
+      "chip": "BEECH BEECH MEIN UTHO",
+      "c": "green",
+      "at": "akda"
+     },
+     {
+      "h2": "HARKAT SE [KHULTA HAI]",
+      "at": "harkat"
+     }
+    ],
+    "ch": 6,
+    "broll": [
+     {
+      "img": "br-office-break",
+      "at": "@",
+      "to": "hilo."
+     }
+    ]
+   },
+   {
+    "id": "l30",
+    "pose": "pointing",
+    "cap": "Aap ka kya zyada akadta hai, gardan ya kamar? Comment mein batao!",
+    "tts": "आप का क्या ज़्यादा अकड़ता है, गर्दन या कमर? कमेंट में बताओ!",
+    "show": [
+     {
+      "h2": "GARDAN YA [KAMAR?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT MEIN BATAO",
+      "c": "green",
+      "at": "comment"
+     }
+    ],
+    "ch": 6
+   },
+   {
+    "id": "l31",
+    "pose": "flex",
+    "cap": "Kasrat Lab ko subscribe karo. Hilte raho, fit raho!",
+    "tts": "कसरत लैब को सब्सक्राइब करो। हिलते रहो, फ़िट रहो!",
+    "show": [
+     {
+      "cta": "subscribe",
+      "at": "kasrat"
+     },
+     {
+      "h2": "HILTE RAHO, [FIT RAHO!]",
+      "at": "hilte"
+     }
+    ],
+    "ch": 6
+   }
+  ],
+  "cuts": {
+   "l15": [
+    34.3,
+    40.6
+   ],
+   "l16": [
+    41.05,
+    47.3
+   ],
+   "l19": [
+    59.11,
+    64.05
+   ],
+   "l20": [
+    64.6,
+    69.25
+   ]
+  }
+ },
+ "thumbs": {
+  "A": {
+   "name": "A-jism-akda-3-stretch",
+   "l1": "SUBAH JISM AKDA HUA?",
+   "l2": "YE 3 STRETCH KARO",
+   "stamp": "5 MINUTE",
+   "sub": "GARDAN + KAMAR, GHAR PAR",
+   "pose": "akda",
+   "prop": "🥶"
+  },
+  "B": {
+   "name": "B-akda-vs-khula",
+   "left": "GARDAN ATKI, KAMAR AKDI",
+   "left_tag": "SUBAH",
+   "left_pose": "akda",
+   "left_prop": "😣",
+   "right": "3 HALKI STRETCH",
+   "right_tag": "5 MINUTE BAAD",
+   "right_pose": "flex"
+  },
+  "C": {
+   "name": "C-3-stretch",
+   "num": "3",
+   "top": "SARDI KI",
+   "word": "STRETCH",
+   "chip": "GARDAN AUR KAMAR KE LIYE",
+   "sub": "AAHISTA, BINA JHATKE",
+   "pose": "gardan"
+  }
+ },
+ "upload": {
+  "short": {
+   "title": "Subah Uthte Hi Jism Akda Hua? Ye 3 Stretch Karo 🥶 #shorts",
+   "description": "Subah uthe aur gardan ghoom hi nahi rahi? Kamar bhi akdi hui? Ye 3 halki stretch karo:\n1️⃣ Gardan: ek haath se kandha neeche, sar doosri taraf jhukao. 5-10 second.\n2️⃣ Ghumao: haath kandhon par, kooley apni jagah, oopar ka jism aahista ghumao. Dono taraf.\n3️⃣ Kamar: ghutnon ke bal aao, phir kooley ediyon par, haath aage.\n\nSab kuch aahista, jhatka nahi. Halka khinchao theek hai, dard barhe to foran ruk jao.\n\nPoora subah ka plan, aur doctor ko kab dikhana hai, lambi video mein.\n\n📚 Source: NHS (Flexibility exercises, Sitting exercises), Guy's and St Thomas' NHS (bottom to heels stretch).\n\nYe aam maloomat hai, ilaaj nahi. Dard tez ho, baazu ya taangon mein sunn-pan ho, bukhar ho, ya chot ke baad dard ho, to pehle doctor ko dikhayein.",
+   "hashtags": [
+    "#shorts",
+    "#stretching",
+    "#neckpain",
+    "#kasratlab"
+   ],
+   "tags": [
+    "gardan akad jaye to kya kare",
+    "subah uthte hi kamar dard",
+    "kamar akad jaye to kya kare",
+    "neck stretches for stiff neck",
+    "body stiffness in morning",
+    "sardi mein kamar dard",
+    "stretching exercises",
+    "gardan dard ki exercise",
+    "kamar dard ki exercise",
+    "kasrat lab"
+   ],
+   "pinned": "Aap ki kya akadti hai, gardan ya kamar? 🥶 Neeche likho 👇"
+  },
+  "full": {
+   "title": "Gardan Akad Jaye To Kya Kare? Sardi Mein Subah Ki 3 Halki Stretch (Kamar Bhi) | Kasrat Lab",
+   "intro": "Subah uthe aur gardan wahin atak gayi? Kamar lakdi jaisi akdi hui? Sardiyon mein ye bohat aam hai. Is video mein: jism akadta kyun hai, gardan aur kamar ki 3 halki stretch jo bistar se uth kar 5 minute mein ho jaati hain, 3 zaroori niyam, aur doctor ko kab dikhana hai.",
+   "points": [
+    "Jism kyun akadta hai: thand (Harvard Health: thand mein haath paon ke muscles ko khoon aur oxygen kam milti hai, aur wo kas jaate hain), sikud kar baithna, mobile par jhuki gardan, raat bhar ek karwat",
+    "Stretch 1, gardan (NHS): seedha baitho, ek haath se doosra kandha neeche rakho, sar aahista doosri taraf jhukao; 5-10 second, har taraf 5 baar; kandha mat uthao, sar zor se mat kheencho",
+    "Stretch 2, oopar ka jism ghumana (NHS sitting exercises): haath kandhon par, kooley hilaaye baghair ghumao; 5 second, har taraf 5 baar",
+    "Stretch 3, neeche ki kamar (bottom to heels, NHS hospitals): haathon aur ghutnon ke bal, phir kooley ediyon par, haath aage; 5-10 second",
+    "3 niyam: aahista (jhatka nahi), saans mat roko, halka khinchao theek hai magar dard barhe to ruk jao",
+    "Doctor kab: akdan kuch hafton mein theek na ho; baazu mein sunn-pan, jhunjhunahat ya kamzori; kamar dard ke saath bukhar; chot ke baad dard",
+    "Kal subah ka plan: utho, paani piyo, 3 stretch, bas 5 minute; din mein lambi der baithne ke beech uth kar hilo"
+   ],
+   "sources": "NHS: Flexibility exercises (neck stretch) aur Sitting exercises (upper body twist; stretch 5-10 second roko, 5 baar). Guy's and St Thomas' NHS Foundation Trust aur Newcastle Hospitals NHS: low back pain exercises (bottom to heels stretch, 5-10 second). Harvard Health Publishing: \"Essential stretches to fight stiff winter muscles\". NHS: Neck pain and stiff neck; Back pain (kab doctor ko dikhayein).",
+   "hashtags": [
+    "#stretching",
+    "#neckpain",
+    "#backpain",
+    "#kasratlab"
+   ],
+   "tags": [
+    "gardan akad jaye to kya kare",
+    "गर्दन अकड़ जाए तो क्या करें",
+    "subah uthte hi kamar dard kyon hota hai",
+    "kamar akad jaye to kya kare",
+    "sardi mein kamar dard kyon hota hai",
+    "neck stretches for stiff neck",
+    "body stiffness in morning",
+    "stretching exercises at home",
+    "kamar dard ka ilaj exercise",
+    "gardan dard ki exercise",
+    "kasrat lab"
+   ],
+   "pinned": "Aap ki kya zyada akadti hai, gardan ya kamar? 🥶 Aur kal subah ye 3 stretch kaun karega? Neeche likho 👇",
+   "prev": {
+    "n": 15,
+    "about": "Kal se pakka gym! Naveed bhai ki kahani aur warzish ki aadat"
+   },
+   "ask": "Aap ka kya zyada akadta hai, gardan ya kamar? Comment mein batao!",
+   "playlist": "Ghar Par Workout"
+  }
+ }
+}

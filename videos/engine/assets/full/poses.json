@@ -166,6 +166,41 @@
    "pad": 50,
    "real": true,
    "pts": {}
+  },
+  "akda": {
+   "w": 860,
+   "h": 1411,
+   "pad": 50,
+   "real": true,
+   "pts": {}
+  },
+  "gardan": {
+   "w": 752,
+   "h": 1455,
+   "pad": 50,
+   "real": true,
+   "pts": {}
+  },
+  "twist": {
+   "w": 757,
+   "h": 1394,
+   "pad": 50,
+   "real": true,
+   "pts": {}
+  },
+  "edi": {
+   "w": 1312,
+   "h": 621,
+   "pad": 50,
+   "real": true,
+   "pts": {}
+  },
+  "char-paaye": {
+   "w": 1241,
+   "h": 743,
+   "pad": 50,
+   "real": true,
+   "pts": {}
   }
  }
 }

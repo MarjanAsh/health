@@ -1,0 +1,190 @@
+{
+ "n": 116,
+ "slug": "16b-kamar-dard-aaram-ya-harkat",
+ "topic": "Sirf Short (standalone): kamar dard mein bistar par aaram ya halki harkat? NHS: hilte raho; 1-2 din se zyada aaram dard lamba kar sakta hai; kab doctor",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "side-talk",
+    "cap": "Kamar mein dard? Bas bistar par let jao, hilna bhi mat! Ruko... ye ghalti mat karna!",
+    "tts": "कमर में दर्द? बस बिस्तर पर लेट जाओ, हिलना भी मत! रुको... ये ग़लती मत करना!",
+    "show": [
+     {
+      "h1": "KAMAR DARD?",
+      "xl": true,
+      "px": 150,
+      "at": "@"
+     },
+     {
+      "h1": "BISTAR PAR [LET JAO?]",
+      "xl": true,
+      "at": "@"
+     },
+     {
+      "chip": "YE GHALTI MAT KARNA!",
+      "c": "red",
+      "at": "ghalti"
+     }
+    ],
+    "pose2": [
+     "ruko...",
+     "pointing"
+    ],
+    "fx": [
+     {
+      "face": "ruko...",
+      "hold": 1.0
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "explaining",
+    "cap": "NHS kehta hai: kamar dard mein jitna ho sake, hilte raho, aur roz ke kaam karte raho.",
+    "tts": "एन एच एस कहता है: कमर दर्द में जितना हो सके, हिलते रहो, और रोज़ के काम करते रहो।",
+    "show": [
+     {
+      "chip": "NHS:",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "h1": "HILTE [RAHO!]",
+      "xl": true,
+      "at": "hilte"
+     },
+     {
+      "chip": "ROZ KE KAAM JAARI",
+      "c": "green",
+      "at": "roz"
+     }
+    ],
+    "enter": "pop"
+   },
+   {
+    "id": "s3",
+    "pose": "surprised",
+    "cap": "Ek do din se zyada bistar par aaraam aksar faida nahi deta. Ulta dard lamba khinch sakta hai.",
+    "tts": "एक दो दिन से ज़्यादा बिस्तर पर आराम अक्सर फ़ायदा नहीं देता। उल्टा दर्द लंबा खिंच सकता है।",
+    "show": [
+     {
+      "h2": "[1-2 DIN] SE ZYADA?",
+      "at": "ek"
+     },
+     {
+      "chip": "DARD LAMBA KHINCHE",
+      "c": "red",
+      "at": "ulta"
+     }
+    ],
+    "broll": [
+     {
+      "img": "v-bed-rest",
+      "at": "bistar",
+      "to": "deta."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "stand",
+    "cap": "Kyun? Lete rehne se kamar aur akadti hai, aur muscles kamzor ho jaate hain.",
+    "tts": "क्यों? लेटे रहने से कमर और अकड़ती है, और मसल्स कमज़ोर हो जाते हैं।",
+    "show": [
+     {
+      "h3": "KYUN?",
+      "at": "@"
+     },
+     {
+      "h2": "MUSCLE [KAMZOR!]",
+      "at": "kamzor"
+     }
+    ],
+    "pose2": [
+     "kamzor",
+     "patla"
+    ],
+    "fx": [
+     {
+      "poof": "kamzor"
+     }
+    ],
+    "broll": [
+     {
+      "img": "v-stiff-up",
+      "at": "lete",
+      "to": "akadti"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "walking",
+    "cap": "To aahista halki walk karo. Magar bukhar ho, taangon mein sunn-pan ho, ya dard barhta jaye, to foran doctor!",
+    "tts": "तो आहिस्ता हल्की वॉक करो। मगर बुख़ार हो, टांगों में सुन्नपन हो, या दर्द बढ़ता जाए, तो फ़ौरन डॉक्टर!",
+    "show": [
+     {
+      "chip": "BUKHAR? SUNN-PAN? DARD BARHE?",
+      "c": "red",
+      "at": "bukhar"
+     }
+    ],
+    "broll": [
+     {
+      "img": "v-slow-walk",
+      "at": "@",
+      "to": "karo."
+     },
+     {
+      "img": "v-doctor",
+      "at": "foran"
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "pointing",
+    "cap": "Aap kamar dard mein kya karte ho, aaraam ya walk? Comment karo! Kasrat Lab follow karo!",
+    "tts": "आप कमर दर्द में क्या करते हो, आराम या वॉक? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AARAAM YA [WALK?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ],
+  "cuts": {
+   "s1": [
+    0.21,
+    5.68
+   ],
+   "s3": [
+    11.67,
+    16.65
+   ],
+   "s4": [
+    17.08,
+    21.34
+   ]
+  }
+ }
+}

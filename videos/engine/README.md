@@ -90,7 +90,9 @@ by hand, with the earlier video as its Related video.
 A **LINE** is `{"id", "pose", "cap", "tts", "show": [ELEMENT, …]}`:
 - `pose`: thinking, stand, flex, walking, squat, pushup, plank, explaining, surprised, pointing, the body shapes
   patla (skinny), mota (round belly), murgi (big arms, thin legs), latki (push-up with sagging hips, the wrong
-  form), plank-neeche and plank-upar (plank with the hips too low or too high) (see character/shapes), plus any pose added with
+  form), plank-neeche and plank-upar (plank with the hips too low or too high) (see character/shapes), side-talk, sitting,
+  the stretches akda (stiff: hand on neck and lower back), gardan (neck side stretch), twist (seated upper body twist),
+  char-paaye (hands and knees) and edi (bottom to heels; the last two are wide side views), plus any pose added with
   `add_pose.py` (see `BOX` in the builders and `IDLE` in `motion.py` for the list).
 - Acting, all optional (`motion.py`): `"enter"` names the entrance (pop, slide-l, slide-r, drop,
   rise, spin, hop, zoom, flip; first scene: settle, tilt, bounce, lean, squash), otherwise it
@@ -216,7 +218,7 @@ for part of the line; captions stay on top:
   Make Short pictures 9:16 (action in the middle, captions sit at about 60% of the height) and
   long-video pictures 16:9.
 - `close`: a close-up of the Pehlwan over a coloured ground with rays, punching in
-  (`engine/assets/close/`: pehlwan-close-laugh, -shock, -serious, -facepalm; add more with
+  (`engine/assets/close/`: pehlwan-close-laugh, -shock, -serious, -facepalm, -ouch, -cold, -relief; add more with
   `add_close.py <name> <white-background png>`).
 - `at` / `to`: first and last word on screen (default end: the next cutaway, else the line's end);
   `enter`: punch, slide, flash or iris (they take turns; back-to-back cutaways cut with a flash).

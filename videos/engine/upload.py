@@ -23,7 +23,8 @@ sf = f"videos/{slug}/short/renders/kasrat-lab-{slug}-short.mp4"; ff = f"videos/{
 sd = dur(os.path.join(EP, "..", "..", sf)); fd = dur(os.path.join(EP, "..", "..", ff))
 POSE = {"thinking": "sochta hua pehlwan", "flex": "baazu dikhata pehlwan", "stand": "khada pehlwan",
         "walking": "chalta hua pehlwan", "squat": "squat karta pehlwan", "pushup": "push-up karta pehlwan",
-        "plank": "plank karta pehlwan"}
+        "plank": "plank karta pehlwan",
+        "akda": "akda hua pehlwan (gardan aur kamar par haath)", "gardan": "gardan stretch karta pehlwan", "mota": "mota pehlwan", "surprised": "hairan pehlwan", "pointing": "ungli dikhata pehlwan"}
 thumb_desc = {
     "A": f'Peela background, {POSE.get(T["A"].get("pose"), "pehlwan")}: **"{T["A"]["l1"]} {T["A"]["l2"]} {T["A"]["stamp"]}"** + "{T["A"]["sub"]}"',
     "B": f'Aadha laal ❌ **"{T["B"]["left"]}"** ({T["B"]["left_tag"]}), aadha hara ✅ **"{T["B"]["right"]}"** ({T["B"]["right_tag"]})',
