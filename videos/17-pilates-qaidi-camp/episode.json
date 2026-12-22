@@ -1,0 +1,229 @@
+{
+ "n": 17,
+ "slug": "17-pilates-qaidi-camp",
+ "topic": "Sachi kahani, sirf Short (akela): Joseph Pilates ne pehli jang mein qaidi camp (Isle of Man) mein billiyon ko dekh kar warzish banayi; aaj Pilates (NHS: muscle, lachak, posture)",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "surprised",
+    "cap": "1914. Ek German trainer qaid! Wahin bani woh warzish, jo aaj duniya karti hai!",
+    "tts": "उन्नीस सौ चौदह। एक जर्मन ट्रेनर क़ैद! वहीं बनी वो वर्ज़िश, जो आज दुनिया करती है!",
+    "show": [
+     {
+      "h1": "[1914]",
+      "xl": true,
+      "px": 210,
+      "at": "@"
+     },
+     {
+      "h1": "QAIDI KI WARZISH?",
+      "xl": true,
+      "px": 120,
+      "at": "@"
+     },
+     {
+      "sticker": "⛓️",
+      "at": "qaid!"
+     },
+     {
+      "chip": "AAJ DUNIYA KARTI HAI",
+      "c": "green",
+      "at": "duniya"
+     }
+    ],
+    "act": [
+     [
+      "qaid!",
+      "shake"
+     ]
+    ],
+    "pose2": [
+     "duniya",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "duniya"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "side-talk",
+    "cap": "Joseph Pilates. Jang mein angrezon ne use ek tapu ke camp mein band kar diya.",
+    "tts": "जोसेफ़ पिलाटीज़। जंग में अंग्रेज़ों ने उसे एक टापू के कैंप में बंद कर दिया।",
+    "show": [
+     {
+      "h2": "JOSEPH [PILATES]",
+      "at": "@"
+     },
+     {
+      "sticker": "🤸",
+      "at": "pilates."
+     },
+     {
+      "chip": "ISLE OF MAN",
+      "c": "dark",
+      "at": "band"
+     }
+    ],
+    "broll": [
+     {
+      "img": "p-camp",
+      "at": "tapu",
+      "to": "camp"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "patla",
+    "cap": "Qaidi udaas baithe rehte. Joseph ne baad mein bataya: billiyan stretch kar ke chust rehti thin!",
+    "tts": "क़ैदी उदास बैठे रहते। जोसेफ़ ने बाद में बताया: बिल्लियाँ स्ट्रेच कर के चुस्त रहती थीं!",
+    "show": [
+     {
+      "chip": "UDAAS QAIDI",
+      "c": "red",
+      "at": "udaas"
+     },
+     {
+      "h2": "BILLI: [CHUST!]",
+      "at": "chust"
+     }
+    ],
+    "fx": [
+     {
+      "face": "udaas",
+      "hold": 1.0
+     }
+    ],
+    "broll": [
+     {
+      "img": "p-cats",
+      "at": "billiyan",
+      "to": "kar"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "explaining",
+    "cap": "Usne qaidiyon ko zameen par stretch aur pet mazboot karne ki warzish sikhayi: Contrology!",
+    "tts": "उसने क़ैदियों को ज़मीन पर स्ट्रेच और पेट मज़बूत करने की वर्ज़िश सिखाई: कंट्रोलॉजी!",
+    "show": [
+     {
+      "h2": "PET [MAZBOOT]",
+      "at": "mazboot"
+     },
+     {
+      "h1": "[CONTROLOGY]",
+      "xl": true,
+      "px": 120,
+      "at": "contrology!"
+     }
+    ],
+    "broll": [
+     {
+      "img": "p-mat-class",
+      "at": "qaidiyon",
+      "to": "stretch"
+     }
+    ],
+    "pose2": [
+     "mazboot",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "mazboot"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "walking",
+    "cap": "Jang ke baad New York mein studio khola. Aaj naam hai Pilates: jism mazboot, kamar seedhi!",
+    "tts": "जंग के बाद न्यू यॉर्क में स्टूडियो खोला। आज नाम है पिलाटीज़: जिस्म मज़बूत, कमर सीधी!",
+    "show": [
+     {
+      "sticker": "🗽",
+      "at": "new"
+     },
+     {
+      "h1": "AAJ: [PILATES]",
+      "xl": true,
+      "px": 130,
+      "at": "aaj"
+     }
+    ],
+    "broll": [
+     {
+      "img": "p-today",
+      "at": "jism",
+      "to": "seedhi!"
+     }
+    ],
+    "pose2": [
+     "pilates:",
+     "stand"
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "pointing",
+    "cap": "Aap ne kabhi Pilates kiya hai? Comment karo! Kasrat Lab follow karo!",
+    "tts": "आप ने कभी पिलाटीज़ किया है? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP NE [KIYA HAI?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ],
+  "cuts": {
+   "s1": [
+    0.0,
+    5.43
+   ],
+   "s2": [
+    5.54,
+    10.72
+   ],
+   "s3": [
+    10.81,
+    15.98
+   ],
+   "s4": [
+    16.11,
+    21.54
+   ],
+   "s5": [
+    21.93,
+    27.79
+   ],
+   "s6": [
+    27.94,
+    31.92
+   ]
+  }
+ }
+}

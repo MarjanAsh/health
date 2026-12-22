@@ -1,0 +1,246 @@
+{
+ "n": 305,
+ "slug": "mb05-moongphali-ya-badaam",
+ "topic": "Myth Busted (split-screen) 5, sirf Short: badaam amiron ke, moongphali ghareebon ki? USDA FoodData Central: protein 25.8 vs 21.2, calories 567 vs 579 (100 gram); fiber aur vitamin E badaam mein zyada",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "side-talk",
+    "cap": "Badaam amiron ke, moongphali ghareebon ki? Taaqat sirf badaam mein? Ruko, number dekho!",
+    "tts": "बादाम अमीरों के, मूंगफली ग़रीबों की? ताक़त सिर्फ़ बादाम में? रुको, नंबर देखो!",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "MOONGPHALI",
+      "icon": "🥜",
+      "val": "?",
+      "at": "@"
+     },
+     "R": {
+      "label": "BADAAM",
+      "icon": "css:almond",
+      "val": "?",
+      "at": "@"
+     },
+     "mid": "VS",
+     "mid_at": "ruko,"
+    },
+    "pose2": [
+     "Ruko,",
+     "pointing"
+    ],
+    "fx": [
+     {
+      "poof": "Ruko,"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "explaining",
+    "cap": "Sau gram moongphali mein 25.8 gram protein. Sau gram badaam mein 21.2.",
+    "tts": "सौ ग्राम मूंगफली में पच्चीस पॉइंट आठ ग्राम प्रोटीन। सौ ग्राम बादाम में इक्कीस पॉइंट दो।",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "MOONGPHALI",
+      "icon": "🥜",
+      "val": "25.8",
+      "unit": "GRAM PROTEIN",
+      "at": "25.8"
+     },
+     "R": {
+      "label": "BADAAM",
+      "icon": "css:almond",
+      "val": "21.2",
+      "unit": "GRAM PROTEIN",
+      "at": "badaam"
+     },
+     "mid": "VS",
+     "mid_at": "badaam"
+    },
+    "act": [
+     [
+      "protein.",
+      "flex"
+     ]
+    ],
+    "rest": 0.25
+   },
+   {
+    "id": "s3",
+    "pose": "stand",
+    "cap": "Calories? Moongphali 567, badaam 579. Taqreeban barabar!",
+    "tts": "कैलोरीज़? मूंगफली पाँच सौ सड़सठ, बादाम पाँच सौ उन्यासी। तक़रीबन बराबर!",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "MOONGPHALI",
+      "icon": "🥜",
+      "val": "567",
+      "unit": "CAL / 100 GRAM",
+      "at": "567,"
+     },
+     "R": {
+      "label": "BADAAM",
+      "icon": "css:almond",
+      "val": "579",
+      "unit": "CAL / 100 GRAM",
+      "at": "579."
+     },
+     "mid": "≈",
+     "mid_at": "taqreeban"
+    },
+    "act": [
+     [
+      "barabar!",
+      "nod"
+     ]
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "explaining",
+    "cap": "Badaam mein fiber aur vitamin E zyada. Moongphali mein protein zyada, aur woh sasti bhi!",
+    "tts": "बादाम में फ़ाइबर और विटामिन ई ज़्यादा। मूंगफली में प्रोटीन ज़्यादा, और वो सस्ती भी!",
+    "show": [
+     {
+      "chip": "BADAAM: FIBER + VITAMIN E",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "chip": "MOONGPHALI: PROTEIN",
+      "c": "lime",
+      "at": "moongphali"
+     },
+     {
+      "h2": "AUR [SASTI!]",
+      "at": "sasti"
+     }
+    ],
+    "broll": [
+     {
+      "img": "n-badaam",
+      "at": "@",
+      "to": "fiber"
+     },
+     {
+      "img": "n-thela",
+      "at": "woh",
+      "to": "sasti"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "mota",
+    "cap": "Myth busted! Dono taaqatwar. Magar calories bahut hain, to roz bas ek mutthi, bina namak!",
+    "tts": "मिथ बस्टेड! दोनों ताक़तवर। मगर कैलोरीज़ बहुत हैं, तो रोज़ बस एक मुट्ठी, बिना नमक!",
+    "show": [
+     {
+      "chip": "MYTH BUSTED!",
+      "c": "green",
+      "at": "@"
+     },
+     {
+      "h1": "DONO [TAAQATWAR]",
+      "at": "dono"
+     },
+     {
+      "chip": "ROZ EK MUTTHI, BINA NAMAK",
+      "c": "dark",
+      "at": "hain,"
+     }
+    ],
+    "fx": [
+     {
+      "face": "dono",
+      "hold": 0.9
+     },
+     {
+      "grow": "belly",
+      "at": "calories",
+      "to": 1.15,
+      "ring": true
+     },
+     {
+      "poof": "roz"
+     }
+    ],
+    "pose2": [
+     "roz",
+     "flex"
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "pointing",
+    "cap": "Aap kya khaate ho, moongphali ya badaam? Comment karo! Agla sawaal: gud ya cheeni? Kasrat Lab follow karo!",
+    "tts": "आप क्या खाते हो, मूंगफली या बादाम? कमेंट करो! अगला सवाल: गुड़ या चीनी? कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "MOONGPHALI YA [BADAAM?]",
+      "at": "moongphali"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "chip": "AGLA: GUD YA CHEENI?",
+      "c": "red",
+      "at": "agla"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ],
+    "broll": [
+     {
+      "img": "n-mutthi",
+      "at": "@",
+      "to": "ho,"
+     }
+    ]
+   }
+  ],
+  "cuts": {
+   "s1": [
+    0.0,
+    5.34
+   ],
+   "s2": [
+    5.65,
+    10.09
+   ],
+   "s3": [
+    10.11,
+    15.99
+   ],
+   "s4": [
+    16.33,
+    21.26
+   ],
+   "s5": [
+    21.73,
+    26.68
+   ],
+   "s6": [
+    27.01,
+    32.76
+   ]
+  }
+ }
+}

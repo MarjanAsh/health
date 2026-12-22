@@ -281,7 +281,7 @@ SPLIT_C = ("#FF6B2C", "#2B9BF0")   # a split scene's halves: left, right
 def split_html(L, sp):
     """A split-screen comparison (Shorts): two halves, each with a label, an icon in a circle, a
     number that counts up on its word and a unit; a badge between the numbers; an optional stamp.
-    sp: {"L": {"label", "icon" (emoji or css:white / css:yolk / css:egg / css:ghee / css:oil), "val" (said in the line, or "?"),
+    sp: {"L": {"label", "icon" (emoji or css:white / css:yolk / css:egg / css:ghee / css:oil / css:almond), "val" (said in the line, or "?"),
     "unit", "at", "c"}, "R": {...}, "mid": "VS", "mid_at": word, "stamp": text, "stamp_at": word}"""
     i = L.nid(); cap = L.l["cap"]; out = []
     for k, side in enumerate(("L", "R")):
@@ -302,7 +302,9 @@ def split_html(L, sp):
                         f'onUpdate:()=>{{el.textContent=o.v.toFixed({d})}}}},{t + 0.04:.3f});}})();')
         zero = "?" if val == "?" else (f"{0:.{len(val.split('.')[1])}f}" if "." in val else "0")
         unit = f'<div id="{sid}-u" class="chip dark spl-u">{mk(c["unit"])}</div>' if c.get("unit") else ""
-        out.append(f'<div id="{sid}" class="spl" style="left:{40 + 540 * k}px"><div id="{sid}-h" class="spl-l">{mk(c["label"])}</div>'
+        # a long label (MOONGPHALI) is set smaller so it stays inside its half (78 px fits about 8 letters)
+        n = len(c["label"]); lfs = f' style="font-size:{int(78 * 8.4 / n)}px"' if n > 8 else ""
+        out.append(f'<div id="{sid}" class="spl" style="left:{40 + 540 * k}px"><div id="{sid}-h" class="spl-l"{lfs}>{mk(c["label"])}</div>'
                    f'<div id="{sid}-c" class="spl-c">{ic}</div><div id="{sid}-n" class="spl-n"><span id="{sid}-v">{zero}</span></div>{unit}</div>')
     if sp.get("mid"):
         out.append(f'<div id="{i}-m" class="spm">{esc(sp["mid"])}</div>')

@@ -1,0 +1,162 @@
+[
+ {
+  "t": 0.06,
+  "kind": "pop",
+  "label": "#s1-e1-L-n"
+ },
+ {
+  "t": 4.238,
+  "kind": "poof",
+  "label": "s1 poof"
+ },
+ {
+  "t": 4.278,
+  "kind": "pop",
+  "label": "#s1-e1-m"
+ },
+ {
+  "t": 5.02,
+  "kind": "whoosh",
+  "label": "s2 in"
+ },
+ {
+  "t": 5.54,
+  "kind": "pop",
+  "label": "#s2-e1-L-c"
+ },
+ {
+  "t": 7.213,
+  "kind": "pop",
+  "label": "#s2-e1-L-n"
+ },
+ {
+  "t": 7.778,
+  "kind": "pop",
+  "label": "s2 flex"
+ },
+ {
+  "t": 8.969,
+  "kind": "pop",
+  "label": "#s2-e1-R-n"
+ },
+ {
+  "t": 10.01,
+  "kind": "whoosh",
+  "label": "s3 in"
+ },
+ {
+  "t": 10.53,
+  "kind": "pop",
+  "label": "#s3-e1-L-c"
+ },
+ {
+  "t": 13.056,
+  "kind": "pop",
+  "label": "#s3-e1-L-n"
+ },
+ {
+  "t": 14.29,
+  "kind": "pop",
+  "label": "#s3-e1-R-n"
+ },
+ {
+  "t": 14.738,
+  "kind": "pop",
+  "label": "#s3-e1-m"
+ },
+ {
+  "t": 16.19,
+  "kind": "whoosh",
+  "label": "s4 in"
+ },
+ {
+  "t": 16.57,
+  "kind": "whoosh",
+  "label": "br0 slide"
+ },
+ {
+  "t": 19.416,
+  "kind": "pop",
+  "label": "#s4-e2"
+ },
+ {
+  "t": 20.75,
+  "kind": "whoosh",
+  "label": "br1 flash"
+ },
+ {
+  "t": 21.268,
+  "kind": "pop",
+  "label": "#s4-e3"
+ },
+ {
+  "t": 21.42,
+  "kind": "whoosh",
+  "label": "s5 in"
+ },
+ {
+  "t": 22.416,
+  "kind": "whoosh",
+  "label": "s5 face"
+ },
+ {
+  "t": 22.716,
+  "kind": "pop",
+  "label": "#s5-e2"
+ },
+ {
+  "t": 24.359,
+  "kind": "pump",
+  "label": "s5 grow"
+ },
+ {
+  "t": 25.107,
+  "kind": "pop",
+  "label": "#s5-e3"
+ },
+ {
+  "t": 25.494,
+  "kind": "poof",
+  "label": "s5 poof"
+ },
+ {
+  "t": 25.544,
+  "kind": "pop",
+  "label": "s5 flex"
+ },
+ {
+  "t": 26.67,
+  "kind": "whoosh",
+  "label": "s6 in"
+ },
+ {
+  "t": 27.05,
+  "kind": "whoosh",
+  "label": "br2 iris"
+ },
+ {
+  "t": 28.207,
+  "kind": "pop",
+  "label": "#s6-e1"
+ },
+ {
+  "t": 29.252,
+  "kind": "pop",
+  "label": "#s6-e2"
+ },
+ {
+  "t": 29.964,
+  "kind": "pop",
+  "label": "#s6-e3"
+ },
+ {
+  "t": 30.18,
+  "kind": "pop",
+  "label": "s6 thinking"
+ },
+ {
+  "t": 32.239,
+  "kind": "pop",
+  "label": "#s6-e4"
+ }
+]

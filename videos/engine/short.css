@@ -45,6 +45,9 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#FFC531; }
 .spi.oil { width:100px; height:120px; margin-top:72px; background:linear-gradient(180deg,#FFFFFF 0 14%,#F4E36A 14% 100%); border:7px solid var(--ink); border-radius:30px 30px 20px 20px; box-shadow:0 8px 0 rgba(20,20,20,.35); }
 .spi.oil:before { content:""; position:absolute; left:26px; top:-41px; width:34px; height:34px; background:#fff; border:7px solid var(--ink); border-bottom:none; }
 .spi.oil:after { content:""; position:absolute; left:20px; top:-70px; width:46px; height:16px; background:#2E9E4F; border:7px solid var(--ink); border-radius:8px; }
+.spi.almond { width:150px; height:204px; margin-top:-6px; background:radial-gradient(ellipse at 42% 40%, #E0A86A 0 18%, #BE7436 55%, #8C4A1C 100%); border:7px solid var(--ink); border-radius:50% 50% 50% 50% / 74% 74% 26% 26%; box-shadow:0 8px 0 rgba(20,20,20,.35); }
+.spi.almond:before { content:""; position:absolute; left:38px; top:40px; width:40px; height:116px; border-left:6px solid rgba(90,45,15,.55); border-radius:50%; }
+.spi.almond:after { content:""; position:absolute; left:80px; top:56px; width:26px; height:84px; border-right:6px solid rgba(90,45,15,.45); border-radius:50%; }
 /* body-shape effects ("fx" on a Short line): a red ring drawn round a muscle, a poof cloud */
 .ring { overflow:visible; pointer-events:none; }
 .ring ellipse { fill:none; stroke:#E8262A; stroke-width:11; stroke-dasharray:100; stroke-dashoffset:100; stroke-linecap:round; opacity:0; }

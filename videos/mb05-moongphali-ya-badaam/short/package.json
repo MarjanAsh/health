@@ -1,0 +1,10 @@
+{
+  "name": "mb05-moongphali-ya-badaam-short",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.10.28 preview",
+    "check": "npx --yes hyperframes@0.10.28 check",
+    "render": "npx --yes hyperframes@0.10.28 render"
+  }
+}

@@ -33,7 +33,7 @@ for l in lines:
     pauses = [[round(a, 3), round(b, 3)] for a, b in zip(ss, se) if a > sp0 + 0.05 and b < sp1 - 0.05]
     st = max(0.0, t - max(0.0, sp0 - 0.06))  # a silent head is overlapped by the gap before it
     out.append({"id": l["id"], "ch": ch, "start": round(st, 3), "dur": round(d, 3), "speech": [round(sp0, 3), round(sp1, 3)], "pauses": pauses})
-    t = st + sp1 + GAP
+    t = st + sp1 + GAP + l.get("rest", 0)  # "rest": extra seconds the scene stays after its words (a number landing on the last word)
 json.dump(out, open(f"{P}/timing.json", "w"), indent=1)
 inputs, filt = [], []
 for k, o in enumerate(out):

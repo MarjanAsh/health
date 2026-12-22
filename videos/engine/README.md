@@ -155,10 +155,13 @@ on the divider. A split line has no `show` list (put `[]`).
           "mid": "VS", "mid_at": "aur", "stamp": "MYTH", "stamp_at": "busted!"}
 ```
 
-- `icon`: any emoji, or a drawn icon `css:white`, `css:yolk`, `css:egg`, `css:ghee` (jar), `css:oil` (bottle) (add more in short.css `.spi`).
+- `icon`: any emoji, or a drawn icon `css:white`, `css:yolk`, `css:egg`, `css:ghee` (jar), `css:oil` (bottle), `css:almond` (add more in short.css `.spi`).
 - `val`: the number as said in the caption (the build stops if the line does not say it); `"?"` for a hook.
   Decimals count up with the same decimals ("3.6").
-- Halves default to orange (left) and blue (right); `c` changes one.
+- Halves default to orange (left) and blue (right); `c` changes one. A label longer than 8 letters
+  ("MOONGPHALI") is set smaller by itself so it stays inside its half.
+- A number said as the line's last word has little time on screen before the next scene: anchor its
+  side on an earlier word (it counts up for 0.7 s) and/or give the line `"rest": 0.3` (extra seconds after its words).
 - The series: hook question on a split ("?" on both sides), 1-2 split lines with the numbers,
   a normal line with the meaning, "Myth busted!", and an end on a comment question plus
   "Agla sawaal: …? Kasrat Lab follow karo!" (the next Short of the series answers it).
