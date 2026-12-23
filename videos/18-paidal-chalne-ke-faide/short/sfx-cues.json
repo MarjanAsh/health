@@ -1,0 +1,122 @@
+[
+ {
+  "t": 1.829,
+  "kind": "pop",
+  "label": "#s1-e2"
+ },
+ {
+  "t": 2.685,
+  "kind": "whoosh",
+  "label": "s1 face"
+ },
+ {
+  "t": 2.995,
+  "kind": "pop",
+  "label": "s1 explaining"
+ },
+ {
+  "t": 4.78,
+  "kind": "whoosh",
+  "label": "s2 in"
+ },
+ {
+  "t": 6.378,
+  "kind": "pop",
+  "label": "s2 flex"
+ },
+ {
+  "t": 7.378,
+  "kind": "pop",
+  "label": "#s2-e2"
+ },
+ {
+  "t": 8.142,
+  "kind": "pump",
+  "label": "s2 grow"
+ },
+ {
+  "t": 9.561,
+  "kind": "poof",
+  "label": "s2 poof"
+ },
+ {
+  "t": 9.601,
+  "kind": "pop",
+  "label": "#s2-e3"
+ },
+ {
+  "t": 10.21,
+  "kind": "whoosh",
+  "label": "s3 in"
+ },
+ {
+  "t": 11.003,
+  "kind": "whoosh",
+  "label": "br0 slide"
+ },
+ {
+  "t": 12.466,
+  "kind": "pop",
+  "label": "#s3-e2"
+ },
+ {
+  "t": 13.645,
+  "kind": "pop",
+  "label": "s3 walking"
+ },
+ {
+  "t": 15.45,
+  "kind": "whoosh",
+  "label": "s4 in"
+ },
+ {
+  "t": 16.223,
+  "kind": "whoosh",
+  "label": "br1 flash"
+ },
+ {
+  "t": 18.194,
+  "kind": "pop",
+  "label": "#s4-e2"
+ },
+ {
+  "t": 19.71,
+  "kind": "whoosh",
+  "label": "s5 in"
+ },
+ {
+  "t": 20.736,
+  "kind": "pop",
+  "label": "#s5-e1"
+ },
+ {
+  "t": 21.282,
+  "kind": "pop",
+  "label": "#s5-e2"
+ },
+ {
+  "t": 23.435,
+  "kind": "pop",
+  "label": "br2 punch"
+ },
+ {
+  "t": 25.16,
+  "kind": "whoosh",
+  "label": "s6 in"
+ },
+ {
+  "t": 27.004,
+  "kind": "pop",
+  "label": "#s6-e2"
+ },
+ {
+  "t": 28.814,
+  "kind": "pop",
+  "label": "#s6-e3"
+ },
+ {
+  "t": 30.322,
+  "kind": "pop",
+  "label": "#s6-e4"
+ }
+]

@@ -1,0 +1,189 @@
+{
+ "n": 118,
+ "slug": "18b-khane-ke-baad-walk",
+ "topic": "Sirf Short (standalone): khana kha ke let jao ya 10 minute walk? Reynolds 2016 (Diabetologia): khane ke baad 10 minute walk se sugar ausatan 12% kam, raat ko 22%",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "mota",
+    "cap": "Khana kha ke seedha sofa? Ruko!",
+    "tts": "खाना खा के सीधा सोफ़ा? रुको!",
+    "show": [
+     {
+      "h1": "KHANA KHA KE",
+      "xl": true,
+      "px": 130,
+      "at": "@"
+     },
+     {
+      "h1": "[SEEDHA SOFA?]",
+      "xl": true,
+      "px": 150,
+      "at": "@"
+     },
+     {
+      "chip": "RUKO!",
+      "c": "red",
+      "at": "ruko!"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "belly",
+      "at": "khana",
+      "to": 1.12,
+      "ring": true
+     }
+    ],
+    "broll": [
+     {
+      "img": "v-sofa-full",
+      "at": "seedha"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "explaining",
+    "cap": "Ek research: sugar ke mareez. Din mein ek baar tees minute walk, ya har khane ke baad das minute?",
+    "tts": "एक रिसर्च: शुगर के मरीज़। दिन में एक बार तीस मिनट वॉक, या हर खाने के बाद दस मिनट?",
+    "show": [
+     {
+      "chip": "RESEARCH, 2016",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "EK BAAR 30 MINUTE",
+        "tees",
+        "ok"
+       ],
+       [
+        "HAR KHANE KE BAAD 10",
+        "das",
+        "ok"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "surprised",
+    "cap": "Khane ke baad wali jeet gayi! Sugar ausatan 12 fisad kam uthi, raat ko to 22 fisad!",
+    "tts": "खाने के बाद वाली जीत गई! शुगर औसतन बारह फ़ीसद कम उठी, रात को तो बाईस फ़ीसद!",
+    "show": [
+     {
+      "h2": "KHANE KE BAAD: [JEET!]",
+      "at": "@"
+     },
+     {
+      "h1": "[12%] KAM",
+      "xl": true,
+      "at": "12"
+     },
+     {
+      "h1": "RAAT: [22%]",
+      "xl": true,
+      "at": "22"
+     }
+    ],
+    "fx": [
+     {
+      "face": "jeet",
+      "hold": 0.8
+     }
+    ],
+    "broll": [
+     {
+      "img": "v-family-walk",
+      "at": "@",
+      "to": "wali"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "walking",
+    "cap": "Kyun? Chalte waqt muscles khoon ki sugar istemal karte hain.",
+    "tts": "क्यों? चलते वक़्त मसल्स ख़ून की शुगर इस्तेमाल करते हैं।",
+    "show": [
+     {
+      "h3": "KYUN?",
+      "at": "@"
+     },
+     {
+      "h2": "MUSCLE: [SUGAR KHARCH]",
+      "at": "muscles"
+     }
+    ],
+    "pose2": [
+     "muscles",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "muscles"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Bas halki walk, daudna nahi. Dawai chal rahi ho, to pehle doctor se poochho.",
+    "tts": "बस हल्की वॉक, दौड़ना नहीं। दवाई चल रही हो, तो पहले डॉक्टर से पूछो।",
+    "show": [
+     {
+      "chip": "HALKI WALK, DAUDNA NAHI",
+      "c": "green",
+      "at": "@"
+     },
+     {
+      "h2": "DAWAI? [PEHLE DOCTOR]",
+      "at": "dawai"
+     }
+    ],
+    "broll": [
+     {
+      "close": "pehlwan-close-serious",
+      "at": "dawai",
+      "to": "doctor"
+     }
+    ],
+    "rest": 0.3
+   },
+   {
+    "id": "s6",
+    "pose": "stand",
+    "cap": "Aap khane ke baad walk karte ho ya sofa? Comment karo! Kasrat Lab follow karo!",
+    "tts": "आप खाने के बाद वॉक करते हो या सोफ़ा? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "WALK YA [SOFA?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ]
+ }
+}

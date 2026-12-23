@@ -64,7 +64,9 @@ def build(fmt, lines, L_of, end_of, EP, P, JS, CUES, W, H, z, start_k=0):
             enter = e.get("enter", "flash" if prev_cut else ENTERS[k % len(ENTERS)])
             if "img" in e:
                 name = f"br-{e['img']}.jpg"
-                if not os.path.exists(f"{P}/assets/{name}"): _cover(_src(EP, e["img"]), f"{P}/assets/{name}", W, H, 1.0)
+                src, dst = _src(EP, e["img"]), f"{P}/assets/{name}"
+                # remake when the picture changed (a placeholder swapped for the real one)
+                if not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(src): _cover(src, dst, W, H, 1.0)
                 body = (f'<img id="{bid}-i" class="bri" src="assets/{name}" alt=""><div class="brv" data-layout-ignore></div>')
                 move = e.get("move", MOVES[k % len(MOVES)]); d = t1 - t0 + 0.4
                 a, b = {"in": ("{scale:1.02}", "{scale:1.14}"), "out": ("{scale:1.16}", "{scale:1.03}"),

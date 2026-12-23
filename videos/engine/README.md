@@ -219,7 +219,8 @@ for part of the line; captions stay on top:
 - `img`: a story picture from the episode's `broll/` folder (or `engine/assets/broll/`), cover-cropped
   to the frame. It drifts slowly (`move`: in, out, left, right, up; by default they take turns).
   Make Short pictures 9:16 (action in the middle, captions sit at about 60% of the height) and
-  long-video pictures 16:9.
+  long-video pictures 16:9. The cropped copy in `<fmt>/assets/br-<img>.jpg` is made again whenever
+  the picture in `broll/` is newer, so a placeholder can be swapped for the real picture.
 - `close`: a close-up of the Pehlwan over a coloured ground with rays, punching in
   (`engine/assets/close/`: pehlwan-close-laugh, -shock, -serious, -facepalm, -ouch, -cold, -relief; add more with
   `add_close.py <name> <white-background png>`).

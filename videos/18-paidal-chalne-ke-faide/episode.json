@@ -1,0 +1,1142 @@
+{
+ "n": 18,
+ "slug": "18-paidal-chalne-ke-faide",
+ "topic": "Paidal chalne ke 5 faide (NHS): dil, sugar/wazan, mood/neend, haddiyan (weight-bearing), sardi ki dhoop (vitamin D); kitna (150 min, 10 min tez, talk test); sardi ke 4 niyam; 7 din ka plan",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "walking",
+    "cap": "Sirf paidal chalna... aur paanch bade faide? Suno, number paanch sab se mazedaar hai!",
+    "tts": "सिर्फ़ पैदल चलना... और पाँच बड़े फ़ायदे? सुनो, नंबर पाँच सब से मज़ेदार है!",
+    "show": [
+     {
+      "h1": "SIRF [CHALNA?]",
+      "xl": true,
+      "px": 150,
+      "at": "@"
+     },
+     {
+      "h1": "[5] BADE FAIDE",
+      "xl": true,
+      "at": "paanch"
+     }
+    ],
+    "fx": [
+     {
+      "face": "suno,",
+      "hold": 0.9
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "mota",
+    "cap": "Ek: dil mazboot. Do: faltu calories jalti hain, aur sugar ka khatra kam.",
+    "tts": "एक: दिल मज़बूत। दो: फ़ालतू कैलोरीज़ जलती हैं, और शुगर का ख़तरा कम।",
+    "show": [
+     {
+      "h2": "1. DIL [MAZBOOT]",
+      "at": "@"
+     },
+     {
+      "h2": "2. CALORIES [JALEIN]",
+      "at": "do:"
+     },
+     {
+      "chip": "SUGAR KA KHATRA KAM",
+      "c": "green",
+      "at": "sugar"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "belly",
+      "at": "calories",
+      "to": 1.15,
+      "ring": true
+     },
+     {
+      "poof": "sugar"
+     }
+    ],
+    "pose2": [
+     "sugar",
+     "flex"
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "side-talk",
+    "cap": "Teen: mood aur neend behtar. Chaar: tez chalna haddiyon ke liye bhi achha hai.",
+    "tts": "तीन: मूड और नींद बेहतर। चार: तेज़ चलना हड्डियों के लिए भी अच्छा है।",
+    "show": [
+     {
+      "h2": "3. MOOD + [NEEND]",
+      "at": "@"
+     },
+     {
+      "h2": "4. [HADDIYAN]",
+      "at": "chaar:"
+     }
+    ],
+    "broll": [
+     {
+      "img": "v-park-walk",
+      "at": "mood",
+      "to": "behtar."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "walking",
+    "cap": "Aur paanch: sardi ki dhoop mein chalo, to jism khud vitamin D banata hai!",
+    "tts": "और पाँच: सर्दी की धूप में चलो, तो जिस्म ख़ुद विटामिन डी बनाता है!",
+    "show": [
+     {
+      "h2": "5. SARDI KI [DHOOP]",
+      "at": "@"
+     },
+     {
+      "h1": "[VITAMIN D]",
+      "xl": true,
+      "px": 130,
+      "at": "vitamin"
+     }
+    ],
+    "broll": [
+     {
+      "img": "v-sun-walk",
+      "at": "sardi",
+      "to": "to"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "explaining",
+    "cap": "Kitna? Roz das minute tez walk se shuru karo. Itna tez ke baat kar sako, gaana nahi!",
+    "tts": "कितना? रोज़ दस मिनट तेज़ वॉक से शुरू करो। इतना तेज़ के बात कर सको, गाना नहीं!",
+    "show": [
+     {
+      "h1": "[10] MINUTE ROZ",
+      "at": "das"
+     },
+     {
+      "chip": "BAAT HAAN, GAANA NAHI!",
+      "c": "dark",
+      "at": "itna"
+     }
+    ],
+    "broll": [
+     {
+      "close": "pehlwan-close-laugh",
+      "at": "gaana"
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "pose": "pointing",
+    "cap": "Aap roz kitna chalte ho? Comment karo! Sardi ke niyam aur poora plan lambi video mein. Kasrat Lab follow karo!",
+    "tts": "आप रोज़ कितना चलते हो? कमेंट करो! सर्दी के नियम और पूरा प्लान लंबी वीडियो में। कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP ROZ [KITNA?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "next": "sardi"
+     },
+     {
+      "chip": "POORA PLAN: LAMBI VIDEO",
+      "c": "green",
+      "at": "poora"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ],
+  "cuts": {
+   "s1": [
+    0.0,
+    5.1
+   ],
+   "s2": [
+    5.61,
+    10.74
+   ],
+   "s3": [
+    11.39,
+    16.33
+   ],
+   "s4": [
+    16.91,
+    20.87
+   ],
+   "s5": [
+    21.4,
+    26.55
+   ],
+   "s6": [
+    27.31,
+    32.91
+   ]
+  }
+ },
+ "full": {
+  "chapters": [
+   {
+    "n": 0,
+    "pill": "KASRAT LAB",
+    "yt": "Shuruaat: sirf paidal chalna?"
+   },
+   {
+    "n": 1,
+    "title": "FAIDA 1-2: DIL, SUGAR",
+    "label": "HISSA 1",
+    "yt": "Faida 1 aur 2: dil, sugar aur wazan"
+   },
+   {
+    "n": 2,
+    "title": "FAIDA 3-4: MOOD, HADDIYAN",
+    "label": "HISSA 2",
+    "yt": "Faida 3 aur 4: mood, neend aur haddiyan"
+   },
+   {
+    "n": 3,
+    "title": "FAIDA 5: DHOOP",
+    "label": "HISSA 3",
+    "yt": "Faida 5: sardi ki dhoop aur vitamin D"
+   },
+   {
+    "n": 4,
+    "title": "KITNA AUR KAISE?",
+    "label": "HISSA 4",
+    "yt": "Kitna chalein, kitna tez, kaise"
+   },
+   {
+    "n": 5,
+    "title": "SARDI KE 4 NIYAM",
+    "label": "HISSA 5",
+    "yt": "Sardi mein walk ke 4 niyam, aur doctor kab"
+   },
+   {
+    "n": 6,
+    "title": "7 DIN KA PLAN",
+    "label": "AAKHIR MEIN",
+    "yt": "7 din ka walking plan"
+   }
+  ],
+  "lines": [
+   {
+    "id": "l01",
+    "pose": "walking",
+    "cap": "Na gym ki fees, na machine. Bas do joote, aur ghar ka darwaza. Phir bhi faide itne ke sun kar hairaan raho ge!",
+    "tts": "न जिम की फ़ीस, न मशीन। बस दो जूते, और घर का दरवाज़ा। फिर भी फ़ायदे इतने के सुन कर हैरान रहोगे!",
+    "show": [
+     {
+      "h1": "SIRF [PAIDAL CHALNA?]",
+      "xl": true,
+      "at": "@"
+     },
+     {
+      "sticker": "👟",
+      "at": "joote,"
+     },
+     {
+      "h2": "FAIDE [ITNE?]",
+      "at": "phir"
+     }
+    ],
+    "ch": 0,
+    "broll": [
+     {
+      "img": "br-shoes-door",
+      "at": "joote,",
+      "to": "darwaza."
+     }
+    ]
+   },
+   {
+    "id": "l02",
+    "pose": "explaining",
+    "cap": "NHS ke mutabiq, regular warzish karne walon mein jaldi maut ka khatra tees fisad tak kam hota hai. Aur sab se aasaan warzish? Chalna!",
+    "tts": "एन एच एस के मुताबिक़, रेगुलर वर्ज़िश करने वालों में जल्दी मौत का ख़तरा तीस फ़ीसद तक कम होता है। और सब से आसान वर्ज़िश? चलना!",
+    "show": [
+     {
+      "chip": "NHS",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "h1": "KHATRA [30%] TAK KAM",
+      "at": "tees"
+     },
+     {
+      "h2": "SAB SE AASAAN: [CHALNA!]",
+      "at": "aasaan"
+     }
+    ],
+    "ch": 0
+   },
+   {
+    "id": "l03",
+    "pose": "pointing",
+    "cap": "Aaj: paidal chalne ke paanch faide, kitna aur kaise chalna hai, aur sardi mein walk ke chaar niyam.",
+    "tts": "आज: पैदल चलने के पाँच फ़ायदे, कितना और कैसे चलना है, और सर्दी में वॉक के चार नियम।",
+    "show": [
+     {
+      "h3": "AAJ:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "5 FAIDE",
+        "paanch",
+        "ok"
+       ],
+       [
+        "KITNA, KAISE?",
+        "kitna",
+        "ok"
+       ],
+       [
+        "SARDI KE 4 NIYAM",
+        "sardi",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "ch": 0
+   },
+   {
+    "id": "l04",
+    "pose": "walking",
+    "cap": "Faida number ek: dil. NHS kehta hai, tez chalna dil ko sehatmand banata hai, aur stamina barhata hai.",
+    "tts": "फ़ायदा नंबर एक: दिल। एन एच एस कहता है, तेज़ चलना दिल को सेहतमंद बनाता है, और स्टैमिना बढ़ाता है।",
+    "show": [
+     {
+      "h2": "FAIDA 1: [DIL]",
+      "at": "@"
+     },
+     {
+      "chip": "STAMINA BARHE",
+      "c": "green",
+      "at": "stamina"
+     }
+    ],
+    "ch": 1,
+    "broll": [
+     {
+      "img": "br-park-brisk",
+      "at": "tez",
+      "to": "banata"
+     }
+    ]
+   },
+   {
+    "id": "l05",
+    "pose": "stand",
+    "cap": "Chalte waqt dil tez dhadakta hai. Aur roz ki ye halki mehnat, dil ki apni warzish ban jaati hai.",
+    "tts": "चलते वक़्त दिल तेज़ धड़कता है। और रोज़ की ये हल्की मेहनत, दिल की अपनी वर्ज़िश बन जाती है।",
+    "show": [
+     {
+      "h2": "DIL KI [WARZISH]",
+      "at": "roz"
+     }
+    ],
+    "ch": 1,
+    "act": [
+     [
+      "dhadakta",
+      "hop"
+     ]
+    ]
+   },
+   {
+    "id": "l06",
+    "pose": "mota",
+    "cap": "Faida do: sugar aur wazan. Tez chalne se faltu calories jalti hain, aur type 2 sugar ka khatra kam hota hai.",
+    "tts": "फ़ायदा दो: शुगर और वज़न। तेज़ चलने से फ़ालतू कैलोरीज़ जलती हैं, और टाइप टू शुगर का ख़तरा कम होता है।",
+    "show": [
+     {
+      "h2": "FAIDA 2: [SUGAR + WAZAN]",
+      "at": "@"
+     },
+     {
+      "chip": "SUGAR KA KHATRA KAM",
+      "c": "green",
+      "at": "type"
+     }
+    ],
+    "ch": 1,
+    "act": [
+     [
+      "jalti",
+      "flex"
+     ]
+    ]
+   },
+   {
+    "id": "l07",
+    "pose": "explaining",
+    "cap": "Aur khane ke baad das minute ki walk? Ek research mein sugar ke mareezon ki khane ke baad wali sugar, ausatan 12 fisad kam uthi.",
+    "tts": "और खाने के बाद दस मिनट की वॉक? एक रिसर्च में शुगर के मरीज़ों की खाने के बाद वाली शुगर, औसतन बारह फ़ीसद कम उठी।",
+    "show": [
+     {
+      "chip": "RESEARCH, 2016",
+      "c": "dark",
+      "at": "research"
+     },
+     {
+      "h1": "[12%] KAM",
+      "xl": true,
+      "at": "12"
+     }
+    ],
+    "ch": 1,
+    "broll": [
+     {
+      "img": "br-dinner-walk",
+      "at": "@",
+      "to": "walk?"
+     }
+    ]
+   },
+   {
+    "id": "l08",
+    "pose": "sitting",
+    "cap": "Faida teen: mood. Pareshani ho, mood kharab ho, to bahar thodi der chal ke dekho.",
+    "tts": "फ़ायदा तीन: मूड। परेशानी हो, मूड ख़राब हो, तो बाहर थोड़ी देर चल के देखो।",
+    "show": [
+     {
+      "h2": "FAIDA 3: [MOOD]",
+      "at": "@"
+     }
+    ],
+    "ch": 2,
+    "pose2": [
+     "bahar",
+     "walking"
+    ],
+    "broll": [
+     {
+      "img": "br-mood-walk",
+      "at": "thodi"
+     }
+    ]
+   },
+   {
+    "id": "l09",
+    "pose": "side-talk",
+    "cap": "NHS ke mutabiq, jismani harkat se mood, neend aur energy behtar hoti hai, aur stress ka khatra kam.",
+    "tts": "एन एच एस के मुताबिक़, जिस्मानी हरकत से मूड, नींद और एनर्जी बेहतर होती है, और स्ट्रेस का ख़तरा कम।",
+    "show": [
+     {
+      "items": [
+       [
+        "MOOD",
+        "mood,",
+        "ok"
+       ],
+       [
+        "NEEND",
+        "neend",
+        "ok"
+       ],
+       [
+        "ENERGY",
+        "energy",
+        "ok"
+       ],
+       [
+        "STRESS KAM",
+        "stress",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "ch": 2,
+    "broll": [
+     {
+      "img": "br-sleep-good",
+      "at": "@",
+      "to": "harkat"
+     }
+    ]
+   },
+   {
+    "id": "l10",
+    "pose": "stand",
+    "cap": "Faida chaar: haddiyan. Tez chalna weight-bearing warzish hai: jism ka wazan taangon par, aur haddiyon ko mazboot rehne mein madad.",
+    "tts": "फ़ायदा चार: हड्डियाँ। तेज़ चलना वेट बेयरिंग वर्ज़िश है: जिस्म का वज़न टांगों पर, और हड्डियों को मज़बूत रहने में मदद।",
+    "show": [
+     {
+      "h2": "FAIDA 4: [HADDIYAN]",
+      "at": "@"
+     },
+     {
+      "chip": "WEIGHT-BEARING",
+      "c": "dark",
+      "at": "weight-bearing"
+     }
+    ],
+    "ch": 2,
+    "fx": [
+     {
+      "grow": "legs",
+      "at": "taangon",
+      "to": 1.15,
+      "ring": true
+     }
+    ]
+   },
+   {
+    "id": "l11",
+    "pose": "pointing",
+    "cap": "Swimming aur cycling bhi achhi hain, magar weight-bearing nahi. Haddiyon ke liye chalna behtar hai.",
+    "tts": "स्विमिंग और साइकलिंग भी अच्छी हैं, मगर वेट बेयरिंग नहीं। हड्डियों के लिए चलना बेहतर है।",
+    "show": [
+     {
+      "sticker": "🏊",
+      "at": "swimming"
+     },
+     {
+      "chip": "HADDIYON KE LIYE: CHALNA",
+      "c": "green",
+      "at": "magar"
+     }
+    ],
+    "ch": 2
+   },
+   {
+    "id": "l12",
+    "pose": "walking",
+    "cap": "Faida paanch, sab se mazedaar: dhoop. Sardi ki narm dhoop mein chalo, to do kaam ek saath.",
+    "tts": "फ़ायदा पाँच, सब से मज़ेदार: धूप। सर्दी की नर्म धूप में चलो, तो दो काम एक साथ।",
+    "show": [
+     {
+      "h2": "FAIDA 5: [DHOOP]",
+      "at": "@"
+     },
+     {
+      "sticker": "☀️",
+      "at": "dhoop."
+     },
+     {
+      "chip": "DO KAAM EK SAATH",
+      "c": "green",
+      "at": "do"
+     }
+    ],
+    "ch": 3,
+    "rest": 0.5
+   },
+   {
+    "id": "l13",
+    "pose": "explaining",
+    "cap": "NHS ke mutabiq, jab dhoop seedhi jild par padti hai, to jism khud vitamin D banata hai. Aur ye haddiyon ke liye zaroori hai.",
+    "tts": "एन एच एस के मुताबिक़, जब धूप सीधी जिल्द पर पड़ती है, तो जिस्म ख़ुद विटामिन डी बनाता है। और ये हड्डियों के लिए ज़रूरी है।",
+    "show": [
+     {
+      "h1": "[VITAMIN D]",
+      "xl": true,
+      "at": "vitamin"
+     },
+     {
+      "chip": "HADDIYON KE LIYE ZAROORI",
+      "c": "green",
+      "at": "haddiyon"
+     }
+    ],
+    "ch": 3,
+    "broll": [
+     {
+      "img": "br-sun-walk",
+      "at": "dhoop",
+      "to": "padti"
+     }
+    ]
+   },
+   {
+    "id": "l14",
+    "pose": "stand",
+    "cap": "Magar dhoop mein ghanton nahi. Jild jalne lage, to saaye mein aa jao.",
+    "tts": "मगर धूप में घंटों नहीं। जिल्द जलने लगे, तो साये में आ जाओ।",
+    "show": [
+     {
+      "chip": "GHANTON NAHI",
+      "c": "red",
+      "at": "ghanton"
+     },
+     {
+      "h2": "JALE TO [SAAYE MEIN]",
+      "at": "jild"
+     }
+    ],
+    "ch": 3,
+    "act": [
+     [
+      "nahi.",
+      "shake"
+     ]
+    ],
+    "broll": [
+     {
+      "close": "pehlwan-close-ouch",
+      "at": "jild",
+      "to": "lage,"
+     }
+    ]
+   },
+   {
+    "id": "l15",
+    "pose": "thinking",
+    "cap": "Ab sawaal: kitna chalna kaafi hai? NHS kehta hai, hafte mein kam se kam 150 minute.",
+    "tts": "अब सवाल: कितना चलना काफ़ी है? एन एच एस कहता है, हफ़्ते में कम से कम एक सौ पचास मिनट।",
+    "show": [
+     {
+      "h2": "KITNA [KAAFI HAI?]",
+      "at": "@"
+     },
+     {
+      "h1": "[150] MINUTE",
+      "xl": true,
+      "at": "150"
+     },
+     {
+      "chip": "HAR HAFTE",
+      "c": "dark",
+      "at": "150"
+     }
+    ],
+    "ch": 4,
+    "pose2": [
+     "NHS",
+     "explaining"
+    ]
+   },
+   {
+    "id": "l16",
+    "pose": "explaining",
+    "cap": "Yaani roz tees minute, hafte mein paanch din. Mushkil lage? To roz sirf das minute se shuru karo.",
+    "tts": "यानी रोज़ तीस मिनट, हफ़्ते में पाँच दिन। मुश्किल लगे? तो रोज़ सिर्फ़ दस मिनट से शुरू करो।",
+    "show": [
+     {
+      "items": [
+       [
+        "ROZ 30 MINUTE",
+        "tees",
+        "ok"
+       ],
+       [
+        "HAFTE MEIN 5 DIN",
+        "paanch",
+        "ok"
+       ]
+      ]
+     },
+     {
+      "h1": "SHURU: [10 MINUTE]",
+      "at": "das"
+     }
+    ],
+    "ch": 4,
+    "broll": [
+     {
+      "img": "br-sofa-lazy",
+      "at": "mushkil",
+      "to": "lage?"
+     }
+    ]
+   },
+   {
+    "id": "l17",
+    "pose": "walking",
+    "cap": "Magar tehelna nahi, tez chalna. Kitna tez? Aisa ke baat kar sako, magar gaana na ga sako!",
+    "tts": "मगर टहलना नहीं, तेज़ चलना। कितना तेज़? ऐसा के बात कर सको, मगर गाना न गा सको!",
+    "show": [
+     {
+      "h2": "TEHELNA NAHI, [TEZ!]",
+      "at": "@"
+     },
+     {
+      "chip": "BAAT HAAN, GAANA NAHI!",
+      "c": "dark",
+      "at": "aisa"
+     }
+    ],
+    "ch": 4,
+    "broll": [
+     {
+      "img": "br-talk-test",
+      "at": "baat",
+      "to": "sako,"
+     },
+     {
+      "close": "pehlwan-close-laugh",
+      "at": "gaana"
+     }
+    ]
+   },
+   {
+    "id": "l18",
+    "pose": "explaining",
+    "cap": "Andaza: ek ghante mein taqreeban paanch kilometer ki raftaar. Saans tez, magar phoole nahi.",
+    "tts": "अंदाज़ा: एक घंटे में तक़रीबन पाँच किलोमीटर की रफ़्तार। साँस तेज़, मगर फूले नहीं।",
+    "show": [
+     {
+      "h1": "[5 KM] GHANTA",
+      "at": "paanch"
+     },
+     {
+      "chip": "SAANS TEZ, PHOOLE NAHI",
+      "c": "green",
+      "at": "saans"
+     }
+    ],
+    "ch": 4,
+    "pose2": [
+     "saans",
+     "walking"
+    ]
+   },
+   {
+    "id": "l19",
+    "pose": "stand",
+    "cap": "Kamar seedhi, nazar saamne, baazu aaraam se jhulte hue, aur aaraam wale joote.",
+    "tts": "कमर सीधी, नज़र सामने, बाज़ू आराम से झूलते हुए, और आराम वाले जूते।",
+    "show": [
+     {
+      "items": [
+       [
+        "KAMAR SEEDHI",
+        "kamar",
+        "ok"
+       ],
+       [
+        "NAZAR SAAMNE",
+        "nazar",
+        "ok"
+       ],
+       [
+        "BAAZU JHULEIN",
+        "baazu",
+        "ok"
+       ],
+       [
+        "ACHHE JOOTE",
+        "joote.",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "ch": 4,
+    "broll": [
+     {
+      "img": "br-park-brisk",
+      "at": "baazu",
+      "to": "hue,"
+     }
+    ]
+   },
+   {
+    "id": "l20",
+    "pose": "akda",
+    "cap": "Ab sardi ke chaar niyam. Ek: shuru ke paanch minute aahista chalo. Jism garam ho jaye, phir raftaar barhao.",
+    "tts": "अब सर्दी के चार नियम। एक: शुरू के पाँच मिनट आहिस्ता चलो। जिस्म गरम हो जाए, फिर रफ़्तार बढ़ाओ।",
+    "show": [
+     {
+      "h2": "NIYAM 1: [PEHLE AAHISTA]",
+      "at": "ek:"
+     },
+     {
+      "chip": "PHIR RAFTAAR",
+      "c": "green",
+      "at": "phir"
+     }
+    ],
+    "ch": 5,
+    "pose2": [
+     "garam",
+     "walking"
+    ],
+    "fx": [
+     {
+      "poof": "garam"
+     }
+    ],
+    "broll": [
+     {
+      "img": "br-warmup",
+      "at": "shuru",
+      "to": "chalo."
+     }
+    ]
+   },
+   {
+    "id": "l21",
+    "pose": "side-talk",
+    "cap": "Do: kapdon ki kai tehen pehno. Garmi lage to ek utaar lo. Topi aur dastane bhi.",
+    "tts": "दो: कपड़ों की कई तहें पहनो। गर्मी लगे तो एक उतार लो। टोपी और दस्ताने भी।",
+    "show": [
+     {
+      "h2": "NIYAM 2: [TEHEN]",
+      "at": "@"
+     },
+     {
+      "sticker": "🧤",
+      "at": "dastane"
+     }
+    ],
+    "ch": 5,
+    "broll": [
+     {
+      "img": "br-layers",
+      "at": "kapdon",
+      "to": "lo."
+     }
+    ]
+   },
+   {
+    "id": "l22",
+    "pose": "pointing",
+    "cap": "Teen: dhoop ke waqt chalo. Subah ki gehri dhund aur andhere se, din ki dhoop behtar.",
+    "tts": "तीन: धूप के वक़्त चलो। सुबह की गहरी धुंध और अंधेरे से, दिन की धूप बेहतर।",
+    "show": [
+     {
+      "h2": "NIYAM 3: [DHOOP KA WAQT]",
+      "at": "@"
+     },
+     {
+      "sticker": "🌫️",
+      "at": "dhund"
+     }
+    ],
+    "ch": 5,
+    "broll": [
+     {
+      "close": "pehlwan-close-cold",
+      "at": "subah",
+      "to": "andhere"
+     }
+    ]
+   },
+   {
+    "id": "l23",
+    "pose": "surprised",
+    "cap": "Chaar: smog. Jab hawa bohat kharab ho, to bahar lambi tez walk nahi. Ghar ke andar ya kisi bade hall mein chalo.",
+    "tts": "चार: स्मॉग। जब हवा बहुत ख़राब हो, तो बाहर लंबी तेज़ वॉक नहीं। घर के अंदर या किसी बड़े हॉल में चलो।",
+    "show": [
+     {
+      "h2": "NIYAM 4: [SMOG]",
+      "at": "@"
+     },
+     {
+      "chip": "ANDAR CHALO",
+      "c": "green",
+      "at": "ghar"
+     }
+    ],
+    "ch": 5,
+    "broll": [
+     {
+      "img": "br-smog",
+      "at": "hawa",
+      "to": "nahi."
+     }
+    ]
+   },
+   {
+    "id": "l24",
+    "pose": "explaining",
+    "cap": "Aur lambi walk ho, to paani ki bottle saath rakho.",
+    "tts": "और लंबी वॉक हो, तो पानी की बोतल साथ रखो।",
+    "show": [
+     {
+      "sticker": "💧",
+      "at": "paani"
+     }
+    ],
+    "ch": 5,
+    "broll": [
+     {
+      "img": "br-water",
+      "at": "paani"
+     }
+    ]
+   },
+   {
+    "id": "l25",
+    "pose": "pointing",
+    "cap": "Dil ki beemari, saans ka masla, ya ghutnon mein dard ho, to shuru karne se pehle doctor se pooch lo.",
+    "tts": "दिल की बीमारी, साँस का मसला, या घुटनों में दर्द हो, तो शुरू करने से पहले डॉक्टर से पूछ लो।",
+    "show": [
+     {
+      "chip": "DIL? SAANS? GHUTNE?",
+      "c": "red",
+      "at": "@"
+     },
+     {
+      "h2": "PEHLE [DOCTOR]",
+      "at": "doctor"
+     }
+    ],
+    "ch": 5,
+    "broll": [
+     {
+      "close": "pehlwan-close-serious",
+      "at": "shuru",
+      "to": "pooch"
+     }
+    ]
+   },
+   {
+    "id": "l26",
+    "pose": "walking",
+    "cap": "To ye raha plan. Pehle teen din: roz das minute tez walk, khane ke baad.",
+    "tts": "तो ये रहा प्लान। पहले तीन दिन: रोज़ दस मिनट तेज़ वॉक, खाने के बाद।",
+    "show": [
+     {
+      "h2": "PEHLE [3 DIN]",
+      "at": "pehle"
+     },
+     {
+      "chip": "ROZ 10 MINUTE",
+      "c": "green",
+      "at": "roz"
+     }
+    ],
+    "ch": 6,
+    "broll": [
+     {
+      "img": "br-after-food",
+      "at": "walk,",
+      "to": "baad."
+     }
+    ]
+   },
+   {
+    "id": "l27",
+    "pose": "flex",
+    "cap": "Agle chaar din: bees minute. Aur agle hafte se: roz tees minute, paanch din.",
+    "tts": "अगले चार दिन: बीस मिनट। और अगले हफ़्ते से: रोज़ तीस मिनट, पाँच दिन।",
+    "show": [
+     {
+      "items": [
+       [
+        "4 DIN: 20 MINUTE",
+        "bees",
+        "ok"
+       ],
+       [
+        "PHIR: 30 MINUTE, 5 DIN",
+        "tees",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "ch": 6
+   },
+   {
+    "id": "l28",
+    "pose": "stand",
+    "cap": "Aur lift ki jagah seedhiyan, qareeb ki dukaan paidal. Har kadam kaam aata hai.",
+    "tts": "और लिफ़्ट की जगह सीढ़ियाँ, क़रीब की दुकान पैदल। हर क़दम काम आता है।",
+    "show": [
+     {
+      "h2": "HAR KADAM [KAAM AATA HAI]",
+      "at": "har"
+     }
+    ],
+    "ch": 6,
+    "broll": [
+     {
+      "img": "br-stairs",
+      "at": "lift",
+      "to": "paidal."
+     }
+    ]
+   },
+   {
+    "id": "l29",
+    "pose": "pointing",
+    "cap": "Aap roz kitne minute chalte ho?",
+    "tts": "आप रोज़ कितने मिनट चलते हो?",
+    "show": [
+     {
+      "h2": "AAP ROZ [KITNA?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT MEIN BATAO",
+      "c": "green",
+      "at": "kitne"
+     }
+    ],
+    "ch": 6,
+    "rest": 0.4
+   },
+   {
+    "id": "l30",
+    "pose": "flex",
+    "cap": "Kasrat Lab ko subscribe karo. Chalte raho, fit raho!",
+    "tts": "कसरत लैब को सब्सक्राइब करो। चलते रहो, फ़िट रहो!",
+    "show": [
+     {
+      "cta": "subscribe",
+      "at": "kasrat"
+     },
+     {
+      "h2": "CHALTE RAHO, [FIT RAHO!]",
+      "at": "chalte"
+     }
+    ],
+    "ch": 6
+   }
+  ],
+  "cuts": {
+   "l05": [
+    null,
+    38.87
+   ],
+   "l06": [
+    39.64,
+    null
+   ],
+   "l23": [
+    null,
+    84.01
+   ],
+   "l24": [
+    84.6,
+    88.12
+   ],
+   "l25": [
+    88.83,
+    null
+   ]
+  }
+ },
+ "thumbs": {
+  "A": {
+   "name": "A-paidal-5-faide",
+   "l1": "ROZ PAIDAL CHALO",
+   "l2": "5 BADE FAIDE",
+   "stamp": "10 MINUTE SE",
+   "sub": "DIL, SUGAR, MOOD, HADDIYAN, DHOOP",
+   "pose": "walking",
+   "prop": "👟"
+  },
+  "B": {
+   "name": "B-baithe-vs-chale",
+   "left": "SIRF BAITHE RAHE",
+   "left_tag": "SOFA",
+   "left_pose": "sitting",
+   "left_prop": "🛋️",
+   "right": "ROZ PAIDAL CHALE",
+   "right_tag": "5 FAIDE",
+   "right_pose": "walking"
+  },
+  "C": {
+   "name": "C-5-faide",
+   "num": "5",
+   "top": "PAIDAL CHALNE KE",
+   "word": "FAIDE",
+   "chip": "SARDI KI DHOOP MEIN WALK",
+   "sub": "KITNA, KAISE, 4 NIYAM",
+   "pose": "walking"
+  }
+ },
+ "upload": {
+  "short": {
+   "title": "Roz Paidal Chalne Ke 5 Faide 🚶 Number 5 Sardi Wala! #shorts",
+   "description": "Sirf paidal chalna, aur 5 bade faide:\n1️⃣ Dil mazboot (NHS: tez chalna dil ko sehatmand banata hai)\n2️⃣ Faltu calories jalti hain, type 2 sugar ka khatra kam\n3️⃣ Mood aur neend behtar\n4️⃣ Tez chalna haddiyon ke liye achha (weight-bearing warzish)\n5️⃣ Sardi ki dhoop mein chalo, to jism khud vitamin D banata hai ☀️\n\nKitna? Roz 10 minute tez walk se shuru karo. Itna tez ke baat kar sako, magar gaana na ga sako!\n\nSardi mein walk ke 4 niyam aur 7 din ka plan lambi video mein.\n\n📚 Source: NHS (Walking for health, Benefits of exercise, Osteoporosis prevention, Vitamin D).\n\nYe aam maloomat hai, ilaaj nahi. Dil ki beemari, saans ka masla ya ghutnon mein dard ho to pehle doctor se poochein.",
+   "hashtags": [
+    "#shorts",
+    "#walking",
+    "#paidalchalna",
+    "#kasratlab"
+   ],
+   "tags": [
+    "paidal chalne ke fayde",
+    "walking ke fayde",
+    "walking karne ke fayde",
+    "roj walk karne ke fayde",
+    "brisk walking ke fayde",
+    "subah walking karne ke fayde",
+    "walking ke fayde in urdu",
+    "sardi mein walk",
+    "vitamin d dhoop",
+    "kasrat lab"
+   ],
+   "pinned": "Aap roz kitne minute chalte ho? 🚶 Neeche likho 👇"
+  },
+  "full": {
+   "title": "Paidal Chalne Ke 5 Fayde | Roz Kitna Chalein? Sardi Mein Walk Ke 4 Niyam | Kasrat Lab",
+   "intro": "Na gym ki fees, na machine: bas do joote. Is video mein: paidal chalne ke 5 faide (NHS ke mutabiq), roz kitna aur kitna tez chalna hai, sardi mein walk ke 4 niyam, aur 7 din ka aasaan plan.",
+   "points": [
+    "Faida 1, dil: NHS ke mutabiq tez chalna dil ko sehatmand banata hai aur stamina barhata hai",
+    "Faida 2, sugar aur wazan: tez chalne se faltu calories jalti hain, type 2 sugar ka khatra kam hota hai; ek research (2016) mein type 2 sugar ke mareezon ki khane ke baad ki sugar, har khane ke baad 10 minute walk se, din mein ek baar 30 minute walk ke muqable ausatan 12% kam uthi",
+    "Faida 3, mood: jismani harkat se mood, neend aur energy behtar hoti hai, stress ka khatra kam (NHS)",
+    "Faida 4, haddiyan: tez chalna weight-bearing warzish hai; swimming aur cycling achhi hain magar weight-bearing nahi",
+    "Faida 5, dhoop: dhoop seedhi jild par pade to jism khud vitamin D banata hai, jo haddiyon ke liye zaroori hai; ghanton nahi, jild jale to saaye mein",
+    "Kitna: hafte mein kam se kam 150 minute (roz 30 minute, 5 din); mushkil lage to roz 10 minute se shuru",
+    "Kitna tez: baat kar sako magar gaana na ga sako; taqreeban 5 km/ghanta; kamar seedhi, nazar saamne, baazu jhulte hue, achhe joote",
+    "Sardi ke 4 niyam: pehle 5 minute aahista; kapdon ki tehen, topi, dastane; dhoop ke waqt chalo; smog ho to andar chalo; lambi walk par paani saath",
+    "7 din ka plan: 3 din roz 10 minute (khane ke baad), 4 din 20 minute, phir roz 30 minute, hafte mein 5 din; lift ki jagah seedhiyan"
+   ],
+   "sources": "NHS: Walking for health (tez walk: stamina, faltu calories, dil sehatmand; roz 10 minute tez walk; tez walk taqreeban 3 mile/ghanta, baat kar sako magar gaana na ga sako). NHS: Benefits of exercise (dil, stroke, type 2 sugar ka khatra kam; jaldi maut ka khatra 30% tak kam; mood, neend, energy behtar, stress kam). NHS: Physical activity guidelines for adults aged 19 to 64 (hafte mein 150 minute). NHS: Osteoporosis, prevention (tez chalna weight-bearing warzish; swimming aur cycling nahi). NHS: Vitamin D (dhoop seedhi jild par padne se jism vitamin D banata hai). Reynolds et al., Diabetologia 2016 (type 2 sugar ke 41 mareez: har khane ke baad 10 minute walk, din mein ek baar 30 minute walk ke muqable, khane ke baad ki sugar ausatan 12% kam). US EPA AirNow: Air Quality Index guide (hawa kharab ho to bahar lambi tez warzish kam karein).",
+   "hashtags": [
+    "#walking",
+    "#paidalchalna",
+    "#fitness",
+    "#kasratlab"
+   ],
+   "tags": [
+    "paidal chalne ke fayde",
+    "पैदल चलने के फायदे",
+    "walking ke fayde",
+    "walking karne ke fayde",
+    "walking ke fayde in urdu",
+    "roj walk karne ke fayde",
+    "brisk walking ke fayde",
+    "subah walking karne ke fayde",
+    "kitna paidal chalna chahiye",
+    "sardi mein walk",
+    "walking for weight loss",
+    "kasrat lab"
+   ],
+   "pinned": "Aap roz kitne minute chalte ho? 🚶 Aur kal se 10 minute ki walk kaun shuru karega? Neeche likho 👇",
+   "prev": {
+    "n": 16,
+    "about": "Sardi mein akda hua jism: gardan aur kamar ki 3 halki stretch"
+   },
+   "ask": "Aap roz kitne minute chalte ho? Comment mein batao!",
+   "playlist": "Ghar Par Workout"
+  }
+ }
+}
