@@ -166,6 +166,18 @@ on the divider. A split line has no `show` list (put `[]`).
   a normal line with the meaning, "Myth busted!", and an end on a comment question plus
   "Agla sawaal: …? Kasrat Lab follow karo!" (the next Short of the series answers it).
 
+### Short length and first ground (Dec 23 analytics)
+
+Every Short stalled near 1,200 views, and only about 1 viewer in 1,500 subscribed. From Dec 24 a Short is
+**20-25 s**: 4-5 short lines, about 50-58 spoken (Devanagari `tts`) words at this voice's ~0.4 s a word.
+build_short.py warns when a Short (not a loop reel) runs past 27 s. Put a body change (`fx` grow / thin /
+poof) in the first line, so something happens in the first 2 seconds.
+
+`"ground0": 0-4` in episode.json picks the first scene's ground; the rest follow in turn from
+yellow, blue, orange, purple, red (`#FFC531 #2B9BF0 #FF6B2C #8B5CF6 #F2545B`). The first frame is the
+Short's cover on the Shorts shelf, so give each new Short a different `ground0` from the one before.
+Episodes without it keep the old yellow / blue / orange turn. A line's `"ground"` still overrides its scene.
+
 ### Loop reel (one line that replays)
 
 `"loop": true` in episode.json makes a reel of one short line (e.g. only "Gym jao!"): the four-pose rule is

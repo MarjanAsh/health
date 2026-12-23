@@ -1,9 +1,9 @@
 # Kasrat Lab: 30 videos ka plan 📅
 
-**Roz 2 Shorts (30-35 second): dopahar 1-2 baje aur raat 7-9 baje (Pakistan time). Lambi video sirf Peer, Budh aur Juma ko.** (14 December ki analytics ke baad: Shorts ko 700-1,200 views, lambi videos ko taqreeban 0.) Kuch Shorts akele upload hote hain: un mein lambi video ka zikr nahi hota.
+**Roz 2 Shorts (20-25 second): dopahar 1-2 baje aur raat 7-9 baje (Pakistan time). Lambi video sirf Juma ko, jab tak 100 subscriber na ho jayein.** (23 December ki analytics: har Short ~1,200 views par ruk jata hai, 17.7K views par sirf ~11 naye subscriber, lambi videos ko 2-13 views. Is liye Shorts chhote, pehle 2 second mein body badle, har Short ka pehla rang alag, aur "Pehlwan Challenge" series taake log follow karein.) Kuch Shorts akele upload hote hain: un mein lambi video ka zikr nahi hota.
 Koi bhi video banwani ho to mujhe bas likhein, misaal: **"Video 2 banao"**.
 Kaunsi video chali, ye [ANALYTICS.md](ANALYTICS.md) mein likha hai; agla topic aur title chunne se pehle wahan dekhein.
-Har topic ka **Short** (khara, 40 second) aur **lambi video** (16:9, 3-4 minute, chapters ke saath) dono banenge:
+Har topic ka **Short** (khara, 20-25 second) aur **lambi video** (16:9, 3-4 minute, chapters ke saath) dono banenge:
 script, awaaz, animation, thumbnail aur upload ka text main tayyar karunga.
 
 ## Hafte ka pattern
@@ -66,9 +66,9 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 | 18b | ✅ Sirf Short (akela): khana kha ke seedha sofa ya 10 minute walk? Reynolds et al., Diabetologia 2016 (New Zealand, type 2 sugar ke 41 mareez): khane ke baad 10 minute walk se khane ke baad ki sugar ausatan 12% kam, raat ke khane ke baad 22%; halki walk, dawai ho to doctor | "Khana kha ke seedha sofa par? Ruko!" |
 | 19 | Core mazboot karne ki 3 exercises | "Pet ke muscles mazboot, kamar seedhi!" |
 | 20 | Sirf cardio kaafi nahi | "Sirf daudte ho? Muscles bhi chahiye!" |
-| 21 | 1 minute jumping jacks challenge | "1 minute, kitne jumping jacks? Comment karo!" |
+| 21 | 1 minute jumping jacks challenge (ab Pehlwan Challenge #2 mein) | "1 minute, kitne jumping jacks? Comment karo!" |
 | 22 | Dumbbell nahi? Paani ki bottle lo | "Ghar mein dumbbell nahi? Fridge kholo!" |
-| 23 | 30 second wall sit challenge | "Deewar ke saath 30 second? Asaan lagta hai!" |
+| 23 | 30 second wall sit challenge (ab Pehlwan Challenge #1 mein) | "Deewar ke saath 30 second? Asaan lagta hai!" |
 | 24 | Hafte mein kitni exercise chahiye? | "Roz gym zaroori? Asal jawab suno!" |
 | 25 | Sachi kahani: James Lind aur nimbu, samundar ke beemar mallah (1747) | "Mallah mar rahe the... ilaaj ek nimbu tha?" |
 | 26 | Exercise ke baad kya khayein (anda, daal, dahi, chana) | "Workout ke baad samosa? Nahi bhai!" |
@@ -77,6 +77,21 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 | 29 | Kam neend = zyada bhook | "Raat ko kam soye? Kal zyada khaoge!" |
 | 30 | Protein sirf body builders ke liye? | "Protein? Wo to pehlwanon ke liye hai... ghalat!" |
 | 31 | Aap ke sawalon ke jawab | "Aap ne poocha, Kasrat Lab ne jawab diya!" |
+
+## Pehlwan Challenge (series, 23 Dec se)
+
+Taake log agle hisse ke liye **follow** karein. Har doosre din (December ki taaq tareekhein: 25, 27, 29...) Short B ek challenge hoga;
+juft tareekhon par Myth Busted. Har challenge 20-25 second: shuru mein "Pehlwan Challenge #N", ek aasaan, mehfooz harkat, Pehlwan khud
+kar ke dikhaye (body badle), sahi tareeqa ek line mein, aakhir mein "Kitna kiya? Comment karo! Agla challenge parson, follow karo taake miss na ho!"
+Folder `pcNN-...`, n 400+NN, sirf "short". Har ek ka tareeqa aur hifazat ki baat (NHS ya kisi pakke source se) banate waqt check hogi.
+
+| # | Challenge | Shuru ki line (hook) |
+|---|---|---|
+| PC1 | 30 second wall sit (deewar ke saath kursi jaisa baithna) | "Pehlwan Challenge #1: deewar, 30 second. Kar ke dikhao!" |
+| PC2 | 1 minute mein kitne jumping jacks? | "Pehlwan Challenge #2: 1 minute, kitne jumping jacks?" |
+| PC3 | 20 second plank, kamar seedhi | "Pehlwan Challenge #3: 20 second plank. Kamar na gire!" |
+| PC4 | Ek taang par 30 second khade raho (balance) | "Pehlwan Challenge #4: ek taang, 30 second. Hilna mana hai!" |
+| PC5 | 10 squat, har ek 3 second mein neeche | "Pehlwan Challenge #5: 10 squat, magar dheere!" |
 
 ## Baad mein (khana aur sehat)
 
@@ -91,7 +106,9 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 ## Har video ke liye ye niyam
 
 - **Pehle 2 second mein hook:** sawal ya hairat wali baat.
-- **Short: 30 se 45 second:** chhoti video poori dekhi jati hai, aur YouTube aisi videos aage badhata hai.
+- **Short: 20 se 25 second** (23 Dec se; pehle 30-35 tha): 4-5 chhoti lines. Chhoti video poori dekhi jati hai, aur YouTube aisi videos aage badhata hai.
+- **Pehle 2 second mein body badle** (pet phoole, patla se taaqatwar "poof"): aap ke sab se achhe Shorts isi style ke the.
+- **Har Short ka pehla frame alag rang ka** (peela, neela, narangi, jamni, laal; engine: `ground0`), kyunke Shorts shelf par sab peele ek jaise lagte the.
 - **Lambi video: 3 se 5 minute:** pehle 20 second mein wada ("aakhir mein hafte ka plan"), phir chapters, aakhir mein khulasa.
 - **Aakhir mein:** "Kasrat Lab ko follow karo!"
 - **Sirf sahi maloomat:** koi jhoota daawa nahi, aur har description mein doctor wali line.

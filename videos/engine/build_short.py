@@ -43,11 +43,15 @@ if ep.get("autoface", True):
         next(l for l in lines if l["id"] == lid).setdefault("fx", []).append({"face": word, "scale": 1.7, "hold": 1.1, "auto": True})
 v = {l["id"]: round(T[l["id"]]["start"] + T[l["id"]]["speech"][0], 3) for l in lines}
 
-GROUNDS = ["#FFC531", "#2B9BF0", "#FF6B2C"]
+# grounds in turn; "ground0" (0-4) picks the first one, so a Short's first frame (its cover on the
+# Shorts shelf) need not be yellow like the one before it. Old episodes have none and stay as they were.
+GROUNDS = ["#FFC531", "#2B9BF0", "#FF6B2C", "#8B5CF6", "#F2545B"]
+G0 = ep.get("ground0")
 scenes = []
 for k, l in enumerate(lines):
     s = 0.0 if k == 0 else v[l["id"]] - 0.12 - TR
-    scenes.append({"id": l["id"], "pose": l["pose"], "g": l.get("ground", GROUNDS[k % 3]), "start": round(s, 3), "split": l.get("split")})
+    g = GROUNDS[k % 3] if G0 is None else GROUNDS[(G0 + k) % len(GROUNDS)]
+    scenes.append({"id": l["id"], "pose": l["pose"], "g": l.get("ground", g), "start": round(s, 3), "split": l.get("split")})
 for k, s in enumerate(scenes):
     s["end"] = round(scenes[k + 1]["start"] + TR, 3) if k + 1 < len(scenes) else TOTAL
 
@@ -312,5 +316,7 @@ page = f'''<!doctype html>
 </html>'''
 open(f"{P}/index.html", "w").write(page)
 json.dump(sorted(CUES), open(f"{P}/sfx-cues-plan.json", "w"), indent=0)
+# Dec 23 analytics: every Short stalled near 1,200 views; aim at 20-25 s so more people watch to the end
+if TOTAL > 27 and not ep.get("loop"): print(f"  warning: the Short is {TOTAL:.1f} s; aim at 20-25 s (cut words or lines)")
 print("short: total", TOTAL, "scenes", len(scenes), "groups", len(groups), "cues", len(CUES), "cutaways", len(BR_SPANS),
       "face zooms", sum(1 for l in lines for e in l.get("fx", []) if "face" in e))
