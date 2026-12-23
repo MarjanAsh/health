@@ -3,6 +3,29 @@
 Har dafa jab aap YouTube Studio ka screenshot bhejein, main yahan number likh deta hoon.
 Rozana video banane se pehle main ye file dekhta hoon, taake wahi cheez zyada banayi jaye jo chal rahi hai.
 
+## 23 December 2026, shaam 6:20 (Pakistan time)
+
+**Channel:** **13 subscriber** (10 Dec ko 5 thay). Pichle 28 din: **17.7K views**, **53.9 ghante** watch time.
+Graph: ~9 Dec se views shuru, roz lagbhag 1,200-1,600; ~18 Dec ko sab se zyada (~2,600), 22 Dec ko ~1,300.
+
+| Video | Kis tarah ki | Views | Likes | Note |
+|---|---|---|---|---|
+| Thand Mein Exercise Se Pehle Warm Up (Video 9 ka Short) | Short | **1.4K** | | 28 din ka sab se zyada dekha gaya |
+| Patli Taangein... (10d) | Short | ~1K+ | | Top content mein doosra (number kata hua) |
+| Kamar Dard Mein... (16b) | Short | **1.2K** | 9 | |
+| Subah Uthte Hi... jism akda hua (Video 16 ka Short) | Short | **1.1K** | 5 | |
+| Qaidi Camp Mein Bani Ye Warzish (17, Pilates) | Short | 58 (9 minute), phir 80 | 0 | 1 comment; shaam ~6:10 upload hua |
+| Gardan Akad Jaye To Kya Kare? (Video 16, lambi) | Lambi | **13** (1 din 2 ghante) | 0 | 1 comment |
+| Tond Kaise Kam Kare? Rafiq Chacha (Video 7, lambi) | Lambi | **2** | 0 | Videos list mein Video 16 ke baad seedha ye hai: Video 9, 10, 15 ki lambi shayad upload nahi huin |
+
+### Kya seekha
+
+- **Har Short ~1,100-1,400 par ruk jata hai.** Koi Short ab tak 1.5K se aage nahi gaya. YouTube pehle chhote group ko dikhata hai; aage tab bhejta hai jab log kam swipe karein. Asal wajah "Viewed vs swiped away" aur "Average percentage viewed" se pata chalegi (abhi nahi mila).
+- **Subscriber bohat kam bante hain:** 17.7K views par sirf ~11 naye (lagbhag har 1,500 views par 1).
+- **Likes ghat gaye:** shuru ke Shorts mein ~1.6% (13/822), ab 0.4-0.75% (5/1.1K, 9/1.2K).
+- **Lambi videos abhi nahi chal rahin** (13 aur 2 views). Mehnat sab se zyada, views sab se kam.
+- Body badalne wale aur sardi/dard wale Shorts sab se achhe chale (warm-up 1.4K, kamar dard 1.2K, 10c 1.3K).
+
 ## 11 December 2026, subah 11:43 (Pakistan time)
 
 | Video | Kis tarah ki | Views | Likes | Note |
