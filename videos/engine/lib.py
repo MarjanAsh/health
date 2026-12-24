@@ -281,7 +281,7 @@ SPLIT_C = ("#FF6B2C", "#2B9BF0")   # a split scene's halves: left, right
 def split_html(L, sp):
     """A split-screen comparison (Shorts): two halves, each with a label, an icon in a circle, a
     number that counts up on its word and a unit; a badge between the numbers; an optional stamp.
-    sp: {"L": {"label", "icon" (emoji or css:white / css:yolk / css:egg / css:ghee / css:oil / css:almond), "val" (said in the line, or "?"),
+    sp: {"L": {"label", "icon" (emoji or css:white / css:yolk / css:egg / css:ghee / css:oil / css:almond / css:gud / css:cheeni), "val" (said in the line, or "?"),
     "unit", "at", "c"}, "R": {...}, "mid": "VS", "mid_at": word, "stamp": text, "stamp_at": word}"""
     i = L.nid(); cap = L.l["cap"]; out = []
     for k, side in enumerate(("L", "R")):

@@ -155,7 +155,7 @@ on the divider. A split line has no `show` list (put `[]`).
           "mid": "VS", "mid_at": "aur", "stamp": "MYTH", "stamp_at": "busted!"}
 ```
 
-- `icon`: any emoji, or a drawn icon `css:white`, `css:yolk`, `css:egg`, `css:ghee` (jar), `css:oil` (bottle), `css:almond` (add more in short.css `.spi`).
+- `icon`: any emoji, or a drawn icon `css:white`, `css:yolk`, `css:egg`, `css:ghee` (jar), `css:oil` (bottle), `css:almond`, `css:gud` (jaggery lump), `css:cheeni` (two sugar cubes) (add more in short.css `.spi`).
 - `val`: the number as said in the caption (the build stops if the line does not say it); `"?"` for a hook.
   Decimals count up with the same decimals ("3.6").
 - Halves default to orange (left) and blue (right); `c` changes one. A label longer than 8 letters

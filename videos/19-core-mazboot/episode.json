@@ -1,0 +1,167 @@
+{
+ "n": 19,
+ "slug": "19-core-mazboot",
+ "ground0": 4,
+ "topic": "Sirf Short (standalone): core mazboot karne ki 3 exercises bina saman: plank, bridge, bird dog (Harvard Health)",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "mota",
+    "cap": "Pet dheela, kamar kamzor? Core mazboot karo! Teen exercise, bina saman!",
+    "tts": "पेट ढीला, कमर कमज़ोर? कोर मज़बूत करो! तीन एक्सरसाइज़, बिना सामान!",
+    "show": [
+     {
+      "h1": "PET [DHEELA?]",
+      "xl": true,
+      "px": 150,
+      "at": "@"
+     },
+     {
+      "h1": "[3] CORE EXERCISE",
+      "xl": true,
+      "at": "teen"
+     },
+     {
+      "chip": "BINA SAMAN",
+      "c": "green",
+      "at": "bina"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "belly",
+      "at": "dheela,",
+      "to": 1.15,
+      "ring": true
+     },
+     {
+      "poof": "core"
+     }
+    ],
+    "pose2": [
+     "core",
+     "flex"
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "plank",
+    "cap": "Ek: plank. Kohniyan kandhon ke neeche, kamar seedhi, jaise lakdi ka takhta!",
+    "tts": "एक: प्लैंक। कोहनियाँ कंधों के नीचे, कमर सीधी, जैसे लकड़ी का तख़्ता!",
+    "show": [
+     {
+      "h2": "1. [PLANK]",
+      "at": "@"
+     },
+     {
+      "chip": "KOHNI KANDHE KE NEECHE",
+      "c": "dark",
+      "at": "kohniyan"
+     },
+     {
+      "chip": "KAMAR SEEDHI",
+      "c": "green",
+      "at": "kamar"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "explaining",
+    "cap": "Do: bridge. Let kar kooley upar, kandhon se ghutnon tak seedhi lakeer.",
+    "tts": "दो: ब्रिज। लेट कर कूल्हे ऊपर, कंधों से घुटनों तक सीधी लकीर।",
+    "show": [
+     {
+      "h2": "2. [BRIDGE]",
+      "at": "@"
+     }
+    ],
+    "broll": [
+     {
+      "img": "c-bridge",
+      "at": "let",
+      "to": "lakeer."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "char-paaye",
+    "cap": "Teen: bird dog. Haathon aur ghutnon par, seedha haath aage, ulti taang peeche!",
+    "tts": "तीन: बर्ड डॉग। हाथों और घुटनों पर, सीधा हाथ आगे, उल्टी टांग पीछे!",
+    "show": [
+     {
+      "h2": "3. [BIRD DOG]",
+      "at": "@"
+     }
+    ],
+    "broll": [
+     {
+      "img": "c-birddog",
+      "at": "seedha",
+      "to": "peeche!"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Kaunsi sab se mushkil lagi? Comment karo! Kasrat Lab follow karo!",
+    "tts": "कौनसी सब से मुश्किल लगी? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "SAB SE [MUSHKIL?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ],
+    "broll": [
+     {
+      "img": "c-naveed-plank",
+      "at": "@",
+      "to": "lagi?"
+     }
+    ]
+   }
+  ],
+  "cuts": {
+   "s1": [
+    0.0,
+    4.9
+   ],
+   "s2": [
+    5.05,
+    9.9
+   ],
+   "s3": [
+    10.37,
+    14.42
+   ],
+   "s4": [
+    14.99,
+    19.33
+   ],
+   "s5": [
+    19.62,
+    22.84
+   ]
+  }
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "n": 306,
+ "slug": "mb06-gud-ya-cheeni",
+ "topic": "Myth Busted (split-screen) 6, sirf Short: cheeni chhod ke gud, wazan nahi badhega? Cheeni 99.5% sucrose, gud 80-85% (J Food Sci Technol 2021); NHS: bade log din mein 30 gram free sugar se kam",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "surprised",
+    "cap": "Cheeni chhod ke gud? Ab wazan nahi badhega? Ruko!",
+    "tts": "चीनी छोड़ के गुड़? अब वज़न नहीं बढ़ेगा? रुको!",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "GUD",
+      "icon": "css:gud",
+      "c": "#B8742A",
+      "val": "?",
+      "at": "@"
+     },
+     "R": {
+      "label": "CHEENI",
+      "icon": "css:cheeni",
+      "c": "#8B5CF6",
+      "val": "?",
+      "at": "@"
+     },
+     "mid": "VS",
+     "mid_at": "ruko!"
+    },
+    "pose2": [
+     "wazan",
+     "mota"
+    ],
+    "fx": [
+     {
+      "poof": "wazan"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "explaining",
+    "cap": "Cheeni: 99.5 fisad sucrose. Gud: 80 se 85 fisad!",
+    "tts": "चीनी: साढ़े निन्यानवे फ़ीसद सुक्रोज़। गुड़: अस्सी से पचासी फ़ीसद!",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "GUD",
+      "icon": "css:gud",
+      "c": "#B8742A",
+      "val": "85",
+      "unit": "% TAK SUCROSE",
+      "at": "gud:"
+     },
+     "R": {
+      "label": "CHEENI",
+      "icon": "css:cheeni",
+      "c": "#8B5CF6",
+      "val": "99.5",
+      "unit": "% SUCROSE",
+      "at": "@"
+     },
+     "mid": "≈",
+     "mid_at": "gud:"
+    },
+    "rest": 0.3
+   },
+   {
+    "id": "s3",
+    "pose": "mota",
+    "cap": "Yaani gud bhi zyada tar cheeni hai! Thoda iron zaroor hai.",
+    "tts": "यानी गुड़ भी ज़्यादातर चीनी है! थोड़ा आयरन ज़रूर है।",
+    "show": [
+     {
+      "h1": "GUD BHI",
+      "xl": true,
+      "px": 130,
+      "at": "@"
+     },
+     {
+      "h1": "[ZYADA TAR CHEENI!]",
+      "at": "zyada"
+     },
+     {
+      "chip": "THODA IRON, BAS",
+      "c": "dark",
+      "at": "thoda"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "belly",
+      "at": "cheeni",
+      "to": 1.15,
+      "ring": true
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "stand",
+    "cap": "Myth busted! Gud ho ya cheeni, bade log din mein tees gram se kam.",
+    "tts": "मिथ बस्टेड! गुड़ हो या चीनी, बड़े लोग दिन में तीस ग्राम से कम।",
+    "show": [
+     {
+      "chip": "MYTH BUSTED!",
+      "c": "green",
+      "at": "@"
+     },
+     {
+      "h1": "[30 GRAM]",
+      "xl": true,
+      "px": 170,
+      "at": "bade"
+     },
+     {
+      "h2": "SE KAM, [ROZ!]",
+      "at": "bade"
+     }
+    ],
+    "broll": [
+     {
+      "img": "g-meetha-pet",
+      "at": "gud",
+      "to": "cheeni,"
+     }
+    ],
+    "pose2": [
+     "din",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "din"
+     }
+    ],
+    "rest": 0.3
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Chai mein aap kya daalte ho? Comment karo! Agla sawaal: shahad ya cheeni? Kasrat Lab follow karo!",
+    "tts": "चाय में आप क्या डालते हो? कमेंट करो! अगला सवाल: शहद या चीनी? कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h1": "GUD YA [CHEENI?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "chip": "AGLA: SHAHAD YA CHEENI?",
+      "c": "red",
+      "at": "agla"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ],
+    "broll": [
+     {
+      "img": "g-chai",
+      "at": "@",
+      "to": "ho?"
+     }
+    ]
+   }
+  ],
+  "cuts": {
+   "s1": [
+    0.0,
+    3.77
+   ],
+   "s2": [
+    3.9,
+    8.17
+   ],
+   "s3": [
+    8.49,
+    12.2
+   ],
+   "s4": [
+    12.57,
+    16.86
+   ],
+   "s5": [
+    17.1,
+    22.71
+   ]
+  }
+ }
+}
