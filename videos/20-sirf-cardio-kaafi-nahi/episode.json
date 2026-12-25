@@ -1,0 +1,1032 @@
+{
+ "n": 20,
+ "slug": "20-sirf-cardio-kaafi-nahi",
+ "ground0": 1,
+ "topic": "Kahani (khayali): Naveed bhai roz 5 km daudte the magar atte ki bori na utha sake. Sirf cardio kaafi nahi: NHS 150 minute + hafte mein 2 din taaqat; faide; ghar par 4 exercise; hafte ka plan",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "walking",
+    "cap": "Roz daudte ho, phir bhi atte ki bori nahi uthti?",
+    "tts": "रोज़ दौड़ते हो, फिर भी आटे की बोरी नहीं उठती?",
+    "show": [
+     {
+      "h1": "ROZ [DAUDTE HO?]",
+      "xl": true,
+      "px": 140,
+      "at": "@"
+     },
+     {
+      "h1": "BORI [NAHI UTHTI?]",
+      "at": "phir"
+     }
+    ],
+    "pose2": [
+     "nahi",
+     "patla"
+    ],
+    "fx": [
+     {
+      "poof": "nahi"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "explaining",
+    "cap": "Daudna dil ke liye zabardast. Magar muscles ko chahiye taaqat wali warzish!",
+    "tts": "दौड़ना दिल के लिए ज़बरदस्त। मगर मसल्स को चाहिए ताक़त वाली वर्ज़िश!",
+    "show": [
+     {
+      "chip": "CARDIO: DIL KE LIYE",
+      "c": "green",
+      "at": "@"
+     },
+     {
+      "h1": "MUSCLE: [TAAQAT!]",
+      "at": "taaqat"
+     }
+    ],
+    "pose2": [
+     "taaqat",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "taaqat"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "squat",
+    "cap": "NHS kehta hai: hafte mein kam se kam do din. Squat, push-up, plank!",
+    "tts": "एन एच एस कहता है: हफ़्ते में कम से कम दो दिन। स्क्वाट, पुश-अप, प्लैंक!",
+    "show": [
+     {
+      "chip": "NHS",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "h1": "[2 DIN] HAFTE MEIN",
+      "xl": true,
+      "at": "do"
+     },
+     {
+      "items": [
+       [
+        "SQUAT",
+        "squat,",
+        "ok"
+       ],
+       [
+        "PUSH-UP",
+        "push-up,",
+        "ok"
+       ],
+       [
+        "PLANK",
+        "plank!",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "act": [
+     [
+      "push-up,",
+      "squash"
+     ]
+    ],
+    "rest": 0.3
+   },
+   {
+    "id": "s4",
+    "pose": "pointing",
+    "cap": "Kahani aur poora plan, lambi video mein!",
+    "tts": "कहानी और पूरा प्लान, लंबी वीडियो में!",
+    "show": [
+     {
+      "chip": "POORA PLAN: LAMBI VIDEO",
+      "c": "green",
+      "at": "lambi"
+     }
+    ],
+    "broll": [
+     {
+      "img": "v-bori-stuck",
+      "at": "@",
+      "to": "poora"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "stand",
+    "cap": "Aap sirf cardio karte ho, ya dono? Comment karo! Kasrat Lab follow karo!",
+    "tts": "आप सिर्फ़ कार्डियो करते हो, या दोनों? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "SIRF CARDIO YA [DONO?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ],
+    "broll": [
+     {
+      "img": "v-squat-pair",
+      "at": "@",
+      "to": "dono?"
+     }
+    ]
+   }
+  ]
+ },
+ "full": {
+  "chapters": [
+   {
+    "n": 0,
+    "pill": "KASRAT LAB",
+    "yt": "Kahani: Naveed bhai aur atte ki bori"
+   },
+   {
+    "n": 1,
+    "title": "CARDIO VS TAAQAT",
+    "label": "HISSA 1",
+    "yt": "Cardio aur taaqat ki warzish ka farq (NHS)"
+   },
+   {
+    "n": 2,
+    "title": "TAAQAT KE 3 FAIDE",
+    "label": "HISSA 2",
+    "yt": "Taaqat ki warzish ke 3 faide"
+   },
+   {
+    "n": 3,
+    "title": "GHAR PAR 4 EXERCISE",
+    "label": "HISSA 3",
+    "yt": "Ghar par 4 exercise: squat, push-up, bridge, plank"
+   },
+   {
+    "n": 4,
+    "title": "KITNA AUR KAB?",
+    "label": "HISSA 4",
+    "yt": "Kitni baar, hafte mein kitne din, aur doctor kab"
+   },
+   {
+    "n": 5,
+    "title": "HAFTE KA PLAN",
+    "label": "HISSA 5",
+    "yt": "Hafte ka plan"
+   },
+   {
+    "n": 6,
+    "title": "KAHANI KA ANJAAM",
+    "label": "AAKHIR MEIN",
+    "yt": "Kahani ka anjaam"
+   }
+  ],
+  "lines": [
+   {
+    "id": "l01",
+    "pose": "walking",
+    "cap": "Ek kahani suniye. Naveed bhai roz subah paanch kilometer daudte the. Mohalle wale kehte, wah, kya stamina hai!",
+    "tts": "एक कहानी सुनिए। नवीद भाई रोज़ सुबह पाँच किलोमीटर दौड़ते थे। मोहल्ले वाले कहते, वाह, क्या स्टैमिना है!",
+    "show": [
+     {
+      "chip": "EK KAHANI",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "h1": "ROZ [5 KM] DAUD!",
+      "xl": true,
+      "at": "paanch"
+     }
+    ],
+    "ch": 0,
+    "broll": [
+     {
+      "img": "br-naveed-run",
+      "at": "mohalle"
+     }
+    ]
+   },
+   {
+    "id": "l02",
+    "pose": "pointing",
+    "cap": "Phir ek din Ammi boli: beta, ye atte ki bori chhat par rakh do.",
+    "tts": "फिर एक दिन अम्मी बोलीं: बेटा, ये आटे की बोरी छत पर रख दो।",
+    "show": [
+     {
+      "h2": "ATTE KI [BORI]",
+      "at": "atte"
+     }
+    ],
+    "ch": 0,
+    "broll": [
+     {
+      "img": "br-bori-ammi",
+      "at": "beta,"
+     }
+    ]
+   },
+   {
+    "id": "l03",
+    "pose": "surprised",
+    "cap": "Bori uthai, aadhi seedhiyon tak gaye, aur wahin ruk gaye! Saans phooli, taangein kaanpne lagin.",
+    "tts": "बोरी उठाई, आधी सीढ़ियों तक गए, और वहीं रुक गए! साँस फूली, टांगें काँपने लगीं।",
+    "show": [
+     {
+      "h1": "AADHI SEEDHI PAR [STOP!]",
+      "at": "ruk"
+     }
+    ],
+    "ch": 0,
+    "act": [
+     [
+      "kaanpne",
+      "shiver"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "br-bori-stuck",
+      "at": "saans"
+     }
+    ]
+   },
+   {
+    "id": "l04",
+    "pose": "thinking",
+    "cap": "Roz paanch kilometer daudne wala aadmi, ek bori na utha saka? Kyun?",
+    "tts": "रोज़ पाँच किलोमीटर दौड़ने वाला आदमी, एक बोरी न उठा सका? क्यों?",
+    "show": [
+     {
+      "h2": "5 KM DAUD, BORI [NAHI?]",
+      "at": "@"
+     },
+     {
+      "h1": "[KYUN?]",
+      "xl": true,
+      "at": "kyun?"
+     }
+    ],
+    "ch": 0,
+    "rest": 0.3
+   },
+   {
+    "id": "l05",
+    "pose": "explaining",
+    "cap": "Aaj: cardio aur taaqat ka farq, taaqat ki warzish ke faide, ghar par chaar exercise, aur hafte ka plan.",
+    "tts": "आज: कार्डियो और ताक़त का फ़र्क़, ताक़त की वर्ज़िश के फ़ायदे, घर पर चार एक्सरसाइज़, और हफ़्ते का प्लान।",
+    "show": [
+     {
+      "h3": "AAJ:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "CARDIO VS TAAQAT",
+        "cardio",
+        "ok"
+       ],
+       [
+        "TAAQAT KE FAIDE",
+        "faide,",
+        "ok"
+       ],
+       [
+        "GHAR PAR 4 EXERCISE",
+        "ghar",
+        "ok"
+       ],
+       [
+        "HAFTE KA PLAN",
+        "hafte",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "ch": 0
+   },
+   {
+    "id": "l06",
+    "pose": "walking",
+    "cap": "Daudna, tez chalna, cycling: ye sab cardio hai. Is se dil sehatmand hota hai, aur stamina badhta hai.",
+    "tts": "दौड़ना, तेज़ चलना, साइकलिंग: ये सब कार्डियो है। इस से दिल सेहतमंद होता है, और स्टैमिना बढ़ता है।",
+    "show": [
+     {
+      "h2": "YE SAB [CARDIO]",
+      "at": "ye"
+     },
+     {
+      "chip": "DIL + STAMINA",
+      "c": "green",
+      "at": "dil"
+     }
+    ],
+    "ch": 1,
+    "broll": [
+     {
+      "img": "br-cycle",
+      "at": "cycling:",
+      "to": "hai."
+     }
+    ]
+   },
+   {
+    "id": "l07",
+    "pose": "stand",
+    "cap": "Naveed bhai ka stamina to kamaal tha. Kami thi, muscles ki taaqat mein.",
+    "tts": "नवीद भाई का स्टैमिना तो कमाल था। कमी थी, मसल्स की ताक़त में।",
+    "show": [
+     {
+      "chip": "STAMINA: KAMAAL",
+      "c": "green",
+      "at": "@"
+     },
+     {
+      "h2": "KAMI: [TAAQAT]",
+      "at": "kami"
+     }
+    ],
+    "ch": 1,
+    "pose2": [
+     "kami",
+     "patla"
+    ],
+    "fx": [
+     {
+      "poof": "kami"
+     }
+    ]
+   },
+   {
+    "id": "l08",
+    "pose": "explaining",
+    "cap": "Taaqat tab badhti hai, jab muscle ko zor lagana pade: wazan uthana, ya apne jism ka wazan, jaise push-up aur squat.",
+    "tts": "ताक़त तब बढ़ती है, जब मसल को ज़ोर लगाना पड़े: वज़न उठाना, या अपने जिस्म का वज़न, जैसे पुश-अप और स्क्वाट।",
+    "show": [
+     {
+      "h2": "MUSCLE KO [ZOR]",
+      "at": "zor"
+     },
+     {
+      "chip": "APNE JISM KA WAZAN",
+      "c": "dark",
+      "at": "apne"
+     }
+    ],
+    "ch": 1,
+    "broll": [
+     {
+      "img": "br-jerrycan-squat",
+      "at": "wazan",
+      "to": "uthana,"
+     }
+    ]
+   },
+   {
+    "id": "l09",
+    "pose": "pointing",
+    "cap": "Isi liye NHS kehta hai: hafte mein 150 minute cardio, aur saath mein kam se kam do din, taaqat wali warzish.",
+    "tts": "इसी लिए एन एच एस कहता है: हफ़्ते में एक सौ पचास मिनट कार्डियो, और साथ में कम से कम दो दिन, ताक़त वाली वर्ज़िश।",
+    "show": [
+     {
+      "chip": "NHS",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "h1": "[150] MINUTE CARDIO",
+      "at": "150"
+     },
+     {
+      "h1": "+ [2 DIN] TAAQAT",
+      "at": "do"
+     }
+    ],
+    "ch": 1,
+    "rest": 0.4
+   },
+   {
+    "id": "l10",
+    "pose": "flex",
+    "cap": "Aur warzish aisi, jo saare bade muscles chalaye: taangein, kooley, kamar, pet, seena, kandhe aur baazu.",
+    "tts": "और वर्ज़िश ऐसी, जो सारे बड़े मसल्स चलाए: टांगें, कूल्हे, कमर, पेट, सीना, कंधे और बाज़ू।",
+    "show": [
+     {
+      "h3": "SAARE BADE MUSCLES:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "TAANGEIN, KOOLEY",
+        "taangein,",
+        "ok"
+       ],
+       [
+        "KAMAR, PET",
+        "kamar,",
+        "ok"
+       ],
+       [
+        "SEENA, KANDHE, BAAZU",
+        "seena,",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "ch": 1
+   },
+   {
+    "id": "l11",
+    "pose": "walking",
+    "cap": "Faida ek: roz ke kaam aasaan. Bhaari thaile, paani ki balti, seedhiyan.",
+    "tts": "फ़ायदा एक: रोज़ के काम आसान। भारी थैले, पानी की बाल्टी, सीढ़ियाँ।",
+    "show": [
+     {
+      "h2": "FAIDA 1: [KAAM AASAAN]",
+      "at": "@"
+     }
+    ],
+    "ch": 2,
+    "broll": [
+     {
+      "img": "br-daily-tasks",
+      "at": "bhaari"
+     }
+    ]
+   },
+   {
+    "id": "l12",
+    "pose": "side-talk",
+    "cap": "Aur bachche ko god mein utha kar ghoomna? Woh bhi!",
+    "tts": "और बच्चे को गोद में उठा कर घूमना? वो भी!",
+    "show": [
+     {
+      "chip": "WOH BHI!",
+      "c": "green",
+      "at": "woh"
+     }
+    ],
+    "ch": 2,
+    "broll": [
+     {
+      "img": "br-bachcha-uthana",
+      "at": "@",
+      "to": "ghoomna?"
+     }
+    ]
+   },
+   {
+    "id": "l13",
+    "pose": "stand",
+    "cap": "Faida do: haddiyan. NHS kehta hai, haddiyan mazboot rakhni hon, to warzish mein taaqat wali warzish bhi shamil karo.",
+    "tts": "फ़ायदा दो: हड्डियाँ। एन एच एस कहता है, हड्डियाँ मज़बूत रखनी हों, तो वर्ज़िश में ताक़त वाली वर्ज़िश भी शामिल करो।",
+    "show": [
+     {
+      "h2": "FAIDA 2: [HADDIYAN]",
+      "at": "@"
+     },
+     {
+      "chip": "TAAQAT KI WARZISH BHI",
+      "c": "green",
+      "at": "taaqat"
+     }
+    ],
+    "ch": 2,
+    "broll": [
+     {
+      "img": "br-skeleton",
+      "at": "nhs",
+      "to": "hon,"
+     }
+    ]
+   },
+   {
+    "id": "l14",
+    "pose": "sitting",
+    "cap": "Faida teen: budhape mein bhi apne pairon par. Kursi se bina haath lagaye uthna baithna, ye bhi taaqat ki warzish hai.",
+    "tts": "फ़ायदा तीन: बुढ़ापे में भी अपने पैरों पर। कुर्सी से बिना हाथ लगाए उठना बैठना, ये भी ताक़त की वर्ज़िश है।",
+    "show": [
+     {
+      "h2": "FAIDA 3: [APNE PAIRON PAR]",
+      "at": "@"
+     },
+     {
+      "chip": "KURSI SE UTHO-BAITHO",
+      "c": "dark",
+      "at": "kursi"
+     }
+    ],
+    "ch": 2,
+    "pose2": [
+     "uthna",
+     "stand"
+    ],
+    "broll": [
+     {
+      "img": "br-abbu-chair",
+      "at": "kursi",
+      "to": "baithna,"
+     }
+    ]
+   },
+   {
+    "id": "l15",
+    "pose": "explaining",
+    "cap": "Aur NHS ke mutabiq, warzish se buzurgon mein girne ka khatra bhi kam hota hai.",
+    "tts": "और एन एच एस के मुताबिक़, वर्ज़िश से बुज़ुर्गों में गिरने का ख़तरा भी कम होता है।",
+    "show": [
+     {
+      "h2": "GIRNE KA [KHATRA KAM]",
+      "at": "girne"
+     }
+    ],
+    "ch": 2
+   },
+   {
+    "id": "l16",
+    "pose": "squat",
+    "cap": "Ab ghar par chaar exercise, bina saman. Ek: squat. Kooley peeche, kamar seedhi, ghutne panjon ki seedh mein.",
+    "tts": "अब घर पर चार एक्सरसाइज़, बिना सामान। एक: स्क्वाट। कूल्हे पीछे, कमर सीधी, घुटने पंजों की सीध में।",
+    "show": [
+     {
+      "h2": "1. [SQUAT]",
+      "at": "ek:"
+     },
+     {
+      "items": [
+       [
+        "KOOLEY PEECHE",
+        "kooley",
+        "ok"
+       ],
+       [
+        "KAMAR SEEDHI",
+        "kamar",
+        "ok"
+       ],
+       [
+        "GHUTNE PANJON KI SEEDH",
+        "ghutne",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "ch": 3,
+    "broll": [
+     {
+      "img": "br-squat",
+      "at": "ab",
+      "to": "saman."
+     }
+    ]
+   },
+   {
+    "id": "l17",
+    "pose": "sitting",
+    "cap": "Mushkil lage? To kursi se uth baith karo. Jitna dheere, utna behtar.",
+    "tts": "मुश्किल लगे? तो कुर्सी से उठ बैठ करो। जितना धीरे, उतना बेहतर।",
+    "show": [
+     {
+      "h2": "KURSI SE [UTH-BAITH]",
+      "at": "kursi"
+     },
+     {
+      "chip": "DHEERE = BEHTAR",
+      "c": "green",
+      "at": "jitna"
+     }
+    ],
+    "ch": 3,
+    "pose2": [
+     "uth",
+     "stand"
+    ]
+   },
+   {
+    "id": "l18",
+    "pose": "pushup",
+    "cap": "Do: push-up. Shuru mein deewar par: haath seene ki oonchai par, kamar seedhi, kohniyan modo.",
+    "tts": "दो: पुश-अप। शुरू में दीवार पर: हाथ सीने की ऊँचाई पर, कमर सीधी, कोहनियाँ मोड़ो।",
+    "show": [
+     {
+      "h2": "2. [PUSH-UP]",
+      "at": "@"
+     },
+     {
+      "chip": "SHURU: DEEWAR PAR",
+      "c": "dark",
+      "at": "shuru"
+     }
+    ],
+    "ch": 3,
+    "broll": [
+     {
+      "img": "br-wall-pushup",
+      "at": "haath",
+      "to": "modo."
+     }
+    ]
+   },
+   {
+    "id": "l19",
+    "pose": "explaining",
+    "cap": "Teen: bridge. Let kar, ghutne mod ke, kooley upar: kandhon se ghutnon tak seedhi lakeer.",
+    "tts": "तीन: ब्रिज। लेट कर, घुटने मोड़ के, कूल्हे ऊपर: कंधों से घुटनों तक सीधी लकीर।",
+    "show": [
+     {
+      "h2": "3. [BRIDGE]",
+      "at": "@"
+     }
+    ],
+    "ch": 3,
+    "broll": [
+     {
+      "img": "br-bridge",
+      "at": "let"
+     }
+    ]
+   },
+   {
+    "id": "l20",
+    "pose": "plank",
+    "cap": "Chaar: plank. Kohniyan kandhon ke neeche, jism lakdi ke takhte jaisa seedha.",
+    "tts": "चार: प्लैंक। कोहनियाँ कंधों के नीचे, जिस्म लकड़ी के तख़्ते जैसा सीधा।",
+    "show": [
+     {
+      "h2": "4. [PLANK]",
+      "at": "@"
+     },
+     {
+      "chip": "TAKHTE JAISA SEEDHA",
+      "c": "green",
+      "at": "jism"
+     }
+    ],
+    "ch": 3,
+    "broll": [
+     {
+      "img": "br-plank-pair",
+      "at": "jism"
+     }
+    ]
+   },
+   {
+    "id": "l21",
+    "pose": "pointing",
+    "cap": "Kitna? Har exercise paanch se das baar. Aasaan lagne lage, to dheere dheere badhao.",
+    "tts": "कितना? हर एक्सरसाइज़ पाँच से दस बार। आसान लगने लगे, तो धीरे धीरे बढ़ाओ।",
+    "show": [
+     {
+      "h2": "[KITNA?]",
+      "at": "@"
+     },
+     {
+      "h1": "[5-10] BAAR",
+      "xl": true,
+      "at": "paanch"
+     },
+     {
+      "chip": "PHIR DHEERE DHEERE BADHAO",
+      "c": "green",
+      "at": "aasaan"
+     }
+    ],
+    "ch": 4
+   },
+   {
+    "id": "l22",
+    "pose": "explaining",
+    "cap": "Hafte mein kam se kam do din, jaise Mangal aur Juma.",
+    "tts": "हफ़्ते में कम से कम दो दिन, जैसे मंगल और जुमा।",
+    "show": [
+     {
+      "h1": "[2 DIN] HAFTE MEIN",
+      "at": "do"
+     },
+     {
+      "chip": "MANGAL + JUMA",
+      "c": "dark",
+      "at": "jaise"
+     }
+    ],
+    "ch": 4,
+    "rest": 0.3
+   },
+   {
+    "id": "l23",
+    "pose": "stand",
+    "cap": "Dard ho to ruk jao. Kamar, ghutne ya dil ki takleef ho, to pehle doctor se pooch lo.",
+    "tts": "दर्द हो तो रुक जाओ। कमर, घुटने या दिल की तकलीफ़ हो, तो पहले डॉक्टर से पूछ लो।",
+    "show": [
+     {
+      "chip": "DARD? RUK JAO",
+      "c": "red",
+      "at": "@"
+     },
+     {
+      "h2": "PEHLE [DOCTOR]",
+      "at": "doctor"
+     }
+    ],
+    "ch": 4,
+    "act": [
+     [
+      "ruk",
+      "shake"
+     ]
+    ],
+    "broll": [
+     {
+      "close": "pehlwan-close-serious",
+      "at": "kamar",
+      "to": "takleef"
+     }
+    ]
+   },
+   {
+    "id": "l24",
+    "pose": "walking",
+    "cap": "To ye raha hafte ka plan. Paanch din: tees minute tez walk.",
+    "tts": "तो ये रहा हफ़्ते का प्लान। पाँच दिन: तीस मिनट तेज़ वॉक।",
+    "show": [
+     {
+      "h2": "HAFTE KA [PLAN]",
+      "at": "@"
+     },
+     {
+      "chip": "5 DIN: 30 MINUTE WALK",
+      "c": "green",
+      "at": "paanch"
+     }
+    ],
+    "ch": 5
+   },
+   {
+    "id": "l25",
+    "pose": "flex",
+    "cap": "Do din: ye chaar exercise. Bas pandrah bees minute!",
+    "tts": "दो दिन: ये चार एक्सरसाइज़। बस पंद्रह बीस मिनट!",
+    "show": [
+     {
+      "chip": "2 DIN: 4 EXERCISE",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "h1": "[15-20] MINUTE",
+      "xl": true,
+      "at": "pandrah"
+     }
+    ],
+    "ch": 5,
+    "rest": 0.3,
+    "broll": [
+     {
+      "img": "br-rest-day",
+      "at": "@",
+      "to": "exercise."
+     }
+    ]
+   },
+   {
+    "id": "l26",
+    "pose": "side-talk",
+    "cap": "Aur roz ke kaam mein bhi: lift ki jagah seedhiyan, sabzi ke thaile khud uthao.",
+    "tts": "और रोज़ के काम में भी: लिफ़्ट की जगह सीढ़ियाँ, सब्ज़ी के थैले ख़ुद उठाओ।",
+    "show": [
+     {
+      "h2": "ROZ KE KAAM [BHI]",
+      "at": "@"
+     },
+     {
+      "chip": "THAILE KHUD UTHAO",
+      "c": "green",
+      "at": "sabzi"
+     }
+    ],
+    "ch": 5
+   },
+   {
+    "id": "l27",
+    "pose": "walking",
+    "cap": "Aur Naveed bhai? Daudna jaari rakha, aur hafte mein do din taaqat ki warzish shuru ki.",
+    "tts": "और नवीद भाई? दौड़ना जारी रखा, और हफ़्ते में दो दिन ताक़त की वर्ज़िश शुरू की।",
+    "show": [
+     {
+      "h2": "DAUD BHI, [TAAQAT BHI]",
+      "at": "daudna"
+     }
+    ],
+    "ch": 6,
+    "pose2": [
+     "taaqat",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "taaqat"
+     }
+    ]
+   },
+   {
+    "id": "l28",
+    "pose": "flex",
+    "cap": "Do mahine baad: wohi bori, seedha chhat tak! Aur Ammi boli: ab lage na pehlwan!",
+    "tts": "दो महीने बाद: वही बोरी, सीधा छत तक! और अम्मी बोलीं: अब लगे ना पहलवान!",
+    "show": [
+     {
+      "h2": "2 MAHINE [BAAD]",
+      "at": "@"
+     }
+    ],
+    "ch": 6,
+    "broll": [
+     {
+      "img": "br-bori-end",
+      "at": "wohi"
+     }
+    ]
+   },
+   {
+    "id": "l29",
+    "pose": "pointing",
+    "cap": "Aap hafte mein kitne din taaqat ki warzish karte ho? Comment mein batao.",
+    "tts": "आप हफ़्ते में कितने दिन ताक़त की वर्ज़िश करते हो? कमेंट में बताओ।",
+    "show": [
+     {
+      "h2": "AAP [KITNE DIN?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT MEIN BATAO",
+      "c": "green",
+      "at": "comment"
+     }
+    ],
+    "ch": 6,
+    "rest": 0.4
+   },
+   {
+    "id": "l30",
+    "pose": "flex",
+    "cap": "Kasrat Lab ko subscribe karo. Daudo bhi, uthao bhi!",
+    "tts": "कसरत लैब को सब्सक्राइब करो। दौड़ो भी, उठाओ भी!",
+    "show": [
+     {
+      "cta": "subscribe",
+      "at": "kasrat"
+     },
+     {
+      "h2": "DAUDO BHI, [UTHAO BHI!]",
+      "at": "daudo"
+     }
+    ],
+    "ch": 6
+   }
+  ],
+  "cuts": {
+   "l16": [
+    32.43,
+    40.35
+   ],
+   "l17": [
+    41.0,
+    45.95
+   ],
+   "l18": [
+    46.6,
+    53.35
+   ],
+   "l28": [
+    34.95,
+    41.75
+   ],
+   "l29": [
+    42.2,
+    45.3
+   ]
+  }
+ },
+ "thumbs": {
+  "A": {
+   "name": "A-sirf-daudna-kaafi-nahi",
+   "l1": "SIRF DAUDNA?",
+   "l2": "KAAFI NAHI!",
+   "stamp": "KAHANI",
+   "sub": "TAAQAT KI WARZISH KYUN ZAROORI",
+   "pose": "patla",
+   "prop": "🏃"
+  },
+  "B": {
+   "name": "B-cardio-vs-taaqat",
+   "left": "SIRF CARDIO",
+   "left_tag": "BORI NAHI UTHI",
+   "left_pose": "patla",
+   "left_prop": "🏃",
+   "right": "CARDIO + TAAQAT",
+   "right_tag": "HAFTE MEIN 2 DIN",
+   "right_pose": "flex"
+  },
+  "C": {
+   "name": "C-ghar-par-4-exercise",
+   "num": "4",
+   "top": "GHAR PAR",
+   "word": "EXERCISE",
+   "chip": "BINA SAMAN, HAFTE MEIN 2 DIN",
+   "sub": "SQUAT, PUSH-UP, BRIDGE, PLANK",
+   "pose": "squat"
+  }
+ },
+ "upload": {
+  "short": {
+   "title": "Roz Daudte Ho Phir Bhi Taaqat Nahi? Sirf Cardio Kaafi Nahi 💪 #shorts",
+   "description": "Roz daudte ho, phir bhi atte ki bori nahi uthti? 🏃\n\nDaudna, tez chalna, cycling (cardio) dil aur stamina ke liye zabardast hai.\nMagar muscles ki taaqat ke liye taaqat wali warzish chahiye: squat, push-up, plank.\n\nNHS: hafte mein 150 minute cardio, aur saath mein kam se kam 2 din taaqat wali warzish, jo saare bade muscles chalaye.\n\nNaveed bhai ki kahani, ghar par 4 exercise aur hafte ka plan lambi video mein.\n\n📚 Source: NHS, Physical activity guidelines for adults aged 19 to 64.\n\nYe aam maloomat hai, ilaaj nahi. Kamar, ghutne ya dil ki takleef ho to pehle doctor se poochein.",
+   "hashtags": [
+    "#shorts",
+    "#strengthtraining",
+    "#cardio",
+    "#kasratlab"
+   ],
+   "tags": [
+    "sirf cardio karne se kya hota hai",
+    "strength training ke fayde",
+    "weight training ke fayde",
+    "cardio karne ke fayde",
+    "pehle cardio kare ya weight training",
+    "ghar par exercise",
+    "muscle kaise banaye ghar par",
+    "kasrat lab"
+   ],
+   "pinned": "Aap sirf cardio karte ho, ya taaqat wali warzish bhi? 💪 Neeche likho 👇"
+  },
+  "full": {
+   "title": "Sirf Cardio Karne Se Kya Hota Hai? Strength Training Ke Fayde | Ghar Par 4 Exercise | Kasrat Lab",
+   "intro": "Ek kahani: Naveed bhai roz 5 km daudte the, magar atte ki bori chhat tak na le ja sake. Kyun? Is video mein: cardio aur taaqat ki warzish ka farq, NHS ke mutabiq kitni warzish chahiye, taaqat ki warzish ke 3 faide, ghar par bina saman 4 exercise, aur hafte ka aasaan plan. Ye kahani aur kirdar khayali hain; sehat ki baatein sach hain.",
+   "points": [
+    "Cardio (daudna, tez chalna, cycling): dil sehatmand, stamina badhta hai; magar muscles ki taaqat ke liye taaqat wali warzish chahiye",
+    "NHS: hafte mein 150 minute cardio, aur is ke ilawa kam se kam 2 din taaqat wali warzish jo saare bade muscles chalaye (taangein, kooley, kamar, pet, seena, kandhe, baazu)",
+    "Faida 1: roz ke kaam aasaan (bhaari thaile, balti, seedhiyan, bachche ko uthana)",
+    "Faida 2: haddiyan: NHS haddiyon ke liye weight-bearing, taaqat aur balance wali warzish ka kehta hai",
+    "Faida 3: budhape mein bhi apne pairon par; kursi se bina haath lagaye uthna-baithna bhi taaqat ki warzish hai; warzish se buzurgon mein girne ka khatra kam (NHS)",
+    "4 exercise: squat (ya kursi se uth-baith), push-up (shuru mein deewar par), bridge, plank",
+    "Kitna: har exercise 5-10 baar, aasaan lage to dheere dheere badhao; hafte mein kam se kam 2 din",
+    "Plan: 5 din 30 minute tez walk, 2 din ye 4 exercise (15-20 minute); dard ho to ruk jao"
+   ],
+   "sources": "NHS: Physical activity guidelines for adults aged 19 to 64 (hafte mein 150 minute darmiyani aerobic warzish; aur kam se kam 2 din taaqat wali warzish jo saare bade muscles chalaye: taangein, kooley, kamar, pet, seena, kandhe, baazu; ye 150 minute ke ilawa; misaal: bhaari thaile uthana, wazan uthana, push-up). NHS: Strength exercises (kursi se uthna-baithna, jitna dheere utna behtar; mini squat: kamar seedhi, ghutne panje ki seedh; wall press-up; hafte mein kam se kam 2 baar; dheere dheere badhao). NHS: Walking for health (tez chalna dil sehatmand banata hai, stamina badhata hai). NHS: Osteoporosis, prevention (haddiyon ke liye weight-bearing, taaqat aur balance wali warzish). NHS: Benefits of exercise (buzurgon mein girne ka khatra kam). Harvard Health: The best core exercises for older adults (bridge, plank).",
+   "hashtags": [
+    "#strengthtraining",
+    "#homeworkout",
+    "#fitness",
+    "#kasratlab"
+   ],
+   "tags": [
+    "sirf cardio karne se kya hota hai",
+    "strength training ke fayde",
+    "strength training karne ke fayde",
+    "weight training ke fayde",
+    "strength training kya hai",
+    "cardio karne ke fayde",
+    "pehle cardio kare ya weight training",
+    "muscle kaise banaye ghar par",
+    "ghar par exercise bina saman",
+    "kitni exercise karni chahiye",
+    "kasrat lab"
+   ],
+   "pinned": "Aap hafte mein kitne din taaqat wali warzish karte ho? 💪 Aur Naveed bhai jaisi bori wali kahani aap ke saath bhi hui? Neeche likho 👇",
+   "prev": {
+    "n": 18,
+    "about": "Paidal chalne ke 5 faide, roz kitna chalein, sardi mein walk ke 4 niyam"
+   },
+   "ask": "Aap hafte mein kitne din taaqat ki warzish karte ho? Comment mein batao!",
+   "playlist": "Ghar Par Workout"
+  }
+ }
+}

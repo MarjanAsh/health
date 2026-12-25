@@ -1,0 +1,151 @@
+{
+ "n": 401,
+ "slug": "pc01-wall-sit",
+ "ground0": 2,
+ "topic": "Pehlwan Challenge #1, sirf Short: 30 second wall sit (Cleveland Clinic: kamar deewar se, paon aage, ghutne panjon se aage nahi, wazan edhiyon par, shuru mein kam neeche)",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "flex",
+    "cap": "Pehlwan Challenge number ek! Deewar, tees second!",
+    "tts": "पहलवान चैलेंज नंबर एक! दीवार, तीस सेकंड!",
+    "show": [
+     {
+      "h2": "PEHLWAN [CHALLENGE]",
+      "at": "@"
+     },
+     {
+      "h1": "[#1]",
+      "xl": true,
+      "px": 220,
+      "at": "@"
+     },
+     {
+      "h1": "DEEWAR + [30 SECOND]",
+      "at": "deewar,"
+     }
+    ],
+    "fx": [
+     {
+      "thin": "ek!"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "squat",
+    "cap": "Kamar deewar se, paon aage, aur neeche: hawa mein kursi!",
+    "tts": "कमर दीवार से, पाँव आगे, और नीचे: हवा में कुर्सी!",
+    "show": [
+     {
+      "chip": "KAMAR DEEWAR SE",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "chip": "PAON AAGE",
+      "c": "dark",
+      "at": "paon"
+     }
+    ],
+    "broll": [
+     {
+      "img": "pc-wallsit-pehlwan",
+      "at": "hawa"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "pointing",
+    "cap": "Ghutne panjon se aage nahi. Dard ho to ruk jao!",
+    "tts": "घुटने पंजों से आगे नहीं। दर्द हो तो रुक जाओ!",
+    "show": [
+     {
+      "h2": "GHUTNE PANJON SE [AAGE NAHI]",
+      "at": "@"
+     },
+     {
+      "chip": "DARD? RUK JAO",
+      "c": "red",
+      "at": "dard"
+     }
+    ],
+    "act": [
+     [
+      "nahi.",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "stand",
+    "cap": "Taangein kaanpengi, magar jeet aap ki!",
+    "tts": "टांगें काँपेंगी, मगर जीत आप की!",
+    "show": [
+     {
+      "h1": "TAANGEIN [KAANPENGI!]",
+      "at": "taangein"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "legs",
+      "at": "taangein",
+      "to": 1.15,
+      "ring": true
+     }
+    ],
+    "broll": [
+     {
+      "img": "pc-wallsit-son",
+      "at": "magar"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Kitna kiya? Comment karo! Agla challenge parson, follow karo!",
+    "tts": "कितना किया? कमेंट करो! अगला चैलेंज परसों, फ़ॉलो करो!",
+    "show": [
+     {
+      "h1": "KITNA [KIYA?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "chip": "PARSON: CHALLENGE #2",
+      "c": "red",
+      "at": "agla"
+     },
+     {
+      "cta": "follow",
+      "at": "follow",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "follow",
+     "flex"
+    ],
+    "broll": [
+     {
+      "img": "pc-wallsit-naveed",
+      "at": "@",
+      "to": "kiya?"
+     }
+    ]
+   }
+  ]
+ }
+}

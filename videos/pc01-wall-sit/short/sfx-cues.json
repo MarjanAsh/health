@@ -1,0 +1,82 @@
+[
+ {
+  "t": 1.657,
+  "kind": "poof",
+  "label": "s1 thin->full"
+ },
+ {
+  "t": 2.117,
+  "kind": "pop",
+  "label": "#s1-e3"
+ },
+ {
+  "t": 3.3,
+  "kind": "whoosh",
+  "label": "s2 in"
+ },
+ {
+  "t": 5.22,
+  "kind": "pop",
+  "label": "#s2-e2"
+ },
+ {
+  "t": 7.25,
+  "kind": "whoosh",
+  "label": "br0 slide"
+ },
+ {
+  "t": 7.961,
+  "kind": "whoosh",
+  "label": "s3 in"
+ },
+ {
+  "t": 10.157,
+  "kind": "pop",
+  "label": "#s3-e2"
+ },
+ {
+  "t": 10.904,
+  "kind": "whoosh",
+  "label": "s4 in"
+ },
+ {
+  "t": 11.584,
+  "kind": "pop",
+  "label": "#s4-e1"
+ },
+ {
+  "t": 11.594,
+  "kind": "pump",
+  "label": "s4 grow"
+ },
+ {
+  "t": 12.568,
+  "kind": "whoosh",
+  "label": "br1 flash"
+ },
+ {
+  "t": 13.617,
+  "kind": "whoosh",
+  "label": "s5 in"
+ },
+ {
+  "t": 13.997,
+  "kind": "whoosh",
+  "label": "br2 iris"
+ },
+ {
+  "t": 15.16,
+  "kind": "pop",
+  "label": "#s5-e2"
+ },
+ {
+  "t": 16.218,
+  "kind": "pop",
+  "label": "#s5-e3"
+ },
+ {
+  "t": 17.603,
+  "kind": "pop",
+  "label": "#s5-e4"
+ }
+]

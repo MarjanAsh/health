@@ -66,7 +66,7 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 | 18 | ✅ Paidal chalne ke 5 faide (Budh 23 Dec: lambi video + Short): NHS: dil/stamina, faltu calories + type 2 sugar ka khatra kam, mood/neend/energy, tez chalna weight-bearing (haddiyan), dhoop se vitamin D; 150 minute hafta, shuru 10 minute, "baat haan, gaana nahi"; sardi ke 4 niyam (pehle aahista, tehen, dhoop ka waqt, smog ho to andar); 7 din ka plan. Reynolds 2016: khane ke baad 10 minute walk se sugar 12% kam | "Sirf paidal chalna... aur paanch bade faide?" |
 | 18b | ✅ Sirf Short (akela): khana kha ke seedha sofa ya 10 minute walk? Reynolds et al., Diabetologia 2016 (New Zealand, type 2 sugar ke 41 mareez): khane ke baad 10 minute walk se khane ke baad ki sugar ausatan 12% kam, raat ke khane ke baad 22%; halki walk, dawai ho to doctor | "Khana kha ke seedha sofa par? Ruko!" |
 | 19 | ✅ Sirf Short (naya 20-25 s tareeqa, laal pehla rang): core mazboot karne ki 3 exercises bina saman: plank, bridge, bird dog (Harvard Health). Pehle 2 second mein pet phoole, "core" par poof | "Pet dheela, kamar kamzor? Core mazboot karo!" |
-| 20 | Sirf cardio kaafi nahi | "Sirf daudte ho? Muscles bhi chahiye!" |
+| 20 | ✅ Kahani (Juma 25 Dec: lambi video + Short, khayali): Naveed bhai roz 5 km daudte the magar atte ki bori chhat tak na le ja sake. Sirf cardio kaafi nahi: NHS 150 minute + hafte mein kam se kam 2 din taaqat (saare bade muscles); 3 faide (roz ke kaam, haddiyan, budhapa/girne ka khatra kam); ghar par 4 exercise (squat, wall push-up, bridge, plank); hafte ka plan. Naye khayali kirdar Ammi, Abbu, Naveed bhai ka beta | "Sirf daudte ho? Muscles bhi chahiye!" |
 | 21 | 1 minute jumping jacks challenge (ab Pehlwan Challenge #2 mein) | "1 minute, kitne jumping jacks? Comment karo!" |
 | 22 | Dumbbell nahi? Paani ki bottle lo | "Ghar mein dumbbell nahi? Fridge kholo!" |
 | 23 | 30 second wall sit challenge (ab Pehlwan Challenge #1 mein) | "Deewar ke saath 30 second? Asaan lagta hai!" |
@@ -88,7 +88,7 @@ Folder `pcNN-...`, n 400+NN, sirf "short". Har ek ka tareeqa aur hifazat ki baat
 
 | # | Challenge | Shuru ki line (hook) |
 |---|---|---|
-| PC1 | 30 second wall sit (deewar ke saath kursi jaisa baithna) | "Pehlwan Challenge #1: deewar, 30 second. Kar ke dikhao!" |
+| PC1 | ✅ 30 second wall sit (deewar ke saath kursi jaisa baithna). 25 Dec bana, 26 Dec raat post. Cleveland Clinic: ghutne panjon se aage nahi, shuru mein kam neeche | "Pehlwan Challenge #1: deewar, 30 second. Kar ke dikhao!" |
 | PC2 | 1 minute mein kitne jumping jacks? | "Pehlwan Challenge #2: 1 minute, kitne jumping jacks?" |
 | PC3 | 20 second plank, kamar seedhi | "Pehlwan Challenge #3: 20 second plank. Kamar na gire!" |
 | PC4 | Ek taang par 30 second khade raho (balance) | "Pehlwan Challenge #4: ek taang, 30 second. Hilna mana hai!" |
