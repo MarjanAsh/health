@@ -280,3 +280,15 @@ files are, so a video can be rebuilt without new voice requests.
   Pick poses for what is said (surprised on a twist, pointing at "aap", sitting for "baithe
   rehna", tired after effort) and add a beat or a pose swap on the line's key word.
 - Captions in Roman Urdu; voice in Hindi script so the voice model pronounces it.
+
+### whisper-cli crashes with SIGILL (Dec 25)
+
+If `tts.py` prints `whisper-cli crashed (SIGILL)`, the cached whisper build was compiled for another CPU. Rebuild it once for this machine, then run `tts.py` again (it reuses the recorded blocks, so no voice quota is spent):
+
+```
+cd ~/.cache/hyperframes/whisper/whisper.cpp
+cmake -S . -B build -DGGML_NATIVE=OFF -DGGML_AVX=ON -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON -DCMAKE_BUILD_TYPE=Release
+cmake --build build -j4 --config Release
+```
+
+Cuts made while whisper was crashing are guesses: check the report's rates and the end-of-block lines by hand.
