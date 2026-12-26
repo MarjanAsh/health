@@ -1,0 +1,176 @@
+{
+ "n": 307,
+ "slug": "mb07-shahad-ya-cheeni",
+ "ground0": 0,
+ "topic": "Myth Busted (split-screen) 7, sirf Short: cheeni chhod ke shahad, ab healthy? USDA FoodData Central: ek chhoti chammach shahad ~21 calories (304 kcal/100 g, cup 339 g), cheeni ~16 (387 kcal/100 g, 1 tsp 4.2 g); NHS: shahad bhi free sugar, bade log din mein 30 gram se kam",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "side-talk",
+    "cap": "Cheeni chhod ke shahad? Ab sab healthy?",
+    "tts": "चीनी छोड़ के शहद? अब सब हेल्दी?",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "SHAHAD",
+      "icon": "🍯",
+      "c": "#E0A100",
+      "val": "?",
+      "at": "@"
+     },
+     "R": {
+      "label": "CHEENI",
+      "icon": "css:cheeni",
+      "c": "#8B5CF6",
+      "val": "?",
+      "at": "@"
+     },
+     "mid": "VS",
+     "mid_at": "healthy?"
+    },
+    "pose2": [
+     "healthy?",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "healthy?"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "surprised",
+    "cap": "Ek chhoti chammach shahad: 21 calories. Cheeni: 16!",
+    "tts": "एक छोटी चम्मच शहद: इक्कीस कैलोरी। चीनी: सोलह!",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "SHAHAD",
+      "icon": "🍯",
+      "c": "#E0A100",
+      "val": "21",
+      "unit": "CALORIES",
+      "at": "shahad:"
+     },
+     "R": {
+      "label": "CHEENI",
+      "icon": "css:cheeni",
+      "c": "#8B5CF6",
+      "val": "16",
+      "unit": "CALORIES",
+      "at": "cheeni:"
+     },
+     "mid": ">",
+     "mid_at": "cheeni:"
+    },
+    "rest": 0.3
+   },
+   {
+    "id": "s3",
+    "pose": "explaining",
+    "cap": "Shahad bhaari hai, chammach mein zyada aata hai.",
+    "tts": "शहद भारी है, चम्मच में ज़्यादा आता है।",
+    "show": [
+     {
+      "h2": "CHAMMACH MEIN [ZYADA]",
+      "at": "chammach"
+     },
+     {
+      "chip": "USDA",
+      "c": "dark",
+      "at": "zyada"
+     }
+    ],
+    "broll": [
+     {
+      "img": "g-shahad-cheeni-table",
+      "at": "@",
+      "to": "hai,"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "mota",
+    "cap": "NHS: shahad bhi free sugar! Dono mila kar, din mein tees gram se kam.",
+    "tts": "एन एच एस: शहद भी फ़्री शुगर! दोनों मिला कर, दिन में तीस ग्राम से कम।",
+    "show": [
+     {
+      "h1": "SHAHAD BHI",
+      "xl": true,
+      "px": 130,
+      "at": "@"
+     },
+     {
+      "h1": "[FREE SUGAR!]",
+      "at": "free"
+     },
+     {
+      "h1": "[30 GRAM]",
+      "xl": true,
+      "px": 170,
+      "at": "din"
+     },
+     {
+      "h2": "SE KAM, [DONO MILA KAR]",
+      "at": "din"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "belly",
+      "at": "sugar",
+      "to": 1.15,
+      "ring": true
+     }
+    ],
+    "rest": 0.4
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Myth busted! Chai mein kya daalte ho? Comment karo! Agla sawaal: ubla anda ya fry? Kasrat Lab follow karo!",
+    "tts": "मिथ बस्टेड! चाय में क्या डालते हो? कमेंट करो! अगला सवाल: उबला अंडा या फ़्राई? कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h1": "[MYTH BUSTED!]",
+      "xl": true,
+      "px": 150,
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "chip": "AGLA: UBLA ANDA YA FRY?",
+      "c": "red",
+      "at": "agla"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ],
+    "broll": [
+     {
+      "img": "g-shahad-teen-chammach",
+      "at": "chai",
+      "to": "ho?"
+     }
+    ]
+   }
+  ]
+ }
+}

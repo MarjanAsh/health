@@ -1,0 +1,157 @@
+{
+ "n": 22,
+ "slug": "22-bottle-dumbbell",
+ "ground0": 3,
+ "topic": "Sirf Short (standalone): ghar mein dumbbell nahi? Paani ki bhari bottle (NHS Strength exercises: \"filled water bottles will do\"); biceps curl: baazu pehlu mein, dheere kandhe tak, dheere neeche; 3 set x 5 har baazu",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "patla",
+    "cap": "Ghar mein dumbbell nahi? Fridge kholo!",
+    "tts": "घर में डंबल नहीं? फ़्रिज खोलो!",
+    "show": [
+     {
+      "h1": "DUMBBELL [NAHI?]",
+      "xl": true,
+      "px": 150,
+      "at": "@"
+     },
+     {
+      "h1": "FRIDGE [KHOLO!]",
+      "xl": true,
+      "at": "fridge"
+     }
+    ],
+    "pose2": [
+     "fridge",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "fridge"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "pointing",
+    "cap": "Paani ki bhari bottle: ek litre, taqreeban ek kilo! NHS bhi kehta hai: chalegi!",
+    "tts": "पानी की भरी बोतल: एक लीटर, तक़रीबन एक किलो! एन एच एस भी कहता है: चलेगी!",
+    "show": [
+     {
+      "h1": "1 LITRE ≈ [1 KILO]",
+      "xl": true,
+      "at": "taqreeban"
+     },
+     {
+      "chip": "NHS: CHALEGI!",
+      "c": "green",
+      "at": "nhs"
+     }
+    ],
+    "broll": [
+     {
+      "img": "v-fridge-bottles",
+      "at": "@",
+      "to": "litre,"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "flex",
+    "cap": "Baazu pehlu mein, aur dheere dheere kandhe tak upar. Phir dheere neeche.",
+    "tts": "बाज़ू पहलू में, और धीरे धीरे कंधे तक ऊपर। फिर धीरे नीचे।",
+    "show": [
+     {
+      "chip": "BICEPS CURL",
+      "c": "dark",
+      "at": "aur"
+     },
+     {
+      "h1": "DHEERE [UPAR]",
+      "xl": true,
+      "at": "dheere"
+     },
+     {
+      "h1": "DHEERE [NEECHE]",
+      "xl": true,
+      "at": "phir"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "arms",
+      "at": "upar.",
+      "to": 1.15,
+      "ring": true
+     }
+    ],
+    "broll": [
+     {
+      "img": "v-bottle-curl",
+      "at": "@",
+      "to": "mein,"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "explaining",
+    "cap": "Har baazu se paanch baar, teen set. Phir dheere dheere badhao.",
+    "tts": "हर बाज़ू से पाँच बार, तीन सेट। फिर धीरे धीरे बढ़ाओ।",
+    "show": [
+     {
+      "h1": "[5] BAAR × [3] SET",
+      "xl": true,
+      "at": "paanch"
+     },
+     {
+      "chip": "PHIR DHEERE BADHAO",
+      "c": "green",
+      "at": "phir"
+     }
+    ],
+    "rest": 0.3,
+    "face": false
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Aap kya utha kar warzish karte ho? Comment karo! Kasrat Lab follow karo!",
+    "tts": "आप क्या उठा कर वर्ज़िश करते हो? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP KYA [UTHATE HO?]",
+      "at": "warzish"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ],
+    "broll": [
+     {
+      "close": "pehlwan-close-laugh",
+      "at": "@",
+      "to": "utha"
+     }
+    ]
+   }
+  ]
+ }
+}
