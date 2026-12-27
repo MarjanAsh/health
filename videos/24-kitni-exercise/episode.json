@@ -1,0 +1,153 @@
+{
+ "n": 24,
+ "slug": "24-kitni-exercise",
+ "ground0": 1,
+ "topic": "Sirf Short (standalone): hafte mein kitni exercise chahiye? NHS: 150 minute darmiyani (tez walk) ya 75 minute tez (daud), 4-5 din mein baanto (roz ~30 minute), aur 2 din taaqat wali warzish",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "mota",
+    "cap": "Roz gym zaroori? Asal jawab suno!",
+    "tts": "रोज़ जिम ज़रूरी? असल जवाब सुनो!",
+    "show": [
+     {
+      "h1": "ROZ [GYM?]",
+      "xl": true,
+      "px": 190,
+      "at": "@"
+     },
+     {
+      "h2": "ASAL [JAWAB!]",
+      "at": "asal"
+     }
+    ],
+    "pose2": [
+     "asal",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "asal"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "walking",
+    "cap": "Hafte mein 150 minute tez walk, ya 75 minute daud!",
+    "tts": "हफ़्ते में एक सौ पचास मिनट तेज़ वॉक, या पचहत्तर मिनट दौड़!",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "TEZ WALK",
+      "icon": "🚶",
+      "c": "#2BB673",
+      "val": "150",
+      "unit": "MINUTE",
+      "at": "@"
+     },
+     "R": {
+      "label": "DAUD",
+      "icon": "🏃",
+      "c": "#FF6B2C",
+      "val": "75",
+      "unit": "MINUTE",
+      "at": "ya"
+     },
+     "mid": "YA",
+     "mid_at": "ya"
+    },
+    "rest": 0.3
+   },
+   {
+    "id": "s3",
+    "pose": "explaining",
+    "cap": "NHS kehta hai: chaar paanch din mein baant lo. Yaani roz sirf 30 minute!",
+    "tts": "एन एच एस कहता है: चार पाँच दिन में बाँट लो। यानी रोज़ सिर्फ़ तीस मिनट!",
+    "show": [
+     {
+      "chip": "NHS: 4-5 DIN MEIN BAANTO",
+      "c": "dark",
+      "at": "chaar"
+     },
+     {
+      "h1": "ROZ [30 MINUTE]",
+      "xl": true,
+      "at": "yaani"
+     }
+    ],
+    "broll": [
+     {
+      "img": "v-tez-walk",
+      "at": "@",
+      "to": "hai:"
+     }
+    ],
+    "rest": 0.4
+   },
+   {
+    "id": "s4",
+    "pose": "squat",
+    "cap": "Aur hafte mein do din taaqat wali warzish, ghar par bhi!",
+    "tts": "और हफ़्ते में दो दिन ताक़त वाली वर्ज़िश, घर पर भी!",
+    "show": [
+     {
+      "h1": "+ [2 DIN] TAAQAT",
+      "xl": true,
+      "at": "do"
+     }
+    ],
+    "act": [
+     [
+      "taaqat",
+      "flex"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "v-ghar-pushup",
+      "at": "ghar",
+      "to": "bhi!"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Aap hafte mein kitne din warzish karte ho? Comment karo! Kasrat Lab follow karo!",
+    "tts": "आप हफ़्ते में कितने दिन वर्ज़िश करते हो? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP [KITNE DIN?]",
+      "at": "warzish"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ],
+    "broll": [
+     {
+      "img": "v-pehlwan-jog",
+      "at": "@",
+      "to": "din"
+     }
+    ]
+   }
+  ]
+ }
+}

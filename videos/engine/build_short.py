@@ -63,7 +63,8 @@ BOX = {"thinking": ("h", 930, 700), "stand": ("h", 880, 735), "squat": ("h", 720
        "surprised": ("h", 880, 735), "pointing": ("h", 880, 735), "side-talk": ("h", 880, 735), "waving": ("h", 880, 735), "sitting": ("h", 760, 800),
        "running": ("h", 820, 770), "tired": ("h", 800, 790),
        "patla": ("h", 880, 735), "mota": ("h", 880, 735), "murgi": ("h", 880, 735), "latki": ("w", 860, 700),
-       "akda": ("h", 880, 735), "gardan": ("h", 880, 735), "twist": ("h", 800, 760), "edi": ("w", 860, 770), "char-paaye": ("w", 860, 655)}
+       "akda": ("h", 880, 735), "gardan": ("h", 880, 735), "twist": ("h", 800, 760), "edi": ("w", 860, 770), "char-paaye": ("w", 860, 655),
+       "jacks": ("h", 940, 690)}
 SPLIT_SCALE, SPLIT_CX = 0.78, 540
 def bx(pose, scl=1.0):
     """(kind, size, top) of a pose, scaled about its feet (a split scene shows the character smaller)."""

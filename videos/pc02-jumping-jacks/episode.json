@@ -1,0 +1,170 @@
+{
+ "n": 402,
+ "slug": "pc02-jumping-jacks",
+ "ground0": 4,
+ "topic": "Pehlwan Challenge #2, sirf Short: 1 minute mein kitne jumping jacks? (Healthline, medically reviewed: kood ke paon khule aur haath upar, phir wapas; ghutne ki takleef ho to bina kood ke step wala tareeqa; dard ho to ruko; pehle aahista)",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "patla",
+    "cap": "Pehlwan Challenge number do! Ek minute, kitne jumping jacks?",
+    "tts": "पहलवान चैलेंज नंबर दो! एक मिनट, कितने जंपिंग जैक्स?",
+    "show": [
+     {
+      "h2": "PEHLWAN [CHALLENGE]",
+      "at": "@"
+     },
+     {
+      "h1": "[#2]",
+      "xl": true,
+      "px": 220,
+      "at": "@"
+     },
+     {
+      "h1": "1 MINUTE: [KITNE JACKS?]",
+      "at": "ek"
+     }
+    ],
+    "pose2": [
+     "jumping",
+     "jacks"
+    ],
+    "fx": [
+     {
+      "poof": "jumping"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "jacks",
+    "cap": "Kood ke paon kholo, haath upar. Phir paon saath, haath neeche!",
+    "tts": "कूद के पाँव खोलो, हाथ ऊपर। फिर पाँव साथ, हाथ नीचे!",
+    "show": [
+     {
+      "chip": "PAON KHULE + HAATH UPAR",
+      "c": "dark",
+      "at": "kood"
+     },
+     {
+      "chip": "PAON SAATH + HAATH NEECHE",
+      "c": "dark",
+      "at": "phir"
+     }
+    ],
+    "act": [
+     [
+      "kood",
+      "jump"
+     ],
+     [
+      "upar.",
+      "jump"
+     ],
+     [
+      "neeche!",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "pointing",
+    "cap": "Ghutne mein takleef? Kood nahi, ek ek paon side mein. Dard ho to ruko!",
+    "tts": "घुटने में तकलीफ़? कूद नहीं, एक एक पाँव साइड में। दर्द हो तो रुको!",
+    "show": [
+     {
+      "h2": "GHUTNE MEIN [TAKLEEF?]",
+      "at": "@"
+     },
+     {
+      "chip": "DARD? RUK JAO",
+      "c": "red",
+      "at": "dard"
+     }
+    ],
+    "act": [
+     [
+      "nahi,",
+      "shake"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "pc-jacks-step",
+      "at": "kood",
+      "to": "side"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "stand",
+    "cap": "Pehle bees second bhi kaafi. Phir ek minute tak le jao!",
+    "tts": "पहले बीस सेकंड भी काफ़ी। फिर एक मिनट तक ले जाओ!",
+    "show": [
+     {
+      "h1": "PEHLE [20 SECOND]",
+      "xl": true,
+      "at": "bees"
+     },
+     {
+      "chip": "PHIR 1 MINUTE",
+      "c": "green",
+      "at": "phir"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "legs",
+      "at": "minute",
+      "to": 1.15,
+      "ring": true
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Kitna kiya? Comment karo! Agla challenge parson, follow karo taake miss na ho!",
+    "tts": "कितना किया? कमेंट करो! अगला चैलेंज परसों, फ़ॉलो करो ताकि मिस न हो!",
+    "show": [
+     {
+      "h1": "KITNA [KIYA?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "chip": "PARSON: CHALLENGE #3",
+      "c": "red",
+      "at": "agla"
+     },
+     {
+      "cta": "follow",
+      "at": "follow",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "follow",
+     "flex"
+    ],
+    "broll": [
+     {
+      "img": "pc-jacks-naveed",
+      "at": "@",
+      "to": "kiya?"
+     }
+    ]
+   }
+  ]
+ }
+}

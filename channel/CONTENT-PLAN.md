@@ -71,7 +71,7 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 | 21 | 1 minute jumping jacks challenge (ab Pehlwan Challenge #2 mein) | "1 minute, kitne jumping jacks? Comment karo!" |
 | 22 | ✅ Sirf Short (Hafta 26 Dec, akela, jamni pehla rang): dumbbell nahi? Paani ki bhari bottle (1 litre ≈ 1 kilo). NHS Strength exercises: "filled water bottles will do"; biceps curl: baazu pehlu mein, dheere kandhe tak, dheere neeche; 3 set x 5 har baazu | "Ghar mein dumbbell nahi? Fridge kholo!" |
 | 23 | 30 second wall sit challenge (ab Pehlwan Challenge #1 mein) | "Deewar ke saath 30 second? Asaan lagta hai!" |
-| 24 | Hafte mein kitni exercise chahiye? | "Roz gym zaroori? Asal jawab suno!" |
+| 24 | ✅ Sirf Short (Itwaar 27 Dec, akela, neela pehla rang): hafte mein kitni exercise? NHS: 150 minute darmiyani (tez walk) ya 75 minute tez (daud), 4-5 din mein baanto (roz ~30 minute), aur 2 din taaqat. Split: TEZ WALK 150 vs DAUD 75 | "Roz gym zaroori? Asal jawab suno!" |
 | 25 | Sachi kahani: James Lind aur nimbu, samundar ke beemar mallah (1747) | "Mallah mar rahe the... ilaaj ek nimbu tha?" |
 | 26 | Exercise ke baad kya khayein (anda, daal, dahi, chana) | "Workout ke baad samosa? Nahi bhai!" |
 | 27 | Chai ke saath biscuit: chhupi hui calories | "Ek cup chai, do biscuit... jaante ho kitna meetha hai?" |
@@ -90,7 +90,7 @@ Folder `pcNN-...`, n 400+NN, sirf "short". Har ek ka tareeqa aur hifazat ki baat
 | # | Challenge | Shuru ki line (hook) |
 |---|---|---|
 | PC1 | ✅ 30 second wall sit (deewar ke saath kursi jaisa baithna). 25 Dec bana, 26 Dec raat post. Cleveland Clinic: ghutne panjon se aage nahi, shuru mein kam neeche | "Pehlwan Challenge #1: deewar, 30 second. Kar ke dikhao!" |
-| PC2 | 1 minute mein kitne jumping jacks? | "Pehlwan Challenge #2: 1 minute, kitne jumping jacks?" |
+| PC2 | ✅ 1 minute mein kitne jumping jacks? 27 Dec bana, 28 Dec raat post. Healthline (medically reviewed): tareeqa, ghutne walon ke liye bina kood ka step, barabar jagah, dard ho to ruko. Naya pose "jacks" | "Pehlwan Challenge #2: 1 minute, kitne jumping jacks?" |
 | PC3 | 20 second plank, kamar seedhi | "Pehlwan Challenge #3: 20 second plank. Kamar na gire!" |
 | PC4 | Ek taang par 30 second khade raho (balance) | "Pehlwan Challenge #4: ek taang, 30 second. Hilna mana hai!" |
 | PC5 | 10 squat, har ek 3 second mein neeche | "Pehlwan Challenge #5: 10 squat, magar dheere!" |

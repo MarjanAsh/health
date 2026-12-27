@@ -201,6 +201,13 @@
    "pad": 50,
    "real": true,
    "pts": {}
+  },
+  "jacks": {
+   "w": 1210,
+   "h": 1954,
+   "pad": 50,
+   "real": true,
+   "pts": {}
   }
  }
 }
