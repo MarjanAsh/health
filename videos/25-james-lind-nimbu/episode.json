@@ -1,0 +1,184 @@
+{
+ "n": 25,
+ "slug": "25-james-lind-nimbu",
+ "ground0": 2,
+ "topic": "Sachi kahani, sirf Short (standalone): James Lind ka 1747 wala scurvy tajurba (Milne 2012, James Lind Library: May 1747, Salisbury jahaz, 12 beemar mallah, 6 jode, 6 ilaaj; 2 santre + 1 nimbu wala ek 6 din mein kaam par wapas). NHS: scurvy = vitamin C ki kami; bade log roz 40 mg; jism jama nahi karta",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "surprised",
+    "cap": "1747. Mallah beemar, masoodon se khoon!",
+    "tts": "सत्रह सौ सैंतालीस। मल्लाह बीमार, मसूड़ों से ख़ून!",
+    "show": [
+     {
+      "h1": "[1747]",
+      "xl": true,
+      "px": 230,
+      "at": "@"
+     },
+     {
+      "h2": "SACHI KAHANI",
+      "at": "@"
+     },
+     {
+      "h1": "MALLAH [BEEMAR!]",
+      "at": "mallah"
+     }
+    ],
+    "pose2": [
+     "beemar,",
+     "patla"
+    ],
+    "fx": [
+     {
+      "poof": "beemar,"
+     }
+    ],
+    "act": [
+     [
+      "khoon!",
+      "wince"
+     ]
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "explaining",
+    "cap": "Doctor James Lind ne baarah beemar, chhe jode banaye.",
+    "tts": "डॉक्टर जेम्स लिंड ने बारह बीमार, छह जोड़े बनाए।",
+    "show": [
+     {
+      "h2": "JAMES LIND: [12 BEEMAR]",
+      "at": "baarah"
+     },
+     {
+      "h1": "[6 JODE]",
+      "xl": true,
+      "px": 200,
+      "at": "chhe"
+     }
+    ],
+    "act": [
+     [
+      "jode",
+      "hop"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "v-lind-ship",
+      "at": "@",
+      "to": "Lind"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "side-talk",
+    "cap": "Sirka, samundar ka paani... aur do ko santre nimbu!",
+    "tts": "सिरका, समुंदर का पानी... और दो को संतरे नींबू!",
+    "show": [
+     {
+      "h1": "[2 SANTRE]",
+      "xl": true,
+      "px": 170,
+      "at": "do"
+     },
+     {
+      "h2": "+ 1 NIMBU, [ROZ]",
+      "at": "santre"
+     },
+     {
+      "sticker": "🍋",
+      "at": "nimbu!"
+     }
+    ],
+    "act": [
+     [
+      "nimbu!",
+      "jump"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "v-lind-jode",
+      "at": "@",
+      "to": "paani..."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "patla",
+    "cap": "Chhe din mein santre wala kaam par wapas! Wajah: vitamin C.",
+    "tts": "छह दिन में संतरे वाला काम पर वापस! वजह: विटामिन सी।",
+    "show": [
+     {
+      "h1": "6 DIN MEIN [KAAM PAR!]",
+      "at": "kaam"
+     },
+     {
+      "h1": "[VITAMIN C]",
+      "xl": true,
+      "px": 190,
+      "at": "vitamin"
+     }
+    ],
+    "pose2": [
+     "kaam",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "kaam"
+     }
+    ],
+    "broll": [
+     {
+      "img": "v-lind-santre",
+      "at": "@",
+      "to": "wala"
+     }
+    ],
+    "rest": 0.5
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Sardi mein kinnow khao! Roz kitne khate ho? Comment karo! Kasrat Lab follow karo!",
+    "tts": "सर्दी में किन्नू खाओ! रोज़ कितने खाते हो? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "ROZ [KITNE KINNOW?]",
+      "at": "roz"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ],
+    "broll": [
+     {
+      "img": "v-kinnow-dhoop",
+      "at": "@",
+      "to": "khao!"
+     }
+    ]
+   }
+  ]
+ }
+}

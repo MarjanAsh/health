@@ -1,0 +1,191 @@
+{
+ "n": 308,
+ "slug": "mb08-anda-ubla-ya-fry",
+ "ground0": 3,
+ "topic": "Myth Busted (split-screen) 8, sirf Short: ubla anda ya fry? USDA FoodData Central SR Legacy: ubla (hard-boiled) 155 kcal/100 g, 1 large 50 g = ~78; fry 196 kcal/100 g, 1 large 46 g = ~90; soybean tel 884 kcal/100 g, 1 tbsp 13.6 g = ~120",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "explaining",
+    "cap": "Anda fry ya ubla, ek hi baat? Number dekho!",
+    "tts": "अंडा फ़्राई या उबला, एक ही बात? नंबर देखो!",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "UBLA",
+      "icon": "🥚",
+      "c": "#2BB673",
+      "val": "?",
+      "at": "@"
+     },
+     "R": {
+      "label": "FRY",
+      "icon": "🍳",
+      "c": "#FF6B2C",
+      "val": "?",
+      "at": "@"
+     },
+     "mid": "VS",
+     "mid_at": "baat?"
+    },
+    "pose2": [
+     "number",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "number"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "surprised",
+    "cap": "USDA: ubla anda 78 calories, fry 90!",
+    "tts": "यू एस डी ए: उबला अंडा अठहत्तर कैलोरी, फ़्राई नब्बे!",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "UBLA",
+      "icon": "🥚",
+      "c": "#2BB673",
+      "val": "78",
+      "unit": "CALORIES",
+      "at": "ubla"
+     },
+     "R": {
+      "label": "FRY",
+      "icon": "🍳",
+      "c": "#FF6B2C",
+      "val": "90",
+      "unit": "CALORIES",
+      "at": "fry"
+     },
+     "mid": "<",
+     "mid_at": "fry"
+    },
+    "rest": 0.3
+   },
+   {
+    "id": "s3",
+    "pose": "pointing",
+    "cap": "Farq sirf baarah. Asal khel tel ka!",
+    "tts": "फ़र्क़ सिर्फ़ बारह। असल खेल तेल का!",
+    "show": [
+     {
+      "h1": "ASAL KHEL: [TEL!]",
+      "xl": true,
+      "px": 170,
+      "at": "asal"
+     }
+    ],
+    "act": [
+     [
+      "tel",
+      "puff"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "g-anda-ubla-fry",
+      "at": "@",
+      "to": "baarah."
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "mota",
+    "cap": "Ek bada chammach tel: 120 calories! Tel kam daalo.",
+    "tts": "एक बड़ा चम्मच तेल: एक सौ बीस कैलोरी! तेल कम डालो।",
+    "show": [
+     {
+      "h2": "1 BADA CHAMMACH TEL",
+      "at": "120"
+     },
+     {
+      "h1": "[+120] CALORIES",
+      "xl": true,
+      "px": 170,
+      "at": "120"
+     },
+     {
+      "chip": "TEL KAM DAALO",
+      "c": "green",
+      "at": "kam"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "belly",
+      "at": "calories!",
+      "to": 1.15,
+      "ring": true
+     }
+    ],
+    "broll": [
+     {
+      "img": "g-tel-chammach",
+      "at": "@",
+      "to": "tel:"
+     }
+    ],
+    "rest": 0.3
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Myth busted! Kaunsa khate ho? Comment karo! Agla sawaal: kinnow ya juice? Kasrat Lab follow karo!",
+    "tts": "मिथ बस्टेड! कौनसा खाते हो? कमेंट करो! अगला सवाल: किन्नू या जूस? कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h1": "[MYTH BUSTED!]",
+      "xl": true,
+      "px": 150,
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "chip": "AGLA: KINNOW YA JUICE?",
+      "c": "red",
+      "at": "agla"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ],
+    "broll": [
+     {
+      "img": "g-anda-nashta",
+      "at": "kaunsa",
+      "to": "ho?"
+     }
+    ]
+   }
+  ],
+  "cuts": {
+   "s3": [
+    null,
+    10.72
+   ],
+   "s4": [
+    10.74,
+    null
+   ]
+  }
+ }
+}
