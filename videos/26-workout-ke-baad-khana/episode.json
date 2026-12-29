@@ -52,8 +52,14 @@
     "tts": "घंटे भर में प्रोटीन वाला नाश्ता: अंडा, दाल, दही, चना!",
     "show": [
      {
-      "h1": "1 GHANTE MEIN [PROTEIN]",
+      "h2": "1 GHANTE MEIN",
       "at": "ghante"
+     },
+     {
+      "h1": "[PROTEIN]",
+      "xl": true,
+      "px": 190,
+      "at": "protein"
      },
      {
       "sticker": "🥚",
@@ -85,7 +91,13 @@
     "tts": "साथ में रोटी, चावल या फल: ताक़त वापस आती है।",
     "show": [
      {
-      "h1": "+ [ROTI, CHAWAL, PHAL]",
+      "h2": "+ ROTI, CHAWAL, PHAL",
+      "at": "taaqat"
+     },
+     {
+      "h1": "TAAQAT [WAPAS!]",
+      "xl": true,
+      "px": 170,
       "at": "taaqat"
      }
     ],
@@ -159,6 +171,16 @@
      }
     ]
    }
-  ]
+  ],
+  "cuts": {
+   "s3": [
+    null,
+    10.98
+   ],
+   "s4": [
+    11.42,
+    null
+   ]
+  }
  }
 }

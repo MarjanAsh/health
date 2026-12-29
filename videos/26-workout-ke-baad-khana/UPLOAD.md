@@ -4,7 +4,7 @@ Ye **sirf ek Short** hai: akela upload hoga. Is mein kisi lambi video ka zikr na
 
 | | File | Lambai |
 |---|---|---|
-| Short (9:16) | `videos/26-workout-ke-baad-khana/short/renders/kasrat-lab-26-workout-ke-baad-khana-short.mp4` | LAMBAI |
+| Short (9:16) | `videos/26-workout-ke-baad-khana/short/renders/kasrat-lab-26-workout-ke-baad-khana-short.mp4` | 20 second (12.3 MB) |
 
 ## Title
 

@@ -74,7 +74,7 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 | 23 | 30 second wall sit challenge (ab Pehlwan Challenge #1 mein) | "Deewar ke saath 30 second? Asaan lagta hai!" |
 | 24 | ✅ Sirf Short (Itwaar 27 Dec, akela, neela pehla rang): hafte mein kitni exercise? NHS: 150 minute darmiyani (tez walk) ya 75 minute tez (daud), 4-5 din mein baanto (roz ~30 minute), aur 2 din taaqat. Split: TEZ WALK 150 vs DAUD 75 | "Roz gym zaroori? Asal jawab suno!" |
 | 25 | ✅ Sachi kahani (Peer 28 Dec, sirf Short, akela, narangi pehla rang): James Lind, May 1747, Salisbury jahaz, 12 beemar mallah, 6 jode, 6 ilaaj; roz 2 santre + 1 nimbu wala ek 6 din mein kaam par wapas (Milne 2012, James Lind Library). NHS: scurvy = vitamin C ki kami, roz 40 mg; sardi mein kinnow | "1747. Mallah beemar, masoodon se khoon!" |
-| 26 | Exercise ke baad kya khayein (anda, daal, dahi, chana) | "Workout ke baad samosa? Nahi bhai!" |
+| 26 | ✅ Sirf Short (Mangal 29 Dec, akela, laal pehla rang): workout ke baad kya khayein? Cleveland Clinic (2026): 15 minute se 1 ghante mein protein wala nashta (anda, daal, dahi, chana), saath carbs (roti, chawal, phal), paani; halki walk ke baad paani kaafi (Harvard Health 2024 bhi) | "Workout ke baad samosa? Nahi bhai! Ye khao." |
 | 27 | Chai ke saath biscuit: chhupi hui calories | "Ek cup chai, do biscuit... jaante ho kitna meetha hai?" |
 | 28 | Paani kitna peena chahiye? | "Pyaas lagne ka intezaar? Ye ghalti mat karo!" |
 | 29 | Kam neend = zyada bhook | "Raat ko kam soye? Kal zyada khaoge!" |
