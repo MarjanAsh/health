@@ -92,7 +92,7 @@ Folder `pcNN-...`, n 400+NN, sirf "short". Har ek ka tareeqa aur hifazat ki baat
 |---|---|---|
 | PC1 | ✅ 30 second wall sit (deewar ke saath kursi jaisa baithna). 25 Dec bana, 26 Dec raat post. Cleveland Clinic: ghutne panjon se aage nahi, shuru mein kam neeche | "Pehlwan Challenge #1: deewar, 30 second. Kar ke dikhao!" |
 | PC2 | ✅ 1 minute mein kitne jumping jacks? 27 Dec bana, 28 Dec raat post. Healthline (medically reviewed): tareeqa, ghutne walon ke liye bina kood ka step, barabar jagah, dard ho to ruko. Naya pose "jacks" | "Pehlwan Challenge #2: 1 minute, kitne jumping jacks?" |
-| PC3 | 20 second plank, kamar seedhi | "Pehlwan Challenge #3: 20 second plank. Kamar na gire!" |
+| PC3 | ✅ 20 second plank, kamar seedhi. 29 Dec bana, 30 Dec raat post. Banner Health (2025): kohniyan kandhon ke neeche, sar se edi tak seedhi line, kulhe na neeche na upar, saans lete raho; mushkil ho to knee plank; shuru mein 10-30 second; dard ho to ruko | "Pehlwan Challenge #3: 20 second plank. Kamar na gire!" |
 | PC4 | Ek taang par 30 second khade raho (balance) | "Pehlwan Challenge #4: ek taang, 30 second. Hilna mana hai!" |
 | PC5 | 10 squat, har ek 3 second mein neeche | "Pehlwan Challenge #5: 10 squat, magar dheere!" |
 

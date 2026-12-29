@@ -1,0 +1,164 @@
+{
+ "n": 26,
+ "slug": "26-workout-ke-baad-khana",
+ "ground0": 4,
+ "topic": "Sirf Short (standalone): workout ke baad kya khayein? Cleveland Clinic (Kate Patton RD, 2026): 15 minute se 1 ghante mein protein wala nashta, carbs aur protein, paani; halki walk ke baad paani sab se zaroori. Harvard Health (2024): ~20 g protein 45 minute mein, carbs ke saath; halki warzish ke baad khaas fikr nahi",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "mota",
+    "cap": "Workout ke baad samosa? Nahi bhai! Ye khao.",
+    "tts": "वर्कआउट के बाद समोसा? नहीं भाई! ये खाओ।",
+    "show": [
+     {
+      "h2": "WORKOUT KE BAAD",
+      "at": "@"
+     },
+     {
+      "h1": "[SAMOSA?]",
+      "xl": true,
+      "px": 200,
+      "at": "@"
+     },
+     {
+      "sticker": "🥟",
+      "at": "samosa?"
+     }
+    ],
+    "pose2": [
+     "nahi",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "nahi"
+     }
+    ],
+    "act": [
+     [
+      "nahi",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "explaining",
+    "cap": "Ghante bhar mein protein wala nashta: anda, daal, dahi, chana!",
+    "tts": "घंटे भर में प्रोटीन वाला नाश्ता: अंडा, दाल, दही, चना!",
+    "show": [
+     {
+      "h1": "1 GHANTE MEIN [PROTEIN]",
+      "at": "ghante"
+     },
+     {
+      "sticker": "🥚",
+      "at": "anda,"
+     }
+    ],
+    "act": [
+     [
+      "anda,",
+      "hop"
+     ],
+     [
+      "protein",
+      "nod"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "v-dahi-kela",
+      "at": "dahi,",
+      "to": "chana!"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "side-talk",
+    "cap": "Saath mein roti, chawal ya phal: taaqat wapas aati hai.",
+    "tts": "साथ में रोटी, चावल या फल: ताक़त वापस आती है।",
+    "show": [
+     {
+      "h1": "+ [ROTI, CHAWAL, PHAL]",
+      "at": "taaqat"
+     }
+    ],
+    "act": [
+     [
+      "taaqat",
+      "flex"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "v-roti-anda",
+      "at": "@",
+      "to": "phal:"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "walking",
+    "cap": "Aur paani zaroor! Halki walk ho to bas paani bhi theek.",
+    "tts": "और पानी ज़रूर! हल्की वॉक हो तो बस पानी भी ठीक।",
+    "show": [
+     {
+      "h1": "AUR [PAANI!]",
+      "xl": true,
+      "px": 190,
+      "at": "@"
+     },
+     {
+      "sticker": "glass",
+      "at": "paani"
+     },
+     {
+      "chip": "HALKI WALK: BAS PAANI",
+      "c": "dark",
+      "at": "halki"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Aap warzish ke baad kya khate ho? Comment karo! Kasrat Lab follow karo!",
+    "tts": "आप वर्ज़िश के बाद क्या खाते हो? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP KYA [KHATE HO?]",
+      "at": "kya"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ],
+    "broll": [
+     {
+      "img": "v-samosa-gym",
+      "at": "@",
+      "to": "baad"
+     }
+    ]
+   }
+  ]
+ }
+}
