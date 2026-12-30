@@ -56,6 +56,6 @@ Sardi mein aap kya zyada lete ho: 🍊 kinnow ya 🧃 juice? Ek lafz mein jawab 
 | Audience | "No, it's not made for kids" |
 | Related video (chahein to) | MB8 "Ubla anda ya fry?" wala Short |
 | Cover (thumbnail frame) | 0.3-1 second ke darmiyan wala frame (KINNOW ? VS JUICE ?, hara aur jamni) |
-| Waqt | 31 December raat 7-9 baje (dopahar 1-2 baje Short 27 "Chai ki cheeni") |
+| Waqt | 1 January raat 7-9 baje (dopahar 12-1 baje naye saal ka "2027 workout") |
 
 Comments ka jawab pehle ghante mein dein. Agla Myth Busted (MB10): "shakarkandi ya aloo?"

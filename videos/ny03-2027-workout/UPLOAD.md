@@ -54,6 +54,6 @@ new year workout, 2027 workout, 20 squats, 20 squats a day, jumping jacks, squat
 | Audience | "No, it's not made for kids" |
 | Related video (chahein to) | Pehlwan Challenge #2 "Jumping jacks" wala Short |
 | Cover (thumbnail frame) | 0.3-1 second ke darmiyan wala frame (bada **2027 WORKOUT**, laal rang) |
-| Waqt | 1 January dopahar 12-2 baje |
+| Waqt | 1 January dopahar 12-1 baje |
 
 Comments ka jawab pehle ghante mein dein.

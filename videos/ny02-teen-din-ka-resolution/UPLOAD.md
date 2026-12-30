@@ -56,6 +56,6 @@ Sach batao 😅 pichhle saal ka resolution kitne din chala? 1 din, 3 din, ya poo
 | Audience | "No, it's not made for kids" |
 | Related video (chahein to) | Short "Kal se pakka gym" (Video 15 ka Short) |
 | Cover (thumbnail frame) | 0.3-1 second ke darmiyan wala frame (bada **ROZ 2 GHANTE GYM!**, neela rang). Kahani khayali hai: cover ya title mein "sachi" na likhein. |
-| Waqt | 31 December raat 7-9 baje |
+| Waqt | 31 December raat 8-9 baje (naye saal ki raat se pehle) |
 
 Comments ka jawab pehle ghante mein dein.

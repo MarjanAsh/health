@@ -57,6 +57,6 @@ Aap ki chai mein kitni chammach? ☕ 0, 1, 2... ya 3? 😅 Neeche likho 👇
 | Audience | "No, it's not made for kids" |
 | Related video (chahein to) | MB7 "Shahad ya cheeni?" wala Short |
 | Cover (thumbnail frame) | 0.3-1 second ke darmiyan wala frame (bada **3 CUP CHAI**, neela rang) |
-| Waqt | 31 December dopahar 1-2 baje (raat 7-9 baje Myth Busted 9 "Kinnow ya juice?") |
+| Waqt | 31 December shaam 5-6 baje (naye saal ke Shorts ke beech: dopahar NY1, raat NY2) |
 
 Comments ka jawab pehle ghante mein dein.
