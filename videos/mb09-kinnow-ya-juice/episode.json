@@ -1,0 +1,178 @@
+{
+ "n": 309,
+ "slug": "mb09-kinnow-ya-juice",
+ "ground0": 2,
+ "topic": "Myth Busted (split-screen) 9, sirf Short: kinnow ya juice? USDA FoodData Central SR Legacy: tangerine raw 10.6 g sugar, 1.8 g fiber /100 g, medium 88 g = ~9 g sugar, 1.6 g fiber; tangerine juice raw 9.9 g sugar, 0.2 g fiber /100 g, 1 cup 247 g = ~24 g sugar, 0.5 g fiber. NHS: juice ki cheeni free sugar, din mein 150 ml tak",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "side-talk",
+    "cap": "Kinnow ya juice, ek hi baat? Number dekho!",
+    "tts": "किन्नू या जूस, एक ही बात? नंबर देखो!",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "KINNOW",
+      "icon": "🍊",
+      "c": "#2BB673",
+      "val": "?",
+      "at": "@"
+     },
+     "R": {
+      "label": "JUICE",
+      "icon": "🧃",
+      "c": "#8B5CF6",
+      "val": "?",
+      "at": "@"
+     },
+     "mid": "VS",
+     "mid_at": "baat?"
+    },
+    "pose2": [
+     "number",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "number"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "surprised",
+    "cap": "USDA: kinnow mein 9 gram meetha, glass bhar juice mein 24!",
+    "tts": "यू एस डी ए: किन्नू में नौ ग्राम मीठा, गिलास भर जूस में चौबीस!",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "KINNOW",
+      "icon": "🍊",
+      "c": "#2BB673",
+      "val": "9",
+      "unit": "GRAM SUGAR",
+      "at": "kinnow"
+     },
+     "R": {
+      "label": "JUICE",
+      "icon": "🧃",
+      "c": "#8B5CF6",
+      "val": "24",
+      "unit": "GRAM SUGAR",
+      "at": "glass"
+     },
+     "mid": "<",
+     "mid_at": "glass"
+    }
+   },
+   {
+    "id": "s3",
+    "pose": "pointing",
+    "cap": "Juice mein fiber gayab, cheeni free sugar!",
+    "tts": "जूस में फ़ाइबर ग़ायब, चीनी फ़्री शुगर!",
+    "show": [
+     {
+      "h1": "FIBER [GAYAB!]",
+      "xl": true,
+      "px": 170,
+      "at": "gayab,"
+     },
+     {
+      "chip": "NHS: JUICE = FREE SUGAR",
+      "c": "dark",
+      "at": "cheeni"
+     }
+    ],
+    "act": [
+     [
+      "gayab,",
+      "spin"
+     ]
+    ],
+    "fx": [
+     {
+      "face": "gayab,"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "mota",
+    "cap": "Bas chhota glass. Poora kinnow behtar!",
+    "tts": "बस छोटा गिलास। पूरा किन्नू बेहतर!",
+    "show": [
+     {
+      "h2": "NHS: JUICE DIN MEIN",
+      "at": "@"
+     },
+     {
+      "h1": "[150 ML] TAK",
+      "xl": true,
+      "px": 180,
+      "at": "@"
+     }
+    ],
+    "pose2": [
+     "glass.",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "glass."
+     }
+    ],
+    "broll": [
+     {
+      "img": "v-kinnow-dhoop",
+      "at": "poora",
+      "to": "behtar!"
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Myth busted! Kaunsa lete ho, batao! Agla sawaal: shakarkandi ya aloo? Kasrat Lab follow karo!",
+    "tts": "मिथ बस्टेड! कौनसा लेते हो, बताओ! अगला सवाल: शकरकंदी या आलू? कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h1": "[MYTH BUSTED!]",
+      "xl": true,
+      "px": 150,
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT MEIN BATAO",
+      "c": "dark",
+      "at": "batao!"
+     },
+     {
+      "chip": "AGLA: SHAKARKANDI YA ALOO?",
+      "c": "red",
+      "at": "agla"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ],
+    "broll": [
+     {
+      "close": "pehlwan-close-laugh",
+      "at": "kaunsa",
+      "to": "ho,"
+     }
+    ]
+   }
+  ]
+ }
+}

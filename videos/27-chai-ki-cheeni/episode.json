@@ -1,0 +1,164 @@
+{
+ "n": 27,
+ "slug": "27-chai-ki-cheeni",
+ "ground0": 1,
+ "topic": "Sirf Short (standalone): chai ki chhupi cheeni. 3 cup x 2 chhoti chammach = 6 chammach = ~25 gram (USDA FoodData Central: 1 tsp cheeni 4.2 g); NHS: bade log din mein 30 gram free sugar se kam; biscuit mein bhi free sugar (NHS); cheeni aadhi karo",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "sitting",
+    "cap": "Din mein teen cup chai, har cup mein do chammach cheeni?",
+    "tts": "दिन में तीन कप चाय, हर कप में दो चम्मच चीनी?",
+    "show": [
+     {
+      "h1": "[3 CUP] CHAI",
+      "xl": true,
+      "px": 200,
+      "at": "@"
+     },
+     {
+      "h2": "HAR CUP: [2 CHAMMACH]",
+      "at": "har"
+     }
+    ],
+    "pose2": [
+     "chai,",
+     "mota"
+    ],
+    "fx": [
+     {
+      "poof": "chai,"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "surprised",
+    "cap": "Ye chhe chammach, yaani pachees gram cheeni!",
+    "tts": "ये छह चम्मच, यानी पच्चीस ग्राम चीनी!",
+    "show": [
+     {
+      "h2": "6 CHAMMACH =",
+      "at": "yaani"
+     },
+     {
+      "h1": "[25 GRAM]",
+      "xl": true,
+      "px": 210,
+      "at": "pachees"
+     }
+    ],
+    "act": [
+     [
+      "pachees",
+      "jump"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "g-chai",
+      "at": "@",
+      "to": "chammach,"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "mota",
+    "cap": "NHS: poore din ki had sirf tees gram!",
+    "tts": "एन एच एस: पूरे दिन की हद सिर्फ़ तीस ग्राम!",
+    "show": [
+     {
+      "h2": "NHS: [DIN KI HAD]",
+      "at": "@"
+     },
+     {
+      "h1": "[30 GRAM]",
+      "xl": true,
+      "px": 210,
+      "at": "tees"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "belly",
+      "at": "tees",
+      "to": 1.15,
+      "ring": true
+     }
+    ],
+    "rest": 0.3
+   },
+   {
+    "id": "s4",
+    "pose": "pointing",
+    "cap": "Upar se biscuit? Un mein bhi cheeni! Cheeni aadhi karo.",
+    "tts": "ऊपर से बिस्कुट? उन में भी चीनी! चीनी आधी करो।",
+    "show": [
+     {
+      "chip": "BISCUIT MEIN BHI CHEENI",
+      "c": "red",
+      "at": "un"
+     },
+     {
+      "h1": "CHEENI [AADHI!]",
+      "xl": true,
+      "px": 170,
+      "at": "cheeni"
+     }
+    ],
+    "act": [
+     [
+      "bhi",
+      "shake"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "g-meetha-pet",
+      "at": "@",
+      "to": "biscuit?"
+     }
+    ],
+    "rest": 0.5
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Aap chai mein kitni chammach daalte ho? Comment karo! Kasrat Lab follow karo!",
+    "tts": "आप चाय में कितनी चम्मच डालते हो? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP [KITNI CHAMMACH?]",
+      "at": "kitni"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ],
+    "broll": [
+     {
+      "img": "g-gud-cheeni",
+      "at": "@",
+      "to": "chai"
+     }
+    ]
+   }
+  ]
+ }
+}
