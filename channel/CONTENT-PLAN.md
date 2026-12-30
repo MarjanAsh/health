@@ -97,6 +97,14 @@ Folder `pcNN-...`, n 400+NN, sirf "short". Har ek ka tareeqa aur hifazat ki baat
 | PC4 | Ek taang par 30 second khade raho (balance) | "Pehlwan Challenge #4: ek taang, 30 second. Hilna mana hai!" |
 | PC5 | 10 squat, har ek 3 second mein neeche | "Pehlwan Challenge #5: 10 squat, magar dheere!" |
 
+## Naya saal 2027 (khaas Shorts, user ne 30 Dec ko kaha "koi new year ki b banana 2, 3")
+
+| # | Topic | Hook |
+|---|---|---|
+| NY1 | ✅ Sirf Short (30 Dec, akela, jamni pehla rang): 21 din mein aadat? Gardner, Lally, Wardle, Br J Gen Pract 2012: ek study mein aadat average 66 din mein bani; ek din chhootne se aadat nahi ruki; chhota kaam jaldi aadat. Tip: khane ke baad 10 minute walk | "Naye saal ka resolution! Ikkees din mein aadat ban jaati hai?" |
+| NY2 | ✅ Sirf Short, khayali kahani (30 Dec, akela, neela pehla rang): Naveed bhai ka "roz 2 ghante gym", 3 din mein khatam. Sabaq: NHS Couch to 5K "starting small and building up gradually" | "Ek kahani suniye. Naye saal pe Naveed bhai: roz do ghante gym!" |
+| NY3 | ✅ Sirf Short (30 Dec, akela, laal pehla rang): 2027 ka pehla workout, 20 squats + 27 jumping jacks. NHS mini-squat (kamar seedhi, ghutne angoothe ki seedh), bina kood wala jumping jack, dard ho to ruko | "2027 ka pehla workout: bees squats, sattaees jumping jacks!" |
+
 ## Baad mein (khana aur sehat)
 
 | Topic | Hook |

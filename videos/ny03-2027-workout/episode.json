@@ -1,0 +1,156 @@
+{
+ "n": 503,
+ "slug": "ny03-2027-workout",
+ "ground0": 4,
+ "topic": "Naya saal (sirf Short, standalone): 2027 ka pehla workout, 20 squats + 27 jumping jacks. NHS strength exercises (mini-squat): ghutne aage, bade angoothe ki seedh, kamar seedhi, 'as far as is comfortable'; Healthline (Jumping Jacks): bina kood wala tareeqa, dard ho to ruko; NHS Couch to 5K: chhota shuru, dheere dheere badhao",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "squat",
+    "cap": "2027 ka pehla workout: bees squats, sattaees jumping jacks!",
+    "tts": "दो हज़ार सत्ताईस का पहला वर्कआउट: बीस स्क्वैट्स, सत्ताईस जंपिंग जैक्स!",
+    "show": [
+     {
+      "h1": "[2027] WORKOUT",
+      "xl": true,
+      "px": 220,
+      "at": "@"
+     },
+     {
+      "h2": "20 SQUATS + 27 JACKS = [2027]",
+      "at": "bees"
+     },
+     {
+      "sticker": "🎉",
+      "at": "pehla"
+     }
+    ],
+    "pose2": [
+     "jumping",
+     "jacks"
+    ],
+    "fx": [
+     {
+      "poof": "jumping"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "squat",
+    "cap": "Squat: kamar seedhi, ghutne panjon ki seedh mein!",
+    "tts": "स्क्वैट: कमर सीधी, घुटने पंजों की सीध में!",
+    "show": [
+     {
+      "h2": "GHUTNE: [PANJON KI SEEDH MEIN]",
+      "at": "ghutne"
+     },
+     {
+      "h1": "KAMAR [SEEDHI]",
+      "xl": true,
+      "px": 200,
+      "at": "ghutne"
+     }
+    ],
+    "broll": [
+     {
+      "img": "ny-squat-naveed",
+      "at": "@",
+      "to": "seedhi,"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "jacks",
+    "cap": "Jumping jacks: ghutne mein takleef? Kood nahi, ek ek paon side mein!",
+    "tts": "जंपिंग जैक्स: घुटने में तकलीफ़? कूद नहीं, एक एक पाँव साइड में!",
+    "show": [
+     {
+      "h1": "KOOD [NAHI!]",
+      "xl": true,
+      "px": 190,
+      "at": "kood"
+     },
+     {
+      "chip": "EK EK PAON SIDE MEIN",
+      "c": "green",
+      "at": "nahi,"
+     }
+    ],
+    "broll": [
+     {
+      "img": "ny-jacks-chhat",
+      "at": "@",
+      "to": "takleef?"
+     }
+    ],
+    "rest": 0.4
+   },
+   {
+    "id": "s4",
+    "pose": "pointing",
+    "cap": "Saans bahut phoole ya dard ho, to ruk jao!",
+    "tts": "साँस बहुत फूले या दर्द हो, तो रुक जाओ!",
+    "show": [
+     {
+      "h2": "SAANS PHOOLE YA DARD?",
+      "at": "@"
+     },
+     {
+      "h1": "[RUK JAO!]",
+      "xl": true,
+      "px": 210,
+      "at": "ruk"
+     }
+    ],
+    "act": [
+     [
+      "ruk",
+      "shake"
+     ]
+    ],
+    "rest": 0.3
+   },
+   {
+    "id": "s5",
+    "pose": "flex",
+    "cap": "Kitne kiye? Comment karo! Naya saal mubarak, Kasrat Lab follow karo!",
+    "tts": "कितने किए? कमेंट करो! नया साल मुबारक, कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "KITNE [KIYE?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "h1": "NAYA SAAL [MUBARAK!]",
+      "xl": true,
+      "px": 150,
+      "at": "kasrat"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "broll": [
+     {
+      "close": "pehlwan-close-laugh",
+      "at": "naya",
+      "to": "mubarak,"
+     }
+    ]
+   }
+  ]
+ }
+}

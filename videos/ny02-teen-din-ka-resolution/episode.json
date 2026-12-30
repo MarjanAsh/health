@@ -1,0 +1,171 @@
+{
+ "n": 502,
+ "slug": "ny02-teen-din-ka-resolution",
+ "ground0": 1,
+ "topic": "Naya saal (sirf Short, standalone): khayali kahani, Naveed bhai ka 'roz 2 ghante gym' resolution 3 din mein khatam. Sabaq: NHS Better Health (Couch to 5K): 'starting small and building up gradually'; NHS strength exercises: 'Build up slowly'",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "mota",
+    "cap": "Ek kahani suniye. Naye saal pe Naveed bhai: roz do ghante gym!",
+    "tts": "एक कहानी सुनिए। नए साल पे नवीद भाई: रोज़ दो घंटे जिम!",
+    "show": [
+     {
+      "h2": "EK KAHANI: ROZ",
+      "at": "@"
+     },
+     {
+      "h1": "[2 GHANTE] GYM!",
+      "xl": true,
+      "px": 210,
+      "at": "@"
+     }
+    ],
+    "pose2": [
+     "suniye.",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "suniye."
+     }
+    ],
+    "broll": [
+     {
+      "img": "ny-chhat-aatishbazi",
+      "at": "naye",
+      "to": "bhai:"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "pushup",
+    "cap": "Pehla din: do ghante! Doosre din: bistar se uth na sake!",
+    "tts": "पहला दिन: दो घंटे! दूसरे दिन: बिस्तर से उठ न सके!",
+    "show": [
+     {
+      "h2": "DIN 1: 2 GHANTE",
+      "at": "@"
+     }
+    ],
+    "act": [
+     [
+      "sake!",
+      "wince"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "ny-gym-zyada",
+      "at": "@",
+      "to": "ghante!"
+     },
+     {
+      "img": "ny-bistar-dard",
+      "at": "doosre",
+      "to": "sake!"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "surprised",
+    "cap": "Teesre din: gym band, resolution khatam!",
+    "tts": "तीसरे दिन: जिम बंद, रेज़ोल्यूशन ख़त्म!",
+    "show": [
+     {
+      "h2": "DIN 3: RESOLUTION",
+      "at": "resolution"
+     },
+     {
+      "h1": "[KHATAM!]",
+      "xl": true,
+      "px": 230,
+      "at": "resolution"
+     }
+    ],
+    "act": [
+     [
+      "khatam!",
+      "shake"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "ny-gym-band",
+      "at": "@",
+      "to": "band,"
+     }
+    ],
+    "rest": 0.4
+   },
+   {
+    "id": "s4",
+    "pose": "explaining",
+    "cap": "Sabaq: chhota shuru karo, phir dheere dheere badhao!",
+    "tts": "सबक़: छोटा शुरू करो, फिर धीरे धीरे बढ़ाओ!",
+    "show": [
+     {
+      "h2": "SABAQ (NHS):",
+      "at": "@"
+     },
+     {
+      "h1": "CHHOTA [SHURU!]",
+      "xl": true,
+      "px": 200,
+      "at": "chhota"
+     },
+     {
+      "chip": "PHIR DHEERE DHEERE BADHAO",
+      "c": "green",
+      "at": "phir"
+     }
+    ],
+    "act": [
+     [
+      "chhota",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Aap ka resolution kitne din chalta? Comment karo! Kasrat Lab follow karo!",
+    "tts": "आप का रेज़ोल्यूशन कितने दिन चलता? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP KA [KITNE DIN?]",
+      "at": "kitne"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ],
+    "broll": [
+     {
+      "img": "ny-aahista-shuru",
+      "at": "@",
+      "to": "resolution"
+     }
+    ]
+   }
+  ]
+ }
+}

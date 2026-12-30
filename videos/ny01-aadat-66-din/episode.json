@@ -1,0 +1,160 @@
+{
+ "n": 501,
+ "slug": "ny01-aadat-66-din",
+ "ground0": 3,
+ "topic": "Naya saal (sirf Short, standalone): 21 din mein aadat? Gardner, Lally, Wardle, Br J Gen Pract 2012 (PMC3505409): ek study mein roz ek hi waqt (jaise naashte ke baad) ek kaam dohraya, aadat average 66 din mein plateau par; kabhi kabhaar ek din chhootne se aadat ka banna seriously nahi ruka; aasaan kaam (paani peena) jaldi aadat bane, bade routine (50 sit-ups) der se",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "explaining",
+    "cap": "Naye saal ka resolution! Ikkees din mein aadat ban jaati hai?",
+    "tts": "नए साल का रेज़ोल्यूशन! इक्कीस दिन में आदत बन जाती है?",
+    "show": [
+     {
+      "h2": "NAYE SAAL KI [AADAT]:",
+      "at": "@"
+     },
+     {
+      "h1": "[21 DIN?]",
+      "xl": true,
+      "px": 240,
+      "at": "@"
+     },
+     {
+      "sticker": "🎉",
+      "at": "resolution!"
+     }
+    ],
+    "pose2": [
+     "ikkees",
+     "surprised"
+    ],
+    "fx": [
+     {
+      "poof": "ikkees"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "surprised",
+    "cap": "Ek study mein average chhiyasath din lage!",
+    "tts": "एक स्टडी में एवरेज छियासठ दिन लगे!",
+    "show": [
+     {
+      "h2": "STUDY: AVERAGE",
+      "at": "@"
+     },
+     {
+      "h1": "[66 DIN!]",
+      "xl": true,
+      "px": 230,
+      "at": "chhiyasath"
+     }
+    ],
+    "act": [
+     [
+      "chhiyasath",
+      "jump"
+     ]
+    ],
+    "rest": 0.3
+   },
+   {
+    "id": "s3",
+    "pose": "pointing",
+    "cap": "Ek din chhoot gaya? Koi baat nahi, aadat phir bhi banti hai!",
+    "tts": "एक दिन छूट गया? कोई बात नहीं, आदत फिर भी बनती है!",
+    "show": [
+     {
+      "chip": "1 DIN CHHOOTA? CHALTA HAI",
+      "c": "green",
+      "at": "koi"
+     },
+     {
+      "h1": "AADAT [PHIR BHI!]",
+      "xl": true,
+      "px": 180,
+      "at": "aadat"
+     }
+    ],
+    "act": [
+     [
+      "nahi,",
+      "nod"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "ny-chhat-aatishbazi",
+      "at": "@",
+      "to": "gaya?"
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "pose": "walking",
+    "cap": "Chhota kaam jaldi aadat banta hai: khane ke baad das minute walk!",
+    "tts": "छोटा काम जल्दी आदत बनता है: खाने के बाद दस मिनट वॉक!",
+    "show": [
+     {
+      "h2": "CHHOTA KAAM = JALDI AADAT",
+      "at": "khane"
+     },
+     {
+      "h1": "[10 MINUTE] WALK",
+      "xl": true,
+      "px": 190,
+      "at": "das"
+     }
+    ],
+    "broll": [
+     {
+      "img": "ny-walk-raat",
+      "at": "@",
+      "to": "hai:"
+     }
+    ],
+    "rest": 0.5
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Aap ka resolution kya hai? Comment karo! Kasrat Lab follow karo!",
+    "tts": "आप का रेज़ोल्यूशन क्या है? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP KA [RESOLUTION?]",
+      "at": "kya"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ],
+    "broll": [
+     {
+      "close": "pehlwan-close-laugh",
+      "at": "aap",
+      "to": "resolution"
+     }
+    ]
+   }
+  ]
+ }
+}
