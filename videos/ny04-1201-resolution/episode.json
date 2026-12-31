@@ -1,0 +1,193 @@
+{
+ "n": 504,
+ "slug": "ny04-1201-resolution",
+ "ground0": 2,
+ "topic": "Naya saal (sirf Short, standalone, mazahiya): raat 12 baje upload ke liye. Khayali kahani: 11:59 par Naveed bhai 'kal se mithai band', 12:00 Happy New Year, 12:01 'bas aakhri gulab jamun', aakhri wale nikle 20. Koi sehat ka daawa nahi",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "side-talk",
+    "cap": "Ek kahani suniye. Raat gyaarah unsath, Naveed bhai: kal se mithai band!",
+    "tts": "एक कहानी सुनिए। रात ग्यारह उनसठ, नवीद भाई: कल से मिठाई बंद!",
+    "show": [
+     {
+      "h2": "NAYE SAAL KA [RESOLUTION]",
+      "at": "@"
+     },
+     {
+      "h1": "[11:59] PM",
+      "xl": true,
+      "px": 240,
+      "at": "@"
+     },
+     {
+      "chip": "KAL SE MITHAI BAND!",
+      "c": "red",
+      "at": "kal"
+     }
+    ],
+    "pose2": [
+     "naveed",
+     "mota"
+    ],
+    "fx": [
+     {
+      "poof": "naveed"
+     }
+    ],
+    "broll": [
+     {
+      "img": "nyf-mithai-qasam",
+      "at": "raat",
+      "to": "unsath,"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "jacks",
+    "cap": "Barah baje: Happy New Year! Aatishbazi, naach, mubarakbaad!",
+    "tts": "बारह बजे: हैप्पी न्यू ईयर! आतिशबाज़ी, नाच, मुबारकबाद!",
+    "show": [
+     {
+      "h1": "[12:00]",
+      "xl": true,
+      "px": 250,
+      "at": "@"
+     },
+     {
+      "h2": "HAPPY [NEW YEAR!]",
+      "at": "happy"
+     },
+     {
+      "sticker": "🎉",
+      "at": "happy"
+     }
+    ],
+    "act": [
+     [
+      "naach,",
+      "spin"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "nyf-naach",
+      "at": "aatishbazi,",
+      "to": "mubarakbaad!"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "mota",
+    "cap": "Barah baj kar ek minute: bas aakhri gulab jamun!",
+    "tts": "बारह बज कर एक मिनट: बस आख़िरी गुलाब जामुन!",
+    "show": [
+     {
+      "h1": "[12:01]",
+      "xl": true,
+      "px": 250,
+      "at": "@"
+     },
+     {
+      "h2": "BAS [AAKHRI] GULAB JAMUN!",
+      "at": "bas"
+     }
+    ],
+    "act": [
+     [
+      "jamun!",
+      "squash"
+     ]
+    ],
+    "fx": [
+     {
+      "face": "minute:"
+     }
+    ],
+    "rest": 0.3
+   },
+   {
+    "id": "s4",
+    "pose": "surprised",
+    "cap": "Aur aakhri wale nikle bees! Resolution ek minute bhi na chala!",
+    "tts": "और आख़िरी वाले निकले बीस! रेज़ोल्यूशन एक मिनट भी न चला!",
+    "show": [
+     {
+      "h2": "AAKHRI WALE:",
+      "at": "nikle"
+     },
+     {
+      "h1": "[20!]",
+      "xl": true,
+      "px": 250,
+      "at": "bees!"
+     },
+     {
+      "chip": "RESOLUTION: 1 MINUTE",
+      "c": "red",
+      "at": "resolution"
+     }
+    ],
+    "act": [
+     [
+      "bees!",
+      "jump"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "nyf-gulab-jamun",
+      "at": "@",
+      "to": "wale"
+     }
+    ],
+    "rest": 0.3
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Aap ka kitni der chalega? Comment karo! Naya saal mubarak, Kasrat Lab follow karo!",
+    "tts": "आप का कितनी देर चलेगा? कमेंट करो! नया साल मुबारक, कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP KA [KITNI DER?]",
+      "at": "kitni"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "h1": "NAYA SAAL [MUBARAK!]",
+      "xl": true,
+      "px": 150,
+      "at": "kasrat"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ],
+    "broll": [
+     {
+      "img": "nyf-khaali-plate",
+      "at": "@",
+      "to": "chalega?"
+     }
+    ]
+   }
+  ]
+ }
+}

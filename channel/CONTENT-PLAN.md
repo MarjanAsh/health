@@ -104,6 +104,7 @@ Folder `pcNN-...`, n 400+NN, sirf "short". Har ek ka tareeqa aur hifazat ki baat
 | NY1 | ✅ Sirf Short (30 Dec, akela, jamni pehla rang): 21 din mein aadat? Gardner, Lally, Wardle, Br J Gen Pract 2012: ek study mein aadat average 66 din mein bani; ek din chhootne se aadat nahi ruki; chhota kaam jaldi aadat. Tip: khane ke baad 10 minute walk | "Naye saal ka resolution! Ikkees din mein aadat ban jaati hai?" |
 | NY2 | ✅ Sirf Short, khayali kahani (30 Dec, akela, neela pehla rang): Naveed bhai ka "roz 2 ghante gym", 3 din mein khatam. Sabaq: NHS Couch to 5K "starting small and building up gradually" | "Ek kahani suniye. Naye saal pe Naveed bhai: roz do ghante gym!" |
 | NY3 | ✅ Sirf Short (30 Dec, akela, laal pehla rang): 2027 ka pehla workout, 20 squats + 27 jumping jacks. NHS mini-squat (kamar seedhi, ghutne angoothe ki seedh), bina kood wala jumping jack, dard ho to ruko | "2027 ka pehla workout: bees squats, sattaees jumping jacks!" |
+| NY4 | ✅ Sirf Short (31 Dec, akela, narangi pehla rang), raat 12:00 baje upload ke liye, mazahiya khayali kahani: 11:59 "kal se mithai band!", 12:00 Happy New Year, 12:01 "bas aakhri gulab jamun", aakhri wale nikle 20. Koi sehat ka daawa nahi | "Ek kahani suniye. Raat gyaarah unsath, Naveed bhai: kal se mithai band!" |
 
 ## Baad mein (khana aur sehat)
 
