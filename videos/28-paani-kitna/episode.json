@@ -1,0 +1,170 @@
+{
+ "n": 28,
+ "slug": "28-paani-kitna",
+ "ground0": 0,
+ "topic": "Sirf Short (standalone): paani kitna? NHS (Eatwell Guide): din mein 6-8 cup/glass fluid; paani, kam fat doodh, kam cheeni wale drinks, chai aur coffee bhi ginti mein; garmi ya lambi warzish mein zyada. NHS dehydration: pyaas, gehra peela pesh-aab nishaniyan; din bhar itna piyo ke pesh-aab halke rang ka ho",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "flex",
+    "cap": "Sardi mein paani kam? Din mein kitne glass chahiye?",
+    "tts": "सर्दी में पानी कम? दिन में कितने गिलास चाहिए?",
+    "show": [
+     {
+      "h2": "SARDI MEIN PAANI",
+      "at": "@"
+     },
+     {
+      "h1": "[KITNE GLASS?]",
+      "xl": true,
+      "px": 240,
+      "at": "@"
+     },
+     {
+      "sticker": "💧",
+      "at": "paani"
+     }
+    ],
+    "pose2": [
+     "kam?",
+     "patla"
+    ],
+    "fx": [
+     {
+      "poof": "kam?"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "explaining",
+    "cap": "NHS: din mein chhe se aath glass! Kam cheeni wali chai bhi ginti mein.",
+    "tts": "एन एच एस: दिन में छह से आठ गिलास! कम चीनी वाली चाय भी गिनती में।",
+    "show": [
+     {
+      "h2": "NHS: DIN MEIN",
+      "at": "@"
+     },
+     {
+      "h1": "[6-8 GLASS]",
+      "xl": true,
+      "px": 230,
+      "at": "chhe"
+     },
+     {
+      "chip": "KAM CHEENI WALI CHAI BHI",
+      "c": "green",
+      "at": "kam"
+     }
+    ],
+    "act": [
+     [
+      "aath",
+      "jump"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "w-aath-glass",
+      "at": "@",
+      "to": "mein"
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "pointing",
+    "cap": "Aasaan check: peshab ka rang halka ho, to bas theek!",
+    "tts": "आसान चेक: पेशाब का रंग हल्का हो, तो बस ठीक!",
+    "show": [
+     {
+      "h2": "AASAAN CHECK: [HALKA RANG]",
+      "at": "rang"
+     },
+     {
+      "h1": "[THEEK!]",
+      "xl": true,
+      "px": 230,
+      "at": "rang"
+     }
+    ],
+    "act": [
+     [
+      "theek!",
+      "nod"
+     ]
+    ],
+    "rest": 0.5
+   },
+   {
+    "id": "s4",
+    "pose": "surprised",
+    "cap": "Gehra peela aur pyaas? Paani piyo! Warzish ke baad zyada.",
+    "tts": "गहरा पीला और प्यास? पानी पियो! वर्ज़िश के बाद ज़्यादा।",
+    "show": [
+     {
+      "chip": "GEHRA PEELA + PYAAS",
+      "c": "red",
+      "at": "@"
+     },
+     {
+      "h1": "PAANI [PIYO!]",
+      "xl": true,
+      "px": 210,
+      "at": "pyaas?"
+     }
+    ],
+    "act": [
+     [
+      "pyaas?",
+      "shake"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "w-warzish-paani",
+      "at": "warzish",
+      "to": "zyada."
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Aap kitne glass peete ho? Comment karo! Kasrat Lab follow karo!",
+    "tts": "आप कितने गिलास पीते हो? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP [KITNE GLASS?]",
+      "at": "peete"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ],
+    "broll": [
+     {
+      "img": "w-paani-ignore",
+      "at": "@",
+      "to": "glass"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -71,7 +71,7 @@ BOX = {"thinking": ("h", 760), "stand": ("h", 760), "flex": ("h", 700), "walking
        "waving": ("h", 760), "sitting": ("h", 640), "running": ("h", 700), "tired": ("h", 660),
        "patla": ("h", 760), "mota": ("h", 760), "murgi": ("h", 760), "latki": ("w", 700),
        "akda": ("h", 760), "gardan": ("h", 760), "twist": ("h", 680), "edi": ("w", 700), "char-paaye": ("w", 700),
-       "jacks": ("h", 780)}
+       "jacks": ("h", 780), "ek-taang": ("h", 620)}
 def place(pose):
     if pose not in BOX or pose not in POSES: raise SystemExit(f"pose '{pose}' is not in BOX / assets/full/poses.json")
     Pz = POSES[pose]; kind, size = BOX[pose]

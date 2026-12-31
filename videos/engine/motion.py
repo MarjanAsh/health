@@ -28,7 +28,7 @@ IDLE = {"thinking": ["sway", "scratch"], "stand": ["breathe", "sway-x", "proud"]
         "waving": ["wave"], "sitting": ["breathe-slow", "nodding"], "side-talk": ["wag", "nodding"], "running": ["run"], "tired": ["pant"],
         "patla": ["shake", "breathe"], "mota": ["breathe-slow", "jitter"], "murgi": ["proud", "breathe"], "latki": ["shake"],
         "akda": ["jitter"], "gardan": ["breathe-slow"], "twist": ["breathe-slow"], "edi": ["breathe-slow"], "char-paaye": ["breathe-slow"],
-        "jacks": ["squat", "pump"]}
+        "jacks": ["squat", "pump"], "ek-taang": ["sway", "breathe"]}
 BEATS = {"hop", "shake", "nod", "zoom", "spin", "squash", "jump", "shiver", "wince", "puff", "tilt"}
 
 

@@ -93,7 +93,8 @@ A **LINE** is `{"id", "pose", "cap", "tts", "show": [ELEMENT, …]}`:
   form), plank-neeche and plank-upar (plank with the hips too low or too high) (see character/shapes), side-talk, sitting,
   the stretches akda (stiff: hand on neck and lower back), gardan (neck side stretch), twist (seated upper body twist),
   char-paaye (hands and knees) and edi (bottom to heels; the last two are wide side views), jacks (top of a jumping
-  jack: arms up in a V, legs apart; with "act" jump beats it reads as jumping jacks), plus any pose added with
+  jack: arms up in a V, legs apart; with "act" jump beats it reads as jumping jacks), ek-taang (balancing on
+  the right leg, left knee up, arms out to the sides; the balance challenge), plus any pose added with
   `add_pose.py` (see `BOX` in the builders and `IDLE` in `motion.py` for the list).
 - Acting, all optional (`motion.py`): `"enter"` names the entrance (pop, slide-l, slide-r, drop,
   rise, spin, hop, zoom, flip; first scene: settle, tilt, bounce, lean, squash), otherwise it

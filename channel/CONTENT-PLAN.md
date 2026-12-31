@@ -77,7 +77,7 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 | 25 | ✅ Sachi kahani (Peer 28 Dec, sirf Short, akela, narangi pehla rang): James Lind, May 1747, Salisbury jahaz, 12 beemar mallah, 6 jode, 6 ilaaj; roz 2 santre + 1 nimbu wala ek 6 din mein kaam par wapas (Milne 2012, James Lind Library). NHS: scurvy = vitamin C ki kami, roz 40 mg; sardi mein kinnow | "1747. Mallah beemar, masoodon se khoon!" |
 | 26 | ✅ Sirf Short (Mangal 29 Dec, akela, laal pehla rang): workout ke baad kya khayein? Cleveland Clinic (2026): 15 minute se 1 ghante mein protein wala nashta (anda, daal, dahi, chana), saath carbs (roti, chawal, phal), paani; halki walk ke baad paani kaafi (Harvard Health 2024 bhi) | "Workout ke baad samosa? Nahi bhai! Ye khao." |
 | 27 | ✅ Sirf Short (Budh 30 Dec, akela, neela pehla rang): chai ki chhupi cheeni. 3 cup x 2 chhoti chammach = 6 chammach = ~25 gram (USDA: 1 tsp cheeni 4.2 g); NHS: bade log din mein 30 gram free sugar se kam; biscuit mein bhi free sugar; cheeni aadhi karo | "Din mein teen cup chai, har cup mein do chammach cheeni?" |
-| 28 | Paani kitna peena chahiye? | "Pyaas lagne ka intezaar? Ye ghalti mat karo!" |
+| 28 | ✅ Sirf Short (Jumeraat 31 Dec, akela, peela pehla rang): sardi mein paani kitna? NHS: din mein 6-8 glass/cup fluid (kam cheeni wali chai, kam fat doodh bhi); aasaan check: peshab halke rang ka; gehra peela + pyaas = paani piyo; warzish/garmi mein zyada | "Sardi mein paani kam? Din mein kitne glass chahiye?" |
 | 29 | Kam neend = zyada bhook | "Raat ko kam soye? Kal zyada khaoge!" |
 | 30 | Protein sirf body builders ke liye? | "Protein? Wo to pehlwanon ke liye hai... ghalat!" |
 | 31 | Aap ke sawalon ke jawab | "Aap ne poocha, Kasrat Lab ne jawab diya!" |
@@ -94,7 +94,7 @@ Folder `pcNN-...`, n 400+NN, sirf "short". Har ek ka tareeqa aur hifazat ki baat
 | PC1 | ✅ 30 second wall sit (deewar ke saath kursi jaisa baithna). 25 Dec bana, 26 Dec raat post. Cleveland Clinic: ghutne panjon se aage nahi, shuru mein kam neeche | "Pehlwan Challenge #1: deewar, 30 second. Kar ke dikhao!" |
 | PC2 | ✅ 1 minute mein kitne jumping jacks? 27 Dec bana, 28 Dec raat post. Healthline (medically reviewed): tareeqa, ghutne walon ke liye bina kood ka step, barabar jagah, dard ho to ruko. Naya pose "jacks" | "Pehlwan Challenge #2: 1 minute, kitne jumping jacks?" |
 | PC3 | ✅ 20 second plank, kamar seedhi. 29 Dec bana, 30 Dec raat post. Banner Health (2025): kohniyan kandhon ke neeche, sar se edi tak seedhi line, kulhe na neeche na upar, saans lete raho; mushkil ho to knee plank; shuru mein 10-30 second; dard ho to ruko | "Pehlwan Challenge #3: 20 second plank. Kamar na gire!" |
-| PC4 | Ek taang par 30 second khade raho (balance) | "Pehlwan Challenge #4: ek taang, 30 second. Hilna mana hai!" |
+| PC4 | ✅ Ek taang par 30 second (balance). 31 Dec bana, 2 Jan raat post. NHS balance exercises (single leg stand): deewar/kursi ke paas, ungliyan deewar par, kulhe seedhe, doosre ghutne mein halka mod, pehle 5-10 second. Naya pose "ek-taang" | "Pehlwan Challenge number chaar! Ek taang par tees second!" |
 | PC5 | 10 squat, har ek 3 second mein neeche | "Pehlwan Challenge #5: 10 squat, magar dheere!" |
 
 ## Naya saal 2027 (khaas Shorts, user ne 30 Dec ko kaha "koi new year ki b banana 2, 3")

@@ -208,6 +208,13 @@
    "pad": 50,
    "real": true,
    "pts": {}
+  },
+  "ek-taang": {
+   "w": 1040,
+   "h": 993,
+   "pad": 50,
+   "real": true,
+   "pts": {}
   }
  }
 }
