@@ -4,7 +4,7 @@ Ye **sirf ek Short** hai: akela upload hoga. Is mein kisi lambi video ka zikr na
 
 | | File | Lambai |
 |---|---|---|
-| Short (9:16) | `videos/mb10-shakarkandi-ya-aloo/short/renders/kasrat-lab-mb10-shakarkandi-ya-aloo-short.mp4` | LAMBAI |
+| Short (9:16) | `videos/mb10-shakarkandi-ya-aloo/short/renders/kasrat-lab-mb10-shakarkandi-ya-aloo-short.mp4` | 22 second (11.9 MB) |
 
 ## Title
 
