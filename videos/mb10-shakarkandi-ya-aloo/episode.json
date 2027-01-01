@@ -1,0 +1,176 @@
+{
+ "n": 310,
+ "slug": "mb10-shakarkandi-ya-aloo",
+ "ground0": 0,
+ "topic": "Myth Busted (split-screen) 10, sirf Short: shakarkandi ya aloo? USDA FoodData Central SR Legacy per 100 g: sweet potato boiled without skin (168484) 76 kcal, 2.5 g fiber, 787 mcg vitamin A RAE, 230 mg potassium; potato boiled without skin (170440) 86 kcal, 1.8 g fiber, 0 mcg vitamin A, 328 mg potassium. NHS: aloo ubla/bhuna kam tel ke saath sehatmand, tale chips nahi; chhilka fiber",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "explaining",
+    "cap": "Shakarkandi ya aloo, kaun behtar? Number dekho!",
+    "tts": "शकरकंदी या आलू, कौन बेहतर? नंबर देखो!",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "SHAKARKANDI",
+      "icon": "🍠",
+      "c": "#FF6B2C",
+      "val": "?",
+      "at": "@"
+     },
+     "R": {
+      "label": "ALOO",
+      "icon": "🥔",
+      "c": "#2E86FF",
+      "val": "?",
+      "at": "@"
+     },
+     "mid": "VS",
+     "mid_at": "kaun"
+    },
+    "pose2": [
+     "number",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "number"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "surprised",
+    "cap": "USDA: 100 gram ubli shakarkandi, 76 calorie. Ubla aloo, 86!",
+    "tts": "यू एस डी ए: सौ ग्राम उबली शकरकंदी, छिहत्तर कैलोरी। उबला आलू, छियासी!",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "SHAKARKANDI",
+      "icon": "🍠",
+      "c": "#FF6B2C",
+      "val": "76",
+      "unit": "CALORIE / 100 G",
+      "at": "76"
+     },
+     "R": {
+      "label": "ALOO",
+      "icon": "🥔",
+      "c": "#2E86FF",
+      "val": "86",
+      "unit": "CALORIE / 100 G",
+      "at": "ubla"
+     },
+     "mid": "≈",
+     "mid_at": "ubla"
+    }
+   },
+   {
+    "id": "s3",
+    "pose": "pointing",
+    "cap": "Vitamin A: shakarkandi 787, aloo 0!",
+    "tts": "विटामिन ए: शकरकंदी सात सौ सत्तासी, आलू ज़ीरो!",
+    "show": [],
+    "split": {
+     "L": {
+      "label": "SHAKARKANDI",
+      "icon": "🍠",
+      "c": "#FF6B2C",
+      "val": "787",
+      "unit": "MCG VITAMIN A",
+      "at": "787"
+     },
+     "R": {
+      "label": "ALOO",
+      "icon": "🥔",
+      "c": "#2E86FF",
+      "val": "0",
+      "unit": "MCG VITAMIN A",
+      "at": "aloo"
+     },
+     "mid": ">",
+     "mid_at": "aloo"
+    }
+   },
+   {
+    "id": "s4",
+    "pose": "mota",
+    "cap": "Asal farq tel ka! Tale hue chips sehatmand nahi. Ubla ya bhuna, chhilke ke saath!",
+    "tts": "असल फ़र्क़ तेल का! तले हुए चिप्स सेहतमंद नहीं। उबला या भुना, छिलके के साथ!",
+    "show": [
+     {
+      "h1": "ASAL FARQ: [TEL!]",
+      "xl": true,
+      "px": 200,
+      "at": "@"
+     },
+     {
+      "chip": "NHS: UBLA/BHUNA + CHHILKA",
+      "c": "green",
+      "at": "ubla"
+     }
+    ],
+    "pose2": [
+     "ubla",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "ubla"
+     }
+    ],
+    "broll": [
+     {
+      "img": "mb-fries-pakode",
+      "at": "tale",
+      "to": "nahi."
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Myth busted! Kaunsa khaate ho? Agla sawaal: anda ya daal? Kasrat Lab follow karo!",
+    "tts": "मिथ बस्टेड! कौनसा खाते हो? अगला सवाल: अंडा या दाल? कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h1": "[MYTH BUSTED!]",
+      "xl": true,
+      "px": 150,
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT MEIN BATAO",
+      "c": "dark",
+      "at": "agla"
+     },
+     {
+      "chip": "AGLA: ANDA YA DAAL?",
+      "c": "red",
+      "at": "agla"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ],
+    "broll": [
+     {
+      "img": "mb-shakarkandi-aloo",
+      "at": "kaunsa",
+      "to": "ho?"
+     }
+    ]
+   }
+  ]
+ }
+}
