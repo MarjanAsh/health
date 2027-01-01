@@ -1,0 +1,916 @@
+{
+ "n": 29,
+ "slug": "29-kam-neend-zyada-bhook",
+ "ground0": 4,
+ "topic": "Kahani (khayali): Naveed bhai raat 3 baje tak phone, agle din 3 parathe, samose, mithai, fridge. Kam neend = zyada bhook: Spiegel 2004 (bhook +24%, ghrelin +28%, leptin -18%, carb talab +33-45%), Al Khatib 2017 (+385 kcal); CDC 7+ ghante; NHS 6 tareeqe",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "pointing",
+    "cap": "Raat ko kam soye? Kal zyada bhook lagegi!",
+    "tts": "रात को कम सोए? कल ज़्यादा भूख लगेगी!",
+    "show": [
+     {
+      "h2": "KAM NEEND =",
+      "at": "@"
+     },
+     {
+      "h1": "[ZYADA BHOOK!]",
+      "xl": true,
+      "px": 220,
+      "at": "@"
+     },
+     {
+      "sticker": "😴",
+      "at": "soye?"
+     }
+    ],
+    "pose2": [
+     "zyada",
+     "mota"
+    ],
+    "fx": [
+     {
+      "poof": "zyada"
+     }
+    ],
+    "rest": 0.3
+   },
+   {
+    "id": "s2",
+    "pose": "explaining",
+    "cap": "Ek study: do raat kam neend, aur bhook chaubees feesad zyada!",
+    "tts": "एक स्टडी: दो रात कम नींद, और भूख चौबीस फ़ीसद ज़्यादा!",
+    "show": [
+     {
+      "h2": "STUDY: [2 RAAT KAM NEEND]",
+      "at": "@"
+     },
+     {
+      "h1": "BHOOK [+24%]",
+      "xl": true,
+      "px": 220,
+      "at": "bhook"
+     }
+    ],
+    "act": [
+     [
+      "zyada!",
+      "jump"
+     ]
+    ],
+    "rest": 0.4
+   },
+   {
+    "id": "s3",
+    "pose": "mota",
+    "cap": "Aur bhaari, carb wali cheezon ki talab aur bhi zyada!",
+    "tts": "और भारी, कार्ब वाली चीज़ों की तलब और भी ज़्यादा!",
+    "show": [
+     {
+      "h2": "CARB WALI CHEEZEIN:",
+      "at": "talab"
+     },
+     {
+      "h1": "[+33-45%]",
+      "xl": true,
+      "px": 220,
+      "at": "talab"
+     }
+    ],
+    "act": [
+     [
+      "zyada!",
+      "squash"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "v-paratha-stack",
+      "at": "@",
+      "to": "cheezon"
+     }
+    ],
+    "rest": 0.3
+   },
+   {
+    "id": "s4",
+    "pose": "stand",
+    "cap": "Bade log roz saat ghante ya zyada soyen. Tips aur kahani lambi video mein!",
+    "tts": "बड़े लोग रोज़ सात घंटे या ज़्यादा सोएँ। टिप्स और कहानी लंबी वीडियो में!",
+    "show": [
+     {
+      "h2": "CDC: BADE LOG",
+      "at": "@"
+     },
+     {
+      "h1": "[7+ GHANTE]",
+      "xl": true,
+      "px": 230,
+      "at": "saat"
+     },
+     {
+      "chip": "TIPS + KAHANI: LAMBI VIDEO",
+      "c": "green",
+      "at": "tips"
+     }
+    ],
+    "broll": [
+     {
+      "img": "v-neend-sukoon",
+      "at": "tips",
+      "to": "kahani"
+     }
+    ],
+    "rest": 0.4
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Aap kitne ghante sote ho? Comment karo! Kasrat Lab follow karo!",
+    "tts": "आप कितने घंटे सोते हो? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP [KITNE GHANTE?]",
+      "at": "kitne"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ],
+    "broll": [
+     {
+      "img": "v-raat-phone",
+      "at": "@",
+      "to": "ghante"
+     }
+    ]
+   }
+  ]
+ },
+ "full": {
+  "chapters": [
+   {
+    "n": 0,
+    "pill": "KASRAT LAB",
+    "yt": "Kahani: Naveed bhai aur raat 3 baje ka phone"
+   },
+   {
+    "n": 1,
+    "title": "NEEND AUR BHOOK",
+    "label": "HISSA 1",
+    "yt": "Neend aur bhook ka rishta: bhook ke 2 signal"
+   },
+   {
+    "n": 2,
+    "title": "2 STUDIES",
+    "label": "HISSA 2",
+    "yt": "2 studies: kam neend ke baad kitni zyada bhook"
+   },
+   {
+    "n": 3,
+    "title": "KITNI NEEND?",
+    "label": "HISSA 3",
+    "yt": "Kitni neend chahiye (CDC)"
+   },
+   {
+    "n": 4,
+    "title": "6 TAREEQE",
+    "label": "HISSA 4",
+    "yt": "Achhi neend ke 6 tareeqe (NHS)"
+   },
+   {
+    "n": 5,
+    "title": "KAHANI KA ANJAAM",
+    "label": "AAKHIR MEIN",
+    "yt": "Kahani ka anjaam"
+   }
+  ],
+  "lines": [
+   {
+    "id": "l01",
+    "pose": "sitting",
+    "cap": "Ek kahani suniye. Naveed bhai raat teen baje tak phone par reels dekhte rahe.",
+    "tts": "एक कहानी सुनिए। नवीद भाई रात तीन बजे तक फ़ोन पर रील्स देखते रहे।",
+    "show": [
+     {
+      "chip": "EK KAHANI",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "h1": "RAAT [3 BAJE] TAK PHONE",
+      "xl": true,
+      "at": "teen"
+     }
+    ],
+    "ch": 0,
+    "broll": [
+     {
+      "img": "br-raat-phone",
+      "at": "phone"
+     }
+    ]
+   },
+   {
+    "id": "l02",
+    "pose": "mota",
+    "cap": "Subah aankh khuli to bhook se bura haal. Naashte mein teen parathe!",
+    "tts": "सुबह आँख खुली तो भूख से बुरा हाल। नाश्ते में तीन पराठे!",
+    "show": [
+     {
+      "h2": "SUBAH: [BHOOK!]",
+      "at": "bhook"
+     },
+     {
+      "h1": "[3 PARATHE!]",
+      "xl": true,
+      "at": "teen"
+     }
+    ],
+    "ch": 0,
+    "broll": [
+     {
+      "img": "br-subah-paratha",
+      "at": "naashte"
+     }
+    ]
+   },
+   {
+    "id": "l03",
+    "pose": "surprised",
+    "cap": "Daftar mein samose, shaam ko mithai, aur raat ko phir fridge ke saamne khade!",
+    "tts": "दफ़्तर में समोसे, शाम को मिठाई, और रात को फिर फ़्रिज के सामने खड़े!",
+    "show": [
+     {
+      "h2": "SAMOSE, MITHAI, [FRIDGE!]",
+      "at": "@"
+     }
+    ],
+    "ch": 0,
+    "broll": [
+     {
+      "img": "br-office-samosa",
+      "at": "@",
+      "to": "mithai,"
+     },
+     {
+      "img": "br-fridge-raat",
+      "at": "raat"
+     }
+    ]
+   },
+   {
+    "id": "l04",
+    "pose": "thinking",
+    "cap": "Naveed bhai hairaan: main itna kyun kha raha hoon? Jawab tha: kam neend!",
+    "tts": "नवीद भाई हैरान: मैं इतना क्यों खा रहा हूँ? जवाब था: कम नींद!",
+    "show": [
+     {
+      "h2": "ITNA [KYUN?]",
+      "at": "@"
+     },
+     {
+      "h1": "[KAM NEEND!]",
+      "xl": true,
+      "at": "jawab"
+     }
+    ],
+    "ch": 0,
+    "rest": 0.3
+   },
+   {
+    "id": "l05",
+    "pose": "explaining",
+    "cap": "Aaj: neend aur bhook ka rishta, do studies kya kehti hain, kitni neend chahiye, aur achhi neend ke chhe tareeqe.",
+    "tts": "आज: नींद और भूख का रिश्ता, दो स्टडीज़ क्या कहती हैं, कितनी नींद चाहिए, और अच्छी नींद के छह तरीक़े।",
+    "show": [
+     {
+      "h3": "AAJ:",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "NEEND + BHOOK",
+        "neend",
+        "ok"
+       ],
+       [
+        "2 STUDIES",
+        "studies",
+        "ok"
+       ],
+       [
+        "KITNI NEEND?",
+        "kitni",
+        "ok"
+       ],
+       [
+        "6 TAREEQE",
+        "chhe",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "ch": 0
+   },
+   {
+    "id": "l06",
+    "pose": "explaining",
+    "cap": "Hamare jism mein bhook ke do signal hain. Ek kehta hai: bhook lagi! Doosra kehta hai: bas, pet bhar gaya.",
+    "tts": "हमारे जिस्म में भूख के दो सिग्नल हैं। एक कहता है: भूख लगी! दूसरा कहता है: बस, पेट भर गया।",
+    "show": [
+     {
+      "h2": "BHOOK KE [2 SIGNAL]",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "GHRELIN: BHOOK LAGI!",
+        "ek",
+        "ok"
+       ],
+       [
+        "LEPTIN: PET BHAR GAYA",
+        "doosra",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "ch": 1
+   },
+   {
+    "id": "l07",
+    "pose": "mota",
+    "cap": "Kam neend mein ye ulta ho jata hai: bhook wala signal tez, aur pet bhara wala dheema.",
+    "tts": "कम नींद में ये उल्टा हो जाता है: भूख वाला सिग्नल तेज़, और पेट भरा वाला धीमा।",
+    "show": [
+     {
+      "h2": "KAM NEEND MEIN [ULTA!]",
+      "at": "@"
+     },
+     {
+      "chip": "BHOOK: TEZ",
+      "c": "red",
+      "at": "bhook"
+     },
+     {
+      "chip": "PET BHARA: DHEEMA",
+      "c": "dark",
+      "at": "pet"
+     }
+    ],
+    "ch": 1,
+    "broll": [
+     {
+      "img": "br-bhook-signal",
+      "at": "ulta",
+      "to": "tez,"
+     }
+    ]
+   },
+   {
+    "id": "l08",
+    "pose": "pointing",
+    "cap": "Ek study mein, baara sehatmand naujawanon ko do raat kam sulaya gaya.",
+    "tts": "एक स्टडी में, बारह सेहतमंद नौजवानों को दो रात कम सुलाया गया।",
+    "show": [
+     {
+      "h2": "STUDY: [12 NAUJAWAN]",
+      "at": "baara"
+     },
+     {
+      "chip": "2 RAAT KAM NEEND",
+      "c": "dark",
+      "at": "do"
+     }
+    ],
+    "ch": 2,
+    "broll": [
+     {
+      "img": "br-lab-study",
+      "at": "@",
+      "to": "naujawanon"
+     }
+    ]
+   },
+   {
+    "id": "l09",
+    "pose": "surprised",
+    "cap": "Natija: bhook chaubees feesad zyada! Aur bhook wala hormone, atthaais feesad zyada!",
+    "tts": "नतीजा: भूख चौबीस फ़ीसद ज़्यादा! और भूख वाला हार्मोन, अट्ठाईस फ़ीसद ज़्यादा!",
+    "show": [
+     {
+      "h1": "BHOOK [+24%]",
+      "xl": true,
+      "at": "bhook"
+     },
+     {
+      "chip": "GHRELIN +28%",
+      "c": "red",
+      "at": "hormone,"
+     }
+    ],
+    "ch": 2,
+    "act": [
+     [
+      "zyada!",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "id": "l10",
+    "pose": "mota",
+    "cap": "Aur bhaari, carb wali cheezon ki talab? Taintees se paintaalees feesad zyada!",
+    "tts": "और भारी, कार्ब वाली चीज़ों की तलब? तैंतीस से पैंतालीस फ़ीसद ज़्यादा!",
+    "show": [
+     {
+      "h2": "CARB WALI CHEEZON KI [TALAB]",
+      "at": "@"
+     },
+     {
+      "h1": "[+33-45%]",
+      "xl": true,
+      "at": "taintees"
+     }
+    ],
+    "ch": 2,
+    "rest": 0.3
+   },
+   {
+    "id": "l11",
+    "pose": "explaining",
+    "cap": "Ek doosri badi study ne gyaarah tajurbe mila kar dekhe: kam neend ke baad, log taqreeban teen sau pachaasi calorie zyada kha gaye.",
+    "tts": "एक दूसरी बड़ी स्टडी ने ग्यारह तजुर्बे मिला कर देखे: कम नींद के बाद, लोग तक़रीबन तीन सौ पचासी कैलोरी ज़्यादा खा गए।",
+    "show": [
+     {
+      "h2": "11 TAJURBE: [KAM NEEND]",
+      "at": "@"
+     },
+     {
+      "h1": "[+385] CALORIE",
+      "xl": true,
+      "at": "teen"
+     }
+    ],
+    "ch": 2
+   },
+   {
+    "id": "l12",
+    "pose": "pointing",
+    "cap": "Aur jism ne kharch utna hi kiya. Yani faltu calorie, jo lambe arse mein wazan badha sakti hain.",
+    "tts": "और जिस्म ने ख़र्च उतना ही किया। यानी फ़ालतू कैलोरी, जो लंबे अर्से में वज़न बढ़ा सकती हैं।",
+    "show": [
+     {
+      "chip": "KHARCH: UTNA HI",
+      "c": "dark",
+      "at": "@"
+     },
+     {
+      "h2": "LAMBE ARSE MEIN: [WAZAN?]",
+      "at": "lambe"
+     }
+    ],
+    "ch": 2,
+    "pose2": [
+     "wazan",
+     "mota"
+    ],
+    "fx": [
+     {
+      "poof": "wazan"
+     }
+    ]
+   },
+   {
+    "id": "l13",
+    "pose": "stand",
+    "cap": "To kitni neend chahiye? Amreeka ke sehat idare, CDC ke mutabiq: bade logon ko roz saat ghante ya zyada.",
+    "tts": "तो कितनी नींद चाहिए? अमरीका के सेहत इदारे, सी डी सी के मुताबिक़: बड़े लोगों को रोज़ सात घंटे या ज़्यादा।",
+    "show": [
+     {
+      "h2": "KITNI [NEEND?]",
+      "at": "@"
+     },
+     {
+      "chip": "CDC: 18-60 SAAL",
+      "c": "dark",
+      "at": "cdc"
+     },
+     {
+      "h1": "[7+ GHANTE]",
+      "xl": true,
+      "at": "saat"
+     }
+    ],
+    "ch": 3
+   },
+   {
+    "id": "l14",
+    "pose": "explaining",
+    "cap": "Aur terah se satrah saal ke bachchon ko, aath se das ghante.",
+    "tts": "और तेरह से सत्रह साल के बच्चों को, आठ से दस घंटे।",
+    "show": [
+     {
+      "h2": "13-17 SAAL:",
+      "at": "@"
+     },
+     {
+      "h1": "[8-10 GHANTE]",
+      "xl": true,
+      "at": "aath"
+     }
+    ],
+    "ch": 3
+   },
+   {
+    "id": "l15",
+    "pose": "flex",
+    "cap": "CDC kehta hai, poori neend se wazan theek rakhne mein madad milti hai, aur sugar, dil ki bimari aur BP ka khatra kam hota hai.",
+    "tts": "सी डी सी कहता है, पूरी नींद से वज़न ठीक रखने में मदद मिलती है, और शुगर, दिल की बीमारी और बी पी का ख़तरा कम होता है।",
+    "show": [
+     {
+      "h2": "POORI NEEND [KE FAIDE]",
+      "at": "@"
+     },
+     {
+      "items": [
+       [
+        "WAZAN THEEK",
+        "wazan",
+        "ok"
+       ],
+       [
+        "SUGAR KA KHATRA KAM",
+        "sugar,",
+        "ok"
+       ],
+       [
+        "DIL + BP KA KHATRA KAM",
+        "dil",
+        "ok"
+       ]
+      ]
+     }
+    ],
+    "ch": 3,
+    "broll": [
+     {
+      "img": "br-saat-ghante",
+      "at": "@",
+      "to": "madad"
+     }
+    ]
+   },
+   {
+    "id": "l16",
+    "pose": "pointing",
+    "cap": "Ab achhi neend ke chhe tareeqe, NHS se. Ek: roz ek hi waqt sona aur uthna, chhutti ke din bhi.",
+    "tts": "अब अच्छी नींद के छह तरीक़े, एन एच एस से। एक: रोज़ एक ही वक़्त सोना और उठना, छुट्टी के दिन भी।",
+    "show": [
+     {
+      "h2": "1. [EK HI WAQT]",
+      "at": "ek:"
+     },
+     {
+      "chip": "CHHUTTI MEIN BHI",
+      "c": "green",
+      "at": "chhutti"
+     }
+    ],
+    "ch": 4
+   },
+   {
+    "id": "l17",
+    "pose": "side-talk",
+    "cap": "Do: sone se ek ghanta pehle phone band. Screen ki roshni neend mushkil kar deti hai.",
+    "tts": "दो: सोने से एक घंटा पहले फ़ोन बंद। स्क्रीन की रोशनी नींद मुश्किल कर देती है।",
+    "show": [
+     {
+      "h2": "2. [PHONE BAND]",
+      "at": "@"
+     },
+     {
+      "chip": "SONE SE 1 GHANTA PEHLE",
+      "c": "dark",
+      "at": "sone"
+     }
+    ],
+    "ch": 4,
+    "broll": [
+     {
+      "img": "br-phone-charger",
+      "at": "screen"
+     }
+    ]
+   },
+   {
+    "id": "l18",
+    "pose": "mota",
+    "cap": "Teen: sone se theek pehle bhaari khana nahi. Aur raat ko chai coffee ki jagah, garam doodh.",
+    "tts": "तीन: सोने से ठीक पहले भारी खाना नहीं। और रात को चाय कॉफ़ी की जगह, गरम दूध।",
+    "show": [
+     {
+      "h2": "3. [BHAARI KHANA NAHI]",
+      "at": "@"
+     },
+     {
+      "chip": "CHAI KI JAGAH: GARAM DOODH",
+      "c": "green",
+      "at": "chai"
+     }
+    ],
+    "ch": 4,
+    "act": [
+     [
+      "nahi.",
+      "shake"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "br-garam-doodh",
+      "at": "garam"
+     }
+    ]
+   },
+   {
+    "id": "l19",
+    "pose": "explaining",
+    "cap": "Chaar: kamra andhera, khamosh aur thanda rakho.",
+    "tts": "चार: कमरा अँधेरा, ख़ामोश और ठंडा रखो।",
+    "show": [
+     {
+      "h2": "4. [KAMRA]",
+      "at": "@"
+     },
+     {
+      "h1": "ANDHERA, KHAMOSH, [THANDA]",
+      "at": "andhera,"
+     }
+    ],
+    "ch": 4,
+    "broll": [
+     {
+      "img": "br-kamra-andhera",
+      "at": "thanda"
+     }
+    ],
+    "rest": 0.3
+   },
+   {
+    "id": "l20",
+    "pose": "thinking",
+    "cap": "Paanch: neend zabardasti mat lao. Bees minute tak na aaye, to uth kar kuch halka padho, aur neend aaye to wapas.",
+    "tts": "पाँच: नींद ज़बरदस्ती मत लाओ। बीस मिनट तक न आए, तो उठ कर कुछ हल्का पढ़ो, और नींद आए तो वापस।",
+    "show": [
+     {
+      "h2": "5. [ZABARDASTI NAHI]",
+      "at": "@"
+     },
+     {
+      "chip": "20 MINUTE? UTH KAR PADHO",
+      "c": "dark",
+      "at": "bees"
+     }
+    ],
+    "ch": 4
+   },
+   {
+    "id": "l21",
+    "pose": "walking",
+    "cap": "Chhe: din mein warzish karo. Raat ki warzish se neend kharab ho, to din mein pehle kar lo.",
+    "tts": "छह: दिन में वर्ज़िश करो। रात की वर्ज़िश से नींद ख़राब हो, तो दिन में पहले कर लो।",
+    "show": [
+     {
+      "h2": "6. [DIN MEIN WARZISH]",
+      "at": "@"
+     }
+    ],
+    "ch": 4,
+    "broll": [
+     {
+      "img": "br-din-walk",
+      "at": "raat"
+     }
+    ]
+   },
+   {
+    "id": "l22",
+    "pose": "stand",
+    "cap": "Aur neend ki takleef rehti ho, to doctor se baat karo.",
+    "tts": "और नींद की तकलीफ़ रहती हो, तो डॉक्टर से बात करो।",
+    "show": [
+     {
+      "h2": "TAKLEEF RAHE? [DOCTOR]",
+      "at": "doctor"
+     }
+    ],
+    "ch": 4,
+    "broll": [
+     {
+      "close": "pehlwan-close-serious",
+      "at": "@",
+      "to": "ho,"
+     }
+    ],
+    "rest": 0.3
+   },
+   {
+    "id": "l23",
+    "pose": "walking",
+    "cap": "Aur Naveed bhai? Raat gyaarah baje phone doosre kamre mein charger par. Aur saat ghante ki neend.",
+    "tts": "और नवीद भाई? रात ग्यारह बजे फ़ोन दूसरे कमरे में चार्जर पर। और सात घंटे की नींद।",
+    "show": [
+     {
+      "h2": "11 BAJE: [PHONE BAHAR]",
+      "at": "gyaarah"
+     },
+     {
+      "h1": "[7 GHANTE] NEEND",
+      "xl": true,
+      "at": "saat"
+     }
+    ],
+    "ch": 5
+   },
+   {
+    "id": "l24",
+    "pose": "mota",
+    "cap": "Subah bhook normal. Naashte mein ek paratha kaafi! Aur raat ko fridge ki yaad bhi na aayi.",
+    "tts": "सुबह भूख नॉर्मल। नाश्ते में एक पराठा काफ़ी! और रात को फ़्रिज की याद भी न आई।",
+    "show": [
+     {
+      "h1": "[1 PARATHA] KAAFI!",
+      "xl": true,
+      "at": "ek"
+     }
+    ],
+    "ch": 5,
+    "pose2": [
+     "ek",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "ek"
+     }
+    ],
+    "broll": [
+     {
+      "img": "br-subah-fresh",
+      "at": "aur"
+     }
+    ]
+   },
+   {
+    "id": "l25",
+    "pose": "pointing",
+    "cap": "Aap raat ko kitne ghante sote ho? Comment mein batao.",
+    "tts": "आप रात को कितने घंटे सोते हो? कमेंट में बताओ।",
+    "show": [
+     {
+      "h2": "AAP [KITNE GHANTE?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT MEIN BATAO",
+      "c": "green",
+      "at": "comment"
+     }
+    ],
+    "ch": 5,
+    "rest": 0.4
+   },
+   {
+    "id": "l26",
+    "pose": "flex",
+    "cap": "Kasrat Lab ko subscribe karo. Poori neend, poori sehat!",
+    "tts": "कसरत लैब को सब्सक्राइब करो। पूरी नींद, पूरी सेहत!",
+    "show": [
+     {
+      "cta": "subscribe",
+      "at": "kasrat"
+     },
+     {
+      "h2": "POORI NEEND, [POORI SEHAT!]",
+      "at": "poori"
+     }
+    ],
+    "ch": 5
+   }
+  ]
+ },
+ "thumbs": {
+  "A": {
+   "name": "A-kam-neend-zyada-bhook",
+   "l1": "KAM NEEND?",
+   "l2": "ZYADA BHOOK!",
+   "stamp": "KAHANI",
+   "sub": "STUDY: BHOOK 24% ZYADA",
+   "pose": "mota",
+   "prop": "😴"
+  },
+  "B": {
+   "name": "B-3-parathe-vs-1",
+   "left": "KAM NEEND",
+   "left_tag": "3 PARATHE",
+   "left_pose": "mota",
+   "left_prop": "📱",
+   "right": "7+ GHANTE",
+   "right_tag": "1 PARATHA KAAFI",
+   "right_pose": "flex"
+  },
+  "C": {
+   "name": "C-achhi-neend-6-tareeqe",
+   "num": "6",
+   "top": "ACHHI NEEND",
+   "word": "TAREEQE",
+   "chip": "NHS SE, BILKUL AASAAN",
+   "sub": "PHONE BAND, GARAM DOODH, ANDHERA",
+   "pose": "explaining"
+  }
+ },
+ "upload": {
+  "short": {
+   "title": "Kam Sone Se Kya Hota Hai? 😴 Bhook 24% Zyada! Neend Ki Kami Aur Bhook #shorts",
+   "description": "Raat ko kam soye? Kal zyada bhook lagegi! 😴\n\nEk study (Annals of Internal Medicine, 2004): 12 naujawan, 2 raat kam neend: bhook 24% zyada, aur bhaari carb wali cheezon ki talab 33-45% zyada.\nCDC: bade log (18-60 saal) roz 7 ghante ya zyada soyen.\n\nNaveed bhai ki kahani aur achhi neend ke 6 tareeqe lambi video mein.\n\nYe kahani aur kirdar khayali hain; sehat ki baatein sach hain.\n\n📚 Sources: Spiegel et al., Annals of Internal Medicine 2004; CDC, About Sleep.\n\nYe aam maloomat hai, ilaaj nahi. Neend ki takleef rahe to doctor se baat karein.",
+   "hashtags": [
+    "#shorts",
+    "#neend",
+    "#sleep",
+    "#kasratlab"
+   ],
+   "tags": [
+    "kam sone se kya hota hai",
+    "neend ki kami se kya hota hai",
+    "kam neend ke nuksan",
+    "kam neend lene se kya hota hai",
+    "kitne ghante sona chahiye",
+    "neend aur wazan",
+    "bhook zyada kyun lagti hai",
+    "kasrat lab"
+   ],
+   "pinned": "Sach batao 😴 aap raat ko kitne ghante sote ho? 5, 6, 7 ya 8? Neeche likho 👇"
+  },
+  "full": {
+   "title": "Kam Sone Se Kya Hota Hai? Neend Ki Kami Se Bhook Aur Wazan | Achhi Neend Ke 6 Tareeqe | Kasrat Lab",
+   "intro": "Ek kahani: Naveed bhai raat 3 baje tak phone dekhte rahe, aur agle din 3 parathe, samose, mithai aur raat ko fridge. Kyun? Is video mein: kam neend aur bhook ka rishta (bhook ke 2 signal), 2 studies kya kehti hain, CDC ke mutabiq kitni neend chahiye, aur NHS ke achhi neend ke 6 tareeqe. Ye kahani aur kirdar khayali hain; sehat ki baatein sach hain.",
+   "points": [
+    "Bhook ke 2 signal: ghrelin (bhook lagi) aur leptin (pet bhar gaya); kam neend mein bhook wala tez, pet bhara wala dheema",
+    "Study (2004): 12 sehatmand naujawan, 2 raat kam neend: bhook 24% zyada, ghrelin 28% zyada, leptin 18% kam, bhaari carb wali cheezon ki talab 33-45% zyada",
+    "Meta-analysis (2017, 11 tajurbe): kam neend ke baad log ~385 calorie zyada kha gaye, aur jism ka kharch nahi badha; lambe arse mein wazan badh sakta hai",
+    "CDC: 18-60 saal: roz 7 ghante ya zyada; 13-17 saal: 8-10 ghante; poori neend se wazan theek rakhne mein madad, sugar, dil ki bimari aur BP ka khatra kam",
+    "NHS ke 6 tareeqe: ek hi waqt sona-uthna; sone se 1 ghanta pehle phone band; sone se pehle bhaari khana nahi, raat ko chai/coffee ki jagah garam doodh; kamra andhera, khamosh, thanda; 20 minute neend na aaye to uth kar kuch halka padho; din mein warzish",
+    "Neend ki takleef rahe to doctor se baat karein"
+   ],
+   "sources": "Spiegel K, Tasali E, Penev P, Van Cauter E. Sleep curtailment in healthy young men is associated with decreased leptin levels, elevated ghrelin levels, and increased hunger and appetite. Annals of Internal Medicine, 2004 (12 sehatmand naujawan, 2 din kam neend: leptin 18% kam, ghrelin 28% zyada, bhook 24% zyada, bhaari carb wali cheezon ki talab 33-45% zyada). Al Khatib HK, Harding SV, Darzi J, Pot GK. The effects of partial sleep deprivation on energy balance: a systematic review and meta-analysis. European Journal of Clinical Nutrition, 2017 (11 studies ka meta-analysis: kam neend ke baad khane ki calorie ~385 zyada, kharch mein koi farq nahi). CDC: About Sleep (18-60 saal: 7 ya zyada ghante; 13-17 saal: 8-10 ghante; poori neend se sehatmand wazan, type 2 sugar, dil ki bimari aur BP ka khatra kam; neend ki takleef ho to doctor se baat karein). NHS Every Mind Matters: How to fall asleep faster and sleep better (ek hi waqt sona-uthna, sone se 1 ghanta pehle phone nahi, sone se pehle bhaari khana nahi, chai/coffee ki jagah garam doodh, kamra andhera, khamosh aur thanda, 20 minute neend na aaye to uth kar kuch halka karein, warzish; raat ki warzish neend kharab kare to din mein).",
+   "hashtags": [
+    "#neend",
+    "#sleep",
+    "#sehat",
+    "#kasratlab"
+   ],
+   "tags": [
+    "kam sone se kya hota hai",
+    "neend ki kami se kya hota hai",
+    "neend ki kami se hone wali bimariyan",
+    "kam neend ke nuksan",
+    "kam neend lene se kya hota hai",
+    "raat ko neend na aaye to kya kare",
+    "kitne ghante sona chahiye",
+    "achhi neend ke liye kya kare",
+    "neend aur wazan",
+    "sone se pehle kya kare",
+    "kasrat lab"
+   ],
+   "pinned": "Aap raat ko kitne ghante sote ho? 😴 Aur sone se pehle phone chalta hai ya band? Sach sach neeche likho 👇",
+   "prev": {
+    "n": 20,
+    "about": "Sirf cardio kaafi nahi: taaqat ki warzish ke faide aur ghar par 4 exercise"
+   },
+   "ask": "Aap raat ko kitne ghante sote ho? Comment mein batao!",
+   "playlist": "Sehat Ki Baatein"
+  }
+ }
+}
