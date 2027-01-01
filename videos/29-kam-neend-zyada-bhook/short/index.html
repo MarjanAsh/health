@@ -141,14 +141,14 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#FFC531; }
         <div id="s1-in" class="inner" style="--g:#F2545B">
           <div id="s1-rays" class="rays" data-layout-ignore></div><div class="dots" data-layout-ignore></div>
           <div id="s1-zm" class="actor" style="transform-origin:492px 1087px"><div id="s1-pf" class="poof" data-layout-ignore style="left:112px;top:795px"></div><div id="s1-sh" class="actor" style="transform-origin:492px 1615px"><div id="s1-ac" class="actor" style="transform-origin:492px 1615px"><div id="s1-tk" class="actor" style="transform-origin:492px 1615px"><div id="s1-fl" class="floor" data-layout-ignore style="left:300px;width:384px;top:1567px"></div><div id="s1-en" class="cbox" style="left:266px;top:735px;width:452px;height:880px"><div id="s1-bt" class="cfill"><img id="s1-char" class="cfill" src="assets/pointing.png" alt=""></div></div><div id="s1b-en" class="cbox" style="left:260px;top:735px;width:463px;height:880px;opacity:0"><div id="s1b-bt" class="cfill"><img id="s1b-char" class="cfill" src="assets/mota.png" alt=""></div></div></div></div></div></div>
-          <div id="s1-pg0" class="col"><div class="colz"><div id="s1-e1" class="h2 fit">KAM NEEND =</div><div id="s1-e2" class="h1 fit xl" style="--h1xl:220px"><span class="lime">ZYADA BHOOK!</span></div></div></div><div id="s1-e3" class="sticker" data-layout-allow-overlap style="left:695px;top:770px;width:200px;height:200px"><div id="s1-e3-w" class="stw"><img src="assets/e-1f634.png" alt="" style="width:100%;height:100%;object-fit:contain"></div></div>
+          <div id="s1-pg0" class="col"><div class="colz"><div id="s1-e1" class="h1 fit xl" style="--h1xl:170px">KAM NEEND =</div><div id="s1-e2" class="h1 fit xl" style="--h1xl:220px"><span class="lime">ZYADA BHOOK!</span></div></div></div><div id="s1-e3" class="sticker" data-layout-allow-overlap style="left:695px;top:770px;width:200px;height:200px"><div id="s1-e3-w" class="stw"><img src="assets/e-1f634.png" alt="" style="width:100%;height:100%;object-fit:contain"></div></div>
         </div>
       </div>
       <div id="sc-s2" class="clip scene" data-start="2.594" data-duration="4.517" data-track-index="2" data-track-kind="graphics" style="z-index:2">
         <div id="s2-in" class="inner" style="--g:#FFC531">
           <div id="s2-rays" class="rays" data-layout-ignore></div><div class="dots" data-layout-ignore></div>
           <div id="s2-zm" class="actor" style="transform-origin:493px 841px"><div id="s2-pf" class="poof" data-layout-ignore style="left:112px;top:795px"></div><div id="s2-sh" class="actor" style="transform-origin:492px 1615px"><div id="s2-ac" class="actor" style="transform-origin:492px 1615px"><div id="s2-tk" class="actor" style="transform-origin:492px 1615px"><div id="s2-fl" class="floor" data-layout-ignore style="left:281px;width:421px;top:1567px"></div><div id="s2-en" class="cbox" style="left:244px;top:735px;width:496px;height:880px"><div id="s2-bt" class="cfill"><img id="s2-char" class="cfill" src="assets/explaining.png" alt=""></div></div></div></div></div></div>
-          <div id="s2-pg0" class="col"><div class="colz"><div id="s2-e1" class="h2 fit">STUDY: <span class="lime">2 RAAT KAM NEEND</span></div><div id="s2-e2" class="h1 fit xl" style="--h1xl:220px">BHOOK <span class="lime">+24%</span></div></div></div>
+          <div id="s2-pg0" class="col"><div class="colz"><div id="s2-e1" class="h2 fit">STUDY: <span class="lime">2 RAAT</span></div><div id="s2-e2" class="chip dark fit">KAM NEEND</div><div id="s2-e3" class="h1 fit xl" style="--h1xl:220px">BHOOK <span class="lime">+24%</span></div></div></div>
         </div>
       </div>
       <div id="sc-s3" class="clip scene" data-start="6.731" data-duration="3.565" data-track-index="1" data-track-kind="graphics" style="z-index:3">
@@ -291,7 +291,8 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#FFC531; }
   pop("#s1-e3",0.570,{scale:.2,rotation:-25});
   tl.fromTo("#s1-e3-w",{rotation:-5},{rotation:5,duration:.9,ease:"sine.inOut",yoyo:true,repeat:0},1.020);
   blurIn("#s2-e1",2.994);
-  pop("#s2-e2",4.852,{y:30});
+  pop("#s2-e2",4.026,{y:30});
+  pop("#s2-e3",4.852,{y:30});
   pop("#s3-e1",8.738,{y:30});
   pop("#s3-e2",8.738,{y:30});
   blurIn("#s4-e1",10.316);

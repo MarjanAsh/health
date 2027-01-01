@@ -15,7 +15,9 @@
     "tts": "रात को कम सोए? कल ज़्यादा भूख लगेगी!",
     "show": [
      {
-      "h2": "KAM NEEND =",
+      "h1": "KAM NEEND =",
+      "xl": true,
+      "px": 170,
       "at": "@"
      },
      {
@@ -47,8 +49,13 @@
     "tts": "एक स्टडी: दो रात कम नींद, और भूख चौबीस फ़ीसद ज़्यादा!",
     "show": [
      {
-      "h2": "STUDY: [2 RAAT KAM NEEND]",
+      "h2": "STUDY: [2 RAAT]",
       "at": "@"
+     },
+     {
+      "chip": "KAM NEEND",
+      "c": "dark",
+      "at": "kam"
      },
      {
       "h1": "BHOOK [+24%]",
@@ -197,8 +204,14 @@
    {
     "n": 5,
     "title": "KAHANI KA ANJAAM",
-    "label": "AAKHIR MEIN",
+    "label": "HISSA 5",
     "yt": "Kahani ka anjaam"
+   },
+   {
+    "n": 6,
+    "title": "YAAD RAKHO",
+    "label": "AAKHIR MEIN",
+    "yt": "Yaad rakhne wali 3 baatein"
    }
   ],
   "lines": [
@@ -785,6 +798,98 @@
    },
    {
     "id": "l25",
+    "pose": "side-talk",
+    "cap": "Pehlwan bole: dekha Naveed bhai? Masla pet ka nahi, neend ka tha!",
+    "tts": "पहलवान बोले: देखा नवीद भाई? मसला पेट का नहीं, नींद का था!",
+    "show": [
+     {
+      "h2": "MASLA PET KA NAHI,",
+      "at": "masla"
+     },
+     {
+      "h1": "[NEEND KA THA!]",
+      "xl": true,
+      "at": "neend"
+     }
+    ],
+    "ch": 5,
+    "act": [
+     [
+      "tha!",
+      "nod"
+     ]
+    ]
+   },
+   {
+    "id": "l26",
+    "pose": "pointing",
+    "cap": "To yaad rakhne wali teen baatein.",
+    "tts": "तो याद रखने वाली तीन बातें।",
+    "show": [
+     {
+      "h2": "YAAD RAKHO: [3 BAATEIN]",
+      "at": "@"
+     }
+    ],
+    "ch": 6
+   },
+   {
+    "id": "l27",
+    "pose": "mota",
+    "cap": "Ek: kam neend se bhook badhti hai, khaas kar bhaari, carb wali cheezon ki.",
+    "tts": "एक: कम नींद से भूख बढ़ती है, ख़ास कर भारी, कार्ब वाली चीज़ों की।",
+    "show": [
+     {
+      "h2": "1. KAM NEEND = [ZYADA BHOOK]",
+      "at": "@"
+     },
+     {
+      "chip": "KHAAS KAR CARB WALI CHEEZEIN",
+      "c": "red",
+      "at": "khaas"
+     }
+    ],
+    "ch": 6
+   },
+   {
+    "id": "l28",
+    "pose": "stand",
+    "cap": "Do: bade log roz saat ghante ya zyada soyen.",
+    "tts": "दो: बड़े लोग रोज़ सात घंटे या ज़्यादा सोएँ।",
+    "show": [
+     {
+      "h2": "2. BADE LOG:",
+      "at": "@"
+     },
+     {
+      "h1": "[7+ GHANTE]",
+      "xl": true,
+      "at": "saat"
+     }
+    ],
+    "ch": 6
+   },
+   {
+    "id": "l29",
+    "pose": "side-talk",
+    "cap": "Teen: sone se ek ghanta pehle phone band, aur roz ek hi waqt par sona.",
+    "tts": "तीन: सोने से एक घंटा पहले फ़ोन बंद, और रोज़ एक ही वक़्त पर सोना।",
+    "show": [
+     {
+      "h2": "3. [PHONE BAND]",
+      "at": "@"
+     },
+     {
+      "chip": "ROZ EK HI WAQT PAR SONA",
+      "c": "green",
+      "at": "roz"
+     }
+    ],
+    "ch": 6,
+    "rest": 0.3
+   },
+   {
+    "id": "l30",
     "pose": "pointing",
     "cap": "Aap raat ko kitne ghante sote ho? Comment mein batao.",
     "tts": "आप रात को कितने घंटे सोते हो? कमेंट में बताओ।",
@@ -799,11 +904,11 @@
       "at": "comment"
      }
     ],
-    "ch": 5,
+    "ch": 6,
     "rest": 0.4
    },
    {
-    "id": "l26",
+    "id": "l31",
     "pose": "flex",
     "cap": "Kasrat Lab ko subscribe karo. Poori neend, poori sehat!",
     "tts": "कसरत लैब को सब्सक्राइब करो। पूरी नींद, पूरी सेहत!",
@@ -817,9 +922,47 @@
       "at": "poori"
      }
     ],
-    "ch": 5
+    "ch": 6
    }
-  ]
+  ],
+  "cuts": {
+   "l04": [
+    14.11,
+    19.6
+   ],
+   "l05": [
+    19.85,
+    27.85
+   ],
+   "l15": [
+    11.18,
+    19.55
+   ],
+   "l16": [
+    19.8,
+    26.56
+   ],
+   "l18": [
+    32.04,
+    38.05
+   ],
+   "l19": [
+    38.4,
+    41.15
+   ],
+   "l20": [
+    41.75,
+    48.6
+   ],
+   "l21": [
+    49.1,
+    54.15
+   ],
+   "l22": [
+    54.7,
+    58.2
+   ]
+  }
  },
  "thumbs": {
   "A": {
@@ -844,7 +987,7 @@
   "C": {
    "name": "C-achhi-neend-6-tareeqe",
    "num": "6",
-   "top": "ACHHI NEEND",
+   "top": "ACHHI NEEND KE",
    "word": "TAREEQE",
    "chip": "NHS SE, BILKUL AASAAN",
    "sub": "PHONE BAND, GARAM DOODH, ANDHERA",

@@ -11,8 +11,8 @@
    {
     "id": "s1",
     "pose": "explaining",
-    "cap": "Shakarkandi ya aloo, kaun behtar? Number dekho!",
-    "tts": "शकरकंदी या आलू, कौन बेहतर? नंबर देखो!",
+    "cap": "Shakarkandi ya aloo? Number dekho!",
+    "tts": "शकरकंदी या आलू? नंबर देखो!",
     "show": [],
     "split": {
      "L": {
@@ -30,7 +30,7 @@
       "at": "@"
      },
      "mid": "VS",
-     "mid_at": "kaun"
+     "mid_at": "aloo?"
     },
     "pose2": [
      "number",
@@ -45,8 +45,8 @@
    {
     "id": "s2",
     "pose": "surprised",
-    "cap": "USDA: 100 gram ubli shakarkandi, 76 calorie. Ubla aloo, 86!",
-    "tts": "यू एस डी ए: सौ ग्राम उबली शकरकंदी, छिहत्तर कैलोरी। उबला आलू, छियासी!",
+    "cap": "USDA: ubli shakarkandi 76 calorie, ubla aloo 86!",
+    "tts": "यू एस डी ए: उबली शकरकंदी छिहत्तर कैलोरी, उबला आलू छियासी!",
     "show": [],
     "split": {
      "L": {
@@ -99,8 +99,8 @@
    {
     "id": "s4",
     "pose": "mota",
-    "cap": "Asal farq tel ka! Tale hue chips sehatmand nahi. Ubla ya bhuna, chhilke ke saath!",
-    "tts": "असल फ़र्क़ तेल का! तले हुए चिप्स सेहतमंद नहीं। उबला या भुना, छिलके के साथ!",
+    "cap": "Asal farq: tel! Chips nahi, ubla ya bhuna!",
+    "tts": "असल फ़र्क़: तेल! चिप्स नहीं, उबला या भुना!",
     "show": [
      {
       "h1": "ASAL FARQ: [TEL!]",
@@ -126,8 +126,8 @@
     "broll": [
      {
       "img": "mb-fries-pakode",
-      "at": "tale",
-      "to": "nahi."
+      "at": "chips",
+      "to": "nahi,"
      }
     ]
    },
@@ -171,6 +171,16 @@
      }
     ]
    }
-  ]
+  ],
+  "cuts": {
+   "s3": [
+    7.35,
+    11.2
+   ],
+   "s4": [
+    12.0,
+    15.26
+   ]
+  }
  }
 }
