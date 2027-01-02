@@ -1,0 +1,190 @@
+{
+ "n": 30,
+ "slug": "30-protein-sab-ke-liye",
+ "ground0": 1,
+ "topic": "Sirf Short (standalone): protein sirf pehlwanon ke liye? Harvard Health (How much protein do you need every day?, 2023): protein se muscles, khoon, baal, connective tissue, antibodies, enzymes bante hain; RDA 0.8 gram har kilo wazan par (70 kilo = 56 gram); achhe source anda, doodh, dahi, daal/beans, nuts",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "patla",
+    "cap": "Protein sirf pehlwanon ke liye? Bilkul ghalat!",
+    "tts": "प्रोटीन सिर्फ़ पहलवानों के लिए? बिल्कुल ग़लत!",
+    "show": [
+     {
+      "h1": "PROTEIN SIRF",
+      "xl": true,
+      "px": 180,
+      "at": "@"
+     },
+     {
+      "h1": "[PEHLWANON KA?]",
+      "xl": true,
+      "px": 190,
+      "at": "@"
+     },
+     {
+      "sticker": "💪",
+      "at": "pehlwanon"
+     },
+     {
+      "chip": "BILKUL GHALAT!",
+      "c": "red",
+      "at": "bilkul"
+     }
+    ],
+    "pose2": [
+     "pehlwanon",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "pehlwanon"
+     }
+    ],
+    "act": [
+     [
+      "ghalat!",
+      "shake"
+     ]
+    ],
+    "rest": 0.2
+   },
+   {
+    "id": "s2",
+    "pose": "explaining",
+    "cap": "Harvard: protein se bante hain muscles, khoon aur baal!",
+    "tts": "हार्वर्ड: प्रोटीन से बनते हैं मसल्स, ख़ून और बाल!",
+    "show": [
+     {
+      "h2": "HARVARD: PROTEIN SE BANTE HAIN",
+      "at": "bante"
+     },
+     {
+      "h1": "MUSCLES, KHOON,",
+      "xl": true,
+      "px": 160,
+      "at": "muscles,"
+     },
+     {
+      "h1": "[AUR BAAL!]",
+      "xl": true,
+      "px": 200,
+      "at": "baal!"
+     }
+    ],
+    "act": [
+     [
+      "baal!",
+      "nod"
+     ]
+    ]
+   },
+   {
+    "id": "s3",
+    "pose": "stand",
+    "cap": "Bade logon ko: har kilo wazan par 0.8 gram roz!",
+    "tts": "बड़े लोगों को: हर किलो वज़न पर ज़ीरो पॉइंट आठ ग्राम रोज़!",
+    "show": [
+     {
+      "chip": "BADE LOG: HAR KILO WAZAN PAR",
+      "c": "dark",
+      "at": "har"
+     },
+     {
+      "h1": "[0.8 GRAM]",
+      "xl": true,
+      "px": 230,
+      "at": "0.8"
+     },
+     {
+      "h2": "ROZ!",
+      "at": "roz!"
+     }
+    ],
+    "act": [
+     [
+      "roz!",
+      "nod"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "pr-ghar-khana",
+      "at": "@",
+      "to": "ko:"
+     }
+    ],
+    "rest": 0.2
+   },
+   {
+    "id": "s4",
+    "pose": "side-talk",
+    "cap": "Sattar kilo? To taqreeban 56 gram. Anda, daal, dahi, chana!",
+    "tts": "सत्तर किलो? तो तक़रीबन छप्पन ग्राम। अंडा, दाल, दही, चना!",
+    "show": [
+     {
+      "h2": "70 KILO WAZAN?",
+      "at": "@"
+     },
+     {
+      "h1": "[~56 GRAM]",
+      "xl": true,
+      "px": 230,
+      "at": "56"
+     }
+    ],
+    "act": [
+     [
+      "kilo?",
+      "tilt"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "pr-desi-protein",
+      "at": "anda,",
+      "to": "chana!"
+     }
+    ],
+    "rest": 0.2
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Aap roz protein kis se lete ho? Comment karo! Kasrat Lab follow karo!",
+    "tts": "आप रोज़ प्रोटीन किस से लेते हो? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP PROTEIN [KIS SE LETE HO?]",
+      "at": "kis"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ],
+    "broll": [
+     {
+      "img": "pr-naveed-anda",
+      "at": "@",
+      "to": "protein"
+     }
+    ]
+   }
+  ]
+ }
+}

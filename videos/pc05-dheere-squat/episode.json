@@ -1,0 +1,201 @@
+{
+ "n": 405,
+ "slug": "pc05-dheere-squat",
+ "ground0": 3,
+ "topic": "Pehlwan Challenge #5 (sirf Short): 10 squat, har ek 3 second mein neeche. NHS Strength exercises: mini-squat (kursi ki peeth par haath, pair kulhon jitne khule, ghutne aahista modo jitna aaram se ho, ghutne aage ki taraf angoothe ki seedh mein, kamar seedhi, aaram se upar); sit-to-stand: 'the slower the repetitions, the better'; aahista aahista badhao",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "explaining",
+    "cap": "Pehlwan Challenge number paanch! Das squat, magar har ek teen second mein neeche!",
+    "tts": "पहलवान चैलेंज नंबर पाँच! दस स्क्वाट, मगर हर एक तीन सेकंड में नीचे!",
+    "show": [
+     {
+      "h2": "PEHLWAN [CHALLENGE]",
+      "at": "@"
+     },
+     {
+      "h1": "[#5]",
+      "xl": true,
+      "px": 220,
+      "at": "@"
+     },
+     {
+      "h1": "10 SQUAT, [3 SECOND]",
+      "xl": true,
+      "px": 160,
+      "at": "das"
+     }
+    ],
+    "pose2": [
+     "das",
+     "squat"
+    ],
+    "fx": [
+     {
+      "poof": "das"
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "pose": "stand",
+    "cap": "Ghutne panjon ki seedh mein, kamar seedhi.",
+    "tts": "घुटने पंजों की सीध में, कमर सीधी।",
+    "show": [
+     {
+      "chip": "GHUTNE PANJON KI SEEDH MEIN",
+      "c": "green",
+      "at": "@"
+     },
+     {
+      "h1": "KAMAR [SEEDHI]",
+      "xl": true,
+      "px": 200,
+      "at": "mein,"
+     }
+    ],
+    "act": [
+     [
+      "seedhi.",
+      "nod"
+     ]
+    ],
+    "rest": 0.2
+   },
+   {
+    "id": "s3",
+    "pose": "squat",
+    "cap": "Ek... do... teen... neeche! Phir aaram se upar.",
+    "tts": "एक... दो... तीन... नीचे! फिर आराम से ऊपर।",
+    "show": [
+     {
+      "h1": "1... 2... 3...",
+      "xl": true,
+      "px": 200,
+      "at": "@"
+     },
+     {
+      "h1": "[NEECHE!]",
+      "xl": true,
+      "px": 200,
+      "at": "neeche!"
+     },
+     {
+      "chip": "PHIR AARAM SE UPAR",
+      "c": "green",
+      "at": "phir"
+     }
+    ],
+    "act": [
+     [
+      "neeche!",
+      "squash"
+     ],
+     [
+      "aaram",
+      "nod"
+     ],
+     [
+      "upar.",
+      "hop"
+     ]
+    ],
+    "rest": 0.2
+   },
+   {
+    "id": "s4",
+    "pose": "side-talk",
+    "cap": "NHS: jitna dheere, utna behtar! Shuru mein kursi pakad lo.",
+    "tts": "एन एच एस: जितना धीरे, उतना बेहतर! शुरू में कुर्सी पकड़ लो।",
+    "show": [
+     {
+      "h2": "NHS:",
+      "at": "@"
+     },
+     {
+      "h1": "JITNA DHEERE,",
+      "xl": true,
+      "px": 170,
+      "at": "jitna"
+     },
+     {
+      "h1": "[UTNA BEHTAR!]",
+      "xl": true,
+      "px": 190,
+      "at": "utna"
+     }
+    ],
+    "act": [
+     [
+      "behtar!",
+      "nod"
+     ],
+     [
+      "kursi",
+      "nod"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "pc-squat-kursi",
+      "at": "shuru",
+      "to": "lo."
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Kitna kiya? Comment karo! Agla challenge parson, follow karo taake miss na ho!",
+    "tts": "कितना किया? कमेंट करो! अगला चैलेंज परसों, फ़ॉलो करो ताकि मिस न हो!",
+    "show": [
+     {
+      "h2": "KITNA [KIYA?]",
+      "at": "@"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "chip": "PARSON: CHALLENGE #6",
+      "c": "red",
+      "at": "agla"
+     },
+     {
+      "cta": "follow",
+      "at": "follow",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "follow",
+     "flex"
+    ],
+    "broll": [
+     {
+      "img": "pc-squat-kaanpna",
+      "at": "@",
+      "to": "kiya?"
+     }
+    ]
+   }
+  ],
+  "cuts": {
+   "s3": [
+    9.05,
+    13.65
+   ],
+   "s4": [
+    14.22,
+    18.25
+   ]
+  }
+ }
+}
