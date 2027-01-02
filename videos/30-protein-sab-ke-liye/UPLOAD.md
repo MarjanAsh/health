@@ -4,7 +4,7 @@ Ye **sirf ek Short** hai: akela upload hoga. Is mein kisi lambi video ka zikr na
 
 | | File | Lambai |
 |---|---|---|
-| Short (9:16) | `videos/30-protein-sab-ke-liye/short/renders/kasrat-lab-30-protein-sab-ke-liye-short.mp4` | LAMBAI |
+| Short (9:16) | `videos/30-protein-sab-ke-liye/short/renders/kasrat-lab-30-protein-sab-ke-liye-short.mp4` | 24 second (14.5 MB) |
 
 ## Title
 

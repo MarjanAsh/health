@@ -4,7 +4,7 @@ Ye **sirf ek Short** hai: akela upload hoga. Is mein kisi lambi video ka zikr na
 
 | | File | Lambai |
 |---|---|---|
-| Short (9:16) | `videos/pc05-dheere-squat/short/renders/kasrat-lab-pc05-dheere-squat-short.mp4` | LAMBAI |
+| Short (9:16) | `videos/pc05-dheere-squat/short/renders/kasrat-lab-pc05-dheere-squat-short.mp4` | 25 second (13.9 MB) |
 
 ## Title
 
