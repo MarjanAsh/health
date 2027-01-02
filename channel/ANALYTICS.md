@@ -3,6 +3,17 @@
 Har dafa jab aap YouTube Studio ka screenshot bhejein, main yahan number likh deta hoon.
 Rozana video banane se pehle main ye file dekhta hoon, taake wahi cheez zyada banayi jaye jo chal rahi hai.
 
+## 2 January 2027: gehra jaiza (poori report: [JAIZA-2027-01-02.md](JAIZA-2027-01-02.md))
+
+Naya data nahi aaya (23 Dec ke baad screenshots nahi). YouTube search suggestions (Pakistan, Hindi) aur web research se ye niyam bane, roz ki videos ke liye:
+
+- **Short A ka topic search wala sawal ho:** "roz ___ khane se kya hota hai", "___ ke liye kya khana chahiye", "___ ki exercise" (dard), "khali pet / subah uthte hi". CONTENT-PLAN ki list (32 ke baad) isi tarteeb mein hai.
+- **Title ka pehla hissa hubahu wahi sawal**, jo suggestions mein aata hai (banane se pehle suggestqueries se check karo).
+- **Pehle 3 lafzon mein dekhne wale ka masla** ("Bohat patle ho?", "Ghutno mein dard?") aur body change, jaise pehle.
+- **Series ke naam** har UPLOAD.md mein playlist ke saath: "Roz Khao, Kya Hoga?", "Kya Khayein?", "Dard Ki Exercise", "Pehlwan Challenge", "Myth Busted".
+- Myth Busted ke liye wahi myth chuno jo log sach mein maante aur dhoondte hain.
+- Jab screenshots aayein: naye search wale Shorts (30, 32, 33 ke baad) ke views ko purane ~1,200 se milao.
+
 ## 23 December 2026, shaam 6:20 (Pakistan time)
 
 **Channel:** **13 subscriber** (10 Dec ko 5 thay). Pichle 28 din: **17.7K views**, **53.9 ghante** watch time.

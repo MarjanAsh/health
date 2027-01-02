@@ -1,0 +1,178 @@
+{
+ "n": 32,
+ "slug": "32-roz-kela-khane-se",
+ "ground0": 2,
+ "topic": "Sirf Short (standalone, search-led 'roz ___ khane se kya hota hai' format): roz ek kela. USDA FoodData Central SR Legacy 173944 (kela, 100 g): 89 kcal, 2.6 g fiber, 358 mg potassium. NHS fibre: digestion mein madad, qabz se bachao. NHS vitamins and minerals: potassium jism mein paani ka tawazun aur dil ke muscle ko theek kaam karne mein madad; achhe source mein kela. NHS 5 A Day: 80 g phal = ek hissa",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "pointing",
+    "cap": "Roz ek kela khaoge, to jism mein kya hoga?",
+    "tts": "रोज़ एक केला खाओगे, तो जिस्म में क्या होगा?",
+    "show": [
+     {
+      "h1": "ROZ 1 KELA",
+      "xl": true,
+      "px": 200,
+      "at": "@"
+     },
+     {
+      "h1": "[JISM MEIN KYA HOGA?]",
+      "xl": true,
+      "px": 150,
+      "at": "@"
+     },
+     {
+      "sticker": "🍌",
+      "at": "kela"
+     }
+    ],
+    "pose2": [
+     "jism",
+     "surprised"
+    ],
+    "fx": [
+     {
+      "poof": "jism"
+     }
+    ],
+    "rest": 0.2
+   },
+   {
+    "id": "s2",
+    "pose": "explaining",
+    "cap": "Ek: fiber, 2.6 gram! Qabz se bachao.",
+    "tts": "एक: फ़ाइबर, दो पॉइंट छह ग्राम! क़ब्ज़ से बचाओ।",
+    "show": [
+     {
+      "h2": "1. FIBER (100 GRAM MEIN)",
+      "at": "@"
+     },
+     {
+      "h1": "[2.6 GRAM]",
+      "xl": true,
+      "px": 220,
+      "at": "2.6"
+     },
+     {
+      "chip": "NHS: QABZ SE BACHAO",
+      "c": "green",
+      "at": "qabz"
+     }
+    ],
+    "act": [
+     [
+      "fiber!",
+      "nod"
+     ]
+    ],
+    "rest": 0.2
+   },
+   {
+    "id": "s3",
+    "pose": "flex",
+    "cap": "Do: potassium, 358 milligram! Dil ke muscle ki madad.",
+    "tts": "दो: पोटैशियम, तीन सौ अट्ठावन मिलीग्राम! दिल के मसल की मदद।",
+    "show": [
+     {
+      "h2": "2. POTASSIUM",
+      "at": "@"
+     },
+     {
+      "h1": "[358 MG]",
+      "xl": true,
+      "px": 220,
+      "at": "358"
+     },
+     {
+      "chip": "NHS: DIL KE MUSCLE KE LIYE",
+      "c": "red",
+      "at": "dil"
+     }
+    ],
+    "broll": [
+     {
+      "img": "kl-thela",
+      "at": "@",
+      "to": "potassium,"
+     }
+    ],
+    "rest": 0.2
+   },
+   {
+    "id": "s4",
+    "pose": "side-talk",
+    "cap": "Teen: sirf 89 calorie, aur din ke paanch phal-sabzi mein ek!",
+    "tts": "तीन: सिर्फ़ नवासी कैलोरी, और दिन के पाँच फल-सब्ज़ी में एक!",
+    "show": [
+     {
+      "h2": "3. SIRF",
+      "at": "@"
+     },
+     {
+      "h1": "[89 CALORIE]",
+      "xl": true,
+      "px": 220,
+      "at": "89"
+     },
+     {
+      "chip": "NHS 5 A DAY: 1 HISSA",
+      "c": "dark",
+      "at": "din"
+     }
+    ],
+    "act": [
+     [
+      "ek!",
+      "nod"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "kl-phal-tokri",
+      "at": "paanch",
+      "to": "ek!"
+     }
+    ],
+    "rest": 0.2
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Aap roz kaunsa phal khaate ho? Comment karo! Kasrat Lab follow karo!",
+    "tts": "आप रोज़ कौनसा फल खाते हो? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "h2": "AAP ROZ [KAUNSA PHAL?]",
+      "at": "khaate"
+     },
+     {
+      "chip": "COMMENT KARO",
+      "c": "dark",
+      "at": "comment"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ],
+    "broll": [
+     {
+      "img": "kl-naveed-nashta",
+      "at": "@",
+      "to": "phal"
+     }
+    ]
+   }
+  ]
+ }
+}

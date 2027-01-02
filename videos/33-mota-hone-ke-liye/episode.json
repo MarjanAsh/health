@@ -1,0 +1,186 @@
+{
+ "n": 33,
+ "slug": "33-mota-hone-ke-liye",
+ "ground0": 0,
+ "topic": "Sirf Short (standalone, search-led: 'mota hone ke liye kya khana chahiye'): sehatmand tareeqe se wazan badhana. NHS 'Healthy ways to gain weight': roz 300-500 calorie zyada, aahista aahista; chhote khane baar baar, beech mein healthy snacks; mewa aur beej; khano ke beech milkshake; protein: daal, beans, anda, machhli; dahi; strength training se muscle aur bhook; chocolate, cake, meethe drinks par bharosa nahi; achanak wazan gire to GP",
+ "voice": {
+  "name": "Puck"
+ },
+ "short": {
+  "lines": [
+   {
+    "id": "s1",
+    "pose": "patla",
+    "cap": "Bohat patle ho? Wazan badhane ke liye kya khayein?",
+    "tts": "बहुत पतले हो? वज़न बढ़ाने के लिए क्या खाएँ?",
+    "show": [
+     {
+      "h1": "BOHAT [PATLE HO?]",
+      "xl": true,
+      "px": 200,
+      "at": "@"
+     },
+     {
+      "h1": "WAZAN KAISE [BADHAYEIN?]",
+      "xl": true,
+      "px": 150,
+      "at": "@"
+     }
+    ],
+    "pose2": [
+     "wazan",
+     "flex"
+    ],
+    "fx": [
+     {
+      "poof": "wazan"
+     }
+    ],
+    "rest": 0.2
+   },
+   {
+    "id": "s2",
+    "pose": "explaining",
+    "cap": "NHS: roz 300 se 500 calorie zyada, aahista aahista.",
+    "tts": "एन एच एस: रोज़ तीन सौ से पाँच सौ कैलोरी ज़्यादा, आहिस्ता आहिस्ता।",
+    "show": [
+     {
+      "h2": "NHS: ROZ",
+      "at": "@"
+     },
+     {
+      "h1": "[+300-500 CALORIE]",
+      "xl": true,
+      "px": 170,
+      "at": "300"
+     },
+     {
+      "chip": "AAHISTA AAHISTA",
+      "c": "green",
+      "at": "aahista"
+     }
+    ],
+    "act": [
+     [
+      "aahista",
+      "nod"
+     ]
+    ],
+    "rest": 0.2
+   },
+   {
+    "id": "s3",
+    "pose": "pointing",
+    "cap": "Chhote khane, baar baar. Beech mein mewa, doodh ka shake, dahi!",
+    "tts": "छोटे खाने, बार बार। बीच में मेवा, दूध का शेक, दही!",
+    "show": [
+     {
+      "h1": "CHHOTE KHANE, [BAAR BAAR]",
+      "xl": true,
+      "px": 150,
+      "at": "@"
+     },
+     {
+      "chip": "MEWA + DOODH KA SHAKE + DAHI",
+      "c": "dark",
+      "at": "beech"
+     }
+    ],
+    "act": [
+     [
+      "baar.",
+      "nod"
+     ]
+    ],
+    "broll": [
+     {
+      "img": "wg-mewa-shake",
+      "at": "mewa,",
+      "to": "dahi!"
+     }
+    ],
+    "rest": 0.2
+   },
+   {
+    "id": "s4",
+    "pose": "flex",
+    "cap": "Har khane mein protein: daal, anda. Aur warzish se muscle, bhook bhi!",
+    "tts": "हर खाने में प्रोटीन: दाल, अंडा। और वर्ज़िश से मसल, भूख भी!",
+    "show": [
+     {
+      "h2": "PROTEIN: DAAL, ANDA",
+      "at": "warzish"
+     },
+     {
+      "h1": "WARZISH = [MUSCLE + BHOOK]",
+      "xl": true,
+      "px": 150,
+      "at": "warzish"
+     }
+    ],
+    "fx": [
+     {
+      "grow": "biceps",
+      "at": "muscle,",
+      "to": 1.3,
+      "ring": true
+     }
+    ],
+    "broll": [
+     {
+      "img": "wg-daal-anda-warzish",
+      "at": "@",
+      "to": "anda."
+     }
+    ],
+    "rest": 0.2
+   },
+   {
+    "id": "s5",
+    "pose": "pointing",
+    "cap": "Mithai, cold drink nahi! Aap kya try karoge? Comment karo! Kasrat Lab follow karo!",
+    "tts": "मिठाई, कोल्ड ड्रिंक नहीं! आप क्या ट्राई करोगे? कमेंट करो! कसरत लैब फ़ॉलो करो!",
+    "show": [
+     {
+      "chip": "MITHAI, COLD DRINK: NAHI!",
+      "c": "red",
+      "at": "@"
+     },
+     {
+      "h2": "AAP KYA [TRY KAROGE?]",
+      "at": "aap"
+     },
+     {
+      "cta": "follow",
+      "at": "kasrat",
+      "bump": "follow"
+     }
+    ],
+    "act": [
+     [
+      "nahi!",
+      "shake"
+     ]
+    ],
+    "pose2": [
+     "kasrat",
+     "flex"
+    ]
+   }
+  ],
+  "cuts": {
+   "s3": [
+    7.43,
+    11.44
+   ],
+   "s4": [
+    11.73,
+    16.48
+   ],
+   "s5": [
+    16.82,
+    21.61
+   ]
+  }
+ }
+}

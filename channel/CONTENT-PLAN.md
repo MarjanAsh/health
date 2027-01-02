@@ -81,7 +81,15 @@ Mausam ya trend ke hisaab se topic aage peeche ho sakta hai (misaal: sardiyon me
 | 28 | ✅ Sirf Short (Jumeraat 31 Dec, akela, peela pehla rang): sardi mein paani kitna? NHS: din mein 6-8 glass/cup fluid (kam cheeni wali chai, kam fat doodh bhi); aasaan check: peshab halke rang ka; gehra peela + pyaas = paani piyo; warzish/garmi mein zyada | "Sardi mein paani kam? Din mein kitne glass chahiye?" |
 | 29 | ✅ Kam neend = zyada bhook (Jumma 1 Jan: lambi video + Short, laal pehla rang). Khayali kahani: Naveed bhai raat 3 baje tak phone, agle din 3 parathe. Spiegel 2004 (Ann Intern Med: 12 naujawan, 2 raat kam neend: bhook +24%, ghrelin +28%, leptin -18%, carb talab +33-45%), Al Khatib 2017 meta-analysis (+385 kcal, kharch wahi), CDC (18-60 saal: 7+ ghante; 13-17: 8-10), NHS Every Mind Matters ke 6 tareeqe | "Raat ko kam soye? Kal zyada bhook lagegi!" |
 | 30 | ✅ Sirf Short (Hafta 2 Jan, akela, neela pehla rang): protein sirf pehlwanon ke liye? Harvard Health (2023): protein se muscles, khoon, baal, antibodies, enzymes; bade log RDA 0.8 gram har kilo wazan par (70 kilo = ~56 gram); source: anda, daal/chana, dahi, doodh, mewa. Patla Pehlwan "pehlwanon" par poof se taaqatwar | "Protein sirf pehlwanon ke liye? Bilkul ghalat!" |
-| 31 | Aap ke sawalon ke jawab | "Aap ne poocha, Kasrat Lab ne jawab diya!" |
+| 32 | ✅ Sirf Short (2 Jan, naya **"Roz Khao, Kya Hoga?"** format, jaiza [JAIZA-2027-01-02.md](JAIZA-2027-01-02.md), narangi pehla rang): roz ek kela khane se kya hota hai? USDA 173944 (100 g: 89 kcal, 2.6 g fiber, 358 mg potassium); NHS: fiber qabz se bachao, potassium dil ke muscle ki madad, 80 g phal = 5 A Day ka ek hissa | "Roz ek kela khaoge, to jism mein kya hoga?" |
+| 33 | ✅ Sirf Short (2 Jan, naya **"Kya Khayein?"** format, peela pehla rang): mota hone ke liye kya khana chahiye? NHS "Healthy ways to gain weight": roz 300-500 calorie zyada, chhote khane baar baar, mewa, doodh ka shake, dahi, daal/anda, warzish se muscle aur bhook; mithai/cold drink nahi. Naya khayali kirdar Sameer (Naveed bhai ka patla bhanja) | "Bohat patle ho? Wazan badhane ke liye kya khayein?" |
+| 34 | **Roz Khao, Kya Hoga?** roz dahi khane se kya hota hai? (banate waqt: USDA plain yogurt protein/calcium; NHS dairy; pet ke "probiotic" daawe sirf pakke source ke saath) | "Roz ek katori dahi, jism mein kya hoga?" |
+| 35 | **Dard ki exercise:** ghutno ke dard ki 3 aasaan exercise (banate waqt: NHS knee pain / exercises for sore knees; tez dard, soojan ya chot ho to doctor) | "Ghutno mein dard? Ye 3 exercise karo!" |
+| 36 | **Kya Khayein?** pet kam karne ke liye kya khana chahiye? (NHS / Harvard; koi "charbi pighlane wala" daawa nahi) | "Pet kam karna hai? Plate mein ye badlo!" |
+| 37 | **Khali pet / subah:** subah uthte hi paani peene ke fayde? (myth ya sach, pakka source) | "Subah uthte hi paani? Sach kya hai?" |
+| 38 | **Kya Khayein?** vitamin D kis cheez mein hota hai? (NHS vitamin D: dhoop, machhli, anda, fortified cheezein; sardi mein kami) | "Sardi mein dhoop kam? Vitamin D kahan se?" |
+| 39 | **Roz Khao, Kya Hoga?** roz chana khane se kya hota hai? (USDA chickpeas protein/fiber) | "Roz ek mutthi chana, jism mein kya hoga?" |
+| 40 | **Dard ki exercise:** kamar dard ki 3 aasaan exercise (NHS back pain exercises) | "Kamar dard? Ye 3 exercise karo!" |
 
 ## Pehlwan Challenge (series, 23 Dec se)
 
@@ -109,6 +117,8 @@ Folder `pcNN-...`, n 400+NN, sirf "short". Har ek ka tareeqa aur hifazat ki baat
 | NY4 | ✅ Sirf Short (31 Dec, akela, narangi pehla rang), raat 12:00 baje upload ke liye, mazahiya khayali kahani: 11:59 "kal se mithai band!", 12:00 Happy New Year, 12:01 "bas aakhri gulab jamun", aakhri wale nikle 20. Koi sehat ka daawa nahi | "Ek kahani suniye. Raat gyaarah unsath, Naveed bhai: kal se mithai band!" |
 
 ## Baad mein (khana aur sehat)
+
+- **31 (aage kiya, 2 Jan):** Aap ke sawalon ke jawab ("Aap ne poocha, Kasrat Lab ne jawab diya!"). Jab comments mein asli sawal aayein tab banega.
 
 | Topic | Hook |
 |---|---|
