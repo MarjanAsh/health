@@ -4,7 +4,7 @@ Ye **sirf ek Short** hai: akela upload hoga. Is mein kisi lambi video ka zikr na
 
 | | File | Lambai |
 |---|---|---|
-| Short (9:16) | `videos/33-mota-hone-ke-liye/short/renders/kasrat-lab-33-mota-hone-ke-liye-short.mp4` | LAMBAI |
+| Short (9:16) | `videos/33-mota-hone-ke-liye/short/renders/kasrat-lab-33-mota-hone-ke-liye-short.mp4` | 24.5 second (15.0 MB) |
 
 ## Title
 
@@ -21,7 +21,7 @@ NHS ("Healthy ways to gain weight") ke aasaan tareeqe:
 1️⃣ Aahista aahista: bade log roz taqreeban 300-500 calorie zyada.
 2️⃣ Chhote khane, baar baar; beech mein sehatmand snack.
 3️⃣ Mewa aur beej, khano ke beech doodh ka shake, dahi.
-4️⃣ Har khane mein protein: daal, lobia/chane, anda, machhli.
+4️⃣ Khano mein protein daalein: daal, lobia/chane, anda, machhli.
 5️⃣ Warzish (taaqat wali ya yoga): muscle banta hai aur bhook bhi badhti hai.
 ❌ Chocolate, cake aur meethe drinks (cold drink) par bharosa na karein. Khane se pehle drinks se pet na bharein.
 

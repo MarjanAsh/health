@@ -17,13 +17,13 @@
      {
       "h1": "ROZ 1 KELA",
       "xl": true,
-      "px": 200,
+      "px": 210,
       "at": "@"
      },
      {
-      "h1": "[JISM MEIN KYA HOGA?]",
+      "h1": "[KYA HOGA?]",
       "xl": true,
-      "px": 150,
+      "px": 230,
       "at": "@"
      },
      {
@@ -89,9 +89,9 @@
       "at": "358"
      },
      {
-      "chip": "NHS: DIL KE MUSCLE KE LIYE",
+      "chip": "NHS: DIL KE MUSCLE KI MADAD",
       "c": "red",
-      "at": "dil"
+      "at": "milligram!"
      }
     ],
     "broll": [
@@ -101,7 +101,7 @@
       "to": "potassium,"
      }
     ],
-    "rest": 0.2
+    "rest": 0.4
    },
    {
     "id": "s4",

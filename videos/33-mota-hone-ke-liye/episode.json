@@ -15,15 +15,15 @@
     "tts": "बहुत पतले हो? वज़न बढ़ाने के लिए क्या खाएँ?",
     "show": [
      {
-      "h1": "BOHAT [PATLE HO?]",
+      "h1": "[PATLE HO?]",
       "xl": true,
-      "px": 200,
+      "px": 230,
       "at": "@"
      },
      {
-      "h1": "WAZAN KAISE [BADHAYEIN?]",
+      "h1": "KYA [KHAYEIN?]",
       "xl": true,
-      "px": 150,
+      "px": 210,
       "at": "@"
      }
     ],
@@ -75,15 +75,14 @@
     "tts": "छोटे खाने, बार बार। बीच में मेवा, दूध का शेक, दही!",
     "show": [
      {
-      "h1": "CHHOTE KHANE, [BAAR BAAR]",
-      "xl": true,
-      "px": 150,
+      "h2": "CHHOTE KHANE,",
       "at": "@"
      },
      {
-      "chip": "MEWA + DOODH KA SHAKE + DAHI",
-      "c": "dark",
-      "at": "beech"
+      "h1": "[BAAR BAAR]",
+      "xl": true,
+      "px": 220,
+      "at": "baar"
      }
     ],
     "act": [
@@ -108,14 +107,14 @@
     "tts": "हर खाने में प्रोटीन: दाल, अंडा। और वर्ज़िश से मसल, भूख भी!",
     "show": [
      {
-      "h2": "PROTEIN: DAAL, ANDA",
+      "h2": "PROTEIN: DAAL, ANDA + WARZISH =",
       "at": "warzish"
      },
      {
-      "h1": "WARZISH = [MUSCLE + BHOOK]",
+      "h1": "[MUSCLE + BHOOK]",
       "xl": true,
-      "px": 150,
-      "at": "warzish"
+      "px": 200,
+      "at": "muscle,"
      }
     ],
     "fx": [
@@ -144,7 +143,7 @@
      {
       "chip": "MITHAI, COLD DRINK: NAHI!",
       "c": "red",
-      "at": "@"
+      "at": "nahi!"
      },
      {
       "h2": "AAP KYA [TRY KAROGE?]",
@@ -165,6 +164,13 @@
     "pose2": [
      "kasrat",
      "flex"
+    ],
+    "broll": [
+     {
+      "img": "wg-mithai-nahi",
+      "at": "@",
+      "to": "nahi!"
+     }
     ]
    }
   ],

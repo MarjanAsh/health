@@ -4,7 +4,7 @@ Ye **sirf ek Short** hai: akela upload hoga. Is mein kisi lambi video ka zikr na
 
 | | File | Lambai |
 |---|---|---|
-| Short (9:16) | `videos/32-roz-kela-khane-se/short/renders/kasrat-lab-32-roz-kela-khane-se-short.mp4` | LAMBAI |
+| Short (9:16) | `videos/32-roz-kela-khane-se/short/renders/kasrat-lab-32-roz-kela-khane-se-short.mp4` | 21 second (12.5 MB) |
 
 ## Title
 
